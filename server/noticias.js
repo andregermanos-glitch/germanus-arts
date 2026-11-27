@@ -31,13 +31,13 @@ O acervo é livre para ver, estudar e compartilhar. O Editorial GERMANUS.Art aco
   "direitos": {
     titulo: "Direitos",
     texto:
-`Todas as obras do acervo estão em domínio público. Seguimos a regra da legislação brasileira de direitos autorais: a obra cai em domínio público 70 anos após o 1º de janeiro do ano seguinte à morte do autor. Obras antigas de autoria desconhecida ou sem data de morte conhecida passam por verificação adicional antes de entrar no acervo.
+`Todas as obras do acervo estão em domínio público. Nossa triagem segue a lei brasileira de direitos autorais, pela qual a proteção dura 70 anos, contados a partir de 1º de janeiro do ano seguinte à morte do autor. Obras antigas de autoria desconhecida, ou de autores cuja data de morte não se conhece, passam por verificação adicional antes de entrar no acervo.
 
-As imagens vêm de duas origens: museus com política de acesso aberto, que as disponibilizam sob licença CC0, e o Wikimedia Commons, em que a licença é conferida arquivo por arquivo. Toda obra passa por triagem de direitos antes da publicação, e cada ficha informa a fonte.
+Os prazos de proteção mudam de país para país. Se você está fora do Brasil, confira como a lei do seu país se aplica antes de reutilizar uma imagem.
 
-Os textos do Editorial GERMANUS.Art são de nossa autoria, produzidos com apoio de inteligência artificial e revisados pela curadoria. As notícias citam e linkam as fontes originais.
+As imagens vêm de duas origens: museus com política de acesso aberto, que as liberam em domínio público sob CC0, e o Wikimedia Commons, onde conferimos a licença arquivo por arquivo. Toda obra passa por triagem de direitos antes de ser publicada, e cada ficha informa a sua fonte.
 
-Se você entende que alguma imagem ou texto não deveria estar aqui, escreva pela página de Contatos. Analisamos cada pedido e, se for o caso, retiramos o conteúdo.`,
+Se você entende que alguma imagem ou texto não deveria estar aqui, escreva para nós pela página de Contatos. Analisamos cada pedido e, quando for o caso, retiramos o conteúdo.`,
   },
   "loja": {
     titulo: "Loja",
@@ -163,7 +163,7 @@ Our images come from two sources: museums with open-access policies, which relea
 
 If you believe an image or text should not be here, please contact us through the Contact page. We review every request and remove content when appropriate.`,
     fr: fr(
-`Toutes les œuvres de la collection appartiennent au domaine public. Notre contrôle des droits suit le droit d'auteur brésilien : une œuvre entre dans le domaine public le 1er janvier de la 71e année qui suit la mort de son auteur. Les œuvres anciennes d'auteur inconnu, ou dont l'auteur a une date de décès inconnue, font l'objet de vérifications supplémentaires avant d'entrer dans la collection.
+`Toutes les œuvres de la collection appartiennent au domaine public. Notre contrôle des droits suit le droit d'auteur brésilien : une œuvre entre dans le domaine public le 1er janvier de la 71e année qui suit la mort de son auteur. Les œuvres anciennes d'auteur inconnu, ou dont on ignore la date de décès de l'auteur, font l'objet de vérifications supplémentaires avant d'entrer dans la collection.
 
 La durée des droits varie d'un pays à l'autre. Si vous résidez hors du Brésil, vérifiez comment s'applique la loi de votre pays avant de réutiliser une image.
 
@@ -171,7 +171,7 @@ Nos images proviennent de deux sources : des musées pratiquant l'accès ouvert,
 
 Si vous estimez qu'une image ou un texte ne devrait pas figurer ici, écrivez-nous depuis la page Contact. Nous examinons chaque demande et retirons le contenu lorsque c'est justifié.`),
     es:
-`Todas las obras de la colección están en dominio público. Nuestra revisión de derechos sigue la legislación brasileña de derechos de autor: una obra pasa al dominio público el 1 de enero del año 71 posterior a la muerte de su autor. Las obras antiguas de autoría desconocida, o cuyo autor tiene fecha de muerte desconocida, pasan por verificaciones adicionales antes de entrar en la colección.
+`Todas las obras de la colección están en dominio público. Nuestra revisión de derechos sigue la legislación brasileña de derechos de autor: una obra pasa al dominio público el 1 de enero del año 71 posterior a la muerte de su autor. Las obras antiguas de autoría desconocida, o de autores cuya fecha de muerte se desconoce, pasan por verificaciones adicionales antes de entrar en la colección.
 
 Los plazos de protección varían de un país a otro. Si estás fuera de Brasil, comprueba cómo se aplica la ley de tu país antes de reutilizar una imagen.
 
@@ -179,7 +179,7 @@ Nuestras imágenes provienen de dos fuentes: museos con políticas de acceso abi
 
 Si consideras que alguna imagen o algún texto no debería estar aquí, escríbenos desde la página de Contacto. Analizamos cada solicitud y retiramos el contenido cuando corresponde.`,
     it:
-`Tutte le opere della collezione sono di pubblico dominio. Il nostro controllo dei diritti segue la legge brasiliana sul diritto d'autore: un'opera diventa di pubblico dominio il 1° gennaio del 71° anno successivo alla morte dell'autore. Le opere antiche di autore ignoto, o il cui autore ha una data di morte sconosciuta, sono sottoposte a verifiche aggiuntive prima di entrare nella collezione.
+`Tutte le opere della collezione sono di pubblico dominio. Il nostro controllo dei diritti segue la legge brasiliana sul diritto d'autore: un'opera diventa di pubblico dominio il 1° gennaio del 71° anno successivo alla morte dell'autore. Le opere antiche di autore ignoto, o di autori di cui non si conosce la data di morte, sono sottoposte a verifiche aggiuntive prima di entrare nella collezione.
 
 La durata dei diritti varia da un Paese all'altro. Se ti trovi fuori dal Brasile, verifica come si applica la legge del tuo Paese prima di riutilizzare un'immagine.
 
@@ -690,6 +690,27 @@ Wenn Sie der Meinung sind, dass ein Bild oder ein Text nicht hierher gehört, sc
   "loja": { en: [`Coming soon: tote bags and T-shirts featuring public-domain works from the collection, each piece labeled with the work's title, date and source.`], fr: [fr(`Bientôt : des tote bags et des t-shirts ornés d'œuvres du domaine public de la collection, chaque pièce accompagnée d'une étiquette indiquant le titre, la date et la source de l'œuvre.`)], es: [`Próximamente: bolsas de tela y camisetas con obras de la colección en dominio público, cada pieza con una etiqueta que indica el título, la fecha y la fuente de la obra.`], it: [`Prossimamente: shopper in tela e magliette con opere di pubblico dominio della collezione, ogni pezzo con un'etichetta che ne riporta titolo, data e fonte.`], de: [`Demnächst: Stofftaschen und T-Shirts mit gemeinfreien Werken aus der Sammlung – jedes Stück mit einem Etikett, das Titel, Datum und Quelle des Werks nennt.`] },
 };
 
+// Direitos (27/11/2026): André pediu para retirar do texto qualquer menção a textos produzidos
+// com inteligência artificial. O português que estava no ar fica aqui só para ser reconhecido no
+// banco e trocado pelo novo (texto que ele tiver editado no painel não é tocado).
+const DIREITOS_PT_ANTIGO = `Todas as obras do acervo estão em domínio público. Seguimos a regra da legislação brasileira de direitos autorais: a obra cai em domínio público 70 anos após o 1º de janeiro do ano seguinte à morte do autor. Obras antigas de autoria desconhecida ou sem data de morte conhecida passam por verificação adicional antes de entrar no acervo.
+
+As imagens vêm de duas origens: museus com política de acesso aberto, que as disponibilizam sob licença CC0, e o Wikimedia Commons, em que a licença é conferida arquivo por arquivo. Toda obra passa por triagem de direitos antes da publicação, e cada ficha informa a fonte.
+
+Os textos do Editorial GERMANUS.Art são de nossa autoria, produzidos com apoio de inteligência artificial e revisados pela curadoria. As notícias citam e linkam as fontes originais.
+
+Se você entende que alguma imagem ou texto não deveria estar aqui, escreva pela página de Contatos. Analisamos cada pedido e, se for o caso, retiramos o conteúdo.`;
+// Versões das traduções de Direitos anteriores a 27/11/2026 (frase do 1º parágrafo revista em FR/ES/IT).
+const DIREITOS_FRASES_ANTIGAS = {
+  fr: ["dont on ignore la date de décès de l'auteur", "dont l'auteur a une date de décès inconnue"],
+  es: ["de autores cuya fecha de muerte se desconoce", "cuyo autor tiene fecha de muerte desconocida"],
+  it: ["di autori di cui non si conosce la data di morte", "il cui autore ha una data di morte sconosciuta"],
+};
+for (const [L, [nova, velha]] of Object.entries(DIREITOS_FRASES_ANTIGAS)) {
+  const atual = TRAD_PADRAO.direitos[L];
+  ANTERIORES.direitos[L] = [...(ANTERIORES.direitos[L] || []), atual.replace(nova, velha)];
+}
+
 // Compara textos ignorando maiúsculas, acentos, pontuação, espaços e o título no começo.
 function normalizar(t) {
   return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase()
@@ -797,6 +818,19 @@ function montarNoticias(app, pool) {
         await pool.query(`INSERT INTO paginas_migracoes (id, anterior) VALUES ($1,$2)`,
           ["nos-somos-texto-andre", atual.rows[0]?.texto || ""]);
         console.log("📰 Nós Somos — texto de André publicado nos 6 idiomas");
+      }
+      // Direitos: troca uma única vez o texto antigo (que falava em textos feitos com apoio de IA)
+      // pelo novo, igual nos seis idiomas. Se André já tiver editado o português, nada muda.
+      const feitaDir = await pool.query(`SELECT 1 FROM paginas_migracoes WHERE id=$1`, ["direitos-sem-ia"]);
+      if (!feitaDir.rows.length) {
+        const atual = await pool.query(`SELECT texto FROM paginas WHERE slug=$1`, ["direitos"]);
+        const anterior = atual.rows[0]?.texto || "";
+        if (normalizar(anterior) === normalizar(DIREITOS_PT_ANTIGO)) {
+          await pool.query(`UPDATE paginas SET texto=$2, atualizada_em=NOW() WHERE slug=$1`,
+            ["direitos", PAGINAS_PADRAO.direitos.texto]);
+          console.log("📰 Direitos — texto novo publicado");
+        }
+        await pool.query(`INSERT INTO paginas_migracoes (id, anterior) VALUES ($1,$2)`, ["direitos-sem-ia", anterior]);
       }
       const n = await sincronizarTraducoes(pool);
       if (n) console.log(`📰 Páginas — ${n} tradução(ões) atualizada(s)`);

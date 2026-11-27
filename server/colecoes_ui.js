@@ -15,6 +15,84 @@ function esc(s) {
     .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
+// ─── Textos de abertura nos seis idiomas ─────────────────────────────────────
+// Escritos para soar nativos em cada língua, não como tradução literal. Entram sozinhos no
+// boot quando o texto em português no banco é este (a comparação ignora acentos, pontuação e
+// espaços) e o idioma ainda está vazio — o que André escrever no painel nunca é sobrescrito.
+const fr = t => t.replace(/ ([:;?!])/g, " $1"); // pontuação francesa
+const TEXTOS_EXPOSICOES = {
+  olhares: {
+    pt:
+`Não é uma exposição sobre mulheres no século XIX. É uma exposição sobre o ato de olhar, no momento em que a pintura ocidental deixa de ser apenas representação e passa a ser também psicologia, sociabilidade e instante.
+
+O olhar circula de várias formas: o olhar para si, diante do espelho; o olhar para o outro, na conversa e na cumplicidade; o olhar através de um limiar, pela janela; o olhar ausente, que desce para a mesa; o olhar direto, que devolve ao visitante a sua própria condição de observador.
+
+Os cenários funcionam como dispositivos de enquadramento: toucadores, cafés, janelas, barcos, campos de trigo, salões. A luz impressionista ou a precisão acadêmica servem ao mesmo propósito — tornar visível a qualidade daquele olhar.
+
+As obras já estão olhando umas para as outras.`,
+    en:
+`This is not an exhibition about women in the nineteenth century. It is an exhibition about the act of looking, at the moment when Western painting stops being mere representation and becomes psychology, social life and the fleeting instant as well.
+
+The gaze travels in many directions: inward, before the mirror; toward another, in conversation and quiet complicity; across a threshold, through a window; absent, drifting down to the table; and direct, turning visitors back into what they already are — observers.
+
+The settings work as framing devices: dressing tables, cafés, windows, boats, wheat fields, drawing rooms. Impressionist light and academic precision serve the same end — to make the quality of each gaze visible.
+
+The works are already looking at one another.`,
+    fr: fr(
+`Ce n'est pas une exposition sur les femmes au XIXe siècle. C'est une exposition sur l'acte de regarder, au moment où la peinture occidentale cesse d'être seulement représentation pour devenir aussi psychologie, sociabilité et instant.
+
+Le regard circule de bien des manières : le regard sur soi, devant le miroir ; le regard vers l'autre, dans la conversation et la complicité ; le regard qui franchit un seuil, par la fenêtre ; le regard absent, qui glisse vers la table ; le regard direct, qui renvoie le visiteur à sa propre condition d'observateur.
+
+Les décors agissent comme des dispositifs de cadrage : coiffeuses, cafés, fenêtres, barques, champs de blé, salons. La lumière impressionniste ou la précision académique servent un même dessein : rendre visible la qualité de ce regard.
+
+Les œuvres se regardent déjà les unes les autres.`),
+    es:
+`No es una exposición sobre las mujeres en el siglo XIX. Es una exposición sobre el acto de mirar, en el momento en que la pintura occidental deja de ser solo representación para ser también psicología, sociabilidad e instante.
+
+La mirada circula de muchas maneras: la mirada sobre sí, ante el espejo; la mirada hacia el otro, en la conversación y la complicidad; la mirada que cruza un umbral, a través de la ventana; la mirada ausente, que se pierde en la mesa; la mirada directa, que le devuelve al visitante su propia condición de observador.
+
+Los escenarios funcionan como dispositivos de encuadre: tocadores, cafés, ventanas, barcas, campos de trigo, salones. La luz impresionista o la precisión académica sirven al mismo propósito: hacer visible la calidad de esa mirada.
+
+Las obras ya se están mirando entre sí.`,
+    it:
+`Non è una mostra sulle donne dell'Ottocento. È una mostra sull'atto di guardare, nel momento in cui la pittura occidentale smette di essere soltanto rappresentazione e diventa anche psicologia, socialità e istante.
+
+Lo sguardo si muove in molti modi: lo sguardo su di sé, davanti allo specchio; lo sguardo verso l'altro, nella conversazione e nella complicità; lo sguardo che varca una soglia, oltre la finestra; lo sguardo assente, che scivola sul tavolo; lo sguardo diretto, che restituisce al visitatore la sua stessa condizione di osservatore.
+
+Gli ambienti funzionano come dispositivi di inquadratura: toelette, caffè, finestre, barche, campi di grano, salotti. La luce impressionista o la precisione accademica servono allo stesso scopo: rendere visibile la qualità di quello sguardo.
+
+Le opere si stanno già guardando tra loro.`,
+    de:
+`Dies ist keine Ausstellung über Frauen im 19. Jahrhundert. Es ist eine Ausstellung über das Sehen selbst – in jenem Moment, in dem die westliche Malerei nicht mehr nur Darstellung ist, sondern auch Psychologie, Geselligkeit und Augenblick.
+
+Der Blick bewegt sich auf vielerlei Weise: der Blick auf sich selbst, vor dem Spiegel; der Blick auf den anderen, im Gespräch und im stillen Einverständnis; der Blick über eine Schwelle, durch das Fenster; der abwesende Blick, der sich auf den Tisch senkt; der direkte Blick, der den Besucher auf seine eigene Rolle als Betrachter zurückwirft.
+
+Die Schauplätze dienen als Rahmen: Frisiertische, Cafés, Fenster, Boote, Weizenfelder, Salons. Impressionistisches Licht und akademische Präzision verfolgen dasselbe Ziel – die Eigenart dieses Blicks sichtbar zu machen.
+
+Die Werke blicken einander längst an.`,
+  },
+};
+
+function normalizar(t) {
+  return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+
+async function sincronizarTextos(pool) {
+  let n = 0;
+  for (const [slug, tx] of Object.entries(TEXTOS_EXPOSICOES)) {
+    const { rows } = await pool.query(`SELECT * FROM colecoes WHERE slug=$1`, [slug]);
+    const c = rows[0];
+    if (!c || normalizar(c.texto_pt) !== normalizar(tx.pt)) continue;
+    for (const L of ["en", "fr", "es", "it", "de"]) {
+      if (tx[L] && !String(c[`texto_${L}`] || "").trim()) {
+        await pool.query(`UPDATE colecoes SET texto_${L}=$2 WHERE slug=$1`, [slug, tx[L]]);
+        n++;
+      }
+    }
+  }
+  return n;
+}
+
 function montarColecoes(app, pool) {
 
   // ── Migração idempotente ───────────────────────────────────────────────────
@@ -40,6 +118,8 @@ function montarColecoes(app, pool) {
           PRIMARY KEY (colecao, obra_id)
         )`);
       await pool.query(`CREATE INDEX IF NOT EXISTS idx_colecao_ordem ON colecao_obras (colecao, ordem)`);
+      const n = await sincronizarTextos(pool);
+      if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
