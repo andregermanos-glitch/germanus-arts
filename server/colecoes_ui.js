@@ -73,6 +73,80 @@ Die Werke blicken einander längst an.`,
   },
 };
 
+// ─── Sequências definidas no código (aplicadas UMA vez) ─────────────────────
+// Cada chave roda uma única vez no boot e fica registrada em `colecoes_sementes`.
+// Depois disso, o que André mudar no painel /colecoes nunca é sobrescrito.
+// Cada posição aceita ids alternativos: vale o primeiro que existir com imagem
+// (preferindo os publicados). Obras que já estavam na coleção e não constam da
+// lista vão para o fim, na ordem em que estavam — nada é removido.
+const SEQUENCIAS = [
+  {
+    chave: "olhares-2026-11-27",
+    colecao: "olhares",
+    obras: [
+      ["seed_met_436162"],                        // Degas — Sulking
+      ["seed_met_436001"],                        // Courbet — Jo, la belle Irlandaise
+      ["commons_14688814"],                       // Pagliano — A Reclining Lady with a Fan
+      ["commons_132663096"],                      // Madrazo — Confidences
+      ["seed_met_760942"],                        // Whistler — The Yellow Room
+      ["wikidata_Q50772913", "cleveland_135382"], // Monet — The Red Kerchief
+      ["wikidata_Q38045762"],                     // Grigorescu — A Flower among the Flowers
+      ["wikidata_Q130520928"],                    // Morisot — moça no barco, com cisnes
+      ["wikidata_Q125582625"],                    // Zandomeneghi — Conversation at the Table
+      ["wikidata_Q1167907"],                      // Renoir — Le Déjeuner des canotiers
+      ["wikidata_Q1239950"],                      // Degas — L'Absinthe
+      ["seed_met_436579"],                        // Greuze — Broken Eggs
+      ["commons_13274671"],                       // Monogrammist AS — Das Blumenmädchen
+      ["commons_160683150"],                      // Ridgway Knight — Jeannine Gleaning
+      ["commons_140259298"],                      // Andreotti — Welcomed Attention
+      ["wikidata_Q63928690"],                     // Morisot — Julie Manet et son lévrier Laërte
+      ["commons_137907074"],                      // Tito — Fisherwomen
+      ["commons_2129783"],                        // Bracquemond — On the Terrace at Sèvres
+    ],
+  },
+];
+
+async function aplicarSequencias(pool) {
+  await pool.query(`CREATE TABLE IF NOT EXISTS colecoes_sementes (
+    chave TEXT PRIMARY KEY, aplicada_em TIMESTAMPTZ NOT NULL DEFAULT NOW(), relatorio TEXT)`);
+  for (const s of SEQUENCIAS) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [s.chave]);
+    if (ja.rows[0]) continue;
+    const col = await pool.query(`SELECT 1 FROM colecoes WHERE slug=$1`, [s.colecao]);
+    if (!col.rows[0]) { console.log(`🖼️  Coleções — "${s.colecao}" não existe; sequência adiada`); continue; }
+
+    const ids = [], faltam = [];
+    for (const cands of s.obras) {
+      const { rows } = await pool.query(`
+        SELECT id FROM artworks
+         WHERE id = ANY($1) AND image_url IS NOT NULL AND image_url <> ''
+         ORDER BY (COALESCE(status,'publicada') = 'publicada') DESC, array_position($1, id)
+         LIMIT 1`, [cands]);
+      if (rows[0]) { if (!ids.includes(rows[0].id)) ids.push(rows[0].id); }
+      else faltam.push(cands[0]);
+    }
+    const atuais = await pool.query(
+      `SELECT obra_id FROM colecao_obras WHERE colecao=$1 ORDER BY ordem`, [s.colecao]);
+    const extras = atuais.rows.map(r => r.obra_id).filter(id => !ids.includes(id));
+    const final = [...ids, ...extras];
+
+    const cli = await pool.connect();
+    try {
+      await cli.query("BEGIN");
+      for (let i = 0; i < final.length; i++)
+        await cli.query(`
+          INSERT INTO colecao_obras (colecao, obra_id, ordem) VALUES ($1,$2,$3)
+          ON CONFLICT (colecao, obra_id) DO UPDATE SET ordem = EXCLUDED.ordem`,
+          [s.colecao, final[i], i + 1]);
+      const rel = `${final.length} obras` + (faltam.length ? ` · sem imagem/ausentes: ${faltam.join(", ")}` : "");
+      await cli.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [s.chave, rel]);
+      await cli.query("COMMIT");
+      console.log(`🖼️  Coleções — sequência ${s.chave}: ${rel}`);
+    } catch (e) { await cli.query("ROLLBACK"); throw e; }
+    finally { cli.release(); }
+  }
+}
+
 function normalizar(t) {
   return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 }
@@ -120,6 +194,7 @@ function montarColecoes(app, pool) {
       await pool.query(`CREATE INDEX IF NOT EXISTS idx_colecao_ordem ON colecao_obras (colecao, ordem)`);
       const n = await sincronizarTextos(pool);
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
+      await aplicarSequencias(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
