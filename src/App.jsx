@@ -8,17 +8,20 @@ import ALAS_NOMES from "./alas_nomes.json";
 // ─── Persistência ─────────────────────────────────────────────────────────────
 const loadCol  = () => { try { return JSON.parse(localStorage.getItem("germ_col")||"[]"); } catch { return []; } };
 const saveCol  = col => { try { localStorage.setItem("germ_col", JSON.stringify(col)); } catch {} };
-// Idiomas do site: inglês (principal), francês, espanhol, português, italiano e alemão.
-// O site sempre abre em inglês; quem escolher outro idioma fica com ele nas próximas visitas
-// (chave "germ_idioma" — a antiga "germ_lang" é ignorada de propósito).
+// Idiomas do site: inglês, francês, espanhol, português, italiano e alemão.
+// O inglês é a primeira opção do seletor, mas o site abre em português — no desktop e no celular.
+// Quem escolher outro idioma fica com ele nas próximas visitas (chave "germ_idioma_v2";
+// as chaves antigas "germ_idioma" e "germ_lang" são ignoradas de propósito, para que todos
+// voltem a abrir em português uma vez).
 export const IDIOMAS = ["en", "fr", "es", "pt", "it", "de"];
-// Variante de cada idioma para o navegador (corretor, leitor de tela, tradutor automático)
+export const IDIOMA_PADRAO = "pt";
+// Variante de cada idioma para o navegador (corretor, leitor de tela)
 export const LANG_HTML = { en:"en-US", fr:"fr-FR", es:"es", pt:"pt-BR", it:"it-IT", de:"de-DE" };
 export const loadLang = () => {
-  try { const l = localStorage.getItem("germ_idioma"); return IDIOMAS.includes(l) ? l : "en"; }
-  catch { return "en"; }
+  try { const l = localStorage.getItem("germ_idioma_v2"); return IDIOMAS.includes(l) ? l : IDIOMA_PADRAO; }
+  catch { return IDIOMA_PADRAO; }
 };
-export const saveLang = l => { try { localStorage.setItem("germ_idioma", l); } catch {} };
+export const saveLang = l => { try { localStorage.setItem("germ_idioma_v2", l); } catch {} };
 
 // ─── Rotatividade — rastreia obras vistas (30 min) ───────────────────────────
 const SEEN_KEY = "germ_seen";
@@ -452,7 +455,7 @@ export function Logo({ small }) {
 }
 
 // ─── Seletor de idioma — como antes: quatro bandeiras e "outros idiomas" ─────
-// Inglês americano primeiro (idioma principal). Italiano e alemão ficam no menu "outros idiomas";
+// Inglês americano é a primeira opção (o site abre em português). Italiano e alemão ficam no menu "outros idiomas";
 // quando um deles está ativo, o menu mostra qual é.
 const IDIOMAS_PRINCIPAIS = [
   { code:"en", flag:"🇺🇸", nome:"English" },

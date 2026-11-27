@@ -12,23 +12,17 @@ const LOCALE = { en:"en-US", fr:"fr-FR", es:"es-ES", pt:"pt-BR", it:"it-IT", de:
 
 const TX = {
   en: { voltar:"← Back to the collection", editorial:"Editorial", breve:"Coming soon",
-        ler:"Read", edicao:"Edition no.", fontes:"Sources", vazio:"No articles published yet.",
-        ia:"Written by the GERMANUS.Art Editorial with AI assistance and reviewed by our curators.", pt:"Articles in Portuguese." },
+        ler:"Read", edicao:"Edition no.", fontes:"Sources", vazio:"No articles published yet.", pt:"Articles in Portuguese." },
   fr: { voltar:"← Retour à la collection", editorial:"Éditorial", breve:"Bientôt",
-        ler:"Lire", edicao:"Édition nº", fontes:"Sources", vazio:"Aucun article publié pour l’instant.",
-        ia:"Textes rédigés par l’Éditorial GERMANUS.Art avec l’aide de l’IA et relus par la curation.", pt:"Articles en portugais." },
+        ler:"Lire", edicao:"Édition nº", fontes:"Sources", vazio:"Aucun article publié pour l’instant.", pt:"Articles en portugais." },
   es: { voltar:"← Volver a la colección", editorial:"Editorial", breve:"Próximamente",
-        ler:"Leer", edicao:"Edición n.º", fontes:"Fuentes", vazio:"Aún no hay artículos publicados.",
-        ia:"Textos del Editorial GERMANUS.Art, escritos con apoyo de IA y revisados por la curaduría.", pt:"Artículos en portugués." },
+        ler:"Leer", edicao:"Edición n.º", fontes:"Fuentes", vazio:"Aún no hay artículos publicados.", pt:"Artículos en portugués." },
   pt: { voltar:"← Voltar ao acervo", editorial:"Editorial", breve:"Em breve",
-        ler:"Ler", edicao:"Edição nº", fontes:"Fontes", vazio:"Nenhuma matéria publicada ainda.",
-        ia:"Textos produzidos pela redação da GERMANUS.Art com apoio de IA e revisão editorial.", pt:"" },
+        ler:"Ler", edicao:"Edição nº", fontes:"Fontes", vazio:"Nenhuma matéria publicada ainda.", pt:"" },
   it: { voltar:"← Torna alla collezione", editorial:"Editoriale", breve:"Prossimamente",
-        ler:"Leggi", edicao:"Edizione n.", fontes:"Fonti", vazio:"Nessun articolo pubblicato.",
-        ia:"Testi dell’Editoriale GERMANUS.Art, scritti con il supporto dell’IA e rivisti dalla curatela.", pt:"Articoli in portoghese." },
+        ler:"Leggi", edicao:"Edizione n.", fontes:"Fonti", vazio:"Nessun articolo pubblicato.", pt:"Articoli in portoghese." },
   de: { voltar:"← Zurück zur Sammlung", editorial:"Editorial", breve:"Demnächst",
-        ler:"Lesen", edicao:"Ausgabe Nr.", fontes:"Quellen", vazio:"Noch keine Artikel veröffentlicht.",
-        ia:"Texte der GERMANUS.Art-Redaktion, mit KI-Unterstützung verfasst und kuratorisch geprüft.", pt:"Artikel auf Portugiesisch." },
+        ler:"Lesen", edicao:"Ausgabe Nr.", fontes:"Quellen", vazio:"Noch keine Artikel veröffentlicht.", pt:"Artikel auf Portugiesisch." },
 };
 
 const serif = "'Cormorant Garamond',Georgia,serif";
