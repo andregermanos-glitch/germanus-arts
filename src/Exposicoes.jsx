@@ -82,6 +82,12 @@ function Compartilhar({ c, lang, x, titulo, texto }) {
   const url      = `${window.location.origin}/exposicao/${encodeURIComponent(c.slug)}?lang=${lang}`;
   const cabeca   = `${titulo} — ${x.de}`;
   const assinatura = c.curador ? `\n${x.curador} ${c.curador}` : "";
+  // WhatsApp e menu do celular: mensagem curta — o cartão (obras, título e abertura)
+  // apresenta a exposição; o texto entra só com a frase final, se for curta.
+  // E-mail: texto completo, para ler com calma.
+  const pars     = String(texto || "").split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+  const fecho    = pars.length > 1 && pars[pars.length - 1].length <= 120 ? pars[pars.length - 1] : "";
+  const curta    = `${cabeca}${assinatura}${fecho ? `\n\n${fecho}` : ""}`;
   const mensagem = texto ? `${cabeca}${assinatura}\n\n${texto}` : `${cabeca}${assinatura}`;
   const nativo   = typeof navigator !== "undefined" && typeof navigator.share === "function";
   const srcImg   = `/og/exposicao/${encodeURIComponent(c.slug)}/vertical.jpg?lang=${lang}`;
@@ -115,7 +121,7 @@ function Compartilhar({ c, lang, x, titulo, texto }) {
   const abrir  = href => { window.open(href, "_blank", "noopener,noreferrer"); setAberto(false); };
 
   async function compartilharNativo() {
-    try { await navigator.share({ title: cabeca, text: mensagem, url }); setAberto(false); } catch {}
+    try { await navigator.share({ title: cabeca, text: curta, url }); setAberto(false); } catch {}
   }
 
   async function copiar() {
@@ -158,7 +164,7 @@ function Compartilhar({ c, lang, x, titulo, texto }) {
 
   const itens = [
     nativo && { r: x.nativo, f: compartilharNativo, forte: true },
-    { r: "WhatsApp", f: () => abrir(`https://wa.me/?text=${enc(`${mensagem}\n\n${url}`)}`) },
+    { r: "WhatsApp", f: () => abrir(`https://wa.me/?text=${enc(`${curta}\n\n${url}`)}`) },
     { r: "Facebook", f: () => abrir(`https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`) },
     { r: "LinkedIn", f: () => abrir(`https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`) },
     { r: "X",        f: () => abrir(`https://x.com/intent/post?text=${enc(cabeca)}&url=${enc(url)}`) },
