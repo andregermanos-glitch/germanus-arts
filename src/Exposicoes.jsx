@@ -18,33 +18,200 @@ const TX = {
         obras:n=>`${n} ${n===1?"work":"works"}`, entrar:"Enter →", voltar:"← All exhibitions",
         vazio:"No exhibitions yet.", dica:"Walk the room →",
         ant:"Previous work", prox:"Next work", fechar:"Close",
-        mais:"Zoom in", menos:"Zoom out", reset:"Actual size" },
+        mais:"Zoom in", menos:"Zoom out", reset:"Actual size",
+        share:"Share", nativo:"Share…", copiar:"Copy link", copiado:"Link copied", email:"Email",
+        stories:"Image for Stories", gerando:"Preparing the image…", falhou:"Couldn't create the image",
+        de:"an exhibition at GERMANUS.Art" },
   fr: { titulo:"Expositions", sub:"Des parcours composés à travers les 18 galeries\u00a0: l’ordre fait sens.",
         obras:n=>`${n} œuvre${n>1?"s":""}`, entrar:"Entrer →", voltar:"← Toutes les expositions",
         vazio:"Aucune exposition pour le moment.", dica:"Parcourez la salle →",
         ant:"Œuvre précédente", prox:"Œuvre suivante", fechar:"Fermer",
-        mais:"Agrandir", menos:"Réduire", reset:"Taille d'origine" },
+        mais:"Agrandir", menos:"Réduire", reset:"Taille d'origine",
+        share:"Partager", nativo:"Partager…", copiar:"Copier le lien", copiado:"Lien copié", email:"E-mail",
+        stories:"Image pour les stories", gerando:"Préparation de l’image…", falhou:"Impossible de créer l’image",
+        de:"une exposition GERMANUS.Art" },
   es: { titulo:"Exposiciones", sub:"Recorridos compuestos a través de las 18 galerías: el orden es parte del sentido.",
         obras:n=>`${n} obra${n>1?"s":""}`, entrar:"Entrar →", voltar:"← Todas las exposiciones",
         vazio:"Aún no hay exposiciones.", dica:"Recorre la sala →",
         ant:"Obra anterior", prox:"Obra siguiente", fechar:"Cerrar",
-        mais:"Ampliar", menos:"Reducir", reset:"Tamaño original" },
+        mais:"Ampliar", menos:"Reducir", reset:"Tamaño original",
+        share:"Compartir", nativo:"Compartir…", copiar:"Copiar enlace", copiado:"Enlace copiado", email:"Correo",
+        stories:"Imagen para historias", gerando:"Preparando la imagen…", falhou:"No se pudo crear la imagen",
+        de:"una exposición de GERMANUS.Art" },
   pt: { titulo:"Exposições", sub:"Percursos ordenados através das 18 galerias — a ordem é o argumento.",
         obras:n=>`${n} obra${n>1?"s":""}`, entrar:"Entrar →", voltar:"← Todas as exposições",
         vazio:"Ainda não há exposições.", dica:"Percorra a sala →",
         ant:"Obra anterior", prox:"Próxima obra", fechar:"Fechar",
-        mais:"Ampliar", menos:"Reduzir", reset:"Tamanho original" },
+        mais:"Ampliar", menos:"Reduzir", reset:"Tamanho original",
+        share:"Compartilhar", nativo:"Compartilhar…", copiar:"Copiar link", copiado:"Link copiado", email:"E-mail",
+        stories:"Imagem para Stories", gerando:"Preparando a imagem…", falhou:"Não foi possível gerar a imagem",
+        de:"uma exposição GERMANUS.Art" },
   it: { titulo:"Mostre", sub:"Percorsi composti attraverso le 18 gallerie: l’ordine fa parte del senso.",
         obras:n=>`${n} ${n===1?"opera":"opere"}`, entrar:"Entra →", voltar:"← Tutte le mostre",
         vazio:"Nessuna mostra, per ora.", dica:"Percorri la sala →",
         ant:"Opera precedente", prox:"Opera successiva", fechar:"Chiudi",
-        mais:"Ingrandisci", menos:"Riduci", reset:"Dimensione originale" },
+        mais:"Ingrandisci", menos:"Riduci", reset:"Dimensione originale",
+        share:"Condividi", nativo:"Condividi…", copiar:"Copia link", copiado:"Link copiato", email:"E-mail",
+        stories:"Immagine per le storie", gerando:"Preparazione dell’immagine…", falhou:"Impossibile creare l’immagine",
+        de:"una mostra di GERMANUS.Art" },
   de: { titulo:"Ausstellungen", sub:"Kuratierte Rundgänge durch die 18 Galerien – die Reihenfolge gehört zur Aussage.",
         obras:n=>`${n} ${n===1?"Werk":"Werke"}`, entrar:"Eintreten →", voltar:"← Alle Ausstellungen",
         vazio:"Noch keine Ausstellungen.", dica:"Durch den Saal gehen →",
         ant:"Vorheriges Werk", prox:"Nächstes Werk", fechar:"Schließen",
-        mais:"Vergrößern", menos:"Verkleinern", reset:"Originalgröße" },
+        mais:"Vergrößern", menos:"Verkleinern", reset:"Originalgröße",
+        share:"Teilen", nativo:"Teilen…", copiar:"Link kopieren", copiado:"Link kopiert", email:"E-Mail",
+        stories:"Bild für Storys", gerando:"Bild wird vorbereitet…", falhou:"Bild konnte nicht erstellt werden",
+        de:"eine Ausstellung von GERMANUS.Art" },
 };
+
+// ─── Endereço próprio de cada exposição: /exposicao/<slug> ──────────────────
+// O servidor (server/compartilhar.js) entrega nesse endereço as etiquetas que o
+// WhatsApp e as redes leem para montar a pré-visualização.
+const slugDaUrl = () => {
+  const m = window.location.pathname.match(/^\/exposicao\/([^/?#]+)/);
+  return m ? decodeURIComponent(m[1]) : null;
+};
+
+// ─── Botão Compartilhar ─────────────────────────────────────────────────────
+function Compartilhar({ c, lang, x, titulo, texto }) {
+  const [aberto, setAberto] = useState(false);
+  const [aviso, setAviso]   = useState("");
+  const caixa  = useRef(null);
+  const imgRef = useRef(null);   // { blob } ou Promise — imagem vertical já baixada
+
+  const url      = `${window.location.origin}/exposicao/${encodeURIComponent(c.slug)}?lang=${lang}`;
+  const cabeca   = `${titulo} — ${x.de}`;
+  const mensagem = texto ? `${cabeca}\n\n${texto}` : cabeca;
+  const nativo   = typeof navigator !== "undefined" && typeof navigator.share === "function";
+  const srcImg   = `/og/exposicao/${encodeURIComponent(c.slug)}/vertical.jpg?lang=${lang}`;
+  const nomeImg  = `${c.slug}-germanus-art.jpg`;
+  const enc      = encodeURIComponent;
+
+  useEffect(() => {
+    if (!aberto) return;
+    // A imagem vertical começa a baixar quando o menu abre: no iPhone, o
+    // compartilhamento de arquivo precisa sair logo depois do toque.
+    if (!imgRef.current) {
+      imgRef.current = fetch(srcImg).then(r => (r.ok ? r.blob() : Promise.reject()))
+        .then(b => (imgRef.current = { blob: b }))
+        .catch(() => (imgRef.current = null));
+    }
+    const fora = e => { if (caixa.current && !caixa.current.contains(e.target)) setAberto(false); };
+    const tecla = e => { if (e.key === "Escape") setAberto(false); };
+    document.addEventListener("mousedown", fora);
+    document.addEventListener("touchstart", fora);
+    window.addEventListener("keydown", tecla);
+    return () => {
+      document.removeEventListener("mousedown", fora);
+      document.removeEventListener("touchstart", fora);
+      window.removeEventListener("keydown", tecla);
+    };
+  }, [aberto, srcImg]);
+
+  useEffect(() => { imgRef.current = null; }, [srcImg]);
+
+  const avisar = (t, ms = 2600) => { setAviso(t); if (ms) setTimeout(() => setAviso(a => (a === t ? "" : a)), ms); };
+  const abrir  = href => { window.open(href, "_blank", "noopener,noreferrer"); setAberto(false); };
+
+  async function compartilharNativo() {
+    try { await navigator.share({ title: cabeca, text: mensagem, url }); setAberto(false); } catch {}
+  }
+
+  async function copiar() {
+    try { await navigator.clipboard.writeText(url); }
+    catch {
+      const t = document.createElement("textarea");
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand("copy"); } catch {}
+      t.remove();
+    }
+    avisar(x.copiado);
+  }
+
+  function baixar(blob) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = nomeImg;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+
+  async function imagem() {
+    try {
+      let pronto = imgRef.current;
+      if (!pronto?.blob) {
+        avisar(x.gerando, 0);
+        pronto = await (pronto || fetch(srcImg).then(r => (r.ok ? r.blob() : Promise.reject())).then(b => ({ blob: b })));
+      }
+      if (!pronto?.blob) throw new Error();
+      const arq = new File([pronto.blob], nomeImg, { type: "image/jpeg" });
+      if (navigator.canShare && navigator.canShare({ files: [arq] })) {
+        try { await navigator.share({ files: [arq], title: cabeca }); }
+        catch (e) {
+          if (e?.name === "AbortError") { setAviso(""); return; }
+          window.open(srcImg, "_blank", "noopener");     // sem permissão: abre a imagem para salvar
+        }
+      } else baixar(pronto.blob);
+      setAviso(""); setAberto(false);
+    } catch { avisar(x.falhou); }
+  }
+
+  const itens = [
+    nativo && { r: x.nativo, f: compartilharNativo, forte: true },
+    { r: "WhatsApp", f: () => abrir(`https://wa.me/?text=${enc(`${mensagem}\n\n${url}`)}`) },
+    { r: "Facebook", f: () => abrir(`https://www.facebook.com/sharer/sharer.php?u=${enc(url)}`) },
+    { r: "LinkedIn", f: () => abrir(`https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}`) },
+    { r: "X",        f: () => abrir(`https://x.com/intent/post?text=${enc(cabeca)}&url=${enc(url)}`) },
+    { r: x.email,    f: () => { window.location.href = `mailto:?subject=${enc(cabeca)}&body=${enc(`${mensagem}\n\n${url}`)}`; setAberto(false); } },
+    { r: x.copiar,   f: copiar, linha: true },
+    { r: x.stories,  f: imagem },
+  ].filter(Boolean);
+
+  return (
+    <div ref={caixa} style={{ position:"relative", flex:"0 0 auto" }}>
+      <style>{`
+        .cp-btn { display:inline-flex; align-items:center; gap:8px; background:#fff; cursor:pointer;
+          border:1px solid #d9d3c7; border-radius:2px; padding:8px 13px; color:#0a0a0a;
+          font:10px Verdana,sans-serif; letter-spacing:1.2px; text-transform:uppercase; transition:all .16s; }
+        .cp-btn:hover, .cp-btn[aria-expanded="true"] { background:#0a0a0a; color:#fff; border-color:#0a0a0a }
+        .cp-menu { position:absolute; right:0; top:calc(100% + 8px); z-index:50; min-width:236px;
+          background:#fff; border:1px solid #e8e4dc; box-shadow:0 10px 32px rgba(0,0,0,.12); padding:6px 0; }
+        .cp-item { display:block; width:100%; text-align:left; background:none; border:none; cursor:pointer;
+          padding:10px 18px; font:11px Verdana,sans-serif; letter-spacing:.4px; color:#2a2a2a; }
+        .cp-item:hover { background:#f4f1ea; color:#0a0a0a }
+        .cp-forte { font-weight:600; color:#0a0a0a }
+        .cp-linha { border-top:1px solid #efebe4; margin-top:5px; padding-top:13px }
+        .cp-aviso { padding:9px 18px 6px; font:italic 14px 'Cormorant Garamond',Georgia,serif; color:#6b655b }
+        @media (max-width:600px){
+          .cp-menu { position:fixed; left:12px; right:12px; bottom:12px; top:auto; min-width:0;
+            border-radius:4px; padding:8px 0; box-shadow:0 -6px 40px rgba(0,0,0,.18) }
+          .cp-item { padding:14px 20px; font-size:13px }
+        }
+      `}</style>
+      <button className="cp-btn" aria-haspopup="menu" aria-expanded={aberto}
+              onClick={() => setAberto(a => !a)}>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 3v12"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>
+        </svg>
+        {x.share}
+      </button>
+      {aberto && (
+        <div className="cp-menu" role="menu">
+          {itens.map(i => (
+            <button key={i.r} role="menuitem" onClick={i.f}
+                    className={`cp-item${i.forte ? " cp-forte" : ""}${i.linha ? " cp-linha" : ""}`}>{i.r}</button>
+          ))}
+          {aviso && <p className="cp-aviso" role="status" style={{ margin:0 }}>{aviso}</p>}
+        </div>
+      )}
+      {!aberto && aviso && (
+        <p className="cp-aviso" role="status"
+           style={{ position:"absolute", right:0, top:"calc(100% + 4px)", margin:0, padding:"4px 0",
+                    whiteSpace:"nowrap" }}>{aviso}</p>
+      )}
+    </div>
+  );
+}
 
 // ─── Sala em tela cheia: percurso + ampliação ───────────────────────────────
 function Percurso({ obras, indice, setIndice, onFechar, x }) {
@@ -172,6 +339,7 @@ export default function Exposicoes({ lang = "en" }) {
   const [aberta, setAberta] = useState(null);   // { colecao, results }
   const [carregando, setCarregando] = useState(true);
   const [indice, setIndice] = useState(null);   // null = percurso fechado
+  const empurrou = useRef(false);               // a entrada na sala criou um passo no histórico
 
   // ─── Navegação da parede ───────────────────────────────────────────────────
   const parede = useRef(null);
@@ -215,19 +383,68 @@ export default function Exposicoes({ lang = "en" }) {
     return () => window.removeEventListener("keydown", tecla);
   }, [aberta, indice]);
 
-  async function entrar(slug) {
+  // historico: "empurrar" (clique na lista) · "substituir" (chegou pelo link) · "nenhum" (voltar/avançar)
+  async function entrar(slug, historico = "empurrar") {
     setCarregando(true);
     try {
       const d = await (await fetch(`/api/colecao/${encodeURIComponent(slug)}`)).json();
-      setAberta(d);
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (!d?.colecao || d.colecao.publicada === false) {
+        if (slugDaUrl()) window.history.replaceState(null, "", "/");
+        setAberta(null);
+      } else {
+        setIndice(null);
+        setAberta(d);
+        const alvo = `/exposicao/${encodeURIComponent(d.colecao.slug)}`;
+        if (historico === "empurrar" && window.location.pathname !== alvo) {
+          window.history.pushState({ exposicao: d.colecao.slug }, "", alvo);
+          empurrou.current = true;
+        } else if (historico === "substituir") {
+          window.history.replaceState({ exposicao: d.colecao.slug }, "", alvo);
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
     } catch {}
     setCarregando(false);
   }
 
+  function sair() {
+    if (empurrou.current && window.history.state?.exposicao) {
+      empurrou.current = false;
+      window.history.back();          // o popstate fecha a sala
+      return;
+    }
+    setIndice(null);
+    setAberta(null);
+    if (slugDaUrl()) window.history.replaceState(null, "", "/");
+  }
+
+  // Link direto (/exposicao/olhares) e botões voltar/avançar do navegador
+  useEffect(() => {
+    const s = slugDaUrl();
+    if (s) entrar(s, "substituir");
+    const navegar = () => {
+      const s2 = slugDaUrl();
+      if (s2) entrar(s2, "nenhum");
+      else { empurrou.current = false; setIndice(null); setAberta(null); }
+    };
+    window.addEventListener("popstate", navegar);
+    return () => {
+      window.removeEventListener("popstate", navegar);
+      if (slugDaUrl()) window.history.replaceState(null, "", "/");   // saiu da aba Exposições
+    };
+  }, []);
+
   // Sem tradução no idioma do visitante: inglês (idioma principal) e, por fim, português.
   const tit = c => c?.[`titulo_${lang}`] || c?.titulo_en || c?.titulo_pt || "";
   const txt = c => c?.[`texto_${lang}`] || c?.texto_en || c?.texto_pt || "";
+
+  // Título da aba do navegador acompanha a sala aberta
+  useEffect(() => {
+    if (!aberta?.colecao) return;
+    const antes = document.title;
+    document.title = `${tit(aberta.colecao)} · GERMANUS.Art`;
+    return () => { document.title = antes; };
+  }, [aberta, lang]);
 
   // ─── A sala ────────────────────────────────────────────────────────────────
   if (aberta) {
@@ -262,13 +479,17 @@ export default function Exposicoes({ lang = "en" }) {
           @media (prefers-reduced-motion: reduce){ .exp-parede { scroll-behavior:auto } }
         `}</style>
 
-        <button onClick={() => setAberta(null)}
+        <button onClick={sair}
           style={{ background:"none", border:"none", cursor:"pointer", padding:0, marginBottom:16,
                    fontSize:10, color:"#aaa", fontFamily:"Verdana,sans-serif",
                    letterSpacing:1, textTransform:"uppercase" }}>{x.voltar}</button>
 
-        <h2 style={{ margin:"0 0 6px", fontSize:22, fontWeight:700,
-                     fontFamily:"Verdana,sans-serif", color:"#0a0a0a" }}>{tit(c)}</h2>
+        <div style={{ display:"flex", alignItems:"flex-start", justifyContent:"space-between",
+                      gap:"10px 18px", flexWrap:"wrap", margin:"0 0 6px", maxWidth:820 }}>
+          <h2 style={{ margin:0, fontSize:22, fontWeight:700,
+                       fontFamily:"Verdana,sans-serif", color:"#0a0a0a" }}>{tit(c)}</h2>
+          <Compartilhar c={c} lang={lang} x={x} titulo={tit(c)} texto={txt(c)}/>
+        </div>
 
         {txt(c) && (
           <p style={{ margin:"0 0 6px", maxWidth:"68ch", fontSize:16, lineHeight:1.68,
