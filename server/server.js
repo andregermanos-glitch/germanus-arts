@@ -182,18 +182,26 @@ function rotate(results, excludeIds) {
   return fresh.filter(a => a.imageUrl).sort(() => Math.random() - 0.45);
 }
 
-async function searchLocal(q, alaId, limit) {
+// O que o visitante pode ver: publicada, com imagem e dentro de uma ala (fora da Entrada).
+// Mesmo critério das alas (galeria.js), do rodapé e do quadro "no site" do /banco.
+const OBRA_VISIVEL = `image_url IS NOT NULL AND image_url <> ''
+  AND COALESCE(status,'publicada') = 'publicada'
+  AND ala_id IS NOT NULL AND ala_id <> 'entrada'`;
+
+// Busca por texto, paginada, com o total real de resultados
+async function searchLocal(q, alaId, limit, offset = 0) {
   try {
-    const r = await pool.query(
-      `SELECT * FROM artworks
-       WHERE (title ILIKE $1 OR artist ILIKE $1 OR style ILIKE $1 OR museum ILIKE $1 OR origin ILIKE $1)
+    const where = `(title ILIKE $1 OR artist ILIKE $1 OR style ILIKE $1 OR museum ILIKE $1 OR origin ILIKE $1)
        AND ($2::TEXT IS NULL OR ala_id = $2)
-       AND image_url IS NOT NULL AND image_url != ''
-       ORDER BY indexed_at DESC LIMIT $3`,
-      [`%${q}%`, alaId || null, limit]
-    );
-    return r.rows.map(mapRow);
-  } catch { return []; }
+       AND ${OBRA_VISIVEL}`;
+    const params = [`%${q}%`, alaId || null];
+    const [r, ct] = await Promise.all([
+      pool.query(`SELECT * FROM artworks WHERE ${where}
+                   ORDER BY indexed_at DESC NULLS LAST, id LIMIT $3 OFFSET $4`, [...params, limit, offset]),
+      pool.query(`SELECT COUNT(*)::int AS n FROM artworks WHERE ${where}`, params),
+    ]);
+    return { results: r.rows.map(mapRow), total: ct.rows[0]?.n || 0 };
+  } catch { return { results: [], total: 0 }; }
 }
 
 async function searchCuradoria(alaId, excludeIds = [], limit = 500, offset = 0) {
@@ -428,7 +436,7 @@ app.get("/api/search", async (req, res) => {
       let totalAla = results.length;
       try {
         const ct = await pool.query(
-          `SELECT COUNT(*) AS n FROM artworks WHERE ala_id=$1 AND image_url IS NOT NULL AND image_url!=''`,
+          `SELECT COUNT(*) AS n FROM artworks WHERE ala_id=$1 AND ${OBRA_VISIVEL}`,
           [finalAlaId]
         );
         totalAla = parseInt(ct.rows[0].n);
@@ -447,7 +455,7 @@ app.get("/api/search", async (req, res) => {
   if (!q?.trim()) {
     try {
       const r = await pool.query(
-        `SELECT * FROM artworks WHERE image_url IS NOT NULL AND image_url != '' ORDER BY indexed_at DESC LIMIT $1`,
+        `SELECT * FROM artworks WHERE ${OBRA_VISIVEL} ORDER BY indexed_at DESC LIMIT $1`,
         [parseInt(limit)]
       );
       return res.json({ source: "random", total: r.rows.length, results: r.rows.map(mapRow) });
@@ -455,8 +463,11 @@ app.get("/api/search", async (req, res) => {
   }
 
   try {
-    const results = await searchLocal(q, finalAlaId || null, parseInt(limit));
-    res.json({ source: "database", total: results.length, results });
+    const lim = Math.min(200, Math.max(1, parseInt(limit) || 18));
+    const off = Math.max(0, parseInt(offset) || 0);
+    const { results, total } = await searchLocal(q.trim(), finalAlaId || null, lim, off);
+    res.json({ source: "database", total, shown: off + results.length,
+               hasMore: off + results.length < total, results });
   } catch(e) { res.status(500).json({ error: e.message }); }
 });
 
@@ -881,10 +892,30 @@ app.get("/banco", async (req, res) => {
              COUNT(DISTINCT ala_id) FILTER (WHERE ala_id IS NOT NULL) AS alas
       FROM artworks
     `);
+    // Cada obra cai em UMA situação, nesta ordem — as cinco somam "obras totais".
+    // "no site" é o que a busca e as alas mostram (mesmo número do rodapé).
+    const sit = await pool.query(`
+      SELECT
+        COUNT(*) FILTER (WHERE s = 'site')::int       AS no_site,
+        COUNT(*) FILTER (WHERE s = 'entrada')::int    AS entrada,
+        COUNT(*) FILTER (WHERE s = 'aguardando')::int AS aguardando,
+        COUNT(*) FILTER (WHERE s = 'arquivada')::int  AS arquivadas,
+        COUNT(*) FILTER (WHERE s = 'sem_imagem')::int AS sem_imagem
+      FROM (
+        SELECT CASE
+          WHEN status = 'arquivada'                          THEN 'arquivada'
+          WHEN ala_id IS NULL OR ala_id = 'entrada'          THEN 'entrada'
+          WHEN image_url IS NULL OR image_url = ''           THEN 'sem_imagem'
+          WHEN COALESCE(status,'publicada') = 'publicada'    THEN 'site'
+          ELSE 'aguardando' END AS s
+        FROM artworks) x
+    `);
+    const si = sit.rows[0];
+    // Por ala: só o que está no site (o resto aparece nos quadros de situação)
     const alas = await pool.query(`
       SELECT ala_id, source, COUNT(*) AS n
       FROM artworks
-      WHERE image_url IS NOT NULL AND image_url != ''
+      WHERE ${OBRA_VISIVEL}
       GROUP BY ala_id, source ORDER BY ala_id, source
     `);
 
@@ -1038,6 +1069,15 @@ a{color:#378ADD;text-decoration:none}a:hover{text-decoration:underline}
   <div class="card a"><div class="v">${parseInt(t.artistas).toLocaleString("pt-PT")}</div><div class="l">artistas únicos</div></div>
   <div class="card b"><div class="v">${t.alas}</div><div class="l">alas activas</div></div>
   <div class="card r"><div class="v" style="font-size:20px">${tamanhoBanco}</div><div class="l">tamanho do banco / 5 GB</div></div>
+</div>
+
+<p class="sub" style="margin:18px 0 8px">Situação das obras — as cinco somam as obras totais. "No site" é o que a busca e as alas mostram.</p>
+<div class="cards">
+  <div class="card g"><div class="v">${si.no_site.toLocaleString("pt-PT")}</div><div class="l">no site · pesquisáveis</div></div>
+  <div class="card"><div class="v">${si.entrada.toLocaleString("pt-PT")}</div><div class="l">na Entrada</div></div>
+  <div class="card a"><div class="v">${si.aguardando.toLocaleString("pt-PT")}</div><div class="l">na ala, aguardando triagem</div></div>
+  <div class="card r"><div class="v">${si.arquivadas.toLocaleString("pt-PT")}</div><div class="l">arquivadas</div></div>
+  <div class="card b"><div class="v">${si.sem_imagem.toLocaleString("pt-PT")}</div><div class="l">na ala, sem imagem</div></div>
 </div>
 
 <div class="legend">

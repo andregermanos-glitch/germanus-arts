@@ -64,7 +64,7 @@ const T = {
     searchRefine: n => `Search within ${n}… (optional)`,
     from: "FROM", to: "TO",
     searching: n => n ? `Searching ${n}…` : "Searching the collection…",
-    found: (n, i) => `${n} ${n===1?"work":"works"} · ${i} with ${i===1?"image":"images"}`,
+    found: n => `${n.toLocaleString("en-US")} ${n===1?"work":"works"}`,
     select: "Choose a gallery, or search the collection",
     noImg: "image unavailable",
     explore: "Explore from this work",
@@ -109,7 +109,7 @@ const T = {
     searchRefine: n => `Affiner dans ${n}… (facultatif)`,
     from: "DE", to: "À",
     searching: n => n ? `Recherche dans ${n}…` : "Recherche dans la collection…",
-    found: (n, i) => `${n} œuvre${n>1?"s":""} · ${i} avec image`,
+    found: n => `${n.toLocaleString("fr-FR")} œuvre${n>1?"s":""}`,
     select: "Choisissez une galerie ou lancez une recherche",
     noImg: "image indisponible",
     explore: "Explorer à partir de cette œuvre",
@@ -154,7 +154,7 @@ const T = {
     searchRefine: n => `Afinar en ${n}… (opcional)`,
     from: "DESDE", to: "HASTA",
     searching: n => n ? `Buscando en ${n}…` : "Buscando en la colección…",
-    found: (n, i) => `${n} obra${n>1?"s":""} · ${i} con imagen`,
+    found: n => `${n.toLocaleString("es-ES")} obra${n>1?"s":""}`,
     select: "Elige una galería o busca en la colección",
     noImg: "imagen no disponible",
     explore: "Explorar a partir de esta obra",
@@ -199,7 +199,7 @@ const T = {
     searchRefine: n => `Refinar em ${n}... (opcional)`,
     from: "DE", to: "ATÉ",
     searching: n => n ? `Buscando em ${n}...` : "Consultando o acervo de arte mundial...",
-    found: (n, i) => `${n} obra${n>1?"s":""} · ${i} com imagem`,
+    found: n => `${n.toLocaleString("pt-BR")} obra${n>1?"s":""}`,
     select: "Selecione uma galeria ou busque diretamente",
     noImg: "imagem não disponível",
     explore: "Explorar a partir desta obra",
@@ -244,7 +244,7 @@ const T = {
     searchRefine: n => `Affina in ${n}… (facoltativo)`,
     from: "DAL", to: "AL",
     searching: n => n ? `Ricerca in ${n}…` : "Ricerca nella collezione…",
-    found: (n, i) => `${n} ${n===1?"opera":"opere"} · ${i} con immagine`,
+    found: n => `${n.toLocaleString("it-IT")} ${n===1?"opera":"opere"}`,
     select: "Scegli una galleria o cerca nella collezione",
     noImg: "immagine non disponibile",
     explore: "Esplora a partire da quest'opera",
@@ -289,7 +289,7 @@ const T = {
     searchRefine: n => `In „${n}“ eingrenzen … (optional)`,
     from: "VON", to: "BIS",
     searching: n => n ? `Suche in „${n}“ …` : "Suche in der Sammlung …",
-    found: (n, i) => `${n} ${n===1?"Werk":"Werke"} · ${i} mit Bild`,
+    found: n => `${n.toLocaleString("de-DE")} ${n===1?"Werk":"Werke"}`,
     select: "Wählen Sie eine Galerie oder durchsuchen Sie die Sammlung",
     noImg: "Bild nicht verfügbar",
     explore: "Von diesem Werk aus entdecken",
@@ -419,8 +419,8 @@ async function getWeather() {
 }
 
 // ─── Busca ────────────────────────────────────────────────────────────────────
-async function searchArt(query, ala, fromYear, toYear, lang, limit = PAGE) {
-  const p = new URLSearchParams({ q: query, lang: lang || "en", limit: String(limit) });
+async function searchArt(query, ala, fromYear, toYear, lang, limit = PAGE, offset = 0) {
+  const p = new URLSearchParams({ q: query, lang: lang || "en", limit: String(limit), offset: String(offset) });
   if (ala) { p.append("ala", ala.nameEn||ala.id); p.append("alaHint", ala.hint||""); p.append("alaId", ala.id); }
   if (fromYear) p.append("fromYear", fromYear);
   if (toYear)   p.append("toYear", toYear);
@@ -432,8 +432,9 @@ async function searchArt(query, ala, fromYear, toYear, lang, limit = PAGE) {
   if (data.error) throw new Error(data.error);
   const results = (data.results || []).map((o, i) => ({ ...o, id: o.id || `art_${Date.now()}_${i}` }));
   addSeenIds(results.map(r => r.id));
-  // Página cheia => provavelmente há mais; página parcial => acabou
-  return { results, hasMore: results.length >= limit };
+  const total = Number.isFinite(data.total) ? data.total : results.length;
+  const hasMore = typeof data.hasMore === "boolean" ? data.hasMore : results.length >= limit;
+  return { results, hasMore, total };
 }
 
 // ─── Galeria: sequência curada e fixa da ala, em blocos de 18 ──────────────
@@ -962,6 +963,7 @@ export default function App() {
   const [mode,setMode]     = useState("idle"); // "ala" (rotação estável) | "search" (busca por texto)
   const [galPage,setGalPage] = useState(0);
   const [galTotal,setGalTotal] = useState(0);
+  const [buscaTotal,setBuscaTotal] = useState(0); // total real da busca por texto
   const [zoomIdx,setZoomIdx] = useState(-1); // obra aberta no visor ampliado (-1 = fechado)
   const [loadingMore,setLoadingMore] = useState(false);
 
@@ -1009,7 +1011,20 @@ export default function App() {
   // "Mostrar mais": acrescenta os próximos 18 da sequência, sem tirar os que já estão na tela.
   // Devolve a lista nova (o visor ampliado usa isso para seguir adiante).
   async function loadMore() {
-    if (!activeAla || mode!=="ala" || !hasMore || loadingMore) return null;
+    if (!hasMore || loadingMore) return null;
+    if (mode==="search") {
+      setLoadingMore(true);
+      try {
+        const { results: arts, hasMore: more, total } =
+          await searchArt(lastTerm, activeAla, fromYear, toYear, lang, PAGE, results.length);
+        const vistos = new Set(results.map(a=>a.id));
+        const nova = [...results, ...arts.filter(a=>!vistos.has(a.id))];
+        setRes(nova); setHasMore(more && arts.length > 0); setBuscaTotal(total);
+        return nova;
+      } catch(e){ setErr(e.message); return null; }
+      finally { setLoadingMore(false); }
+    }
+    if (!activeAla || mode!=="ala") return null;
     setLoadingMore(true);
     try {
       const np = galPage + 1;
@@ -1037,8 +1052,8 @@ export default function App() {
     setRes([]);setErr("");setPhase("searching");setHasMore(false);setZoomIdx(-1);
     setMode("search");clearSeen();setLastTerm(query);
     try {
-      const { results: arts } = await searchArt(query, activeAla, fromYear, toYear, lang);
-      setRes(arts);setPhase("done");
+      const { results: arts, hasMore: more, total } = await searchArt(query, activeAla, fromYear, toYear, lang);
+      setRes(arts);setHasMore(more);setBuscaTotal(total);setPhase("done");
     } catch(e){setErr(e.message);setPhase("error");}
   }
 
@@ -1060,7 +1075,7 @@ export default function App() {
     setLastTerm(term2);
     setTimeout(async()=>{
       setPhase("searching");
-      try{const { results: arts }=await searchArt(term2,ala,fromYear,toYear,lang);setRes(arts);setPhase("done");}
+      try{const { results: arts, hasMore: more, total }=await searchArt(term2,ala,fromYear,toYear,lang);setRes(arts);setHasMore(more);setBuscaTotal(total);setPhase("done");}
       catch(e){setErr(e.message);setPhase("error");}
     },50);
   }
@@ -1130,7 +1145,7 @@ export default function App() {
             </div>
 
             {phase==="searching"&&<div style={{ display:"flex",alignItems:"center",gap:8,marginBottom:14 }}><div style={{ width:6,height:6,borderRadius:"50%",background:"#ccc",animation:"spin 1s linear infinite" }}/><span style={{ fontSize:10.5,color:"#aaa",fontFamily:"Verdana,sans-serif" }}>{t.searching(activeAla?t.alas[activeAla.id]:null)}</span></div>}
-            {phase==="done"&&results.length>0&&<p style={{ fontSize:10.5,color:"#aaa",fontFamily:"Verdana,sans-serif",marginBottom:14 }}>{t.found(results.length,results.filter(r=>r.imageUrl).length)}</p>}
+            {phase==="done"&&results.length>0&&<p style={{ fontSize:10.5,color:"#aaa",fontFamily:"Verdana,sans-serif",marginBottom:14 }}>{t.found(mode==="ala"?galTotal:mode==="search"?buscaTotal:results.length)}</p>}
             {phase==="error"&&<p style={{ fontSize:10.5,color:"#b22222",fontFamily:"Verdana,sans-serif",marginBottom:14 }}>{t.erro}: {errMsg}</p>}
 
             {results.length>0&&(
@@ -1139,7 +1154,7 @@ export default function App() {
               </div>
             )}
 
-            {mode==="ala"&&phase==="done"&&hasMore&&(
+            {(mode==="ala"||mode==="search")&&phase==="done"&&hasMore&&(
               <div style={{ display:"flex",justifyContent:"center",margin:"30px 0 8px" }}>
                 <button onClick={loadMore} disabled={loadingMore}
                   style={{ background:"#fff",border:`1px solid ${activeAla?.color||"#0a0a0a"}`,borderRadius:2,
@@ -1150,7 +1165,7 @@ export default function App() {
                   onMouseLeave={e=>{ e.currentTarget.style.background="#fff"; e.currentTarget.style.color="#0a0a0a"; }}>
                   {loadingMore
                     ? <span style={{ display:"inline-block",animation:"spin 1s linear infinite" }}>⟳</span>
-                    : t.showMore(results.length, galTotal)}
+                    : t.showMore(results.length, mode==="ala"?galTotal:buscaTotal)}
                 </button>
               </div>
             )}
@@ -1160,7 +1175,7 @@ export default function App() {
                 onClose={()=>setZoomIdx(-1)}
                 onPrev={zoomIdx>0?zoomPrev:null}
                 onNext={(zoomIdx<results.length-1||(mode==="ala"&&hasMore))?zoomNext:null}
-                pos={zoomIdx+1} total={mode==="ala"?galTotal:results.length}
+                pos={zoomIdx+1} total={mode==="ala"?galTotal:mode==="search"?buscaTotal:results.length}
                 neighbors={[results[zoomIdx+1],results[zoomIdx-1]]}/>
             )}
 
