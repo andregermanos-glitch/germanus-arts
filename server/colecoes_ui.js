@@ -23,55 +23,189 @@ const fr = t => t.replace(/ ([:;?!])/g, " $1"); // pontuação francesa
 const TEXTOS_EXPOSICOES = {
   olhares: {
     pt:
-`Não é uma exposição sobre mulheres no século XIX. É uma exposição sobre o ato de olhar, no momento em que a pintura ocidental deixa de ser apenas representação e passa a ser também psicologia, sociabilidade e instante.
+`Olhares é uma exposição que busca o atemporal em obras que carregam a marca do seu tempo.
+
+Muitos dizem que estas obras estão carregadas do olhar masculino sobre as mulheres. Olhares mostra que as mulheres são importantes, mas também o canal que expressa o olhar almejado por quem olha — o artista e o seu público.
+
+O fato de as mulheres representarem aquele tempo nas telas demonstra a mudança na percepção do seu lugar: elas não apenas expressam valores ou histórias clássicas, mas aparecem emolduradas no seu tempo, revelando a sociedade e o pensamento da época. Pensar era o ápice daquele tempo, e o olhar revela a carga psicológica e emocional do pensamento de quem vê.
+
+O debate é denso e esconde, para além da técnica ou do olhar masculino, o olhar representado por mulheres ao expressar sentimentos e momentos sociais carregados de simbologia temporal e de carga psicológica.
+
+Um pensar não domado — eis a resposta à crítica de que as mulheres seriam apenas olhadas por homens —, um pensar que revela o instante, adornado pela emoção e expresso pelo olhar.
+
+Quem pensa apenas no que se vê esquece que o olho expressa o pensador naquele instante — rápido como um pensamento, mas eternizado em tinta e técnica.
+
+Não por acaso, o impressionismo valorizou o registro do instante, em oposição aos temas da Academia, que serviam para eternizar valores e histórias.
+
+Os temas das obras de Olhares se desenrolam no instante e levam para a tela a emoção, a sociedade e a psicologia, mostrando o quanto as ciências e a velocidade da vida nas cidades já marcavam a sensibilidade artística. A escolha da mulher como persona central revela essa sutileza do seu papel numa sociedade em plena transformação.
+
+Assim, o olhar condiciona a tela — não apenas o de quem olha, mas o de quem pinta. E quem pintou se preocupou com a marca atemporal das obras, pois o olhar carrega o traço distinto da expressão humana, que o tempo não apaga.
+
+Olhares busca captar o pensamento das obras e a perspectiva das artes plásticas naquele período, revelando que o olhar do artista é uma provocação velada: entrega, através do tempo, o imutável — o olhar humano tem valor próprio.
 
 O olhar circula de várias formas: o olhar para si, diante do espelho; o olhar para o outro, na conversa e na cumplicidade; o olhar através de um limiar, pela janela; o olhar ausente, que desce para a mesa; o olhar direto, que devolve ao visitante a sua própria condição de observador.
 
 Os cenários funcionam como dispositivos de enquadramento: toucadores, cafés, janelas, barcos, campos de trigo, salões. A luz impressionista ou a precisão acadêmica servem ao mesmo propósito — tornar visível a qualidade daquele olhar.
 
-As obras já estão olhando umas para as outras.`,
+As obras já estão olhando umas para as outras — e, através do tempo, olham para nós.`,
     en:
-`This is not an exhibition about women in the nineteenth century. It is an exhibition about the act of looking, at the moment when Western painting stops being mere representation and becomes psychology, social life and the fleeting instant as well.
+`Gazes is an exhibition in search of the timeless, in works that bear the mark of their own time.
+
+Many say these works are steeped in the male gaze upon women. Gazes shows that the women matter — but also that they are the channel for the gaze sought by those who look: the artist and the artist's public.
+
+That women came to stand for their era on canvas reveals a shift in how their place was perceived. No longer merely embodying values or classical stories, they appear framed within their own time, revealing the society and the thinking of the age. Thought was the summit of that era, and the gaze lays bare the psychological and emotional weight of the mind of the one who sees.
+
+The debate is dense, and beyond technique or the male gaze it obscures the gaze embodied by women as they express feelings and social moments charged with the symbolism of their time and with psychological weight.
+
+Thought, untamed — this is the answer to the critique that women were only ever looked at by men: a thought that reveals the instant, adorned by emotion and expressed through the gaze.
+
+Those who think only about what is seen forget that the eye expresses the thinker in that very instant — fleeting as a thought, yet made eternal in paint and craft.
+
+It is no accident that Impressionism prized the capture of the instant, in contrast to the subjects of the Academy, which existed to immortalize values and stories.
+
+The subjects of the works in Gazes unfold in an instant and carry emotion, society and psychology onto the canvas, showing how deeply science and the speed of city life were already shaping artistic sensibility. Choosing the woman as the central figure reveals this subtlety of her role in a society in the midst of transformation.
+
+The gaze, then, shapes the canvas — not only the gaze of the one who looks, but also that of the one who paints. And those who painted took care to leave a timeless mark on their works, for the gaze carries the distinctive trace of human expression, which time does not erase.
+
+Gazes sets out to capture the thinking within these works and the outlook of the visual arts in that period, revealing the artist's gaze as a veiled provocation: across time, it hands down what does not change — the human gaze has a value of its own.
 
 The gaze travels in many directions: inward, before the mirror; toward another, in conversation and quiet complicity; across a threshold, through a window; absent, drifting down to the table; and direct, turning visitors back into what they already are — observers.
 
 The settings work as framing devices: dressing tables, cafés, windows, boats, wheat fields, drawing rooms. Impressionist light and academic precision serve the same end — to make the quality of each gaze visible.
 
-The works are already looking at one another.`,
+The works are already looking at one another — and, across time, they look at us.`,
     fr: fr(
-`Ce n'est pas une exposition sur les femmes au XIXe siècle. C'est une exposition sur l'acte de regarder, au moment où la peinture occidentale cesse d'être seulement représentation pour devenir aussi psychologie, sociabilité et instant.
+`Regards est une exposition en quête de l'intemporel, à travers des œuvres qui portent la marque de leur temps.
+
+Beaucoup disent que ces œuvres sont imprégnées du regard masculin posé sur les femmes. Regards montre que les femmes comptent, mais qu'elles sont aussi le canal par lequel passe le regard que recherchent ceux qui regardent : l'artiste et son public.
+
+Que les femmes incarnent leur époque sur la toile témoigne d'un changement dans la perception de leur place : elles n'expriment plus seulement des valeurs ou des récits classiques, elles apparaissent ancrées dans leur propre temps et révèlent la société et la pensée de l'époque. Penser était alors le sommet de ce temps, et le regard révèle la charge psychologique et émotionnelle de la pensée de celui qui voit.
+
+Le débat est dense et occulte, au-delà de la technique ou du regard masculin, le regard qu'incarnent des femmes lorsqu'elles expriment des sentiments et des moments de sociabilité chargés de la symbolique de leur temps et d'une charge psychologique.
+
+Une pensée indomptée — voilà la réponse à la critique selon laquelle les femmes n'auraient été que regardées par des hommes —, une pensée qui révèle l'instant, parée d'émotion et exprimée par le regard.
+
+Qui ne pense qu'à ce qu'il voit oublie que l'œil exprime le penseur dans l'instant même — fugace comme une pensée, mais éternisé par la peinture et le métier.
+
+Ce n'est pas un hasard si l'impressionnisme a privilégié la saisie de l'instant, à rebours des sujets de l'Académie, qui servaient à éterniser des valeurs et des récits.
+
+Les sujets des œuvres de Regards se déploient dans l'instant et portent sur la toile l'émotion, la société et la psychologie, montrant à quel point les sciences et la vitesse de la vie urbaine marquaient déjà la sensibilité artistique. Le choix de la femme comme figure centrale révèle cette subtilité de son rôle dans une société en pleine transformation.
+
+Ainsi, le regard conditionne la toile — non seulement celui de qui regarde, mais aussi celui de qui peint. Et ceux qui ont peint ont veillé à laisser dans leurs œuvres une empreinte intemporelle, car le regard porte la trace singulière de l'expression humaine, que le temps n'efface pas.
+
+Regards cherche à saisir la pensée des œuvres et la vision des arts plastiques de cette période, en révélant que le regard de l'artiste est une provocation voilée : il transmet, à travers le temps, ce qui ne change pas — le regard humain a une valeur propre.
 
 Le regard circule de bien des manières : le regard sur soi, devant le miroir ; le regard vers l'autre, dans la conversation et la complicité ; le regard qui franchit un seuil, par la fenêtre ; le regard absent, qui glisse vers la table ; le regard direct, qui renvoie le visiteur à sa propre condition d'observateur.
 
 Les décors agissent comme des dispositifs de cadrage : coiffeuses, cafés, fenêtres, barques, champs de blé, salons. La lumière impressionniste ou la précision académique servent un même dessein : rendre visible la qualité de ce regard.
 
-Les œuvres se regardent déjà les unes les autres.`),
+Les œuvres se regardent déjà les unes les autres — et, à travers le temps, elles nous regardent.`),
     es:
-`No es una exposición sobre las mujeres en el siglo XIX. Es una exposición sobre el acto de mirar, en el momento en que la pintura occidental deja de ser solo representación para ser también psicología, sociabilidad e instante.
+`Miradas es una exposición que busca lo atemporal en obras que llevan la huella de su tiempo.
+
+Muchos dicen que estas obras están cargadas de la mirada masculina sobre las mujeres. Miradas muestra que las mujeres importan, pero que también son el cauce por el que se expresa la mirada que buscan quienes miran: el artista y su público.
+
+Que las mujeres representen aquel tiempo en los lienzos demuestra un cambio en la percepción de su lugar: ya no solo encarnan valores o historias clásicas, sino que aparecen enmarcadas en su propio tiempo y revelan la sociedad y el pensamiento de la época. Pensar era la cumbre de aquel tiempo, y la mirada revela la carga psicológica y emocional del pensamiento de quien ve.
+
+El debate es denso y oculta, más allá de la técnica o de la mirada masculina, la mirada que encarnan las mujeres al expresar sentimientos y momentos sociales cargados de la simbología de su tiempo y de carga psicológica.
+
+Un pensar no domado —esa es la respuesta a la crítica de que las mujeres solo eran miradas por los hombres—, un pensar que revela el instante, adornado por la emoción y expresado por la mirada.
+
+Quien piensa solo en lo que se ve olvida que el ojo expresa al pensador en ese instante: fugaz como un pensamiento, pero eternizado en pintura y oficio.
+
+No es casual que el impresionismo valorara el registro del instante, frente a los temas de la Academia, que servían para eternizar valores e historias.
+
+Los temas de las obras de Miradas transcurren en un instante y llevan al lienzo la emoción, la sociedad y la psicología, mostrando hasta qué punto las ciencias y la velocidad de la vida en las ciudades ya marcaban la sensibilidad artística. La elección de la mujer como figura central revela esa sutileza de su papel en una sociedad en plena transformación.
+
+Así, la mirada condiciona el lienzo: no solo la de quien mira, sino también la de quien pinta. Y quienes pintaron se ocuparon de dejar una huella atemporal en sus obras, porque la mirada lleva el rasgo singular de la expresión humana, que el tiempo no borra.
+
+Miradas busca captar el pensamiento de las obras y la perspectiva de las artes plásticas de aquel periodo, y revela que la mirada del artista es una provocación velada: entrega, a través del tiempo, lo inmutable —la mirada humana tiene un valor propio.
 
 La mirada circula de muchas maneras: la mirada sobre sí, ante el espejo; la mirada hacia el otro, en la conversación y la complicidad; la mirada que cruza un umbral, a través de la ventana; la mirada ausente, que se pierde en la mesa; la mirada directa, que le devuelve al visitante su propia condición de observador.
 
 Los escenarios funcionan como dispositivos de encuadre: tocadores, cafés, ventanas, barcas, campos de trigo, salones. La luz impresionista o la precisión académica sirven al mismo propósito: hacer visible la calidad de esa mirada.
 
-Las obras ya se están mirando entre sí.`,
+Las obras ya se están mirando entre sí y, a través del tiempo, nos miran a nosotros.`,
     it:
-`Non è una mostra sulle donne dell'Ottocento. È una mostra sull'atto di guardare, nel momento in cui la pittura occidentale smette di essere soltanto rappresentazione e diventa anche psicologia, socialità e istante.
+`Sguardi è una mostra che cerca ciò che non ha tempo in opere che portano il segno del loro tempo.
+
+Molti sostengono che queste opere siano intrise dello sguardo maschile sulle donne. Sguardi mostra che le donne contano, ma che sono anche il tramite attraverso cui si esprime lo sguardo cercato da chi guarda: l'artista e il suo pubblico.
+
+Il fatto che siano le donne a rappresentare quel tempo sulle tele rivela un cambiamento nella percezione del loro ruolo: non incarnano più soltanto valori o storie classiche, ma appaiono calate nel proprio tempo e restituiscono la società e il pensiero dell'epoca. Pensare era il culmine di quel tempo, e lo sguardo rivela il peso psicologico ed emotivo del pensiero di chi vede.
+
+Il dibattito è denso e nasconde, al di là della tecnica o dello sguardo maschile, lo sguardo incarnato dalle donne quando esprimono sentimenti e momenti di vita sociale carichi della simbologia del loro tempo e di peso psicologico.
+
+Un pensiero non addomesticato — ecco la risposta alla critica secondo cui le donne sarebbero state soltanto guardate dagli uomini —, un pensiero che rivela l'istante, ornato dall'emozione ed espresso dallo sguardo.
+
+Chi pensa soltanto a ciò che si vede dimentica che l'occhio esprime il pensatore in quell'istante: rapido come un pensiero, ma reso eterno dalla pittura e dal mestiere.
+
+Non a caso l'impressionismo ha privilegiato la registrazione dell'istante, in contrapposizione ai soggetti dell'Accademia, che servivano a eternare valori e storie.
+
+I soggetti delle opere di Sguardi si svolgono in un istante e portano sulla tela l'emozione, la società e la psicologia, mostrando quanto le scienze e la velocità della vita in città segnassero già la sensibilità artistica. La scelta della donna come figura centrale rivela questa sottigliezza del suo ruolo in una società in piena trasformazione.
+
+Così lo sguardo condiziona la tela: non solo quello di chi guarda, ma anche quello di chi dipinge. E chi ha dipinto si è preoccupato di lasciare nelle opere un segno senza tempo, perché lo sguardo porta il tratto distintivo dell'espressione umana, che il tempo non cancella.
+
+Sguardi cerca di cogliere il pensiero delle opere e la visione delle arti figurative di quel periodo, rivelando che lo sguardo dell'artista è una provocazione velata: consegna, attraverso il tempo, ciò che non muta — lo sguardo umano ha un valore proprio.
 
 Lo sguardo si muove in molti modi: lo sguardo su di sé, davanti allo specchio; lo sguardo verso l'altro, nella conversazione e nella complicità; lo sguardo che varca una soglia, oltre la finestra; lo sguardo assente, che scivola sul tavolo; lo sguardo diretto, che restituisce al visitatore la sua stessa condizione di osservatore.
 
 Gli ambienti funzionano come dispositivi di inquadratura: toelette, caffè, finestre, barche, campi di grano, salotti. La luce impressionista o la precisione accademica servono allo stesso scopo: rendere visibile la qualità di quello sguardo.
 
-Le opere si stanno già guardando tra loro.`,
+Le opere si stanno già guardando tra loro — e, attraverso il tempo, guardano noi.`,
     de:
-`Dies ist keine Ausstellung über Frauen im 19. Jahrhundert. Es ist eine Ausstellung über das Sehen selbst – in jenem Moment, in dem die westliche Malerei nicht mehr nur Darstellung ist, sondern auch Psychologie, Geselligkeit und Augenblick.
+`Blicke ist eine Ausstellung auf der Suche nach dem Zeitlosen – in Werken, die das Zeichen ihrer Zeit tragen.
+
+Viele sagen, diese Werke seien vom männlichen Blick auf die Frauen durchdrungen. Blicke zeigt: Die Frauen sind wichtig, aber sie sind auch der Kanal für den Blick, den die Betrachtenden suchen – der Künstler und sein Publikum.
+
+Dass Frauen auf der Leinwand für ihre Zeit stehen, zeigt, wie sich die Wahrnehmung ihres Platzes wandelt: Sie verkörpern nicht mehr nur Werte oder klassische Geschichten, sondern erscheinen eingebettet in ihre eigene Zeit und machen die Gesellschaft und das Denken der Epoche sichtbar. Das Denken war der Höhepunkt jener Zeit, und der Blick legt die psychologische und emotionale Last der Gedanken dessen offen, der sieht.
+
+Die Debatte ist dicht und verdeckt – jenseits der Technik oder des männlichen Blicks – den Blick, den Frauen verkörpern, wenn sie Gefühle und gesellschaftliche Momente ausdrücken, aufgeladen mit der Symbolik ihrer Zeit und mit psychologischer Tiefe.
+
+Ein ungezähmtes Denken – das ist die Antwort auf den Vorwurf, Frauen seien von Männern bloß angesehen worden –, ein Denken, das den Augenblick offenbart, geschmückt von Gefühl und ausgedrückt im Blick.
+
+Wer nur an das denkt, was man sieht, vergisst, dass das Auge den Denkenden in diesem Augenblick ausdrückt – flüchtig wie ein Gedanke, doch verewigt in Farbe und Handwerk.
+
+Nicht zufällig schätzte der Impressionismus das Festhalten des Augenblicks, im Gegensatz zu den Themen der Akademie, die Werte und Geschichten verewigen sollten.
+
+Die Themen der Werke in Blicke entfalten sich im Augenblick und tragen Gefühl, Gesellschaft und Psychologie auf die Leinwand. Sie zeigen, wie sehr die Wissenschaften und das Tempo des städtischen Lebens die künstlerische Empfindsamkeit bereits prägten. Dass die Frau zur zentralen Figur wird, offenbart diese Feinheit ihrer Rolle in einer Gesellschaft im Umbruch.
+
+So bestimmt der Blick das Bild – nicht nur der Blick dessen, der schaut, sondern auch der dessen, der malt. Und wer malte, achtete darauf, den Werken ein zeitloses Zeichen einzuschreiben, denn der Blick trägt die unverwechselbare Spur menschlichen Ausdrucks, die keine Zeit auslöscht.
+
+Blicke will das Denken der Werke und die Sichtweise der bildenden Kunst jener Zeit erfassen und zeigt, dass der Blick des Künstlers eine verdeckte Provokation ist: Er überliefert über die Zeit hinweg das Unveränderliche – der menschliche Blick hat einen eigenen Wert.
 
 Der Blick bewegt sich auf vielerlei Weise: der Blick auf sich selbst, vor dem Spiegel; der Blick auf den anderen, im Gespräch und im stillen Einverständnis; der Blick über eine Schwelle, durch das Fenster; der abwesende Blick, der sich auf den Tisch senkt; der direkte Blick, der den Besucher auf seine eigene Rolle als Betrachter zurückwirft.
 
 Die Schauplätze dienen als Rahmen: Frisiertische, Cafés, Fenster, Boote, Weizenfelder, Salons. Impressionistisches Licht und akademische Präzision verfolgen dasselbe Ziel – die Eigenart dieses Blicks sichtbar zu machen.
 
-Die Werke blicken einander längst an.`,
+Die Werke blicken einander längst an – und über die Zeit hinweg blicken sie uns an.`,
   },
 };
+
+// ─── Atualizações de texto aplicadas UMA vez (sobrescrevem) ──────────────────
+// Para quando André aprova um texto novo: grava os seis idiomas e o curador.
+// Registrado em `colecoes_sementes`; depois disso o painel /colecoes manda.
+const ATUALIZACOES_TEXTO = [
+  { chave: "olhares-manifesto-2026-12-01", slug: "olhares", curador: "André Germano",
+    textos: TEXTOS_EXPOSICOES.olhares },
+];
+
+async function aplicarAtualizacoesTexto(pool) {
+  await pool.query(`CREATE TABLE IF NOT EXISTS colecoes_sementes (
+    chave TEXT PRIMARY KEY, aplicada_em TIMESTAMPTZ NOT NULL DEFAULT NOW(), relatorio TEXT)`);
+  for (const a of ATUALIZACOES_TEXTO) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
+    if (ja.rows[0]) continue;
+    const r = await pool.query(`
+      UPDATE colecoes SET texto_pt=$2, texto_en=$3, texto_fr=$4, texto_es=$5, texto_it=$6, texto_de=$7,
+                          curador=COALESCE($8, curador)
+       WHERE slug=$1`,
+      [a.slug, a.textos.pt, a.textos.en, a.textos.fr, a.textos.es, a.textos.it, a.textos.de, a.curador || null]);
+    if (!r.rowCount) { console.log(`🖼️  Coleções — "${a.slug}" não existe; texto adiado`); continue; }
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`,
+      [a.chave, `texto em 6 idiomas${a.curador ? " · curador " + a.curador : ""}`]);
+    console.log(`🖼️  Coleções — texto ${a.chave} aplicado`);
+  }
+}
 
 // ─── Sequências definidas no código (aplicadas UMA vez) ─────────────────────
 // Cada chave roda uma única vez no boot e fica registrada em `colecoes_sementes`.
@@ -192,6 +326,8 @@ function montarColecoes(app, pool) {
           PRIMARY KEY (colecao, obra_id)
         )`);
       await pool.query(`CREATE INDEX IF NOT EXISTS idx_colecao_ordem ON colecao_obras (colecao, ordem)`);
+      await pool.query(`ALTER TABLE colecoes ADD COLUMN IF NOT EXISTS curador TEXT`);
+      await aplicarAtualizacoesTexto(pool);
       const n = await sincronizarTextos(pool);
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       await aplicarSequencias(pool);
@@ -206,7 +342,7 @@ function montarColecoes(app, pool) {
     try {
       const { rows } = await pool.query(`
         SELECT c.slug, c.titulo_pt, c.titulo_fr, c.titulo_en, c.titulo_es, c.titulo_it, c.titulo_de,
-               c.texto_pt, c.texto_fr, c.texto_en, c.texto_es, c.texto_it, c.texto_de,
+               c.texto_pt, c.texto_fr, c.texto_en, c.texto_es, c.texto_it, c.texto_de, c.curador,
                COUNT(co.obra_id)::int AS n,
                (SELECT a.image_url FROM colecao_obras x
                   JOIN artworks a ON a.id = x.obra_id
@@ -251,18 +387,19 @@ function montarColecoes(app, pool) {
       await pool.query(`
         INSERT INTO colecoes (slug, titulo_pt, titulo_fr, titulo_en, titulo_es, titulo_it, titulo_de,
                               texto_pt, publicada, ordem,
-                              texto_fr, texto_en, texto_es, texto_it, texto_de)
-        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15)
+                              texto_fr, texto_en, texto_es, texto_it, texto_de, curador)
+        VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16)
         ON CONFLICT (slug) DO UPDATE SET
           titulo_pt=EXCLUDED.titulo_pt, titulo_fr=EXCLUDED.titulo_fr, titulo_en=EXCLUDED.titulo_en,
           titulo_es=EXCLUDED.titulo_es, titulo_it=EXCLUDED.titulo_it, titulo_de=EXCLUDED.titulo_de,
           texto_pt=EXCLUDED.texto_pt, publicada=EXCLUDED.publicada, ordem=EXCLUDED.ordem,
           texto_fr=EXCLUDED.texto_fr, texto_en=EXCLUDED.texto_en, texto_es=EXCLUDED.texto_es,
-          texto_it=EXCLUDED.texto_it, texto_de=EXCLUDED.texto_de`,
+          texto_it=EXCLUDED.texto_it, texto_de=EXCLUDED.texto_de, curador=EXCLUDED.curador`,
         [b.slug, b.titulo_pt, b.titulo_fr || null, b.titulo_en || null, b.titulo_es || null,
          b.titulo_it || null, b.titulo_de || null, b.texto_pt || null,
          b.publicada !== false, parseInt(b.ordem || 0, 10),
-         b.texto_fr || null, b.texto_en || null, b.texto_es || null, b.texto_it || null, b.texto_de || null]);
+         b.texto_fr || null, b.texto_en || null, b.texto_es || null, b.texto_it || null, b.texto_de || null,
+         (b.curador || "").trim() || null]);
       res.json({ ok: true, slug: b.slug });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -401,6 +538,7 @@ button.go{background:#1D9E7522;border-color:#1D9E7555;color:#5fd6a8}
     <div><label>título IT</label><input id="f_it" value="${esc(atual?.titulo_it||"")}"></div>
     <div><label>título DE</label><input id="f_de" value="${esc(atual?.titulo_de||"")}"></div>
   </div>
+  <div><label>curador (aparece como "Curador Nome" na sala, traduzido em cada idioma)</label><input id="f_curador" value="${esc(atual?.curador||"")}"></div>
   <label>texto de abertura (PT)</label><textarea id="f_texto">${esc(atual?.texto_pt||"")}</textarea>
   <p style="font-size:11px;color:#888;margin:10px 0 0">Texto de abertura nos outros idiomas — sem texto, o visitante vê o inglês e, na falta dele, o português.</p>
   ${["en","fr","es","it","de"].map(L => `<label>texto de abertura (${L.toUpperCase()})</label><textarea id="f_texto_${L}" style="min-height:70px">${esc(atual?.["texto_" + L]||"")}</textarea>`).join("")}
@@ -431,7 +569,8 @@ async function salvar(){
     titulo_es:g('f_es').value, titulo_it:g('f_it').value, titulo_de:g('f_de').value,
     texto_pt:g('f_texto').value,
     texto_en:g('f_texto_en').value, texto_fr:g('f_texto_fr').value, texto_es:g('f_texto_es').value,
-    texto_it:g('f_texto_it').value, texto_de:g('f_texto_de').value };
+    texto_it:g('f_texto_it').value, texto_de:g('f_texto_de').value,
+    curador:g('f_curador').value };
   if(!b.slug || !b.titulo_pt) return alert('slug e título PT são obrigatórios');
   g('msg').textContent = 'salvando…';
   var d = await (await fetch('/api/colecoes/salvar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})).json();
