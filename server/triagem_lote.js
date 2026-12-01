@@ -14,6 +14,8 @@
 //      vier "Sobrenome, Nome"), por rótulo exato e, na falta, pela busca do
 //      Wikidata — aceitando só uma pessoa cujo nome confira e que seja pintora/
 //      artista ou cuja vida seja compatível com o ano da obra.
+//   Também usa a proposta do agente de fichas (dados rebuscados na fonte) e,
+//   quando a obra tem QID no Wikidata, o autor e a data registrados na própria obra.
 //   3. Aplica a régua do site (Lei 9.610/98, art. 41): domínio público quando a
 //      morte foi há MAIS de 70 anos (em 2026: morte até 1955).
 //      Sem data de morte, vale a régua antiga: obra anterior a 1875 → 🟢.
@@ -172,26 +174,69 @@ async function pessoaNoWikidata(nome, anoObra) {
   return null;
 }
 
+// A PRÓPRIA OBRA no Wikidata (quando o agente de fichas achou o QID dela pelo nº
+// de inventário): autor(es) (P170) e data de criação (P571). É a via mais segura,
+// porque não depende de casar o nome do artista.
+const cacheObra = new Map();
+async function obraNoWikidata(qid) {
+  if (!/^Q\d+$/.test(qid || "")) return null;
+  if (cacheObra.has(qid)) return cacheObra.get(qid);
+  const api = "https://www.wikidata.org/w/api.php";
+  const ent = await pegarJson(`${api}?action=wbgetentities&format=json&props=claims&ids=${qid}`);
+  const c = ent?.entities?.[qid]?.claims || {};
+  const autores = (c.P170 || []).map((x) => x.mainsnak?.datavalue?.value?.id).filter(Boolean);
+  const anonimo = autores.some((a) => ["Q4233718", "Q3570070"].includes(a));
+  let morte = null, autorQid = null;
+  if (autores.length === 1 && !anonimo) {
+    const ea = await pegarJson(`${api}?action=wbgetentities&format=json&props=claims&ids=${autores[0]}`);
+    morte = anoDe((ea?.entities?.[autores[0]]?.claims?.P570 || [])[0]);
+    autorQid = autores[0];
+  }
+  const r = { morte, autorQid, criacao: anoDe((c.P571 || [])[0]), anonimo, autores: autores.length };
+  cacheObra.set(qid, r);
+  await esperar(300);
+  return r;
+}
+
+function regua(morte, fonte) {
+  const verde = (ANO_ATUAL - morte) > REGUA_PD;
+  return { faixa: verde ? "verde" : "vermelho", morte,
+           motivo: `morte ${morte} · ${fonte}${verde ? "" : ` · domínio público só em ${morte + REGUA_PD + 1}`}` };
+}
+
 // ─── Classificação de UMA obra ───────────────────────────────────────────────
+// Usa a ficha ATUAL (título/artista/data já corrigidos) e, quando existir, a
+// proposta do agente de fichas (dados rebuscados na fonte, ainda não aceitos).
 async function classificar(o) {
-  const anoObra = anoDaObra(o.date);
-  let morte = morteNoNome(o.artist), fonte = morte ? "datas do museu" : null, qid = null;
-  if (!morte) {
-    for (const nome of nomesParaBusca(o.artist)) {
-      const p = await pessoaNoWikidata(nome, anoObra);
-      if (p?.morte) { morte = p.morte; fonte = "Wikidata " + p.qid; qid = p.qid; break; }
-      if (p && !p.morte) { // pessoa achada, sem data de morte (provavelmente viva ou sem registro)
-        return { faixa: "amarelo", motivo: `artista achado (Wikidata ${p.qid}) sem data de morte` };
-      }
-    }
+  const prop = (o.ficha_proposta && typeof o.ficha_proposta === "object") ? o.ficha_proposta : {};
+  const artistas = [o.artist, prop.artist].filter((a) => a && String(a).trim());
+
+  // 1. Datas de vida gravadas pelo museu junto do nome do artista
+  for (const a of artistas) {
+    const m = morteNoNome(a);
+    if (m) return regua(m, a === o.artist ? "datas do museu" : "datas da fonte (proposta de ficha)");
   }
-  if (morte) {
-    const verde = (ANO_ATUAL - morte) > REGUA_PD;
-    return { faixa: verde ? "verde" : "vermelho", morte, qid,
-             motivo: `morte ${morte} · ${fonte}${verde ? "" : ` · domínio público só em ${morte + REGUA_PD + 1}`}` };
+  // 2. Obra antiga (régua do site): data da ficha ou, na falta, a da fonte
+  const anoFicha = anoDaObra(o.date), anoProp = anoDaObra(prop.date);
+  const anoObra = anoFicha || anoProp;
+  if (anoObra && anoObra < ANTIGA_SEGURA)
+    return { faixa: "verde", motivo: `obra de ${anoObra} (anterior a ${ANTIGA_SEGURA})${anoFicha ? "" : " · data da fonte"}` };
+  // 3. A própria obra no Wikidata
+  const qidObra = o.wikidata_id || prop.wikidata;
+  if (qidObra) {
+    const w = await obraNoWikidata(qidObra);
+    if (w?.morte) return regua(w.morte, `autor no Wikidata (obra ${qidObra})`);
+    if (w?.criacao && w.criacao < ANTIGA_SEGURA)
+      return { faixa: "verde", motivo: `obra de ${w.criacao} no Wikidata (${qidObra})` };
   }
-  if (anoObra && anoObra < ANTIGA_SEGURA) return { faixa: "verde", motivo: `obra de ${anoObra} (anterior a ${ANTIGA_SEGURA})` };
-  if (!nomesParaBusca(o.artist).length) return { faixa: "amarelo", motivo: "autoria anônima, atribuída ou de oficina" };
+  // 4. O artista pelo nome (ficha atual e, depois, o da fonte)
+  const nomes = [...new Set(artistas.flatMap((a) => nomesParaBusca(a)))];
+  for (const nome of nomes) {
+    const p = await pessoaNoWikidata(nome, anoObra);
+    if (p?.morte) return regua(p.morte, "Wikidata " + p.qid);
+    if (p && !p.morte) return { faixa: "amarelo", motivo: `artista achado (Wikidata ${p.qid}) sem data de morte` };
+  }
+  if (!nomes.length) return { faixa: "amarelo", motivo: "autoria anônima, atribuída ou de oficina" };
   return { faixa: "amarelo", motivo: "data de morte não encontrada" };
 }
 
@@ -204,8 +249,11 @@ async function analisar(pool, refazer) {
           inicio: new Date().toISOString(), fim: null, erro: null, resultados: [] };
   try {
     if (refazer) await pool.query(`UPDATE artworks SET triagem_lote=NULL WHERE triagem='amarelo'`);
+    const cols = new Set((await pool.query(
+      `SELECT column_name FROM information_schema.columns WHERE table_name='artworks'`)).rows.map((x) => x.column_name));
+    const extra = ["wikidata_id", "ficha_proposta"].filter((c) => cols.has(c)).join(", ");
     const lista = (await pool.query(
-      `SELECT id, title, artist, date FROM artworks
+      `SELECT id, title, artist, date${extra ? ", " + extra : ""} FROM artworks
         WHERE triagem = 'amarelo' AND triagem_lote IS NULL ORDER BY artist, id`)).rows;
     est.alvo = lista.length;
     for (const o of lista) {
