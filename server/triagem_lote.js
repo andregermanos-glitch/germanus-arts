@@ -207,7 +207,22 @@ function regua(morte, fonte) {
 // ─── Classificação de UMA obra ───────────────────────────────────────────────
 // Usa a ficha ATUAL (título/artista/data já corrigidos) e, quando existir, a
 // proposta do agente de fichas (dados rebuscados na fonte, ainda não aceitos).
+// Data da obra DEPOIS da morte do artista (mais de 2 anos): pode ser cópia,
+// paródia, foto ou cartão-postal recente, ou data errada — não libera sozinho.
+function conferirData(r, anoObra) {
+  if (r.morte && anoObra && anoObra > r.morte + 2 && r.faixa === "verde")
+    return { faixa: "amarelo",
+             motivo: `obra datada de ${anoObra}, depois da morte do artista (${r.morte}): pode ser cópia, foto ou data errada — conferir` };
+  return r;
+}
+
 async function classificar(o) {
+  const r = await classificarBase(o);
+  const prop = (o.ficha_proposta && typeof o.ficha_proposta === "object") ? o.ficha_proposta : {};
+  return conferirData(r, anoDaObra(o.date) || anoDaObra(prop.date));
+}
+
+async function classificarBase(o) {
   const prop = (o.ficha_proposta && typeof o.ficha_proposta === "object") ? o.ficha_proposta : {};
   const artistas = [o.artist, prop.artist].filter((a) => a && String(a).trim());
 
@@ -335,6 +350,24 @@ function montarTriagemLote(app, pool) {
     if (!senhaOk(req, res)) return;
     try { res.json({ ...est, banco: await contagem(pool) }); }
     catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  // obras JÁ PUBLICADAS pelo lote cuja data é posterior à morte do artista (conferir)
+  app.get("/api/triagem/lote/conferir", async (req, res) => {
+    if (!senhaOk(req, res)) return;
+    try {
+      const offset = Math.max(parseInt(req.query.offset || "0", 10) || 0, 0);
+      const r = await pool.query(
+        `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\\n', 1) AS artista, date AS data,
+                image_url, triagem_motivo AS motivo, COALESCE(status,'publicada') AS status
+           FROM artworks
+          WHERE triagem='verde' AND triagem_lote IS NOT NULL
+            AND triagem_motivo ~ '^morte [0-9]{4}'
+            AND substring(date from '[0-9]{4}') IS NOT NULL
+            AND substring(date from '[0-9]{4}')::int > substring(triagem_motivo from '^morte ([0-9]{4})')::int + 2
+          ORDER BY artist, id LIMIT 50 OFFSET $1`, [offset]);
+      res.json({ offset, obras: r.rows });
+    } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
   // lista as sugestões gravadas, para conferir antes de aplicar
