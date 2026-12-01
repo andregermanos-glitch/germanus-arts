@@ -33,12 +33,12 @@ const LOCALE  = { pt:"pt_BR", en:"en_US", fr:"fr_FR", es:"es_ES", it:"it_IT", de
 const HTML_LANG = { pt:"pt-BR", en:"en-US", fr:"fr-FR", es:"es-ES", it:"it-IT", de:"de-DE" };
 
 const ROT = {
-  pt: { expo:"Exposição",  obras:n => `${n} obras`,  de:"uma exposição GERMANUS.Art" },
-  en: { expo:"Exhibition", obras:n => `${n} works`,  de:"an exhibition at GERMANUS.Art" },
-  fr: { expo:"Exposition", obras:n => `${n} œuvres`, de:"une exposition GERMANUS.Art" },
-  es: { expo:"Exposición", obras:n => `${n} obras`,  de:"una exposición de GERMANUS.Art" },
-  it: { expo:"Mostra",     obras:n => `${n} opere`,  de:"una mostra di GERMANUS.Art" },
-  de: { expo:"Ausstellung", obras:n => `${n} Werke`, de:"eine Ausstellung von GERMANUS.Art" },
+  pt: { curador:"Curador", expo:"Exposição",  obras:n => `${n} obras`,  de:"uma exposição GERMANUS.Art" },
+  en: { curador:"Curator", expo:"Exhibition", obras:n => `${n} works`,  de:"an exhibition at GERMANUS.Art" },
+  fr: { curador:"Commissaire", expo:"Exposition", obras:n => `${n} œuvres`, de:"une exposition GERMANUS.Art" },
+  es: { curador:"Curador", expo:"Exposición", obras:n => `${n} obras`,  de:"una exposición de GERMANUS.Art" },
+  it: { curador:"Curatore", expo:"Mostra",     obras:n => `${n} opere`,  de:"una mostra di GERMANUS.Art" },
+  de: { curador:"Kurator", expo:"Ausstellung", obras:n => `${n} Werke`, de:"eine Ausstellung von GERMANUS.Art" },
 };
 
 // ─── Fontes (lidas dos pacotes npm — nada binário no repositório) ────────────
@@ -333,7 +333,17 @@ async function vertical(d, L, host) {
 
   const rodapeY = H - 120;
   const blocoTx = linhas.length * lh + (fLinhas.length ? 34 + fLinhas.length * lh : 0);
-  const topoMos = 520, baseMos = rodapeY - 90 - blocoTx - 70;
+  const yTitulo = 322 + 30 + tamT * 0.82;
+  const curador = d.c.curador ? String(d.c.curador) : "";
+  const yCurador = yTitulo + 62;
+  const rotCur = `${R.curador}`.toUpperCase();
+  const tamCur = 30, espRot = 4;
+  const wRot = largura(rotCur, "sans", 17, espRot), wNome = largura(curador, "serifIt", tamCur);
+  const xCur = (W - (wRot + 14 + wNome)) / 2;
+  const linhaCurador = curador ? `
+  <text x="${xCur}" y="${yCurador}" font-family="DejaVu Sans" font-size="17" letter-spacing="${espRot}" fill="#a39d92">${esc(rotCur)}</text>
+  <text x="${xCur + wRot + 14}" y="${yCurador}" font-family="Cormorant Garamond" font-style="italic" font-size="${tamCur}" fill="#2a2a2a">${esc(curador)}</text>` : "";
+  const topoMos = curador ? yCurador + 48 : 520, baseMos = rodapeY - 90 - blocoTx - 70;
   const ms = await miniaturas(d.obras, 7);
   const mos = mosaico(ms, mg, topoMos, larg, Math.max(200, baseMos - topoMos), 22);
   const yTx = topoMos + mos.h + 80 + tamTx;
@@ -349,7 +359,7 @@ async function vertical(d, L, host) {
   <rect width="${W}" height="${H}" fill="#f4f1ea"/>
   ${marca.svg}
   <text x="${W / 2}" y="322" text-anchor="middle" font-family="DejaVu Sans" font-size="21" letter-spacing="5" fill="#a39d92">${esc(rotulo)}</text>
-  <text x="${W / 2}" y="${322 + 30 + tamT * 0.82}" text-anchor="middle" font-family="Cormorant Garamond" font-weight="700" font-size="${tamT}" fill="#0a0a0a">${esc(titulo)}</text>
+  <text x="${W / 2}" y="${yTitulo}" text-anchor="middle" font-family="Cormorant Garamond" font-weight="700" font-size="${tamT}" fill="#0a0a0a">${esc(titulo)}</text>${linhaCurador}
   ${mos.svg}
   ${tx}
   <rect x="${W / 2 - 40}" y="${rodapeY - 52}" width="80" height="1" fill="#cfc8bb"/>
@@ -369,7 +379,7 @@ async function carregar(pool, slug) {
   const obras = o.rows.map(r => ({ id: r.id, imageUrl: r.image_url }));
   const col = c.rows[0];
   const versao = crypto.createHash("sha1").update(JSON.stringify([
-    IDIOMAS.map(L => [col[`titulo_${L}`], col[`texto_${L}`]]), obras.slice(0, 8).map(x => x.imageUrl), obras.length,
+    IDIOMAS.map(L => [col[`titulo_${L}`], col[`texto_${L}`]]), col.curador || "", obras.slice(0, 8).map(x => x.imageUrl), obras.length,
   ])).digest("hex").slice(0, 10);
   return { c: col, obras, n: obras.length, versao };
 }

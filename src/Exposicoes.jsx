@@ -19,7 +19,7 @@ const TX = {
         vazio:"No exhibitions yet.", dica:"Walk the room →",
         ant:"Previous work", prox:"Next work", fechar:"Close",
         mais:"Zoom in", menos:"Zoom out", reset:"Actual size",
-        share:"Share", nativo:"Share…", copiar:"Copy link", copiado:"Link copied", email:"Email",
+        curador:"Curator", share:"Share", nativo:"Share…", copiar:"Copy link", copiado:"Link copied", email:"Email",
         stories:"Image for Stories", gerando:"Preparing the image…", falhou:"Couldn't create the image",
         de:"an exhibition at GERMANUS.Art" },
   fr: { titulo:"Expositions", sub:"Des parcours composés à travers les 18 galeries\u00a0: l’ordre fait sens.",
@@ -27,7 +27,7 @@ const TX = {
         vazio:"Aucune exposition pour le moment.", dica:"Parcourez la salle →",
         ant:"Œuvre précédente", prox:"Œuvre suivante", fechar:"Fermer",
         mais:"Agrandir", menos:"Réduire", reset:"Taille d'origine",
-        share:"Partager", nativo:"Partager…", copiar:"Copier le lien", copiado:"Lien copié", email:"E-mail",
+        curador:"Commissaire", share:"Partager", nativo:"Partager…", copiar:"Copier le lien", copiado:"Lien copié", email:"E-mail",
         stories:"Image pour les stories", gerando:"Préparation de l’image…", falhou:"Impossible de créer l’image",
         de:"une exposition GERMANUS.Art" },
   es: { titulo:"Exposiciones", sub:"Recorridos compuestos a través de las 18 galerías: el orden es parte del sentido.",
@@ -35,7 +35,7 @@ const TX = {
         vazio:"Aún no hay exposiciones.", dica:"Recorre la sala →",
         ant:"Obra anterior", prox:"Obra siguiente", fechar:"Cerrar",
         mais:"Ampliar", menos:"Reducir", reset:"Tamaño original",
-        share:"Compartir", nativo:"Compartir…", copiar:"Copiar enlace", copiado:"Enlace copiado", email:"Correo",
+        curador:"Curador", share:"Compartir", nativo:"Compartir…", copiar:"Copiar enlace", copiado:"Enlace copiado", email:"Correo",
         stories:"Imagen para historias", gerando:"Preparando la imagen…", falhou:"No se pudo crear la imagen",
         de:"una exposición de GERMANUS.Art" },
   pt: { titulo:"Exposições", sub:"Percursos ordenados através das 18 galerias — a ordem é o argumento.",
@@ -43,7 +43,7 @@ const TX = {
         vazio:"Ainda não há exposições.", dica:"Percorra a sala →",
         ant:"Obra anterior", prox:"Próxima obra", fechar:"Fechar",
         mais:"Ampliar", menos:"Reduzir", reset:"Tamanho original",
-        share:"Compartilhar", nativo:"Compartilhar…", copiar:"Copiar link", copiado:"Link copiado", email:"E-mail",
+        curador:"Curador", share:"Compartilhar", nativo:"Compartilhar…", copiar:"Copiar link", copiado:"Link copiado", email:"E-mail",
         stories:"Imagem para Stories", gerando:"Preparando a imagem…", falhou:"Não foi possível gerar a imagem",
         de:"uma exposição GERMANUS.Art" },
   it: { titulo:"Mostre", sub:"Percorsi composti attraverso le 18 gallerie: l’ordine fa parte del senso.",
@@ -51,7 +51,7 @@ const TX = {
         vazio:"Nessuna mostra, per ora.", dica:"Percorri la sala →",
         ant:"Opera precedente", prox:"Opera successiva", fechar:"Chiudi",
         mais:"Ingrandisci", menos:"Riduci", reset:"Dimensione originale",
-        share:"Condividi", nativo:"Condividi…", copiar:"Copia link", copiado:"Link copiato", email:"E-mail",
+        curador:"Curatore", share:"Condividi", nativo:"Condividi…", copiar:"Copia link", copiado:"Link copiato", email:"E-mail",
         stories:"Immagine per le storie", gerando:"Preparazione dell’immagine…", falhou:"Impossibile creare l’immagine",
         de:"una mostra di GERMANUS.Art" },
   de: { titulo:"Ausstellungen", sub:"Kuratierte Rundgänge durch die 18 Galerien – die Reihenfolge gehört zur Aussage.",
@@ -59,7 +59,7 @@ const TX = {
         vazio:"Noch keine Ausstellungen.", dica:"Durch den Saal gehen →",
         ant:"Vorheriges Werk", prox:"Nächstes Werk", fechar:"Schließen",
         mais:"Vergrößern", menos:"Verkleinern", reset:"Originalgröße",
-        share:"Teilen", nativo:"Teilen…", copiar:"Link kopieren", copiado:"Link kopiert", email:"E-Mail",
+        curador:"Kurator", share:"Teilen", nativo:"Teilen…", copiar:"Link kopieren", copiado:"Link kopiert", email:"E-Mail",
         stories:"Bild für Storys", gerando:"Bild wird vorbereitet…", falhou:"Bild konnte nicht erstellt werden",
         de:"eine Ausstellung von GERMANUS.Art" },
 };
@@ -81,7 +81,8 @@ function Compartilhar({ c, lang, x, titulo, texto }) {
 
   const url      = `${window.location.origin}/exposicao/${encodeURIComponent(c.slug)}?lang=${lang}`;
   const cabeca   = `${titulo} — ${x.de}`;
-  const mensagem = texto ? `${cabeca}\n\n${texto}` : cabeca;
+  const assinatura = c.curador ? `\n${x.curador} ${c.curador}` : "";
+  const mensagem = texto ? `${cabeca}${assinatura}\n\n${texto}` : `${cabeca}${assinatura}`;
   const nativo   = typeof navigator !== "undefined" && typeof navigator.share === "function";
   const srcImg   = `/og/exposicao/${encodeURIComponent(c.slug)}/vertical.jpg?lang=${lang}`;
   const nomeImg  = `${c.slug}-germanus-art.jpg`;
@@ -490,6 +491,15 @@ export default function Exposicoes({ lang = "en" }) {
                        fontFamily:"Verdana,sans-serif", color:"#0a0a0a" }}>{tit(c)}</h2>
           <Compartilhar c={c} lang={lang} x={x} titulo={tit(c)} texto={txt(c)}/>
         </div>
+
+        {c.curador && (
+          <p style={{ margin:"4px 0 18px", display:"flex", alignItems:"baseline", gap:8 }}>
+            <span style={{ fontSize:9, letterSpacing:2, textTransform:"uppercase", color:"#999",
+                           fontFamily:"Verdana,sans-serif" }}>{x.curador}</span>
+            <span style={{ fontSize:17, color:"#1a1a1a", fontFamily:"'Cormorant Garamond',Georgia,serif",
+                           fontStyle:"italic" }}>{c.curador}</span>
+          </p>
+        )}
 
         {txt(c) && (
           <p style={{ margin:"0 0 6px", maxWidth:"68ch", fontSize:16, lineHeight:1.68,
