@@ -17,15 +17,22 @@
 //   3. Aplica a régua do site (Lei 9.610/98, art. 41): domínio público quando a
 //      morte foi há MAIS de 70 anos (em 2026: morte até 1955).
 //      Sem data de morte, vale a régua antiga: obra anterior a 1875 → 🟢.
-//   4. 🟢 → publica (se pedido) · 🔴 → marca risco, NÃO publica ·
-//      continua sem resposta → fica 🟡, com o motivo anotado.
+//   4. Sugestão: 🟢 (publicar) · 🔴 (risco, NÃO publica) · 🟡 (sem resposta).
 //   Grava o motivo em triagem_motivo (ex.: "morte 1895 · datas do museu").
 //   Não altera título, artista nem data das obras.
 //
+// Duas etapas:
+//   ANALISAR — classifica cada 🟡 e grava só a SUGESTÃO (triagem_lote) e o motivo.
+//              Não muda nada no site. Continua de onde parou se o servidor reiniciar.
+//   APLICAR  — instantâneo: 🟢 sugeridas → publicadas · 🔴 sugeridas → risco.
+//
 // Rotas (todas pedem senha: FICHAS_SENHA, NOTICIAS_SENHA ou CONSULTA_SENHA,
 // no cabeçalho x-senha):
-//   POST /api/triagem/lote/iniciar  { simular: true|false }
-//   GET  /api/triagem/lote/status   → progresso, contagens e resultados
+//   POST /api/triagem/lote/analisar   { refazer: true } para recomeçar do zero
+//   POST /api/triagem/lote/parar
+//   POST /api/triagem/lote/aplicar
+//   GET  /api/triagem/lote/status      → progresso + contagens do banco
+//   GET  /api/triagem/lote/sugestoes?faixa=verde|vermelho|amarelo&offset=
 //
 // COMO LIGAR — no server.js, junto dos outros require:
 //     require("./triagem_lote").montarTriagemLote(app, pool);
@@ -48,8 +55,8 @@ const PROFISSOES_ARTE = new Set([
   "Q644687",  // ilustrador(a)
 ]);
 
-let est = { rodando: false, simular: true, alvo: 0, feitas: 0,
-            verde: 0, vermelho: 0, amarelo: 0, publicadas: 0,
+let est = { rodando: false, modo: null, alvo: 0, feitas: 0,
+            verde: 0, vermelho: 0, amarelo: 0,
             inicio: null, fim: null, erro: null, resultados: [] };
 
 // ─── Nome e datas ────────────────────────────────────────────────────────────
@@ -120,44 +127,49 @@ const anoDe = (claim) => {
   return m ? parseInt(m[1], 10) : null;
 };
 
-const cacheArtista = new Map();
-// Procura uma pessoa pelo nome; devolve { morte, nascimento, qid } ou null.
-async function pessoaNoWikidata(nome, anoObra) {
-  const chave = norm(nome) + "|" + (anoObra || "");
-  if (cacheArtista.has(chave)) return cacheArtista.get(chave);
+// Candidatos do Wikidata por NOME (cache por nome: o mesmo artista com obras de
+// anos diferentes só é consultado uma vez). A escolha por ano é feita depois.
+const cacheNome = new Map();
+async function candidatosNoWikidata(nome) {
+  const chave = norm(nome);
+  if (cacheNome.has(chave)) return cacheNome.get(chave);
   const api = "https://www.wikidata.org/w/api.php";
   const busca = await pegarJson(`${api}?action=wbsearchentities&format=json&language=en&uselang=en&type=item&limit=7&search=${encodeURIComponent(nome)}`);
   const ids = (busca?.search || [])
-    .filter((x) => norm(x.label) === norm(nome) || (x.aliases || []).some((a) => norm(a) === norm(nome)) ||
-                   norm(x.match?.text) === norm(nome))
+    .filter((x) => norm(x.label) === chave || (x.aliases || []).some((a) => norm(a) === chave) ||
+                   norm(x.match?.text) === chave)
     .map((x) => x.id);
-  let achou = null;
+  const lista = [];
   if (ids.length) {
     const ent = await pegarJson(`${api}?action=wbgetentities&format=json&props=claims&ids=${ids.join("|")}`);
-    const candidatos = [];
     for (const id of ids) {
       const c = ent?.entities?.[id]?.claims || {};
-      const humano = (c.P31 || []).some((x) => x.mainsnak?.datavalue?.value?.id === "Q5");
-      if (!humano) continue;
-      const morte = anoDe((c.P570 || [])[0]);
-      const nasc = anoDe((c.P569 || [])[0]);
-      const arte = (c.P106 || []).some((x) => PROFISSOES_ARTE.has(x.mainsnak?.datavalue?.value?.id));
-      const compativel = anoObra && nasc ? (anoObra >= nasc + 8 && (!morte || anoObra <= morte + 1)) : false;
-      if (arte || compativel) candidatos.push({ qid: id, morte, nasc, arte, compativel });
-    }
-    // Ambiguidade (duas pessoas artistas com o mesmo nome e mortes diferentes): não decide.
-    const comMorte = candidatos.filter((x) => x.morte);
-    const mortes = new Set(comMorte.map((x) => x.morte));
-    if (candidatos.length === 1) achou = candidatos[0];
-    else if (candidatos.length > 1) {
-      const compat = candidatos.filter((x) => x.compativel);
-      if (compat.length === 1) achou = compat[0];
-      else if (mortes.size === 1 && comMorte.length) achou = comMorte[0];
+      if (!(c.P31 || []).some((x) => x.mainsnak?.datavalue?.value?.id === "Q5")) continue;
+      lista.push({ qid: id, morte: anoDe((c.P570 || [])[0]), nasc: anoDe((c.P569 || [])[0]),
+                   arte: (c.P106 || []).some((x) => PROFISSOES_ARTE.has(x.mainsnak?.datavalue?.value?.id)) });
     }
   }
-  cacheArtista.set(chave, achou);
+  if (cacheNome.size > 20000) cacheNome.clear();
+  cacheNome.set(chave, lista);
   await esperar(400); // ritmo educado com o Wikidata
-  return achou;
+  return lista;
+}
+
+// Escolhe a pessoa entre os candidatos; devolve { morte, nasc, qid } ou null.
+async function pessoaNoWikidata(nome, anoObra) {
+  const candidatos = (await candidatosNoWikidata(nome)).map((x) => ({
+    ...x, compativel: anoObra && x.nasc ? (anoObra >= x.nasc + 8 && (!x.morte || anoObra <= x.morte + 1)) : false,
+  })).filter((x) => x.arte || x.compativel);
+  // Ambiguidade (duas pessoas artistas com o mesmo nome e mortes diferentes): não decide.
+  const comMorte = candidatos.filter((x) => x.morte);
+  const mortes = new Set(comMorte.map((x) => x.morte));
+  if (candidatos.length === 1) return candidatos[0];
+  if (candidatos.length > 1) {
+    const compat = candidatos.filter((x) => x.compativel);
+    if (compat.length === 1) return compat[0];
+    if (mortes.size === 1 && comMorte.length) return comMorte[0];
+  }
+  return null;
 }
 
 // ─── Classificação de UMA obra ───────────────────────────────────────────────
@@ -183,42 +195,60 @@ async function classificar(o) {
   return { faixa: "amarelo", motivo: "data de morte não encontrada" };
 }
 
-// ─── Loop em segundo plano ───────────────────────────────────────────────────
-async function rodar(pool, simular) {
-  est = { rodando: true, simular, alvo: 0, feitas: 0, verde: 0, vermelho: 0, amarelo: 0, publicadas: 0,
+// ─── Análise (em segundo plano) ──────────────────────────────────────────────
+// A análise só GRAVA A SUGESTÃO (triagem_lote + triagem_motivo): não muda a faixa
+// nem o status, então nada muda no site. Se o servidor reiniciar, basta mandar
+// analisar de novo: ela continua de onde parou (só pega 🟡 ainda sem sugestão).
+async function analisar(pool, refazer) {
+  est = { rodando: true, modo: "análise", alvo: 0, feitas: 0, verde: 0, vermelho: 0, amarelo: 0,
           inicio: new Date().toISOString(), fim: null, erro: null, resultados: [] };
   try {
+    if (refazer) await pool.query(`UPDATE artworks SET triagem_lote=NULL WHERE triagem='amarelo'`);
     const lista = (await pool.query(
-      `SELECT id, title, artist, date, museum, COALESCE(status,'publicada') AS status
-         FROM artworks WHERE triagem = 'amarelo' ORDER BY artist, id`)).rows;
+      `SELECT id, title, artist, date FROM artworks
+        WHERE triagem = 'amarelo' AND triagem_lote IS NULL ORDER BY artist, id`)).rows;
     est.alvo = lista.length;
     for (const o of lista) {
       if (!est.rodando) break;
       let r;
       try { r = await classificar(o); }
-      catch (e) { r = { faixa: "amarelo", motivo: "Wikidata sem resposta — tentar de novo depois" }; }
+      catch (e) { r = { faixa: "amarelo", motivo: "Wikidata sem resposta — analisar de novo depois", falhou: true }; }
       est[r.faixa]++;
-      let publicou = false;
-      if (!simular) {
-        if (r.faixa === "verde") {
-          const u = await pool.query(
-            `UPDATE artworks SET triagem='verde', triagem_motivo=$2,
-                    status = CASE WHEN COALESCE(status,'publicada')='rascunho' THEN 'publicada' ELSE status END
-              WHERE id=$1 AND triagem='amarelo' RETURNING status`, [o.id, r.motivo]);
-          publicou = u.rows[0]?.status === "publicada" && o.status !== "publicada";
-        } else {
-          await pool.query(`UPDATE artworks SET triagem=$2, triagem_motivo=$3 WHERE id=$1 AND triagem='amarelo'`,
-                           [o.id, r.faixa, r.motivo]);
-        }
-        if (publicou) est.publicadas++;
-      }
+      // falha de rede não vira sugestão: a obra volta na próxima análise
+      if (!r.falhou) await pool.query(
+        `UPDATE artworks SET triagem_lote=$2, triagem_motivo=$3 WHERE id=$1 AND triagem='amarelo'`,
+        [o.id, r.faixa, r.motivo]);
       est.resultados.push({ id: o.id, titulo: o.title, artista: String(o.artist || "").split("\n")[0].slice(0, 80),
-                            data: o.date, faixa: r.faixa, motivo: r.motivo, publicou });
+                            data: o.date, faixa: r.faixa, motivo: r.motivo });
+      if (est.resultados.length > 300) est.resultados.shift();
       est.feitas++;
     }
   } catch (e) { est.erro = e.message; }
   est.rodando = false; est.fim = new Date().toISOString();
-  console.log(`⚖️  Re-verificação 🟡 ${est.simular ? "(simulação) " : ""}— ${est.feitas} obras: 🟢${est.verde} 🔴${est.vermelho} 🟡${est.amarelo} · publicadas ${est.publicadas}`);
+  console.log(`⚖️  Análise 🟡 — ${est.feitas} obras: 🟢${est.verde} 🔴${est.vermelho} 🟡${est.amarelo}`);
+}
+
+// ─── Aplicação (instantânea) ─────────────────────────────────────────────────
+// Aplica as sugestões já analisadas: 🟢 publica, 🔴 vira risco (não publica).
+async function aplicar(pool) {
+  const v = await pool.query(
+    `UPDATE artworks SET triagem='verde',
+            status = CASE WHEN COALESCE(status,'publicada')='rascunho' THEN 'publicada' ELSE status END
+      WHERE triagem='amarelo' AND triagem_lote='verde'`);
+  const r = await pool.query(
+    `UPDATE artworks SET triagem='vermelho' WHERE triagem='amarelo' AND triagem_lote='vermelho'`);
+  console.log(`⚖️  Aplicação 🟡 — ${v.rowCount} liberadas e publicadas, ${r.rowCount} para 🔴`);
+  return { publicadas: v.rowCount, vermelhas: r.rowCount };
+}
+
+async function contagem(pool) {
+  return (await pool.query(
+    `SELECT count(*)::int amarelas,
+            count(*) FILTER (WHERE triagem_lote IS NOT NULL)::int analisadas,
+            count(*) FILTER (WHERE triagem_lote='verde')::int sugere_verde,
+            count(*) FILTER (WHERE triagem_lote='vermelho')::int sugere_vermelho,
+            count(*) FILTER (WHERE triagem_lote='amarelo')::int sugere_amarelo
+       FROM artworks WHERE triagem='amarelo'`)).rows[0];
 }
 
 function senhaOk(req, res) {
@@ -229,14 +259,15 @@ function senhaOk(req, res) {
 }
 
 function montarTriagemLote(app, pool) {
-  pool.query(`ALTER TABLE artworks ADD COLUMN IF NOT EXISTS triagem_motivo TEXT`).catch(() => {});
+  pool.query(`ALTER TABLE artworks ADD COLUMN IF NOT EXISTS triagem_motivo TEXT`)
+    .then(() => pool.query(`ALTER TABLE artworks ADD COLUMN IF NOT EXISTS triagem_lote TEXT`)).catch(() => {});
 
-  app.post("/api/triagem/lote/iniciar", (req, res) => {
+  // analisar (não muda nada no site) — { refazer: true } recomeça do zero
+  app.post("/api/triagem/lote/analisar", (req, res) => {
     if (!senhaOk(req, res)) return;
-    if (est.rodando) return res.json({ ok: false, mensagem: "Já está rodando", est: { ...est, resultados: undefined } });
-    const simular = req.body?.simular !== false;
-    rodar(pool, simular).catch((e) => { est.rodando = false; est.erro = e.message; });
-    res.json({ ok: true, simular });
+    if (est.rodando) return res.json({ ok: false, mensagem: "A análise já está rodando" });
+    analisar(pool, req.body?.refazer === true).catch((e) => { est.rodando = false; est.erro = e.message; });
+    res.json({ ok: true });
   });
 
   app.post("/api/triagem/lote/parar", (req, res) => {
@@ -244,10 +275,33 @@ function montarTriagemLote(app, pool) {
     est.rodando = false; res.json({ ok: true });
   });
 
-  app.get("/api/triagem/lote/status", (req, res) => {
+  // aplicar as sugestões: 🟢 publica, 🔴 marca risco
+  app.post("/api/triagem/lote/aplicar", async (req, res) => {
     if (!senhaOk(req, res)) return;
-    const resultados = req.query.todos === "1" ? est.resultados : est.resultados.slice(-300);
-    res.json({ ...est, resultados });
+    if (est.rodando) return res.json({ ok: false, mensagem: "Espere a análise terminar (ou pare) antes de aplicar" });
+    try { res.json({ ok: true, ...(await aplicar(pool)), ...(await contagem(pool)) }); }
+    catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  app.get("/api/triagem/lote/status", async (req, res) => {
+    if (!senhaOk(req, res)) return;
+    try { res.json({ ...est, banco: await contagem(pool) }); }
+    catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  // lista as sugestões gravadas, para conferir antes de aplicar
+  app.get("/api/triagem/lote/sugestoes", async (req, res) => {
+    if (!senhaOk(req, res)) return;
+    try {
+      const faixa = ["verde", "vermelho", "amarelo"].includes(req.query.faixa) ? req.query.faixa : "verde";
+      const offset = Math.max(parseInt(req.query.offset || "0", 10) || 0, 0);
+      const r = await pool.query(
+        `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\n', 1) AS artista, date AS data,
+                image_url, triagem_motivo AS motivo
+           FROM artworks WHERE triagem='amarelo' AND triagem_lote=$1
+          ORDER BY artist, id LIMIT 50 OFFSET $2`, [faixa, offset]);
+      res.json({ faixa, offset, obras: r.rows });
+    } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
   console.log("⚖️  Re-verificação em lote 🟡 — /api/triagem/lote");
