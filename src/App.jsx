@@ -99,7 +99,7 @@ const T = {
     hd: "Loading high resolution…",
     ant: "Previous work", prox: "Next work",
     zoomMais: "Zoom in", zoomMenos: "Zoom out", zoomReset: "Actual size", fechar: "Close",
-    recarregar: "Reload", topo: "Back to top",
+    recarregar: "Home", topo: "Back to top",
     alas: ALAS_NOMES.en,
   },
   fr: {
@@ -144,7 +144,7 @@ const T = {
     hd: "Chargement en haute résolution…",
     ant: "Œuvre précédente", prox: "Œuvre suivante",
     zoomMais: "Agrandir", zoomMenos: "Réduire", zoomReset: "Taille d'origine", fechar: "Fermer",
-    recarregar: "Recharger", topo: "Haut de page",
+    recarregar: "Accueil", topo: "Haut de page",
     alas: ALAS_NOMES.fr,
   },
   es: {
@@ -189,7 +189,7 @@ const T = {
     hd: "Cargando en alta resolución…",
     ant: "Obra anterior", prox: "Obra siguiente",
     zoomMais: "Ampliar", zoomMenos: "Reducir", zoomReset: "Tamaño original", fechar: "Cerrar",
-    recarregar: "Recargar", topo: "Volver arriba",
+    recarregar: "Inicio", topo: "Volver arriba",
     alas: ALAS_NOMES.es,
   },
   pt: {
@@ -234,7 +234,7 @@ const T = {
     hd: "Carregando alta resolução…",
     ant: "Obra anterior", prox: "Próxima obra",
     zoomMais: "Ampliar", zoomMenos: "Reduzir", zoomReset: "Tamanho original", fechar: "Fechar",
-    recarregar: "Recarregar", topo: "Voltar ao topo",
+    recarregar: "Página inicial", topo: "Voltar ao topo",
     alas: ALAS_NOMES.pt,
   },
   it: {
@@ -279,7 +279,7 @@ const T = {
     hd: "Caricamento in alta risoluzione…",
     ant: "Opera precedente", prox: "Opera successiva",
     zoomMais: "Ingrandisci", zoomMenos: "Riduci", zoomReset: "Dimensione originale", fechar: "Chiudi",
-    recarregar: "Ricarica", topo: "Torna su",
+    recarregar: "Pagina iniziale", topo: "Torna su",
     alas: ALAS_NOMES.it,
   },
   de: {
@@ -324,7 +324,7 @@ const T = {
     hd: "Hohe Auflösung wird geladen …",
     ant: "Vorheriges Werk", prox: "Nächstes Werk",
     zoomMais: "Vergrößern", zoomMenos: "Verkleinern", zoomReset: "Originalgröße", fechar: "Schließen",
-    recarregar: "Neu laden", topo: "Nach oben",
+    recarregar: "Startseite", topo: "Nach oben",
     alas: ALAS_NOMES.de,
   },
 };
@@ -1105,7 +1105,7 @@ export default function App() {
       <header className="germ-header" style={{ borderBottom:"1px solid #e8e4dc",padding:"18px 36px 0" }}>
         <div style={{ maxWidth:1300,margin:"0 auto" }}>
           <div className="germ-topo" style={{ display:"flex",justifyContent:"space-between",alignItems:"flex-end",marginBottom:16,gap:12 }}>
-            <div className="germ-logo-topo" onClick={()=>window.location.reload()} style={{ cursor:"pointer" }} title={t.recarregar}><Logo/></div>
+            <div className="germ-logo-topo" onClick={()=>window.location.assign("/")} style={{ cursor:"pointer" }} title={t.recarregar}><Logo/></div>
             <div style={{ display:"flex",flexDirection:"column",alignItems:"flex-end",gap:6 }}>
               <LangSwitcher lang={lang} setLang={setLang}/>
             </div>
