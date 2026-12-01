@@ -17,10 +17,13 @@ export const IDIOMAS = ["en", "fr", "es", "pt", "it", "de"];
 export const IDIOMA_PADRAO = "pt";
 // Variante de cada idioma para o navegador (corretor, leitor de tela)
 export const LANG_HTML = { en:"en-US", fr:"fr-FR", es:"es", pt:"pt-BR", it:"it-IT", de:"de-DE" };
+// Sem idioma escolhido antes, vale o do link compartilhado (?lang=en) e, por fim, o padrão.
 export const loadLang = () => {
-  try { const l = localStorage.getItem("germ_idioma_v2"); return IDIOMAS.includes(l) ? l : IDIOMA_PADRAO; }
-  catch { return IDIOMA_PADRAO; }
+  try { const l = localStorage.getItem("germ_idioma_v2"); if (IDIOMAS.includes(l)) return l; } catch {}
+  try { const p = new URLSearchParams(window.location.search).get("lang"); if (IDIOMAS.includes(p)) return p; } catch {}
+  return IDIOMA_PADRAO;
 };
+const naExposicao = () => /^\/exposicao\//.test(window.location.pathname);
 export const saveLang = l => { try { localStorage.setItem("germ_idioma_v2", l); } catch {} };
 
 // ─── Rotatividade — rastreia obras vistas (30 min) ───────────────────────────
@@ -943,7 +946,7 @@ export default function App() {
   const [lang,setLang]     = useState(loadLang);
   const t = T[lang] || T.en;
 
-  const [tab,setTab]       = useState("buscar");
+  const [tab,setTab]       = useState(()=>naExposicao()?"curadoria":"buscar"); // link /exposicao/<slug> abre a sala
   const [col,setCol]       = useState([]);
   const [results,setRes]   = useState([]);
   const [query,setQuery]   = useState("");
@@ -963,6 +966,12 @@ export default function App() {
   const [loadingMore,setLoadingMore] = useState(false);
 
   useEffect(()=>{ setCol(loadCol()); },[]);
+  // Voltar/avançar do navegador até o endereço de uma exposição reabre a aba Exposições
+  useEffect(()=>{
+    const f=()=>{ if(naExposicao()) setTab("curadoria"); };
+    window.addEventListener("popstate",f);
+    return ()=>window.removeEventListener("popstate",f);
+  },[]);
   useEffect(()=>{ try { document.documentElement.lang = LANG_HTML[lang] || lang; } catch {} },[lang]);
 
   // Abas no celular: se não cabem (francês, alemão…), deslizam de lado e a borda direita
