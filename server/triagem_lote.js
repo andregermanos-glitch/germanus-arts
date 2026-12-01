@@ -207,7 +207,36 @@ function regua(morte, fonte) {
 // ─── Classificação de UMA obra ───────────────────────────────────────────────
 // Usa a ficha ATUAL (título/artista/data já corrigidos) e, quando existir, a
 // proposta do agente de fichas (dados rebuscados na fonte, ainda não aceitos).
+// Data da obra DEPOIS da morte do artista. Dois casos bem diferentes:
+//  • DATA DE INCLUSÃO: em envios em massa (Commons, Europeana) o campo de data
+//    costuma trazer o ano do envio ou da foto (ex.: pintura de 1900 "datada" de
+//    2017). Se a data é recente (1990+), muito depois da morte, e o título não
+//    tem sinais de obra derivada, a obra é liberada pela morte do artista, com
+//    o aviso de que a data da ficha deve ser corrigida.
+//  • OBRA DERIVADA ou data errada: cópia, paródia, cartão-postal, selo, foto,
+//    homenagem, ou data intermediária sem explicação → fica 🟡 para conferir.
+const DERIVADA = /\b(parod|where'?s waldo|homage|hommage|homenagem|tribute|copy|copie|kopie|c[oó]pia|after|d'apr[eè]s|naar|nach|reproduc|replica|r[eé]plica|pastiche|postcard|post ?card|postkarte|carte postale|cart[aã]o[- ]postal|ansichtskarte|stamp|briefmarke|selo|timbre|poster|plakat|cartaz|remake|fan ?art|meme|mural|graffit|tattoo|tatuagem|cosplay|photo of|photograph of|fotografia de|screenshot|sticker|t-shirt|camiseta|mug|caneca|digital art|ai[- ]generated)/i;
+function conferirData(r, anoObra, titulo) {
+  if (!(r.morte && anoObra && anoObra > r.morte + 2 && r.faixa === "verde")) return r;
+  if (DERIVADA.test(String(titulo || "")))
+    return { faixa: "amarelo",
+             motivo: `obra datada de ${anoObra}, depois da morte do artista (${r.morte}), e o título indica obra derivada (cópia, paródia, postal…) — conferir` };
+  if (anoObra >= 1990 && anoObra > r.morte + 30)
+    return { ...r, motivo: `${r.motivo} · a data da ficha (${anoObra}) parece ser a da inclusão no acervo — corrigir a data` };
+  return { faixa: "amarelo",
+           motivo: `obra datada de ${anoObra}, depois da morte do artista (${r.morte}): pode ser cópia, obra póstuma ou data errada — conferir` };
+}
+
 async function classificar(o) {
+  const r = await classificarBase(o);
+  const prop = (o.ficha_proposta && typeof o.ficha_proposta === "object") ? o.ficha_proposta : {};
+  // a data da fonte (proposta de ficha) tem prioridade quando a da ficha parece ser de inclusão
+  const anoFicha = anoDaObra(o.date), anoProp = anoDaObra(prop.date);
+  const ano = anoProp && anoFicha && anoFicha >= 1990 && anoProp < anoFicha ? anoProp : (anoFicha || anoProp);
+  return conferirData(r, ano, o.title);
+}
+
+async function classificarBase(o) {
   const prop = (o.ficha_proposta && typeof o.ficha_proposta === "object") ? o.ficha_proposta : {};
   const artistas = [o.artist, prop.artist].filter((a) => a && String(a).trim());
 
@@ -335,6 +364,28 @@ function montarTriagemLote(app, pool) {
     if (!senhaOk(req, res)) return;
     try { res.json({ ...est, banco: await contagem(pool) }); }
     catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  // obras JÁ PUBLICADAS pelo lote cuja data é posterior à morte do artista (conferir)
+  app.get("/api/triagem/lote/conferir", async (req, res) => {
+    if (!senhaOk(req, res)) return;
+    try {
+      const offset = Math.max(parseInt(req.query.offset || "0", 10) || 0, 0);
+      const r = await pool.query(
+        `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\\n', 1) AS artista, date AS data,
+                image_url, COALESCE(status,'publicada') AS status,
+                CASE WHEN title ~* $2 THEN '⚠️ título indica obra derivada · '
+                     WHEN substring(date from '[0-9]{4}')::int >= 1990 THEN 'provável data de inclusão · '
+                     ELSE 'data posterior à morte · ' END || triagem_motivo AS motivo
+           FROM artworks
+          WHERE triagem='verde' AND triagem_lote IS NOT NULL
+            AND triagem_motivo ~ '^morte [0-9]{4}'
+            AND substring(date from '[0-9]{4}') IS NOT NULL
+            AND substring(date from '[0-9]{4}')::int > substring(triagem_motivo from '^morte ([0-9]{4})')::int + 2
+          ORDER BY (title ~* $2) DESC, (substring(date from '[0-9]{4}')::int >= 1990), artist, id
+          LIMIT 50 OFFSET $1`, [offset, DERIVADA.source.replace(/\\b/g, "\\m")]);
+      res.json({ offset, obras: r.rows });
+    } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
   // lista as sugestões gravadas, para conferir antes de aplicar

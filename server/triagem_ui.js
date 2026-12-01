@@ -135,6 +135,7 @@ a{color:#378ADD;text-decoration:none}
     <button onclick="verSug('verde')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🟢 sugeridas</button>
     <button onclick="verSug('vermelho')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🔴 sugeridas</button>
     <button onclick="verSug('amarelo')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🟡 sem resposta</button>
+    <button onclick="verConferir()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#666">⚠️ Publicadas para conferir</button>
     <button onclick="refazerLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#666">Recomeçar análise</button>
   </div>
   <div id="l_res" style="margin-top:8px;max-height:420px;overflow:auto;font-size:12px"></div>
@@ -237,13 +238,19 @@ async function acompanhar(){
     (d.erro?'<br>erro: '+escL(d.erro):'');
   if(d.rodando) timerLote=setTimeout(acompanhar,4000);
 }
-async function verSug(f){ sugFaixa=f; sugOff=0; document.getElementById('l_res').innerHTML=''; await maisSug(); }
+let modoLista='sug';
+async function verConferir(){ modoLista='conf'; sugOff=0; document.getElementById('l_res').innerHTML=''; await maisSug(); }
+async function arquivarConf(id,btn){ if(!confirm('Arquivar esta obra (sai do site, fica no banco)?')) return;
+  const d=await post('/api/triagem/arquivar',{id}); if(d.ok){ btn.closest('div[data-id]').style.opacity=.3; btn.remove(); } }
+async function verSug(f){ modoLista='sug'; sugFaixa=f; sugOff=0; document.getElementById('l_res').innerHTML=''; await maisSug(); }
 async function maisSug(){
-  try{ const d=await apiLote('/api/triagem/lote/sugestoes?faixa='+sugFaixa+'&offset='+sugOff);
+  try{ const conf=modoLista==='conf';
+    const d=await apiLote(conf?'/api/triagem/lote/conferir?offset='+sugOff:'/api/triagem/lote/sugestoes?faixa='+sugFaixa+'&offset='+sugOff);
+    if(conf && !sugOff && !(d.obras||[]).length) document.getElementById('l_res').innerHTML='<p style="color:#777;padding:6px 0">Nenhuma obra publicada pelo lote com data posterior à morte do artista.</p>';
     document.getElementById('l_res').insertAdjacentHTML('beforeend',(d.obras||[]).map(r=>
-      '<div style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
-      '<div><span style="color:'+corF[sugFaixa]+'">●</span> '+escL(r.titulo)+' — <span style="color:#999">'+escL(r.artista)+'</span>'+(r.data?' · '+escL(r.data):'')+
-      '<br><span style="color:#777">'+escL(r.motivo)+'</span></div></div>').join(''));
+      '<div data-id="'+escL(r.id)+'" style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
+      '<div><span style="color:'+(conf?'#e0a23a':corF[sugFaixa])+'">●</span> '+escL(r.titulo)+' — <span style="color:#999">'+escL(r.artista)+'</span>'+(r.data?' · '+escL(r.data):'')+
+      '<br><span style="color:#777">'+escL(r.motivo)+'</span>'+(conf?' <button onclick="arquivarConf(\\''+escL(r.id).replace(/'/g,'')+'\\',this)" style="margin-left:6px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button>':'')+'</div></div>').join(''));
     sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=50?'inline-block':'none';
   }catch(e){ alert(e.message); } }
 try{ if(localStorage.getItem('germ_senha')) acompanhar(); }catch(e){}
