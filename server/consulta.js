@@ -41,13 +41,13 @@ const ALAS = {
 const POR_PAGINA = 50;
 
 function senhaConfigurada() {
-  return process.env.CONSULTA_SENHA || process.env.FICHAS_SENHA || process.env.NOTICIAS_SENHA || "";
+  return (process.env.CONSULTA_SENHA || process.env.FICHAS_SENHA || process.env.NOTICIAS_SENHA || "").trim();
 }
 function autorizado(req, res) {
   const s = senhaConfigurada();
   if (!s) { res.status(503).json({ error: "Consulta fechada: crie CONSULTA_SENHA nas variáveis do Railway." }); return false; }
-  const enviada = req.get("x-senha") || req.query.senha || "";
-  const chave = process.env.CONSULTA_CHAVE || "";
+  const enviada = String(req.get("x-senha") || req.query.senha || "").trim();
+  const chave = (process.env.CONSULTA_CHAVE || "").trim();
   if (enviada !== s && !(chave && enviada === chave)) { res.status(401).json({ error: "senha inválida" }); return false; }
   return true;
 }
@@ -319,7 +319,7 @@ async function buscar(p) {
   document.getElementById("i-obras").textContent = d.total.toLocaleString("pt-BR") + " obras encontradas";
   document.getElementById("obras").innerHTML = d.obras.map(o =>
     '<div class="ob" onclick="ficha(\\'' + esc(o.id).replace(/'/g, "\\\\'") + '\\')">' +
-    '<img loading="lazy" src="/api/image/' + encodeURIComponent(o.id) + '" onerror="this.style.visibility=\\'hidden\\'">' +
+    (o.image_url ? '<img loading="lazy" referrerpolicy="no-referrer" src="' + esc(o.image_url) + '" onerror="this.style.visibility=\\'hidden\\'">' : '<img>') +
     '<div><b>' + esc(o.title) + '</b><span>' + esc((o.artist || "").split("\\n")[0]) + (o.date ? " · " + esc(o.date) : "") + '</span>' +
     '<br><span>' + esc(o.source) + '</span>' + (o.status ? '<span class="tag">' + esc(o.status) + '</span>' : '') +
     (o.ala_id ? '<span class="tag">' + esc(o.ala_id) + '</span>' : '') +
@@ -329,7 +329,7 @@ async function buscar(p) {
 async function ficha(id) {
   const o = await api("/api/consulta/obra/" + encodeURIComponent(id));
   document.getElementById("f-box").innerHTML =
-    '<img src="/api/image/' + encodeURIComponent(o.id) + '" onerror="this.remove()">' +
+    ((o.hd_url || o.image_url) ? '<img referrerpolicy="no-referrer" src="' + esc(o.hd_url || o.image_url) + '" onerror="this.remove()">' : '') +
     '<dl>' + Object.entries(o).filter(([k, v]) => v !== null && v !== "").map(([k, v]) =>
       '<dt>' + esc(k) + '</dt><dd>' + esc(typeof v === "object" ? JSON.stringify(v) : v) + '</dd>').join("") + '</dl>' +
     '<div class="pag"><button onclick="document.getElementById(\\'ficha\\').style.display=\\'none\\'">Fechar</button></div>';
