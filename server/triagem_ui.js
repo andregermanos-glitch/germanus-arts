@@ -122,6 +122,18 @@ a{color:#378ADD;text-decoration:none}
   <button id="t_vermelho" onclick="carregar('vermelho')">🔴 Risco (<span id="c_v">–</span>)</button>
 </div>
 
+<div id="lote" style="background:#141414;border:1px solid #2a2a2a;border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:13px">
+  <b style="color:#fff">Re-verificar todos os 🟡 de uma vez</b>
+  <p style="color:#888;font-size:12px;margin:4px 0 10px">Lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata (nome limpo e invertido). Morte há mais de 70 anos → 🟢 e publica. Morte recente → 🔴, não publica. Sem resposta → continua 🟡, com o motivo. As 🔴 atuais não são tocadas. <b>Simular</b> mostra o resultado sem gravar nada.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button onclick="lote(true)" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc">🔍 Simular</button>
+    <button onclick="lote(false)" style="padding:8px 14px;border-radius:8px;border:1px solid #1D9E7555;background:#1D9E7522;color:#1D9E75">✓ Executar e publicar os 🟢</button>
+    <button onclick="pararLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#888">Parar</button>
+  </div>
+  <div id="l_st" style="margin-top:10px;color:#ccc"></div>
+  <div id="l_res" style="margin-top:8px;max-height:340px;overflow:auto;font-size:12px"></div>
+</div>
+
 <div class="grid" id="grid"></div>
 <button class="more" id="more" onclick="mais()" style="display:none">Carregar mais ↓</button>
 
@@ -190,6 +202,29 @@ async function publicar(id){ const d=await post('/api/triagem/publicar',{id}); i
 async function arquivar(id){ const d=await post('/api/triagem/arquivar',{id}); if(d.ok) some(id); }
 function v(id){ return document.getElementById(id).value; }
 
+function senhaLote(){ let x=''; try{ x=localStorage.getItem('germ_senha')||''; }catch(e){}
+  if(!x){ x=prompt('Senha do painel (a mesma das fichas):')||''; try{ localStorage.setItem('germ_senha',x); }catch(e){} } return x; }
+async function apiLote(url,opt){ const r=await fetch(url,{...(opt||{}),headers:{'Content-Type':'application/json','x-senha':senhaLote()}});
+  const j=await r.json().catch(()=>({})); if(r.status===401){ try{localStorage.removeItem('germ_senha');}catch(e){} throw new Error('senha inválida'); }
+  if(!r.ok) throw new Error(j.error||r.status); return j; }
+let timerLote=null;
+async function lote(simular){
+  if(!simular && !confirm('Publicar no site as obras 🟡 que a verificação liberar (morte há mais de 70 anos)?')) return;
+  try{ const d=await apiLote('/api/triagem/lote/iniciar',{method:'POST',body:JSON.stringify({simular})});
+    if(!d.ok) alert(d.mensagem||'não iniciou'); acompanhar(); }catch(e){ alert(e.message); } }
+async function pararLote(){ try{ await apiLote('/api/triagem/lote/parar',{method:'POST'}); }catch(e){ alert(e.message); } }
+const corF={verde:'#1D9E75',vermelho:'#E24B4A',amarelo:'#e0a23a'};
+async function acompanhar(){
+  clearTimeout(timerLote);
+  let d; try{ d=await apiLote('/api/triagem/lote/status'); }catch(e){ document.getElementById('l_st').textContent=e.message; return; }
+  document.getElementById('l_st').innerHTML=(d.rodando?'⏳ ':'')+(d.simular?'Simulação':'Execução')+': '+d.feitas+' de '+d.alvo+
+    ' · 🟢 '+d.verde+' · 🔴 '+d.vermelho+' · 🟡 '+d.amarelo+(d.simular?'':' · publicadas '+d.publicadas)+(d.erro?' · erro: '+d.erro:'');
+  document.getElementById('l_res').innerHTML=(d.resultados||[]).slice().reverse().map(r=>
+    '<div style="padding:4px 0;border-bottom:1px solid #1d1d1d"><span style="color:'+corF[r.faixa]+'">●</span> '+
+    String(r.titulo||'').replace(/</g,'&lt;')+' — <span style="color:#999">'+String(r.artista||'').replace(/</g,'&lt;')+
+    '</span><br><span style="color:#777">'+String(r.motivo||'').replace(/</g,'&lt;')+(r.publicou?' · publicada':'')+'</span></div>').join('');
+  if(d.rodando) timerLote=setTimeout(acompanhar,3000); else if(!d.simular && d.feitas) carregar(faixaAtual);
+}
 carregar(null);
 </script>
 </body></html>`);

@@ -1126,6 +1126,7 @@ require("./agente_alas").montarAgenteAlas(app, pool);
 require("./fichas").montarFichas(app, pool);
 require("./censo").montarCenso(app, pool);
 require("./consulta").montarConsulta(app, pool);
+require("./triagem_lote").montarTriagemLote(app, pool);
 // ─── Frontend estático ────────────────────────────────────────────────────────
 const distPath = path.join(__dirname, "../dist");
 app.use(express.static(distPath));
