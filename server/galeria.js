@@ -258,11 +258,11 @@ function montarGaleria(app, pool) {
 
   // Instituições e portais do acervo (para a lista que rola no rodapé do site).
   // Conta só obras visíveis no site; o nome vem do campo "museum", antes da vírgula.
-  // Cache de 1 h.
+  // Cache de 5 min.
   let instCache = { em: 0, lista: null };
   app.get("/api/acervo/instituicoes", async (req, res) => {
     try {
-      if (!instCache.lista || Date.now() - instCache.em > 3600 * 1000) {
+      if (!instCache.lista || Date.now() - instCache.em > 5 * 60 * 1000) {
         const r = await pool.query(`
           SELECT trim(regexp_replace(museum, '\\s*[,(;—–].*$', '')) AS nome, source, COUNT(*)::int AS n
             FROM artworks
