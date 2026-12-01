@@ -124,14 +124,21 @@ a{color:#378ADD;text-decoration:none}
 
 <div id="lote" style="background:#141414;border:1px solid #2a2a2a;border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:13px">
   <b style="color:#fff">Re-verificar todos os 🟡 de uma vez</b>
-  <p style="color:#888;font-size:12px;margin:4px 0 10px">Lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata (nome limpo e invertido). Morte há mais de 70 anos → 🟢 e publica. Morte recente → 🔴, não publica. Sem resposta → continua 🟡, com o motivo. As 🔴 atuais não são tocadas. <b>Simular</b> mostra o resultado sem gravar nada.</p>
+  <p style="color:#888;font-size:12px;margin:4px 0 10px"><b>1. Analisar</b> lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata. Só grava a sugestão: nada muda no site. Se parar ou o servidor reiniciar, é só analisar de novo que continua de onde parou. <b>2. Aplicar</b> publica as 🟢 sugeridas (morte há mais de 70 anos) e marca as 🔴 sugeridas como risco. As 🔴 atuais não são tocadas.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
-    <button onclick="lote(true)" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc">🔍 Simular</button>
-    <button onclick="lote(false)" style="padding:8px 14px;border-radius:8px;border:1px solid #1D9E7555;background:#1D9E7522;color:#1D9E75">✓ Executar e publicar os 🟢</button>
-    <button onclick="pararLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#888">Parar</button>
+    <button onclick="analisarLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">🔍 1. Analisar</button>
+    <button onclick="pararLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#888">Parar</button>
+    <button onclick="aplicarLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #1D9E7555;background:#1D9E7522;color:#1D9E75;font-size:12px">✓ 2. Aplicar (publicar 🟢)</button>
   </div>
   <div id="l_st" style="margin-top:10px;color:#ccc"></div>
-  <div id="l_res" style="margin-top:8px;max-height:340px;overflow:auto;font-size:12px"></div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
+    <button onclick="verSug('verde')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🟢 sugeridas</button>
+    <button onclick="verSug('vermelho')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🔴 sugeridas</button>
+    <button onclick="verSug('amarelo')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🟡 sem resposta</button>
+    <button onclick="refazerLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#666">Recomeçar análise</button>
+  </div>
+  <div id="l_res" style="margin-top:8px;max-height:420px;overflow:auto;font-size:12px"></div>
+  <button id="l_mais" onclick="maisSug()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;display:none;margin-top:6px">Mais ↓</button>
 </div>
 
 <div class="grid" id="grid"></div>
@@ -207,24 +214,39 @@ function senhaLote(){ let x=''; try{ x=localStorage.getItem('germ_senha')||''; }
 async function apiLote(url,opt){ const r=await fetch(url,{...(opt||{}),headers:{'Content-Type':'application/json','x-senha':senhaLote()}});
   const j=await r.json().catch(()=>({})); if(r.status===401){ try{localStorage.removeItem('germ_senha');}catch(e){} throw new Error('senha inválida'); }
   if(!r.ok) throw new Error(j.error||r.status); return j; }
-let timerLote=null;
-async function lote(simular){
-  if(!simular && !confirm('Publicar no site as obras 🟡 que a verificação liberar (morte há mais de 70 anos)?')) return;
-  try{ const d=await apiLote('/api/triagem/lote/iniciar',{method:'POST',body:JSON.stringify({simular})});
-    if(!d.ok) alert(d.mensagem||'não iniciou'); acompanhar(); }catch(e){ alert(e.message); } }
-async function pararLote(){ try{ await apiLote('/api/triagem/lote/parar',{method:'POST'}); }catch(e){ alert(e.message); } }
+let timerLote=null, sugFaixa='verde', sugOff=0;
 const corF={verde:'#1D9E75',vermelho:'#E24B4A',amarelo:'#e0a23a'};
+const escL=t=>String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+async function analisarLote(refazer){ try{ const d=await apiLote('/api/triagem/lote/analisar',{method:'POST',body:JSON.stringify({refazer:!!refazer})});
+  if(!d.ok) alert(d.mensagem||'não iniciou'); acompanhar(); }catch(e){ alert(e.message); } }
+function refazerLote(){ if(confirm('Apagar as sugestões já feitas e analisar tudo de novo?')) analisarLote(true); }
+async function pararLote(){ try{ await apiLote('/api/triagem/lote/parar',{method:'POST'}); acompanhar(); }catch(e){ alert(e.message); } }
+async function aplicarLote(){
+  try{ const st=await apiLote('/api/triagem/lote/status'); const b=st.banco||{};
+    if(!confirm('Publicar '+b.sugere_verde+' obras 🟢 e marcar '+b.sugere_vermelho+' como 🔴?'+(b.analisadas<b.amarelas?'\\n\\n('+(b.amarelas-b.analisadas)+' 🟡 ainda não foram analisadas e continuam como estão.)':''))) return;
+    const d=await apiLote('/api/triagem/lote/aplicar',{method:'POST'});
+    if(!d.ok){ alert(d.mensagem); return; }
+    alert('Pronto: '+d.publicadas+' publicadas, '+d.vermelhas+' marcadas 🔴.'); acompanhar(); carregar(faixaAtual);
+  }catch(e){ alert(e.message); } }
 async function acompanhar(){
   clearTimeout(timerLote);
   let d; try{ d=await apiLote('/api/triagem/lote/status'); }catch(e){ document.getElementById('l_st').textContent=e.message; return; }
-  document.getElementById('l_st').innerHTML=(d.rodando?'⏳ ':'')+(d.simular?'Simulação':'Execução')+': '+d.feitas+' de '+d.alvo+
-    ' · 🟢 '+d.verde+' · 🔴 '+d.vermelho+' · 🟡 '+d.amarelo+(d.simular?'':' · publicadas '+d.publicadas)+(d.erro?' · erro: '+d.erro:'');
-  document.getElementById('l_res').innerHTML=(d.resultados||[]).slice().reverse().map(r=>
-    '<div style="padding:4px 0;border-bottom:1px solid #1d1d1d"><span style="color:'+corF[r.faixa]+'">●</span> '+
-    String(r.titulo||'').replace(/</g,'&lt;')+' — <span style="color:#999">'+String(r.artista||'').replace(/</g,'&lt;')+
-    '</span><br><span style="color:#777">'+String(r.motivo||'').replace(/</g,'&lt;')+(r.publicou?' · publicada':'')+'</span></div>').join('');
-  if(d.rodando) timerLote=setTimeout(acompanhar,3000); else if(!d.simular && d.feitas) carregar(faixaAtual);
+  const b=d.banco||{};
+  document.getElementById('l_st').innerHTML=(d.rodando?'⏳ Analisando: '+d.feitas+' de '+d.alvo+' nesta rodada<br>':'')+
+    'Analisadas: '+(b.analisadas||0)+' de '+(b.amarelas||0)+' 🟡 · sugestão 🟢 '+(b.sugere_verde||0)+' · 🔴 '+(b.sugere_vermelho||0)+' · 🟡 '+(b.sugere_amarelo||0)+
+    (d.erro?'<br>erro: '+escL(d.erro):'');
+  if(d.rodando) timerLote=setTimeout(acompanhar,4000);
 }
+async function verSug(f){ sugFaixa=f; sugOff=0; document.getElementById('l_res').innerHTML=''; await maisSug(); }
+async function maisSug(){
+  try{ const d=await apiLote('/api/triagem/lote/sugestoes?faixa='+sugFaixa+'&offset='+sugOff);
+    document.getElementById('l_res').insertAdjacentHTML('beforeend',(d.obras||[]).map(r=>
+      '<div style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
+      '<div><span style="color:'+corF[sugFaixa]+'">●</span> '+escL(r.titulo)+' — <span style="color:#999">'+escL(r.artista)+'</span>'+(r.data?' · '+escL(r.data):'')+
+      '<br><span style="color:#777">'+escL(r.motivo)+'</span></div></div>').join(''));
+    sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=50?'inline-block':'none';
+  }catch(e){ alert(e.message); } }
+try{ if(localStorage.getItem('germ_senha')) acompanhar(); }catch(e){}
 carregar(null);
 </script>
 </body></html>`);
