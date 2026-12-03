@@ -276,9 +276,20 @@ function Percurso({ obras, indice, setIndice, onFechar, x }) {
         .pc-esq { left:18px } .pc-dir { right:18px }
         .pc-topo { position:absolute; top:18px; right:18px; display:flex; gap:8px; z-index:3 }
         .pc-topo .pc-btn { width:40px; height:40px; font-size:17px }
+        /* Palco: a obra ocupa toda a área livre já ao abrir */
+        .pc-palco { flex:1; min-height:0; overflow:hidden; display:flex; align-items:center;
+          justify-content:center; padding:64px 84px 6px; position:relative }
+        .pc-palco img { width:100%; height:100%; object-fit:contain; display:block }
+        .pc-legenda { padding:8px 84px 22px; text-align:center; max-height:30vh; overflow-y:auto;
+          flex-shrink:0 }
         @media (max-width:820px){
-          .pc-lado { width:42px; height:42px; font-size:22px }
-          .pc-esq { left:6px } .pc-dir { right:6px }
+          .pc-lado { width:38px; height:38px; font-size:20px; background:rgba(0,0,0,.38);
+            border-color:rgba(255,255,255,.22) }
+          .pc-esq { left:4px } .pc-dir { right:4px }
+          .pc-topo { top:10px; right:10px }
+          .pc-topo .pc-btn { width:36px; height:36px; font-size:15px }
+          .pc-palco { padding:54px 0 4px }
+          .pc-legenda { padding:6px 18px 16px; max-height:26vh }
         }
       `}</style>
 
@@ -300,22 +311,20 @@ function Percurso({ obras, indice, setIndice, onFechar, x }) {
            onMouseUp={() => setArr(null)}
            onMouseLeave={() => setArr(null)}
            onDoubleClick={() => (escala > 1 ? zerar() : setEscala(2.5))}
-           style={{ flex:1, overflow:"hidden", display:"flex", alignItems:"center",
-                    justifyContent:"center", padding:"58px 76px 8px",
-                    cursor: escala > 1 ? (arrasto ? "grabbing" : "grab") : "zoom-in" }}>
+           className="pc-palco"
+           style={{ cursor: escala > 1 ? (arrasto ? "grabbing" : "grab") : "zoom-in" }}>
         {!carregou && (
           <span style={{ position:"absolute", color:"#777", fontFamily:"Verdana,sans-serif",
                          fontSize:11, letterSpacing:2 }}>· · ·</span>
         )}
         <img src={o.imageHd || o.imageUrl} alt={o.title} draggable={false}
              onLoad={() => setCarregou(true)}
-             style={{ maxWidth:"100%", maxHeight:"100%", objectFit:"contain",
-                      transform:`translate(${pos.x}px, ${pos.y}px) scale(${escala})`,
+             style={{ transform:`translate(${pos.x}px, ${pos.y}px) scale(${escala})`,
                       transition: arrasto ? "none" : "transform .18s ease-out",
                       opacity: carregou ? 1 : 0, userSelect:"none" }}/>
       </div>
 
-      <div style={{ padding:"10px 76px 26px", textAlign:"center" }}>
+      <div className="pc-legenda">
         <p style={{ margin:0, fontSize:9, color:"#6d6d6d", fontFamily:"Verdana,sans-serif",
                     letterSpacing:2 }}>
           {String(indice + 1).padStart(2, "0")} / {String(obras.length).padStart(2, "0")}
