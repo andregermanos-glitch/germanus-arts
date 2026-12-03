@@ -456,7 +456,10 @@ export default function Exposicoes({ lang = "en" }) {
   // ─── A sala ────────────────────────────────────────────────────────────────
   if (aberta) {
     const c = aberta.colecao;
-    const obras = aberta.results || [];
+    // Título da obra no idioma do visitante (fichas revisadas trazem os seis)
+    const obras = (aberta.results || []).map(o => ({
+      ...o, title: o.titulos?.[lang] || o.titulos?.en || o.title,
+    }));
     return (
       <div>
         <style>{`
