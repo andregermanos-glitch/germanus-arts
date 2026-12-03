@@ -281,6 +281,133 @@ async function aplicarSequencias(pool) {
   }
 }
 
+// ─── Fichas revisadas à mão (aplicadas UMA vez) ─────────────────────────────
+// Conferidas nas fontes primárias (Met, Cleveland, Clark, Marmottan, FAMM,
+// catálogos de leilão) em 02/12/2026. Ao gravar: a ficha anterior vai para
+// `ficha_anterior` (o "desfazer" do /fichas continua valendo) e a obra fica com
+// ficha_manual=TRUE, para o agente de fichas não sobrescrever.
+// `museu: null` = coleção particular ou paradeiro não confirmado (melhor nada
+// do que "Wikimedia Commons", que é a origem da imagem, não um museu).
+// `data: ""` = sem data confiável (o ano antigo era o da morte do pintor).
+const MET = "The Metropolitan Museum of Art, New York";
+const FICHAS_REVISADAS = [{
+  chave: "olhares-fichas-2026-12-02",
+  obras: [
+    { id: "seed_met_436162", artista: "Edgar Degas", data: "c. 1870",
+      tecnica: "Oil on canvas", medidas: "32.4 × 46.4 cm", museu: MET,
+      url: "https://www.metmuseum.org/art/collection/search/436162",
+      t: { pt: "Amuo", en: "Sulking", fr: "Bouderie", es: "El enfado", it: "Il broncio", de: "Verstimmung" } },
+    { id: "seed_met_436001", artista: "Gustave Courbet", data: "1865–66",
+      tecnica: "Oil on canvas", medidas: "55.9 × 66 cm", museu: MET,
+      url: "https://www.metmuseum.org/art/collection/search/436001",
+      t: { pt: "Jo, a bela irlandesa", en: "Jo, La Belle Irlandaise", fr: "Jo, la belle Irlandaise",
+           es: "Jo, la bella irlandesa", it: "Jo, la bella irlandese", de: "Jo, die schöne Irin" } },
+    { id: "commons_14688814", artista: "Eleuterio Pagliano", data: "1876",
+      tecnica: "Watercolour and black chalk on paper", medidas: "29.7 × 44 cm", museu: null,
+      t: { pt: "Dama reclinada com leque", en: "A Reclining Lady with a Fan", fr: "Dame allongée à l'éventail",
+           es: "Dama recostada con abanico", it: "Dama distesa con ventaglio", de: "Liegende Dame mit Fächer" } },
+    { id: "commons_132663096", artista: "Raimundo de Madrazo y Garreta", data: "c. 1870",
+      tecnica: "Oil on canvas", medidas: "92 × 73 cm", museu: "Clark Art Institute, Williamstown",
+      url: "https://www.clarkart.edu/artpiece/detail/confidences",
+      t: { pt: "Confidências", en: "Confidences", fr: "Confidences",
+           es: "Confidencias", it: "Confidenze", de: "Vertraulichkeiten" } },
+    { id: "seed_met_760942", artista: "James McNeill Whistler", data: "c. 1883–84",
+      tecnica: "Watercolor and gouache on paperboard", medidas: "24.8 × 17.8 cm", museu: MET,
+      url: "https://www.metmuseum.org/art/collection/search/760942",
+      t: { pt: "O quarto amarelo", en: "The Yellow Room", fr: "La Chambre jaune",
+           es: "La habitación amarilla", it: "La stanza gialla", de: "Das gelbe Zimmer" } },
+    { id: ["wikidata_Q50772913", "cleveland_135382"], artista: "Claude Monet", data: "c. 1868–73",
+      tecnica: "Oil on canvas", medidas: "99 × 79.8 cm", museu: "The Cleveland Museum of Art",
+      url: "https://www.clevelandart.org/art/1958.39",
+      t: { pt: "A capa vermelha", en: "The Red Kerchief", fr: "La Capeline rouge",
+           es: "La capa roja", it: "La mantellina rossa", de: "Der rote Umhang" } },
+    { id: "wikidata_Q38045762", artista: "Nicolae Grigorescu", data: "1870", museu: null,
+      t: { pt: "Uma flor entre as flores", en: "A Flower among Flowers", fr: "Une fleur parmi les fleurs",
+           es: "Una flor entre las flores", it: "Un fiore tra i fiori", de: "Eine Blume unter Blumen" } },
+    { id: "wikidata_Q130520928", artista: "Berthe Morisot", data: "1892",
+      tecnica: "Oil on canvas", medidas: "61 × 50.5 cm", museu: "FAMM – Femmes Artistes du Musée de Mougins",
+      url: "https://collection.famm.com/en/collection/CL1331",
+      t: { pt: "Jeanne Fourmanoir no lago", en: "Jeanne Fourmanoir on the Lake", fr: "Jeanne Fourmanoir sur le lac",
+           es: "Jeanne Fourmanoir en el lago", it: "Jeanne Fourmanoir sul lago", de: "Jeanne Fourmanoir auf dem See" } },
+    { id: "wikidata_Q125582625", artista: "Federico Zandomeneghi", data: "1890", museu: null,
+      t: { pt: "Conversa à mesa", en: "Conversation at the Table", fr: "Conversation à table",
+           es: "Conversación en la mesa", it: "Conversazione a tavola", de: "Gespräch am Tisch" } },
+    { id: "wikidata_Q1167907", artista: "Pierre-Auguste Renoir", data: "1880–81",
+      tecnica: "Oil on canvas", medidas: "130.2 × 175.6 cm", museu: "The Phillips Collection, Washington",
+      t: { pt: "O almoço dos barqueiros", en: "Luncheon of the Boating Party", fr: "Le Déjeuner des canotiers",
+           es: "El almuerzo de los remeros", it: "La colazione dei canottieri", de: "Das Frühstück der Ruderer" } },
+    { id: "wikidata_Q1239950", artista: "Edgar Degas", data: "1875–76",
+      tecnica: "Oil on canvas", medidas: "92 × 68.5 cm", museu: "Musée d'Orsay, Paris",
+      t: { pt: "No café (O absinto)", en: "In a Café (L'Absinthe)", fr: "Dans un café (L'Absinthe)",
+           es: "En un café (La absenta)", it: "In un caffè (L'assenzio)", de: "In einem Café (Der Absinth)" } },
+    { id: "seed_met_436579", artista: "Jean-Baptiste Greuze", data: "1756",
+      tecnica: "Oil on canvas", medidas: "73 × 94 cm", museu: MET,
+      url: "https://www.metmuseum.org/art/collection/search/436579",
+      t: { pt: "Os ovos quebrados", en: "Broken Eggs", fr: "Les Œufs cassés",
+           es: "Los huevos rotos", it: "Le uova rotte", de: "Die zerbrochenen Eier" } },
+    { id: "commons_13274671", artista: "Monogrammist AS", data: "1871", museu: null,
+      t: { pt: "A florista", en: "The Flower Girl", fr: "La Bouquetière",
+           es: "La florista", it: "La fioraia", de: "Das Blumenmädchen" } },
+    { id: "commons_160683150", artista: "Daniel Ridgway Knight", data: "c. 1903",
+      tecnica: "Oil on canvas", medidas: "53.3 × 46.3 cm", museu: null,
+      t: { pt: "Jeannine respigando", en: "Jeannine Gleaning", fr: "Jeannine glaneuse",
+           es: "Jeannine espigando", it: "Jeannine spigolatrice", de: "Jeannine bei der Ährenlese" } },
+    { id: "commons_140259298", artista: "Federico Andreotti", data: "",
+      tecnica: "Oil on canvas", medidas: "154.9 × 110.5 cm", museu: null,
+      t: { pt: "Galanteio bem-vindo", en: "Welcomed Attention", fr: "Une attention bienvenue",
+           es: "Galanteo bienvenido", it: "Un'attenzione gradita", de: "Willkommene Aufmerksamkeit" } },
+    { id: "wikidata_Q63928690", artista: "Berthe Morisot", data: "1893",
+      tecnica: "Oil on canvas", medidas: "73 × 80 cm", museu: "Musée Marmottan Monet, Paris",
+      url: "https://www.marmottan.fr/en/notice/5027/",
+      t: { pt: "Julie Manet e sua galga Laërte", en: "Julie Manet and Her Greyhound Laërte",
+           fr: "Julie Manet et sa levrette Laërte", es: "Julie Manet y su galga Laërte",
+           it: "Julie Manet e la sua levriera Laërte", de: "Julie Manet mit ihrer Windhündin Laërte" } },
+    { id: "commons_137907074", artista: "Ettore Tito", data: "c. 1915–20", museu: null,
+      t: { pt: "Pescadoras", en: "Fisherwomen", fr: "Pêcheuses",
+           es: "Pescadoras", it: "Pescatrici", de: "Fischerinnen" } },
+    { id: "commons_2129783", artista: "Marie Bracquemond", data: "1880",
+      tecnica: "Oil on canvas", medidas: "88 × 115 cm", museu: "Musée du Petit Palais, Genève",
+      t: { pt: "No terraço em Sèvres", en: "On the Terrace at Sèvres", fr: "Sur la terrasse à Sèvres",
+           es: "En la terraza de Sèvres", it: "Sulla terrazza a Sèvres", de: "Auf der Terrasse in Sèvres" } },
+  ],
+}];
+
+async function aplicarFichasRevisadas(pool) {
+  for (const c of ["ficha_estado TEXT", "ficha_anterior JSONB", "ficha_conferida_em BIGINT",
+                   "ficha_manual BOOLEAN DEFAULT FALSE", "ficha_titulos JSONB",
+                   "medium TEXT", "dimensions TEXT", "external_url TEXT"])
+    await pool.query(`ALTER TABLE artworks ADD COLUMN IF NOT EXISTS ${c}`);
+  for (const lote of FICHAS_REVISADAS) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [lote.chave]);
+    if (ja.rows[0]) continue;
+    let feitas = 0; const faltam = [];
+    for (const f of lote.obras) {
+      const ids = [].concat(f.id);
+      const r = await pool.query(`
+        SELECT id, title, artist, date, medium, dimensions, museum, external_url, ficha_anterior
+          FROM artworks WHERE id = ANY($1)`, [ids]);
+      if (!r.rows.length) { faltam.push(ids[0]); continue; }
+      for (const o of r.rows) {
+        const anterior = o.ficha_anterior || { title: o.title, artist: o.artist, date: o.date, medium: o.medium,
+          dimensions: o.dimensions, museum: o.museum, external_url: o.external_url };
+        await pool.query(`
+          UPDATE artworks SET title=$2, artist=$3, date=$4,
+                 medium=COALESCE($5, medium), dimensions=COALESCE($6, dimensions),
+                 museum=$7, external_url=COALESCE($8, external_url),
+                 ficha_titulos=$9::jsonb, ficha_anterior=$10::jsonb, ficha_manual=TRUE,
+                 ficha_estado='aceita', ficha_conferida_em=EXTRACT(EPOCH FROM NOW())::BIGINT
+           WHERE id=$1`,
+          [o.id, f.t.en, f.artista, f.data, f.tecnica || null, f.medidas || null, f.museu,
+           f.url || null, JSON.stringify(f.t), JSON.stringify(anterior)]);
+        feitas++;
+      }
+    }
+    const rel = `${feitas} fichas revisadas` + (faltam.length ? ` · ausentes: ${faltam.join(", ")}` : "");
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [lote.chave, rel]);
+    console.log(`🖼️  Coleções — ${lote.chave}: ${rel}`);
+  }
+}
+
 function normalizar(t) {
   return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 }
@@ -331,6 +458,7 @@ function montarColecoes(app, pool) {
       const n = await sincronizarTextos(pool);
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       await aplicarSequencias(pool);
+      await aplicarFichasRevisadas(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
@@ -371,7 +499,7 @@ function montarColecoes(app, pool) {
           dimensions: r.dimensions, origin: r.origin, style: r.style, museum: r.museum,
           description: r.description, credit: r.credit, imageUrl: r.image_url,
           imageHd: r.hd_url || r.image_url, externalUrl: r.external_url, alaId: r.ala_id,
-          nota: r.nota_pt,
+          nota: r.nota_pt, titulos: r.ficha_titulos || null,
           wiki: { en:r.wiki_en, fr:r.wiki_fr, es:r.wiki_es, it:r.wiki_it, pt:r.wiki_pt, de:r.wiki_de },
         })),
       });
