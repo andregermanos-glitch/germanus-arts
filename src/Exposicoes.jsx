@@ -21,6 +21,7 @@ const TX = {
         mais:"Zoom in", menos:"Zoom out", reset:"Actual size",
         curador:"Curator", share:"Share", nativo:"Share…", copiar:"Copy link", copiado:"Link copied", email:"Email",
         stories:"Image for Stories", gerando:"Preparing the image…", falhou:"Couldn't create the image",
+        fichas:"Catalogue entries",
         de:"an exhibition at GERMANUS.Art" },
   fr: { titulo:"Expositions", sub:"Des parcours composés à travers les 18 galeries\u00a0: l’ordre fait sens.",
         obras:n=>`${n} œuvre${n>1?"s":""}`, entrar:"Entrer →", voltar:"← Toutes les expositions",
@@ -29,6 +30,7 @@ const TX = {
         mais:"Agrandir", menos:"Réduire", reset:"Taille d'origine",
         curador:"Commissaire", share:"Partager", nativo:"Partager…", copiar:"Copier le lien", copiado:"Lien copié", email:"E-mail",
         stories:"Image pour les stories", gerando:"Préparation de l’image…", falhou:"Impossible de créer l’image",
+        fichas:"Notices des œuvres",
         de:"une exposition GERMANUS.Art" },
   es: { titulo:"Exposiciones", sub:"Recorridos compuestos a través de las 18 galerías: el orden es parte del sentido.",
         obras:n=>`${n} obra${n>1?"s":""}`, entrar:"Entrar →", voltar:"← Todas las exposiciones",
@@ -37,6 +39,7 @@ const TX = {
         mais:"Ampliar", menos:"Reducir", reset:"Tamaño original",
         curador:"Curador", share:"Compartir", nativo:"Compartir…", copiar:"Copiar enlace", copiado:"Enlace copiado", email:"Correo",
         stories:"Imagen para historias", gerando:"Preparando la imagen…", falhou:"No se pudo crear la imagen",
+        fichas:"Fichas de las obras",
         de:"una exposición de GERMANUS.Art" },
   pt: { titulo:"Exposições", sub:"Percursos ordenados através das 18 galerias — a ordem é o argumento.",
         obras:n=>`${n} obra${n>1?"s":""}`, entrar:"Entrar →", voltar:"← Todas as exposições",
@@ -45,6 +48,7 @@ const TX = {
         mais:"Ampliar", menos:"Reduzir", reset:"Tamanho original",
         curador:"Curador", share:"Compartilhar", nativo:"Compartilhar…", copiar:"Copiar link", copiado:"Link copiado", email:"E-mail",
         stories:"Imagem para Stories", gerando:"Preparando a imagem…", falhou:"Não foi possível gerar a imagem",
+        fichas:"Fichas das obras",
         de:"uma exposição GERMANUS.Art" },
   it: { titulo:"Mostre", sub:"Percorsi composti attraverso le 18 gallerie: l’ordine fa parte del senso.",
         obras:n=>`${n} ${n===1?"opera":"opere"}`, entrar:"Entra →", voltar:"← Tutte le mostre",
@@ -53,6 +57,7 @@ const TX = {
         mais:"Ingrandisci", menos:"Riduci", reset:"Dimensione originale",
         curador:"Curatore", share:"Condividi", nativo:"Condividi…", copiar:"Copia link", copiado:"Link copiato", email:"E-mail",
         stories:"Immagine per le storie", gerando:"Preparazione dell’immagine…", falhou:"Impossibile creare l’immagine",
+        fichas:"Schede delle opere",
         de:"una mostra di GERMANUS.Art" },
   de: { titulo:"Ausstellungen", sub:"Kuratierte Rundgänge durch die 18 Galerien – die Reihenfolge gehört zur Aussage.",
         obras:n=>`${n} ${n===1?"Werk":"Werke"}`, entrar:"Eintreten →", voltar:"← Alle Ausstellungen",
@@ -61,6 +66,7 @@ const TX = {
         mais:"Vergrößern", menos:"Verkleinern", reset:"Originalgröße",
         curador:"Kurator", share:"Teilen", nativo:"Teilen…", copiar:"Link kopieren", copiado:"Link kopiert", email:"E-Mail",
         stories:"Bild für Storys", gerando:"Bild wird vorbereitet…", falhou:"Bild konnte nicht erstellt werden",
+        fichas:"Angaben zu den Werken",
         de:"eine Ausstellung von GERMANUS.Art" },
 };
 
@@ -454,6 +460,31 @@ export default function Exposicoes({ lang = "en" }) {
   const tit = c => c?.[`titulo_${lang}`] || c?.titulo_en || c?.titulo_pt || "";
   const txt = c => c?.[`texto_${lang}`] || c?.texto_en || c?.texto_pt || "";
 
+  // ─── Fichas técnicas e textos de sala (public/fichas/<slug>/<lang>.json) ──
+  // Chave: id da obra. Sem arquivo no idioma escolhido: inglês e, por fim, português.
+  // Exposição sem arquivo de fichas não mostra a seção.
+  const [fichas, setFichas] = useState({});
+  const slugAberto = aberta?.colecao?.slug;
+  useEffect(() => {
+    setFichas({});
+    if (!slugAberto) return;
+    let vivo = true;
+    const base = `/fichas/${encodeURIComponent(slugAberto)}/`;
+    (async () => {
+      for (const l of [...new Set([lang, "en", "pt"])]) {
+        try {
+          const r = await fetch(`${base}${l}.json`);
+          if (r.ok && (r.headers.get("content-type") || "").includes("json")) {
+            const d = await r.json();
+            if (vivo) setFichas({ ...d, _lang: l });
+            return;
+          }
+        } catch {}
+      }
+    })();
+    return () => { vivo = false; };
+  }, [slugAberto, lang]);
+
   // Título da aba do navegador acompanha a sala aberta
   useEffect(() => {
     if (!aberta?.colecao) return;
@@ -490,7 +521,23 @@ export default function Exposicoes({ lang = "en" }) {
           .exp-seta:hover { background:#0a0a0a; color:#fff; border-color:#0a0a0a }
           .exp-esq { left:-14px } .exp-dir { right:-14px }
 
+          .exp-fichas { margin:46px 0 0; padding-top:26px; border-top:1px solid #e8e4dc; max-width:760px; }
+          .exp-ficha { padding:26px 0 30px; border-bottom:1px solid #eee9e0; overflow-wrap:anywhere; }
+          .exp-ficha:last-child { border-bottom:none }
+          .exp-ficha dl { margin:14px 0 0; display:grid; grid-template-columns:150px 1fr; gap:7px 18px; }
+          .exp-ficha dt { font-size:8.5px; letter-spacing:1.4px; text-transform:uppercase; color:#a9a296;
+            font-family:Verdana,sans-serif; padding-top:4px; }
+          .exp-ficha dd { margin:0; font-size:15px; line-height:1.45; color:#2a2a2a;
+            font-family:'Cormorant Garamond',Georgia,serif; }
+          .exp-ficha .exp-texto { margin:18px 0 0; max-width:68ch; font-size:16px; line-height:1.68;
+            color:#3a3a3a; font-family:'Cormorant Garamond',Georgia,serif; }
+          .exp-ficha a { color:#2a2a2a; text-decoration:underline; text-decoration-color:#cfc8bb;
+            text-underline-offset:2px; }
+          .exp-ficha a:hover { text-decoration-color:#0a0a0a }
+
           @media (max-width:820px){
+            .exp-ficha dl { grid-template-columns:1fr; gap:0; }
+            .exp-ficha dt { padding-top:9px } .exp-ficha dt:first-child { padding-top:0 }
             .exp-obra img { height:230px } .exp-parede { gap:24px }
             .exp-seta { top:95px; width:36px; height:36px; font-size:18px }
             .exp-esq { left:-4px } .exp-dir { right:-4px }
@@ -564,6 +611,40 @@ export default function Exposicoes({ lang = "en" }) {
             ))}
           </div>
         </div>
+
+        {obras.some(o => fichas[o.id]) && (
+          <section className="exp-fichas" lang={fichas._lang}>
+            <h3 style={{ margin:0, fontSize:9.5, fontWeight:400, letterSpacing:2, textTransform:"uppercase",
+                         color:"#999", fontFamily:"Verdana,sans-serif" }}>{x.fichas}</h3>
+            {obras.map((o, i) => {
+              const f = fichas[o.id];
+              if (!f) return null;
+              return (
+                <article key={o.id} className="exp-ficha">
+                  <p style={{ margin:0, fontSize:9, color:"#c4bdb2", fontFamily:"Verdana,sans-serif",
+                              letterSpacing:1 }}>{String(i + 1).padStart(2, "0")}</p>
+                  <h4 style={{ margin:"3px 0 0", fontSize:20, fontWeight:400, color:"#0a0a0a", lineHeight:1.25,
+                               fontFamily:"'Cormorant Garamond',Georgia,serif" }}>{o.title}</h4>
+                  <dl>
+                    {f.campos.map(([rotulo, valor]) => (
+                      <div key={rotulo} style={{ display:"contents" }}><dt>{rotulo}</dt><dd>{valor}</dd></div>
+                    ))}
+                    {f.fontes && (
+                      <div style={{ display:"contents" }}>
+                        <dt>{f.fontes.rotulo}</dt>
+                        <dd>{f.fontes.links.map(([nome, url], k) => (
+                          <span key={url}>{k > 0 ? " · " : ""}
+                            <a href={url} target="_blank" rel="noopener noreferrer">{nome}</a></span>
+                        ))}</dd>
+                      </div>
+                    )}
+                  </dl>
+                  {f.texto && <p className="exp-texto">{f.texto}</p>}
+                </article>
+              );
+            })}
+          </section>
+        )}
 
         {obras.length === 0 && (
           <p style={{ fontSize:11, color:"#ccc", fontFamily:"Verdana,sans-serif" }}>—</p>
