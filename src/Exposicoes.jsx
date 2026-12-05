@@ -530,7 +530,8 @@ export default function Exposicoes({ lang = "en" }) {
           .exp-ficha dd { margin:0; font-size:15px; line-height:1.45; color:#2a2a2a;
             font-family:'Cormorant Garamond',Georgia,serif; }
           .exp-ficha .exp-texto { margin:18px 0 0; max-width:68ch; font-size:16px; line-height:1.68;
-            color:#3a3a3a; font-family:'Cormorant Garamond',Georgia,serif; }
+            color:#3a3a3a; font-family:'Cormorant Garamond',Georgia,serif;
+            text-align:justify; text-justify:inter-word; hyphens:auto; -webkit-hyphens:auto; }
           .exp-ficha a { color:#2a2a2a; text-decoration:underline; text-decoration-color:#cfc8bb;
             text-underline-offset:2px; }
           .exp-ficha a:hover { text-decoration-color:#0a0a0a }
