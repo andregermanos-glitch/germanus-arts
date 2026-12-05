@@ -568,7 +568,7 @@ export default function Exposicoes({ lang = "en" }) {
         )}
 
         {txt(c) && (
-          <p style={{ margin:"0 0 6px", maxWidth:"68ch", fontSize:16, lineHeight:1.68,
+          <p className="justificado" style={{ margin:"0 0 6px", maxWidth:"68ch", fontSize:16, lineHeight:1.68,
                       color:"#3a3a3a", fontFamily:"'Cormorant Garamond',Georgia,serif",
                       whiteSpace:"pre-wrap" }}>{txt(c)}</p>
         )}
@@ -603,7 +603,7 @@ export default function Exposicoes({ lang = "en" }) {
                     {o.artist}{o.date ? `, ${o.date}` : ""}
                   </p>
                   {o.nota && (
-                    <p style={{ margin:"7px 0 0", fontSize:13, color:"#555", lineHeight:1.6,
+                    <p className="justificado" style={{ margin:"7px 0 0", fontSize:13, color:"#555", lineHeight:1.6,
                                 fontStyle:"italic", borderLeft:"2px solid #e0dbd0", paddingLeft:9,
                                 fontFamily:"'Cormorant Garamond',Georgia,serif" }}>{o.nota}</p>
                   )}
@@ -665,7 +665,7 @@ export default function Exposicoes({ lang = "en" }) {
       <h2 style={{ margin:"0 0 4px", fontSize:20, fontWeight:700,
                    fontFamily:"Verdana,sans-serif", color:"#0a0a0a" }}>{x.titulo}</h2>
       <p style={{ margin:"0 0 22px", fontSize:12, color:"#aaa",
-                  fontFamily:"Verdana,sans-serif", lineHeight:1.6 }}>{x.sub}</p>
+                  fontFamily:"Verdana,sans-serif", lineHeight:1.6 }} className="justificado">{x.sub}</p>
 
       {carregando && <p style={{ fontSize:11, color:"#ccc", fontFamily:"Verdana,sans-serif" }}>···</p>}
       {!carregando && lista.length === 0 &&
@@ -690,7 +690,7 @@ export default function Exposicoes({ lang = "en" }) {
             <div style={{ padding:"13px 15px 15px" }}>
               <p style={{ margin:0, fontSize:13, fontFamily:"Verdana,sans-serif",
                           fontWeight:600, color:"#0a0a0a" }}>{tit(c)}</p>
-              <p style={{ margin:"6px 0 0", fontSize:13.5, color:"#555", lineHeight:1.55,
+              <p className="justificado" style={{ margin:"6px 0 0", fontSize:13.5, color:"#555", lineHeight:1.55,
                           fontFamily:"'Cormorant Garamond',Georgia,serif" }}>
                 {txt(c).length > 150 ? txt(c).slice(0, 150) + "…" : txt(c)}
               </p>

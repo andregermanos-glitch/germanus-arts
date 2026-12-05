@@ -118,7 +118,7 @@ function PaginaTexto({ slug, lang }) {
       {erro && <p style={{ color:"#999", fontStyle:"italic" }}>—</p>}
       {!p && !erro && <p style={{ color:"#bbb", fontStyle:"italic" }}>…</p>}
       {p && paragrafos(p.texto).map((par, i) => (
-        <p key={i} style={{ fontSize:20, lineHeight:1.6, margin:"0 0 18px", color:"#2c2418" }}>{par}</p>
+        <p key={i} className="justificado" style={{ fontSize:20, lineHeight:1.6, margin:"0 0 18px", color:"#2c2418" }}>{par}</p>
       ))}
     </article>
   );
@@ -217,13 +217,13 @@ function PaginaNoticias({ lang }) {
           <article className="nt-central" key={central.id}>
             <p style={{ ...rotulo, color:VERMELHO, margin:"0 0 12px" }}>{central.editoria}</p>
             <h1 style={{ margin:"0 0 16px", fontSize:"clamp(34px,4.6vw,56px)", fontWeight:700, lineHeight:1.04, fontFamily:serif }}>{central.titulo}</h1>
-            {central.linha_fina && <p style={{ margin:"0 0 20px", fontSize:22, fontStyle:"italic", lineHeight:1.35, color:"#5c5346" }}>{central.linha_fina}</p>}
+            {central.linha_fina && <p className="justificado" style={{ margin:"0 0 20px", fontSize:22, fontStyle:"italic", lineHeight:1.35, color:"#5c5346" }}>{central.linha_fina}</p>}
             <div style={{ borderTop:"1px solid #bdb6a8", borderBottom:"1px solid #bdb6a8", padding:"10px 0", marginBottom:24, fontSize:15, color:"#5c5346" }}>
               <b style={{ color:"#0a0a0a" }}>{central.autor}</b>
               <span style={{ margin:"0 10px" }}>·</span>{quando(central.publicada_em)}
             </div>
             {t.pt && <p style={{ ...rotulo, fontSize:8.5, color:"#aaa", margin:"0 0 16px" }}>{t.pt}</p>}
-            {paragrafos(central.texto).map((par, i) => <p key={i} className="corpo">{par}</p>)}
+            {paragrafos(central.texto).map((par, i) => <p key={i} className="corpo justificado">{par}</p>)}
             <Fontes fontes={central.fontes} titulo={t.fontes}/>
           </article>
 

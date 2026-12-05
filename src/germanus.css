@@ -255,3 +255,11 @@ body {
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* Texto corrido justificado em todo o site; a hifenização segue o idioma da página (<html lang>) */
+.justificado {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}

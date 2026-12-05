@@ -802,7 +802,7 @@ function Card({ art, onAdd, onRemove, inCollection, onNavigate, onZoom, t, lang=
         {open&&(
           <div style={{ borderTop:"1px solid #f0ece4", paddingTop:9, display:"flex", flexDirection:"column", gap:5 }}>
             {art.dimensions&&<p style={{ margin:0, fontSize:10.5, color:"#bbb", fontFamily:"monospace" }}>{art.dimensions}</p>}
-            {art.description&&<p style={{ margin:0, fontSize:13, color:"#444", lineHeight:1.65, fontFamily:"'Cormorant Garamond',serif" }}>{art.description}</p>}
+            {art.description&&<p className="justificado" style={{ margin:0, fontSize:13, color:"#444", lineHeight:1.65, fontFamily:"'Cormorant Garamond',serif" }}>{art.description}</p>}
             {art.wiki&&Object.values(art.wiki).some(Boolean)&&(()=>{
               const ordem = [lang, "en", "fr", "es", "it", "pt", "de"].filter(Boolean);
               const wLang = ordem.find(L => art.wiki[L]) || "en";
@@ -810,7 +810,7 @@ function Card({ art, onAdd, onRemove, inCollection, onNavigate, onZoom, t, lang=
               if (!wText) return null;
               return (
                 <div style={{ borderLeft:"2px solid #c4a46c", paddingLeft:8, margin:"4px 0" }}>
-                  <p style={{ margin:0, fontSize:12.5, color:"#555", lineHeight:1.65,
+                  <p className="justificado" style={{ margin:0, fontSize:12.5, color:"#555", lineHeight:1.65,
                     fontFamily:"'Cormorant Garamond',serif", fontStyle:"italic" }}>
                     {wText}
                   </p>
@@ -920,7 +920,7 @@ function CuradoriaTab({ col, onClickAla, t, lang }) {
   return (
     <div>
       <h2 style={{ margin:"0 0 4px",fontSize:20,fontWeight:700,fontFamily:"Verdana,sans-serif",color:"#0a0a0a" }}>{t.curationTitle}</h2>
-      <p style={{ margin:"0 0 22px",fontSize:12,color:"#aaa",fontFamily:"Verdana,sans-serif",lineHeight:1.6 }}>{t.curationSub}</p>
+      <p className="justificado" style={{ margin:"0 0 22px",fontSize:12,color:"#aaa",fontFamily:"Verdana,sans-serif",lineHeight:1.6 }}>{t.curationSub}</p>
       <div style={{ display:"grid",gridTemplateColumns:"repeat(auto-fill, minmax(min(100%, 280px), 1fr))",gap:8 }}>
         {ALAS.map(ala=>{
           const c=count(ala.id);
