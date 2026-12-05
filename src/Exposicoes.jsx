@@ -454,6 +454,29 @@ export default function Exposicoes({ lang = "en" }) {
   const tit = c => c?.[`titulo_${lang}`] || c?.titulo_en || c?.titulo_pt || "";
   const txt = c => c?.[`texto_${lang}`] || c?.texto_en || c?.texto_pt || "";
 
+  // ─── Fichas técnicas e textos de sala (public/fichas/<slug>/<lang>.json) ──
+  // Chave: id da obra. Sem arquivo no idioma do visitante: inglês e, por fim, português.
+  // A exposição sem fichas simplesmente não mostra o bloco.
+  const [fichas, setFichas] = useState({});
+  const slugAberto = aberta?.colecao?.slug;
+  useEffect(() => {
+    setFichas({});
+    if (!slugAberto) return;
+    let vivo = true;
+    const base = `/fichas/${encodeURIComponent(slugAberto)}/`;
+    const tentar = async idiomas => {
+      for (const l of idiomas) {
+        try {
+          const r = await fetch(`${base}${l}.json`);
+          if (r.ok && (r.headers.get("content-type") || "").includes("json")) return { ...(await r.json()), _lang: l };
+        } catch {}
+      }
+      return {};
+    };
+    tentar([...new Set([lang, "en", "pt"])]).then(d => { if (vivo) setFichas(d || {}); });
+    return () => { vivo = false; };
+  }, [slugAberto, lang]);
+
   // Título da aba do navegador acompanha a sala aberta
   useEffect(() => {
     if (!aberta?.colecao) return;
@@ -472,7 +495,7 @@ export default function Exposicoes({ lang = "en" }) {
     return (
       <div>
         <style>{`
-          .exp-parede { display:flex; gap:38px; align-items:flex-end;
+          .exp-parede { display:flex; gap:38px; align-items:flex-start;
             overflow-x:auto; padding:0 4px 28px; scroll-snap-type:x proximity;
             scroll-behavior:smooth; }
           .exp-parede::-webkit-scrollbar { height:6px }
@@ -481,6 +504,20 @@ export default function Exposicoes({ lang = "en" }) {
           .exp-obra img { height:340px; width:auto; display:block; cursor:zoom-in;
             border:1px solid #e8e4dc; background:#f2f0eb; transition:box-shadow .2s; }
           .exp-obra img:hover { box-shadow:0 6px 24px rgba(0,0,0,.16) }
+
+          .exp-ficha { width:min(360px, 78vw); margin-top:12px; padding-top:11px;
+            border-top:1px solid #e8e4dc; overflow-wrap:anywhere; }
+          .exp-ficha dl { margin:0; }
+          .exp-ficha dt { margin:8px 0 1px; font-size:8.5px; letter-spacing:1.4px;
+            text-transform:uppercase; color:#a9a296; font-family:Verdana,sans-serif; }
+          .exp-ficha dt:first-child { margin-top:0 }
+          .exp-ficha dd { margin:0; font-size:14px; line-height:1.45; color:#2a2a2a;
+            font-family:'Cormorant Garamond',Georgia,serif; }
+          .exp-ficha .exp-texto { margin:14px 0 0; font-size:15px; line-height:1.62; color:#3a3a3a;
+            font-family:'Cormorant Garamond',Georgia,serif; }
+          .exp-ficha a { color:#2a2a2a; text-decoration:underline; text-decoration-color:#cfc8bb;
+            text-underline-offset:2px; }
+          .exp-ficha a:hover { text-decoration-color:#0a0a0a }
 
           .exp-seta { position:absolute; top:150px; z-index:5; width:42px; height:42px;
             border-radius:50%; border:1px solid #e0dbd0; background:rgba(255,255,255,.94);
@@ -492,6 +529,7 @@ export default function Exposicoes({ lang = "en" }) {
 
           @media (max-width:820px){
             .exp-obra img { height:230px } .exp-parede { gap:24px }
+            .exp-ficha { width:min(300px, 78vw) }
             .exp-seta { top:95px; width:36px; height:36px; font-size:18px }
             .exp-esq { left:-4px } .exp-dir { right:-4px }
           }
@@ -541,7 +579,9 @@ export default function Exposicoes({ lang = "en" }) {
           )}
 
           <div className="exp-parede" ref={parede} onScroll={medir}>
-            {obras.map((o, i) => (
+            {obras.map((o, i) => {
+              const f = fichas[o.id];
+              return (
               <figure key={o.id} className="exp-obra" style={{ margin:0 }}>
                 <img src={o.imageUrl} alt={o.title} loading="lazy"
                      onLoad={medir} onClick={() => setIndice(i)}/>
@@ -550,18 +590,41 @@ export default function Exposicoes({ lang = "en" }) {
                               letterSpacing:1 }}>{String(i + 1).padStart(2, "0")}</p>
                   <p style={{ margin:"3px 0 0", fontSize:14.5, color:"#0a0a0a", lineHeight:1.3,
                               fontFamily:"'Cormorant Garamond',Georgia,serif" }}>{o.title}</p>
-                  <p style={{ margin:"2px 0 0", fontSize:12, color:"#777",
-                              fontFamily:"'Cormorant Garamond',Georgia,serif" }}>
-                    {o.artist}{o.date ? `, ${o.date}` : ""}
-                  </p>
-                  {o.nota && (
+                  {/* Com ficha, artista e data vêm completos nela; sem ficha, fica a linha de sempre */}
+                  {!f && (
+                    <p style={{ margin:"2px 0 0", fontSize:12, color:"#777",
+                                fontFamily:"'Cormorant Garamond',Georgia,serif" }}>
+                      {o.artist}{o.date ? `, ${o.date}` : ""}
+                    </p>
+                  )}
+                  {!f && o.nota && (
                     <p style={{ margin:"7px 0 0", fontSize:13, color:"#555", lineHeight:1.6,
                                 fontStyle:"italic", borderLeft:"2px solid #e0dbd0", paddingLeft:9,
                                 fontFamily:"'Cormorant Garamond',Georgia,serif" }}>{o.nota}</p>
                   )}
                 </figcaption>
+                {f && (
+                  <div className="exp-ficha" lang={fichas._lang || undefined}>
+                    <dl>
+                      {f.campos.map(([rotulo, valor]) => (
+                        <div key={rotulo}><dt>{rotulo}</dt><dd>{valor}</dd></div>
+                      ))}
+                      {f.fontes && (
+                        <div>
+                          <dt>{f.fontes.rotulo}</dt>
+                          <dd>{f.fontes.links.map(([nome, url], k) => (
+                            <span key={url}>{k > 0 ? " · " : ""}
+                              <a href={url} target="_blank" rel="noopener noreferrer">{nome}</a></span>
+                          ))}</dd>
+                        </div>
+                      )}
+                    </dl>
+                    {f.texto && <p className="exp-texto">{f.texto}</p>}
+                  </div>
+                )}
               </figure>
-            ))}
+              );
+            })}
           </div>
         </div>
 
