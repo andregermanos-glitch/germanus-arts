@@ -168,7 +168,7 @@ export default function Atendente({ lang = "en" }) {
 
               <div style={{ flex:1, overflowY:"auto", paddingRight:10 }}>
                 {conversa.map((m, i) => (
-                  <p key={i} style={ m.de === "ele"
+                  <p key={i} className="justificado" style={ m.de === "ele"
                     ? { margin:"0 0 14px", fontFamily:"'Cormorant Garamond',Georgia,serif",
                         fontSize:16.5, lineHeight:1.66, color:"#1a1a1a",
                         maxWidth:"64ch", whiteSpace:"pre-wrap" }
