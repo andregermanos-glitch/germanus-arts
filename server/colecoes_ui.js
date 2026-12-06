@@ -472,6 +472,30 @@ async function aplicarLimpezasObras(pool) {
   }
 }
 
+// Nova ordem de uma exposição (aplicada UMA vez). Obras que não estiverem na
+// lista mantêm a posição relativa, depois das listadas.
+const ORDENS_EXPOSICAO = [{
+  chave: "olhares-ordem-2026-12-06", colecao: "olhares",
+  // Pagliano passa para antes de Grigorescu; Madrazo, para antes de Zandomeneghi
+  ordem: ["seed_met_436162", "seed_met_436001", "seed_met_760942", "wikidata_Q50772913", "commons_14688814", "wikidata_Q38045762", "wikidata_Q130520928", "commons_132663096", "wikidata_Q125582625", "wikidata_Q1167907", "wikidata_Q1239950", "seed_aic_15401", "wikidata_Q111803475", "commons_160683150", "europeana_90402_SK_A_3584", "wikidata_Q63928690", "commons_137907074", "commons_2129783"],
+}];
+
+async function aplicarOrdensExposicao(pool) {
+  for (const o of ORDENS_EXPOSICAO) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [o.chave]);
+    if (ja.rows[0]) continue;
+    const { rows } = await pool.query(
+      `SELECT obra_id FROM colecao_obras WHERE colecao=$1 ORDER BY ordem`, [o.colecao]);
+    if (!rows.length) continue;
+    const atuais = rows.map(r => r.obra_id);
+    const nova = [...o.ordem.filter(id => atuais.includes(id)), ...atuais.filter(id => !o.ordem.includes(id))];
+    for (const [i, id] of nova.entries())
+      await pool.query(`UPDATE colecao_obras SET ordem=$3 WHERE colecao=$1 AND obra_id=$2`, [o.colecao, id, i + 1]);
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [o.chave, `${nova.length} obras reordenadas`]);
+    console.log(`🖼️  Coleções — ${o.chave}: ${nova.length} obras reordenadas`);
+  }
+}
+
 async function aplicarTrocasExposicao(pool) {
   for (const a of TROCAS_EXPOSICAO) {
     const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
@@ -551,6 +575,7 @@ function montarColecoes(app, pool) {
       await aplicarFichasRevisadas(pool);
       await aplicarTrocasExposicao(pool);
       await aplicarLimpezasObras(pool);
+      await aplicarOrdensExposicao(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
