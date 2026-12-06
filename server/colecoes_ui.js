@@ -291,6 +291,26 @@ async function aplicarSequencias(pool) {
 // `data: ""` = sem data confiável (o ano antigo era o da morte do pintor).
 const MET = "The Metropolitan Museum of Art, New York";
 const FICHAS_REVISADAS = [{
+  chave: "previa-olhares-fichas-2026-12-06",
+  obras: [
+    { id: ["seed_aic_15401", "aic_15401"], artista: "William Glackens", data: "1905",
+      tecnica: "Oil on canvas", medidas: "122.4 × 92.1 cm", museu: "Art Institute of Chicago",
+      url: "https://www.artic.edu/artworks/15401/at-mouquin-s",
+      t: { pt: "No Mouquin's", en: "At Mouquin's", fr: "Chez Mouquin",
+           es: "En Mouquin's", it: "Da Mouquin", de: "Bei Mouquin" } },
+    { id: "wikidata_Q111803475", artista: "Giuseppe De Nittis", data: "1878",
+      tecnica: "Oil on canvas", medidas: "150 × 90 cm", museu: "Museo Revoltella, Trieste",
+      url: "https://museorevoltella.it/opere/signora-del-cane-ritorno-dalle-corse/",
+      t: { pt: "A senhora do cão (Volta das corridas)", en: "Lady with a Dog (Return from the Races)",
+           fr: "La Dame au chien (Retour des courses)", es: "La dama del perro (Regreso de las carreras)",
+           it: "Signora del cane (Ritorno dalle corse)", de: "Dame mit Hund (Rückkehr vom Rennen)" } },
+    { id: "europeana_90402_SK_A_3584", artista: "George Hendrik Breitner", data: "1894",
+      tecnica: "Oil on canvas", medidas: "59 × 57 cm", museu: "Rijksmuseum, Amsterdam",
+      url: "https://www.rijksmuseum.nl/en/collection/SK-A-3584",
+      t: { pt: "Moça de quimono branco", en: "Girl in a White Kimono", fr: "Jeune fille au kimono blanc",
+           es: "Muchacha con quimono blanco", it: "Ragazza in kimono bianco", de: "Mädchen im weißen Kimono" } },
+  ],
+}, {
   chave: "olhares-fichas-2026-12-02",
   obras: [
     { id: "seed_met_436162", artista: "Edgar Degas", data: "c. 1870",
