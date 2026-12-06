@@ -408,6 +408,47 @@ async function aplicarFichasRevisadas(pool) {
   }
 }
 
+// ─── Prévias (rascunhos copiados de uma exposição, aplicados UMA vez) ────────
+// O rascunho não aparece na lista nem é compartilhável: só abre pelo link
+// /exposicao/<slug>?previa=1. A exposição de origem não é tocada.
+const PREVIAS = [{
+  chave: "previa-olhares-2026-12-06",
+  de: "olhares", para: "olhares-previa",
+  trocas: {
+    "seed_met_436579": "seed_aic_15401",         // Greuze, Broken Eggs → Glackens, Chez Mouquin
+    "commons_13274671": "wikidata_Q111803475",   // Monogrammist AS → De Nittis, Lady Walking with Her Dog
+  },
+}];
+
+async function aplicarPrevias(pool) {
+  for (const p of PREVIAS) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [p.chave]);
+    if (ja.rows[0]) continue;
+    const orig = await pool.query(`SELECT 1 FROM colecoes WHERE slug=$1`, [p.de]);
+    if (!orig.rows[0]) continue;
+    await pool.query(`
+      INSERT INTO colecoes
+      SELECT (jsonb_populate_record(NULL::colecoes,
+               to_jsonb(c) || jsonb_build_object('slug', $2::text, 'publicada', false))).*
+        FROM colecoes c WHERE c.slug = $1
+      ON CONFLICT (slug) DO NOTHING`, [p.de, p.para]);
+    const obras = await pool.query(
+      `SELECT obra_id, ordem, nota_pt FROM colecao_obras WHERE colecao=$1 ORDER BY ordem`, [p.de]);
+    let n = 0;
+    for (const o of obras.rows) {
+      const nova = p.trocas[o.obra_id];
+      await pool.query(`
+        INSERT INTO colecao_obras (colecao, obra_id, ordem, nota_pt) VALUES ($1,$2,$3,$4)
+        ON CONFLICT (colecao, obra_id) DO NOTHING`,
+        [p.para, nova || o.obra_id, o.ordem, nova ? null : o.nota_pt]);
+      n++;
+    }
+    const rel = `${n} obras · ${Object.keys(p.trocas).length} trocas`;
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [p.chave, rel]);
+    console.log(`🖼️  Coleções — prévia ${p.para}: ${rel}`);
+  }
+}
+
 function normalizar(t) {
   return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
 }
@@ -459,6 +500,7 @@ function montarColecoes(app, pool) {
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       await aplicarSequencias(pool);
       await aplicarFichasRevisadas(pool);
+      await aplicarPrevias(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
