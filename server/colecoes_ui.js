@@ -441,6 +441,37 @@ const TROCAS_EXPOSICAO = [{
   apagar: ["olhares-previa"],
 }];
 
+// Limpeza de campos com ruído nas obras de uma exposição (aplicada UMA vez).
+// Só corrige quando o valor atual é o ruído conhecido (`se`), para não apagar
+// uma correção feita à mão depois.
+const LIMPEZAS_OBRAS = [{
+  chave: "olhares-limpeza-2026-12-06",
+  itens: [
+    { id: "commons_14688814",  campo: "credit", se: "%dead link%", valor: "Domínio Público — Wikimedia Commons" }, // Pagliano
+    { id: "commons_137907074", campo: "credit", se: "%facebook%",  valor: "Domínio Público — Wikimedia Commons" }, // Tito
+    { id: "commons_160683150", campo: "credit", se: "%&amp;%",     valor: "Domínio Público — Wikimedia Commons" }, // Ridgway Knight
+    { id: "commons_137907074", campo: "style",  se: "Symbolism",   valor: null },                                  // Tito
+    { id: "commons_2129783",   campo: "style",  se: "printing",    valor: "Impressionism" },                       // Bracquemond
+    { id: "commons_132663096", campo: "style",  se: "realism",     valor: "Realism" },                             // Madrazo
+  ],
+}];
+
+async function aplicarLimpezasObras(pool) {
+  for (const l of LIMPEZAS_OBRAS) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [l.chave]);
+    if (ja.rows[0]) continue;
+    let n = 0;
+    for (const it of l.itens) {
+      if (!["credit", "style"].includes(it.campo)) continue;
+      const r = await pool.query(
+        `UPDATE artworks SET ${it.campo}=$2 WHERE id=$1 AND ${it.campo} ILIKE $3`, [it.id, it.valor, it.se]);
+      n += r.rowCount;
+    }
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [l.chave, `${n} campo(s) limpo(s)`]);
+    console.log(`🖼️  Coleções — ${l.chave}: ${n} campo(s) limpo(s)`);
+  }
+}
+
 async function aplicarTrocasExposicao(pool) {
   for (const a of TROCAS_EXPOSICAO) {
     const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
@@ -519,6 +550,7 @@ function montarColecoes(app, pool) {
       await aplicarSequencias(pool);
       await aplicarFichasRevisadas(pool);
       await aplicarTrocasExposicao(pool);
+      await aplicarLimpezasObras(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
