@@ -45,7 +45,7 @@ Olhares busca captar o pensamento das obras e a perspectiva das artes plásticas
 
 O olhar circula de várias formas: o olhar para si, diante do espelho; o olhar para o outro, na conversa e na cumplicidade; o olhar através de um limiar, pela janela; o olhar ausente, que desce para a mesa; o olhar direto, que devolve ao visitante a sua própria condição de observador.
 
-Os cenários funcionam como dispositivos de enquadramento: toucadores, cafés, janelas, barcos, campos de trigo, salões. A luz impressionista ou a precisão acadêmica servem ao mesmo propósito — tornar visível a qualidade daquele olhar.
+Os cenários funcionam como dispositivos de enquadramento: toucadores, cafés, janelas, barcos, praias, salões. A luz impressionista ou a precisão acadêmica servem ao mesmo propósito — tornar visível a qualidade daquele olhar.
 
 As obras já estão olhando umas para as outras — e, através do tempo, olham para nós.`,
     en:
@@ -71,7 +71,7 @@ Gazes sets out to capture the thinking within these works and the outlook of the
 
 The gaze travels in many directions: inward, before the mirror; toward another, in conversation and quiet complicity; across a threshold, through a window; absent, drifting down to the table; and direct, turning visitors back into what they already are — observers.
 
-The settings work as framing devices: dressing tables, cafés, windows, boats, wheat fields, drawing rooms. Impressionist light and academic precision serve the same end — to make the quality of each gaze visible.
+The settings work as framing devices: dressing tables, cafés, windows, boats, beaches, drawing rooms. Impressionist light and academic precision serve the same end — to make the quality of each gaze visible.
 
 The works are already looking at one another — and, across time, they look at us.`,
     fr: fr(
@@ -97,7 +97,7 @@ Regards cherche à saisir la pensée des œuvres et la vision des arts plastique
 
 Le regard circule de bien des manières : le regard sur soi, devant le miroir ; le regard vers l'autre, dans la conversation et la complicité ; le regard qui franchit un seuil, par la fenêtre ; le regard absent, qui glisse vers la table ; le regard direct, qui renvoie le visiteur à sa propre condition d'observateur.
 
-Les décors agissent comme des dispositifs de cadrage : coiffeuses, cafés, fenêtres, barques, champs de blé, salons. La lumière impressionniste ou la précision académique servent un même dessein : rendre visible la qualité de ce regard.
+Les décors agissent comme des dispositifs de cadrage : coiffeuses, cafés, fenêtres, barques, plages, salons. La lumière impressionniste ou la précision académique servent un même dessein : rendre visible la qualité de ce regard.
 
 Les œuvres se regardent déjà les unes les autres — et, à travers le temps, elles nous regardent.`),
     es:
@@ -123,7 +123,7 @@ Miradas busca captar el pensamiento de las obras y la perspectiva de las artes p
 
 La mirada circula de muchas maneras: la mirada sobre sí, ante el espejo; la mirada hacia el otro, en la conversación y la complicidad; la mirada que cruza un umbral, a través de la ventana; la mirada ausente, que se pierde en la mesa; la mirada directa, que le devuelve al visitante su propia condición de observador.
 
-Los escenarios funcionan como dispositivos de encuadre: tocadores, cafés, ventanas, barcas, campos de trigo, salones. La luz impresionista o la precisión académica sirven al mismo propósito: hacer visible la calidad de esa mirada.
+Los escenarios funcionan como dispositivos de encuadre: tocadores, cafés, ventanas, barcas, playas, salones. La luz impresionista o la precisión académica sirven al mismo propósito: hacer visible la calidad de esa mirada.
 
 Las obras ya se están mirando entre sí y, a través del tiempo, nos miran a nosotros.`,
     it:
@@ -149,7 +149,7 @@ Sguardi cerca di cogliere il pensiero delle opere e la visione delle arti figura
 
 Lo sguardo si muove in molti modi: lo sguardo su di sé, davanti allo specchio; lo sguardo verso l'altro, nella conversazione e nella complicità; lo sguardo che varca una soglia, oltre la finestra; lo sguardo assente, che scivola sul tavolo; lo sguardo diretto, che restituisce al visitatore la sua stessa condizione di osservatore.
 
-Gli ambienti funzionano come dispositivi di inquadratura: toelette, caffè, finestre, barche, campi di grano, salotti. La luce impressionista o la precisione accademica servono allo stesso scopo: rendere visibile la qualità di quello sguardo.
+Gli ambienti funzionano come dispositivi di inquadratura: toelette, caffè, finestre, barche, spiagge, salotti. La luce impressionista o la precisione accademica servono allo stesso scopo: rendere visibile la qualità di quello sguardo.
 
 Le opere si stanno già guardando tra loro — e, attraverso il tempo, guardano noi.`,
     de:
@@ -175,7 +175,7 @@ Blicke will das Denken der Werke und die Sichtweise der bildenden Kunst jener Ze
 
 Der Blick bewegt sich auf vielerlei Weise: der Blick auf sich selbst, vor dem Spiegel; der Blick auf den anderen, im Gespräch und im stillen Einverständnis; der Blick über eine Schwelle, durch das Fenster; der abwesende Blick, der sich auf den Tisch senkt; der direkte Blick, der den Besucher auf seine eigene Rolle als Betrachter zurückwirft.
 
-Die Schauplätze dienen als Rahmen: Frisiertische, Cafés, Fenster, Boote, Weizenfelder, Salons. Impressionistisches Licht und akademische Präzision verfolgen dasselbe Ziel – die Eigenart dieses Blicks sichtbar zu machen.
+Die Schauplätze dienen als Rahmen: Frisiertische, Cafés, Fenster, Boote, Strände, Salons. Impressionistisches Licht und akademische Präzision verfolgen dasselbe Ziel – die Eigenart dieses Blicks sichtbar zu machen.
 
 Die Werke blicken einander längst an – und über die Zeit hinweg blicken sie uns an.`,
   },
@@ -188,6 +188,38 @@ const ATUALIZACOES_TEXTO = [
   { chave: "olhares-manifesto-2026-12-01", slug: "olhares", curador: "André Germano",
     textos: TEXTOS_EXPOSICOES.olhares },
 ];
+
+// Trocas pontuais de palavras no texto de abertura (aplicadas UMA vez). Mexem só
+// no trecho indicado, em cada idioma, preservando o resto do que está no banco.
+const SUBSTITUICOES_TEXTO = [
+  { chave: "olhares-manifesto-praias-2026-12-06", slug: "olhares", trocas: {
+      pt: [["campos de trigos", "praias"], ["campos de trigo", "praias"]],
+      en: [["wheat fields", "beaches"]],
+      fr: [["champs de blé", "plages"]],
+      es: [["campos de trigo", "playas"]],
+      it: [["campi di grano", "spiagge"]],
+      de: [["Weizenfelder", "Strände"]],
+  } },
+];
+
+async function aplicarSubstituicoesTexto(pool) {
+  for (const a of SUBSTITUICOES_TEXTO) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
+    if (ja.rows[0]) continue;
+    let n = 0;
+    for (const [L, pares] of Object.entries(a.trocas)) {
+      if (!/^(pt|en|fr|es|it|de)$/.test(L)) continue;
+      for (const [de, para] of pares) {
+        const r = await pool.query(
+          `UPDATE colecoes SET texto_${L} = REPLACE(texto_${L}, $2, $3)
+            WHERE slug=$1 AND POSITION($2 IN COALESCE(texto_${L}, '')) > 0`, [a.slug, de, para]);
+        n += r.rowCount;
+      }
+    }
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [a.chave, `${n} idioma(s) ajustado(s)`]);
+    console.log(`🖼️  Coleções — ${a.chave}: ${n} idioma(s) ajustado(s)`);
+  }
+}
 
 async function aplicarAtualizacoesTexto(pool) {
   await pool.query(`CREATE TABLE IF NOT EXISTS colecoes_sementes (
@@ -591,6 +623,7 @@ function montarColecoes(app, pool) {
       await pool.query(`CREATE INDEX IF NOT EXISTS idx_colecao_ordem ON colecao_obras (colecao, ordem)`);
       await pool.query(`ALTER TABLE colecoes ADD COLUMN IF NOT EXISTS curador TEXT`);
       await aplicarAtualizacoesTexto(pool);
+      await aplicarSubstituicoesTexto(pool);
       const n = await sincronizarTextos(pool);
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       await aplicarSequencias(pool);
