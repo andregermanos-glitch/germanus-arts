@@ -428,32 +428,25 @@ async function aplicarFichasRevisadas(pool) {
   }
 }
 
-// ─── Prévias (rascunhos copiados de uma exposição, aplicados UMA vez) ────────
-// O rascunho não aparece na lista nem é compartilhável: só abre pelo link
-// /exposicao/<slug>?previa=1. A exposição de origem não é tocada.
-const PREVIAS = [{
-  chave: "previa-olhares-2026-12-06",
-  de: "olhares", para: "olhares-previa",
+// ─── Trocas de obras numa exposição publicada (aplicadas UMA vez) ───────────
+// Cada troca mantém a posição da obra que sai; a nota da obra antiga não passa
+// para a nova. `apagar` remove coleções em rascunho que não servem mais.
+const TROCAS_EXPOSICAO = [{
+  chave: "olhares-trocas-2026-12-06", colecao: "olhares",
   trocas: {
-    "seed_met_436579": "seed_aic_15401",         // Greuze, Broken Eggs → Glackens, Chez Mouquin
-    "commons_13274671": "wikidata_Q111803475",   // Monogrammist AS → De Nittis, Lady Walking with Her Dog
+    "seed_met_436579": "seed_aic_15401",             // Greuze, Broken Eggs → Glackens, At Mouquin's
+    "commons_13274671": "wikidata_Q111803475",       // Monogrammist AS → De Nittis, Signora del cane
+    "commons_140259298": "europeana_90402_SK_A_3584", // Andreotti → Breitner, Girl in a White Kimono
   },
+  apagar: ["olhares-previa"],
 }];
 
-// Ajustes posteriores numa prévia já criada — só atuam em rascunho (publicada = false)
-const AJUSTES_PREVIA = [{
-  chave: "previa-olhares-breitner-2026-12-06", colecao: "olhares-previa",
-  trocas: {
-    "commons_140259298": "europeana_90402_SK_A_3584", // Andreotti, Welcomed Attention → Breitner, Girl in a White Kimono
-  },
-}];
-
-async function aplicarAjustesPrevia(pool) {
-  for (const a of AJUSTES_PREVIA) {
+async function aplicarTrocasExposicao(pool) {
+  for (const a of TROCAS_EXPOSICAO) {
     const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
     if (ja.rows[0]) continue;
-    const c = await pool.query(`SELECT publicada FROM colecoes WHERE slug=$1`, [a.colecao]);
-    if (!c.rows[0] || c.rows[0].publicada !== false) continue;   // nunca mexe em exposição publicada
+    const c = await pool.query(`SELECT 1 FROM colecoes WHERE slug=$1`, [a.colecao]);
+    if (!c.rows[0]) continue;
     let n = 0;
     for (const [velha, nova] of Object.entries(a.trocas)) {
       const r = await pool.query(`
@@ -463,38 +456,14 @@ async function aplicarAjustesPrevia(pool) {
         [a.colecao, velha, nova]);
       n += r.rowCount;
     }
-    const rel = `${n} troca(s) em ${a.colecao}`;
+    let apagadas = 0;
+    for (const slug of a.apagar || []) {
+      const r = await pool.query(`DELETE FROM colecoes WHERE slug=$1 AND publicada = FALSE`, [slug]);
+      apagadas += r.rowCount;
+    }
+    const rel = `${n} troca(s) em ${a.colecao}` + (apagadas ? ` · ${apagadas} rascunho(s) apagado(s)` : "");
     await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [a.chave, rel]);
     console.log(`🖼️  Coleções — ${a.chave}: ${rel}`);
-  }
-}
-
-async function aplicarPrevias(pool) {
-  for (const p of PREVIAS) {
-    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [p.chave]);
-    if (ja.rows[0]) continue;
-    const orig = await pool.query(`SELECT 1 FROM colecoes WHERE slug=$1`, [p.de]);
-    if (!orig.rows[0]) continue;
-    await pool.query(`
-      INSERT INTO colecoes
-      SELECT (jsonb_populate_record(NULL::colecoes,
-               to_jsonb(c) || jsonb_build_object('slug', $2::text, 'publicada', false))).*
-        FROM colecoes c WHERE c.slug = $1
-      ON CONFLICT (slug) DO NOTHING`, [p.de, p.para]);
-    const obras = await pool.query(
-      `SELECT obra_id, ordem, nota_pt FROM colecao_obras WHERE colecao=$1 ORDER BY ordem`, [p.de]);
-    let n = 0;
-    for (const o of obras.rows) {
-      const nova = p.trocas[o.obra_id];
-      await pool.query(`
-        INSERT INTO colecao_obras (colecao, obra_id, ordem, nota_pt) VALUES ($1,$2,$3,$4)
-        ON CONFLICT (colecao, obra_id) DO NOTHING`,
-        [p.para, nova || o.obra_id, o.ordem, nova ? null : o.nota_pt]);
-      n++;
-    }
-    const rel = `${n} obras · ${Object.keys(p.trocas).length} trocas`;
-    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [p.chave, rel]);
-    console.log(`🖼️  Coleções — prévia ${p.para}: ${rel}`);
   }
 }
 
@@ -549,8 +518,7 @@ function montarColecoes(app, pool) {
       if (n) console.log(`🖼️  Coleções — ${n} texto(s) de abertura traduzido(s)`);
       await aplicarSequencias(pool);
       await aplicarFichasRevisadas(pool);
-      await aplicarPrevias(pool);
-      await aplicarAjustesPrevia(pool);
+      await aplicarTrocasExposicao(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();

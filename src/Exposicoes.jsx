@@ -77,8 +77,6 @@ const slugDaUrl = () => {
   const m = window.location.pathname.match(/^\/exposicao\/([^/?#]+)/);
   return m ? decodeURIComponent(m[1]) : null;
 };
-// Prévia: uma exposição em rascunho só abre pelo link com ?previa=1 (não aparece na lista)
-const naPrevia = () => new URLSearchParams(window.location.search).get("previa") === "1";
 
 // ─── Botão Compartilhar ─────────────────────────────────────────────────────
 function Compartilhar({ c, lang, x, titulo, texto }) {
@@ -412,14 +410,13 @@ export default function Exposicoes({ lang = "en" }) {
     setCarregando(true);
     try {
       const d = await (await fetch(`/api/colecao/${encodeURIComponent(slug)}`)).json();
-      const rascunho = d?.colecao?.publicada === false;
-      if (!d?.colecao || (rascunho && !naPrevia())) {
+      if (!d?.colecao || d.colecao.publicada === false) {
         if (slugDaUrl()) window.history.replaceState(null, "", "/");
         setAberta(null);
       } else {
         setIndice(null);
         setAberta(d);
-        const alvo = `/exposicao/${encodeURIComponent(d.colecao.slug)}${rascunho ? "?previa=1" : ""}`;
+        const alvo = `/exposicao/${encodeURIComponent(d.colecao.slug)}`;
         if (historico === "empurrar" && window.location.pathname !== alvo) {
           window.history.pushState({ exposicao: d.colecao.slug }, "", alvo);
           empurrou.current = true;
