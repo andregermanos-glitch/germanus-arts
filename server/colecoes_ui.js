@@ -291,6 +291,18 @@ async function aplicarSequencias(pool) {
 // `data: ""` = sem data confiável (o ano antigo era o da morte do pintor).
 const MET = "The Metropolitan Museum of Art, New York";
 const FICHAS_REVISADAS = [{
+  chave: "olhares-fichas-praia-cantora-2026-12-06",
+  obras: [
+    { id: ["seed_aic_84076", "aic_84076"], artista: "Edgar Degas", data: "1879",
+      tecnica: "Oil on canvas", medidas: "53.5 × 41.8 cm", museu: "Art Institute of Chicago",
+      url: "https://www.artic.edu/artworks/84076",
+      t: { pt: "Cantora de café-concerto", en: "Café Singer", fr: "Chanteuse de café-concert",
+           es: "Cantante de café-concierto", it: "Cantante di café-chantant", de: "Café-Sängerin" } },
+    { id: "commons_57965651", artista: "Nicolae Grigorescu", data: "1881–82", museu: null,
+      t: { pt: "À beira-mar", en: "By the Sea", fr: "Au bord de la mer",
+           es: "A la orilla del mar", it: "In riva al mare", de: "Am Meer" } },
+  ],
+}, {
   chave: "previa-olhares-fichas-2026-12-06",
   obras: [
     { id: ["seed_aic_15401", "aic_15401"], artista: "William Glackens", data: "1905",
@@ -439,6 +451,12 @@ const TROCAS_EXPOSICAO = [{
     "commons_140259298": "europeana_90402_SK_A_3584", // Andreotti → Breitner, Girl in a White Kimono
   },
   apagar: ["olhares-previa"],
+}, {
+  chave: "olhares-trocas-2-2026-12-06", colecao: "olhares",
+  trocas: {
+    "commons_160683150": "commons_57965651",   // Ridgway Knight, Jeannine Gleaning → Grigorescu, La mare
+    "commons_137907074": "seed_aic_84076",     // Ettore Tito, Fisherwomen → Degas, Café Singer
+  },
 }];
 
 // Limpeza de campos com ruído nas obras de uma exposição (aplicada UMA vez).
@@ -478,6 +496,10 @@ const ORDENS_EXPOSICAO = [{
   chave: "olhares-ordem-2026-12-06", colecao: "olhares",
   // Pagliano passa para antes de Grigorescu; Madrazo, para antes de Zandomeneghi
   ordem: ["seed_met_436162", "seed_met_436001", "seed_met_760942", "wikidata_Q50772913", "commons_14688814", "wikidata_Q38045762", "wikidata_Q130520928", "commons_132663096", "wikidata_Q125582625", "wikidata_Q1167907", "wikidata_Q1239950", "seed_aic_15401", "wikidata_Q111803475", "commons_160683150", "europeana_90402_SK_A_3584", "wikidata_Q63928690", "commons_137907074", "commons_2129783"],
+}, {
+  chave: "olhares-ordem-2-2026-12-06", colecao: "olhares",
+  // praia (Grigorescu) no lugar da camponesa; Julie Manet; a cantora; a moça de quimono; o terraço
+  ordem: ["seed_met_436162", "seed_met_436001", "seed_met_760942", "wikidata_Q50772913", "commons_14688814", "wikidata_Q38045762", "wikidata_Q130520928", "commons_132663096", "wikidata_Q125582625", "wikidata_Q1167907", "wikidata_Q1239950", "seed_aic_15401", "wikidata_Q111803475", "commons_57965651", "wikidata_Q63928690", "seed_aic_84076", "europeana_90402_SK_A_3584", "commons_2129783"],
 }];
 
 async function aplicarOrdensExposicao(pool) {
