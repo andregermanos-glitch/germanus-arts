@@ -420,6 +420,35 @@ const PREVIAS = [{
   },
 }];
 
+// Ajustes posteriores numa prévia já criada — só atuam em rascunho (publicada = false)
+const AJUSTES_PREVIA = [{
+  chave: "previa-olhares-breitner-2026-12-06", colecao: "olhares-previa",
+  trocas: {
+    "commons_140259298": "europeana_90402_SK_A_3584", // Andreotti, Welcomed Attention → Breitner, Girl in a White Kimono
+  },
+}];
+
+async function aplicarAjustesPrevia(pool) {
+  for (const a of AJUSTES_PREVIA) {
+    const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [a.chave]);
+    if (ja.rows[0]) continue;
+    const c = await pool.query(`SELECT publicada FROM colecoes WHERE slug=$1`, [a.colecao]);
+    if (!c.rows[0] || c.rows[0].publicada !== false) continue;   // nunca mexe em exposição publicada
+    let n = 0;
+    for (const [velha, nova] of Object.entries(a.trocas)) {
+      const r = await pool.query(`
+        UPDATE colecao_obras SET obra_id=$3, nota_pt=NULL
+         WHERE colecao=$1 AND obra_id=$2
+           AND NOT EXISTS (SELECT 1 FROM colecao_obras WHERE colecao=$1 AND obra_id=$3)`,
+        [a.colecao, velha, nova]);
+      n += r.rowCount;
+    }
+    const rel = `${n} troca(s) em ${a.colecao}`;
+    await pool.query(`INSERT INTO colecoes_sementes (chave, relatorio) VALUES ($1,$2)`, [a.chave, rel]);
+    console.log(`🖼️  Coleções — ${a.chave}: ${rel}`);
+  }
+}
+
 async function aplicarPrevias(pool) {
   for (const p of PREVIAS) {
     const ja = await pool.query(`SELECT 1 FROM colecoes_sementes WHERE chave=$1`, [p.chave]);
@@ -501,6 +530,7 @@ function montarColecoes(app, pool) {
       await aplicarSequencias(pool);
       await aplicarFichasRevisadas(pool);
       await aplicarPrevias(pool);
+      await aplicarAjustesPrevia(pool);
       console.log("🖼️  Coleções — tabelas prontas");
     } catch (e) { console.log("🖼️  Coleções — migração:", e.message); }
   })();
