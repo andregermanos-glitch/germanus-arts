@@ -6,9 +6,10 @@
 //   • cada obra chega com resolução, licença, crédito do fotógrafo e semáforo de
 //     direitos já calculados, e a imagem em alta é aberta na hora para conferir.
 //
-// Primeira fonte: Museu Paulista da USP (Museu do Ipiranga), via Wikidata +
-// Wikimedia Commons (parceria GLAM do museu). O museu não tem API própria; o
-// Wikidata é o catálogo, o Commons guarda as reproduções oficiais.
+// Fontes (lista FONTES): Museu Paulista da USP direto no Commons (fotos oficiais
+// da parceria GLAM) e, via Wikidata, Museu Paulista, Pinacoteca de São Paulo,
+// Museu Nacional de Belas Artes e Museu Imperial. Os museus não têm API própria;
+// o Wikidata é o catálogo, o Commons guarda as reproduções.
 //
 // Aprovar  → grava a obra em artworks, publicada na ala escolhida (aparece no site).
 // Descartar → fica só aqui, marcada; não toca no site.
@@ -48,17 +49,69 @@ const ALAS = [
 const ALAS_VALIDAS = new Set(ALAS.map(a => a[0]));
 
 // Fontes. Para acrescentar outro museu brasileiro, basta uma entrada nova aqui.
+//   tipo "commons"  → busca direta nos arquivos do Commons (fotos oficiais de uma
+//                     parceria GLAM); não depende de a obra estar no Wikidata.
+//   tipo "wikidata" → pinturas da coleção no Wikidata (campo P18 → Commons).
+// Nos rótulos, só valem instituições no Brasil (evita o "Museo Nacional de
+// Bellas Artes" argentino, por exemplo).
 const FONTES = {
-  museu_paulista: {
-    nome: "Museu Paulista da USP",
+  museu_paulista_commons: {
+    tipo: "commons",
+    nome: "Museu Paulista — fotos oficiais (Commons)",
     museu: "Museu Paulista da USP (Museu do Ipiranga), São Paulo, Brasil",
+    credito: "Acervo Museu Paulista da USP",
+    prefixo: "mpc_",
+    // a parceria GLAM nomeia os arquivos com "Acervo do Museu Paulista da USP";
+    // "Obra que integra" separa obras de "Objeto que integra" (objetos)
+    buscas: [
+      '"Acervo do Museu Paulista da USP" "oil on canvas" filetype:bitmap',
+      '"Acervo do Museu Paulista da USP" "óleo sobre tela" filetype:bitmap',
+      '"Acervo do Museu Paulista da USP" "Obra que integra" painting filetype:bitmap',
+      '"Acervo do Museu Paulista da USP" "Obra que integra" pintura filetype:bitmap',
+    ],
+    limite: 3000,
+    fotoOficial: /museu paulista|h[ée]lio nobre|jos[ée] rosael/i,
+  },
+  museu_paulista: {
+    tipo: "wikidata",
+    nome: "Museu Paulista (Wikidata)",
+    museu: "Museu Paulista da USP (Museu do Ipiranga), São Paulo, Brasil",
+    credito: "Acervo Museu Paulista da USP",
     prefixo: "mp_",
-    // item do museu no Wikidata + rótulos usados como reserva, caso o acervo
-    // esteja registrado sob outro item (ex.: "Museu do Ipiranga")
     qids: ["Q371803"],
     rotulos: ["Museu Paulista", "Museu do Ipiranga", "Museu Paulista da USP",
               "Museu Paulista da Universidade de São Paulo"],
     fotoOficial: /museu paulista|h[ée]lio nobre|jos[ée] rosael/i,
+  },
+  pinacoteca: {
+    tipo: "wikidata",
+    nome: "Pinacoteca de São Paulo (Wikidata)",
+    museu: "Pinacoteca de São Paulo, São Paulo, Brasil",
+    credito: "Acervo Pinacoteca de São Paulo",
+    prefixo: "pin_",
+    qids: [],
+    rotulos: ["Pinacoteca do Estado de São Paulo", "Pinacoteca de São Paulo"],
+    fotoOficial: /pinacoteca|google art project/i,
+  },
+  mnba: {
+    tipo: "wikidata",
+    nome: "Museu Nacional de Belas Artes, Rio (Wikidata)",
+    museu: "Museu Nacional de Belas Artes, Rio de Janeiro, Brasil",
+    credito: "Acervo Museu Nacional de Belas Artes/Ibram",
+    prefixo: "mnba_",
+    qids: [],
+    rotulos: ["Museu Nacional de Belas Artes"],
+    fotoOficial: /belas artes|mnba|ibram|google art project/i,
+  },
+  museu_imperial: {
+    tipo: "wikidata",
+    nome: "Museu Imperial, Petrópolis (Wikidata)",
+    museu: "Museu Imperial, Petrópolis, Brasil",
+    credito: "Acervo Museu Imperial/Ibram",
+    prefixo: "mi_",
+    qids: [],
+    rotulos: ["Museu Imperial"],
+    fotoOficial: /museu imperial|ibram|google art project/i,
   },
 };
 
@@ -83,9 +136,8 @@ function montarConsulta(f) {
   const rotulos = f.rotulos.map(r => `"${r}"@pt`).join(" ");
   return `
 SELECT ?obra ?obraLabel ?autor ?autorLabel ?morte ?data ?img ?inv ?tecnicaLabel ?alt ?larg WHERE {
-  { VALUES ?col { ${valores} } }
-  UNION
-  { VALUES ?rc { ${rotulos} } ?col rdfs:label ?rc . }
+  ${valores ? `{ VALUES ?col { ${valores} } } UNION` : ""}
+  { VALUES ?rc { ${rotulos} } ?col rdfs:label ?rc . ?col wdt:P17 wd:Q155 . }
   ?obra wdt:P195 ?col .
   ?obra wdt:P31/wdt:P279* wd:Q3305213 .
   ?obra wdt:P18 ?img .
@@ -119,7 +171,7 @@ async function consultarWikidata(f) {
     let o = obras.get(qid);
     if (!o) {
       o = { qid, titulo: l.obraLabel?.value || "", autores: new Map(), data: l.data?.value || "",
-            img: l.img?.value || "", inv: l.inv?.value || "", tecnicas: new Set(),
+            imgs: new Set(), inv: l.inv?.value || "", tecnicas: new Set(),
             alt: l.alt?.value || "", larg: l.larg?.value || "" };
       obras.set(qid, o);
     }
@@ -130,6 +182,7 @@ async function consultarWikidata(f) {
       if (m && (!prev.morte || m > prev.morte)) prev.morte = m;
       o.autores.set(aq, prev);
     }
+    if (l.img?.value) o.imgs.add(l.img.value);
     if (l.tecnicaLabel?.value && !/^Q\d+$/.test(l.tecnicaLabel.value)) o.tecnicas.add(l.tecnicaLabel.value);
   }
   return [...obras.values()];
@@ -183,70 +236,190 @@ async function infoCommons(arquivos) {
 }
 
 // ─── Direitos ────────────────────────────────────────────────────────────────
-function semaforo(o) {
+function semaforoDe(autores, anoObra) {
   const anoAtual = new Date().getFullYear();
-  const anoObra = ano(o.data);
-  const autores = [...o.autores.values()];
   const anonimo = autores.length === 0 || autores.every(a => /an[oô]nim|desconhecid|anonymous|unknown/i.test(a.nome));
   if (autores.some(a => a.morte && anoAtual < a.morte + 71)) return "vermelho";
   if (autores.length && autores.every(a => a.morte && anoAtual >= a.morte + 71)) return "verde";
   if ((anonimo || autores.some(a => !a.morte)) && anoObra && anoObra < 1875) return "verde";
   return "amarelo";
 }
+function semaforo(o) { return semaforoDe([...o.autores.values()], ano(o.data)); }
+
+// ─── Gravação comum ──────────────────────────────────────────────────────────
+async function gravar(pool, chave, f, r, minimo) {
+  if (Math.max(r.largura, r.altura) < minimo) job.abaixo++;
+  const credito = [f.credito, r.foto ? "foto: " + r.foto : "", r.licenca || ""].filter(Boolean).join(" · ");
+  const hd = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(r.arquivo.replace(/ /g, "_"))}?width=${LARGURA_HD}`;
+  try {
+    await pool.query(
+      `INSERT INTO curadoria2
+         (id,fonte,qid,titulo,autor,autor_morte,data_txt,ano,tecnica,dimensoes,inventario,
+          arquivo,img_url,hd_url,commons_url,largura,altura,licenca,licenca_url,foto_autor,
+          credito,foto_oficial,reproducao_2d,triagem,museu,criado_em)
+       VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,
+               $21,$22,$23,$24,$25,$26)
+       ON CONFLICT (id) DO UPDATE SET
+         titulo=EXCLUDED.titulo, autor=EXCLUDED.autor, autor_morte=EXCLUDED.autor_morte,
+         data_txt=EXCLUDED.data_txt, ano=EXCLUDED.ano, tecnica=EXCLUDED.tecnica,
+         dimensoes=EXCLUDED.dimensoes, inventario=EXCLUDED.inventario, arquivo=EXCLUDED.arquivo,
+         img_url=EXCLUDED.img_url, hd_url=EXCLUDED.hd_url, commons_url=EXCLUDED.commons_url,
+         largura=EXCLUDED.largura, altura=EXCLUDED.altura, licenca=EXCLUDED.licenca,
+         licenca_url=EXCLUDED.licenca_url, foto_autor=EXCLUDED.foto_autor,
+         credito=EXCLUDED.credito, foto_oficial=EXCLUDED.foto_oficial,
+         reproducao_2d=EXCLUDED.reproducao_2d, triagem=EXCLUDED.triagem`,
+      [f.prefixo + r.chaveObra, chave, r.qid || null, r.titulo || "(sem título)", r.autor || "Autor desconhecido",
+       r.morte || null, r.anoObra ? String(r.anoObra) : "", r.anoObra || null, r.tecnica || "", r.dims || "",
+       r.inv || "", r.arquivo, r.tela, hd, r.pagina, r.largura, r.altura, r.licenca, r.licenca_url, r.foto || "",
+       credito, f.fotoOficial.test([r.foto, r.creditoCommons, r.arquivo].join(" ")),
+       /digital representation of 2D work/i.test(r.categorias || ""), r.triagem, f.museu, agora()]);
+    job.gravadas++;
+  } catch (e) { job.erro = "SQL: " + e.message; }
+}
+
+// ─── Modo Wikidata ───────────────────────────────────────────────────────────
+async function importarWikidata(pool, chave, f, minimo) {
+  job.etapa = "consultando o Wikidata";
+  const obras = await consultarWikidata(f);
+  job.achadas = obras.length;
+  job.etapa = "lendo tamanho e licença no Commons";
+  const todos = new Set();
+  for (const o of obras) for (const u of o.imgs) { const a = arquivoDe(u); if (a) todos.add(a); }
+  const info = await infoCommons([...todos]);
+
+  job.etapa = "gravando";
+  for (const o of obras) {
+    // se a obra tem mais de uma imagem, fica a maior
+    let melhor = null, arquivo = null;
+    for (const u of o.imgs) {
+      const a = arquivoDe(u), i = info.get(a);
+      if (!i || !i.tela || !/^image\//.test(i.mime)) continue;
+      if (!melhor || Math.max(i.largura, i.altura) > Math.max(melhor.largura, melhor.altura)) { melhor = i; arquivo = a; }
+    }
+    if (!melhor) { job.sem_imagem++; continue; }
+    const autores = [...o.autores.values()];
+    await gravar(pool, chave, f, {
+      chaveObra: o.qid, qid: o.qid, titulo: o.titulo,
+      autor: autores.map(a => a.nome).filter(Boolean).join(", "),
+      morte: autores.map(a => a.morte).filter(Boolean).sort().pop() || null,
+      anoObra: ano(o.data), tecnica: [...o.tecnicas].join(", "),
+      dims: o.alt && o.larg ? `${Math.round(+o.alt * 10) / 10} × ${Math.round(+o.larg * 10) / 10} cm` : "",
+      inv: o.inv, arquivo, tela: melhor.tela, pagina: melhor.pagina, largura: melhor.largura, altura: melhor.altura,
+      licenca: melhor.licenca, licenca_url: melhor.licenca_url, foto: melhor.foto, creditoCommons: melhor.credito,
+      categorias: melhor.categorias, triagem: semaforo(o),
+    }, minimo);
+  }
+}
+
+// ─── Modo Commons (fotos oficiais de parceria GLAM) ─────────────────────────
+// O campo "Artist" de uma obra no Commons traz o pintor, às vezes com as datas
+// de vida, ex.: "Pedro Américo (1843–1905)".
+function lerArtista(html) {
+  const t = limpar(html);
+  const vida = t.match(/\(\s*(?:c\.\s*|ca\.\s*)?\d{4}\s*[–—-]\s*(?:c\.\s*|ca\.\s*)?(\d{4})\s*\)/);
+  let nome = t.split(/\s*\(|\s+Description|\s+Date of birth|\s+Born\b/)[0].trim();
+  if (nome.length > 80) nome = nome.slice(0, 80).trim() + "…";
+  return { nome: nome || "Autor desconhecido", morte: vida ? parseInt(vida[1], 10) : null };
+}
+
+async function mortesNoWikidata(nomes) {
+  const out = new Map();
+  const lista = [...new Set(nomes)].filter(n => n && !/desconhecid|unknown|an[oô]nim|…/i.test(n));
+  for (let i = 0; i < lista.length; i += 40) {
+    const lote = lista.slice(i, i + 40);
+    const valores = lote.flatMap(n => { const e = n.replace(/\\/g, "").replace(/"/g, '\\"'); return [`"${e}"@pt`, `"${e}"@en`]; }).join(" ");
+    const q = `SELECT ?nome (MAX(?m) AS ?morte) WHERE { VALUES ?nome { ${valores} } ?p rdfs:label ?nome ; wdt:P31 wd:Q5 ; wdt:P570 ?m . } GROUP BY ?nome`;
+    try {
+      const r = await fetch(SPARQL, {
+        method: "POST",
+        headers: { "User-Agent": UA, "Accept": "application/sparql-results+json",
+                   "Content-Type": "application/x-www-form-urlencoded" },
+        body: "query=" + encodeURIComponent(q), signal: AbortSignal.timeout(60000),
+      });
+      if (!r.ok) throw new Error("Wikidata HTTP " + r.status);
+      const d = await r.json();
+      for (const b of d.results?.bindings || []) {
+        const m = ano(b.morte?.value);
+        if (m && (!out.get(b.nome.value) || m > out.get(b.nome.value))) out.set(b.nome.value, m);
+      }
+    } catch (e) { job.erro = e.message; }
+    await pausa(500);
+  }
+  return out;
+}
+
+async function buscarCommons(f) {
+  const achados = new Map(); // pageid → página
+  for (const busca of f.buscas) {
+    let offset = 0;
+    while (offset !== null && achados.size < f.limite) {
+      const u = new URL(COMMONS);
+      const p = { action: "query", format: "json", generator: "search", gsrsearch: busca,
+                  gsrnamespace: "6", gsrlimit: "50", gsroffset: String(offset),
+                  prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: String(LARGURA_TELA),
+                  iiextmetadatafilter: "ObjectName|Artist|DateTimeOriginal|Credit|LicenseShortName|LicenseUrl|UsageTerms|Categories" };
+      for (const [k, v] of Object.entries(p)) u.searchParams.set(k, v);
+      let d;
+      try {
+        const r = await fetch(u, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) });
+        if (!r.ok) throw new Error("Commons HTTP " + r.status);
+        d = await r.json();
+      } catch (e) { job.erro = e.message; break; }
+      for (const pg of Object.values(d.query?.pages || {})) achados.set(pg.pageid, pg);
+      job.achadas = achados.size;
+      offset = d.continue?.gsroffset ?? null;
+      await pausa(500);
+    }
+  }
+  return [...achados.values()];
+}
+
+async function importarCommons(pool, chave, f, minimo) {
+  job.etapa = "buscando no Commons";
+  const paginas = await buscarCommons(f);
+
+  // quando existe a versão recortada (sem moldura), fica só ela
+  const nomes = new Set(paginas.map(p => (p.title || "").replace(/^File:/, "")));
+  const recortadas = new Set([...nomes].filter(n => /\s*\(cropped\)/i.test(n)).map(n => n.replace(/\s*\(cropped\)/i, "")));
+
+  const regs = [];
+  for (const pg of paginas) {
+    const ii = pg.imageinfo?.[0];
+    const arquivo = (pg.title || "").replace(/^File:/, "");
+    if (!ii || !/^image\//.test(ii.mime || "") || !(ii.thumburl || ii.url)) { job.sem_imagem++; continue; }
+    if (recortadas.has(arquivo)) continue;
+    const md = ii.extmetadata || {};
+    const art = lerArtista(md.Artist?.value);
+    const anoTxt = (limpar(md.DateTimeOriginal?.value).match(/1[5-9]\d\d/) || [])[0];
+    const titulo = limpar(md.ObjectName?.value) ||
+      arquivo.replace(/\.\w+$/, "").replace(/\s*\(cropped\)/i, "").replace(/,?\s*Acervo do Museu Paulista da USP.*$/i, "").trim();
+    regs.push({
+      chaveObra: String(pg.pageid), titulo, autor: art.nome, morte: art.morte,
+      anoObra: anoTxt ? parseInt(anoTxt, 10) : null, arquivo,
+      tela: ii.thumburl || ii.url, pagina: ii.descriptionurl || "", largura: ii.width || 0, altura: ii.height || 0,
+      licenca: limpar(md.LicenseShortName?.value || md.UsageTerms?.value), licenca_url: limpar(md.LicenseUrl?.value),
+      foto: "", creditoCommons: limpar(md.Credit?.value), categorias: String(md.Categories?.value || ""),
+    });
+  }
+
+  job.etapa = "conferindo datas de morte dos autores no Wikidata";
+  const mortes = await mortesNoWikidata(regs.filter(r => !r.morte).map(r => r.autor));
+  job.etapa = "gravando";
+  for (const r of regs) {
+    if (!r.morte && mortes.has(r.autor)) r.morte = mortes.get(r.autor);
+    r.triagem = semaforoDe([{ nome: r.autor, morte: r.morte }], r.anoObra);
+    await gravar(pool, chave, f, r, minimo);
+  }
+}
 
 // ─── Importação (segundo plano) ──────────────────────────────────────────────
 async function importar(pool, chave, minimo) {
   const f = FONTES[chave];
-  job = { rodando: true, fonte: f.nome, etapa: "consultando o Wikidata", achadas: 0, gravadas: 0,
+  job = { rodando: true, fonte: f.nome, etapa: "começando", achadas: 0, gravadas: 0,
           abaixo: 0, sem_imagem: 0, erro: null, inicio: agora(), fim: null };
   try {
-    const obras = await consultarWikidata(f);
-    job.achadas = obras.length;
-    job.etapa = "lendo tamanho e licença no Commons";
-    const info = await infoCommons([...new Set(obras.map(o => arquivoDe(o.img)).filter(Boolean))]);
-
-    job.etapa = "gravando";
-    for (const o of obras) {
-      const arquivo = arquivoDe(o.img);
-      const i = info.get(arquivo);
-      if (!i || !i.tela || !/^image\//.test(i.mime)) { job.sem_imagem++; continue; }
-      if (Math.max(i.largura, i.altura) < minimo) job.abaixo++;
-
-      const autores = [...o.autores.values()];
-      const autor = autores.map(a => a.nome).filter(Boolean).join(", ") || "Autor desconhecido";
-      const morte = autores.map(a => a.morte).filter(Boolean).sort().pop() || null;
-      const dims = o.alt && o.larg ? `${Math.round(+o.alt * 10) / 10} × ${Math.round(+o.larg * 10) / 10} cm` : "";
-      const anoObra = ano(o.data);
-      const credito = ["Acervo Museu Paulista da USP",
-                       i.foto ? "foto: " + i.foto : "",
-                       i.licenca || ""].filter(Boolean).join(" · ");
-      const hd = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(arquivo.replace(/ /g, "_"))}?width=${LARGURA_HD}`;
-
-      try {
-        await pool.query(
-          `INSERT INTO curadoria2
-             (id,fonte,qid,titulo,autor,autor_morte,data_txt,ano,tecnica,dimensoes,inventario,
-              arquivo,img_url,hd_url,commons_url,largura,altura,licenca,licenca_url,foto_autor,
-              credito,foto_oficial,reproducao_2d,triagem,museu,criado_em)
-           VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,
-                   $21,$22,$23,$24,$25,$26)
-           ON CONFLICT (id) DO UPDATE SET
-             titulo=EXCLUDED.titulo, autor=EXCLUDED.autor, autor_morte=EXCLUDED.autor_morte,
-             data_txt=EXCLUDED.data_txt, ano=EXCLUDED.ano, tecnica=EXCLUDED.tecnica,
-             dimensoes=EXCLUDED.dimensoes, inventario=EXCLUDED.inventario, arquivo=EXCLUDED.arquivo,
-             img_url=EXCLUDED.img_url, hd_url=EXCLUDED.hd_url, commons_url=EXCLUDED.commons_url,
-             largura=EXCLUDED.largura, altura=EXCLUDED.altura, licenca=EXCLUDED.licenca,
-             licenca_url=EXCLUDED.licenca_url, foto_autor=EXCLUDED.foto_autor,
-             credito=EXCLUDED.credito, foto_oficial=EXCLUDED.foto_oficial,
-             reproducao_2d=EXCLUDED.reproducao_2d, triagem=EXCLUDED.triagem`,
-          [f.prefixo + o.qid, chave, o.qid, o.titulo || "(sem título)", autor, morte,
-           o.data ? String(anoObra || "") : "", anoObra, [...o.tecnicas].join(", "), dims, o.inv,
-           arquivo, i.tela, hd, i.pagina, i.largura, i.altura, i.licenca, i.licenca_url, i.foto,
-           credito, f.fotoOficial.test(i.foto + " " + i.credito + " " + arquivo),
-           /digital representation of 2D work/i.test(i.categorias), semaforo(o), f.museu, agora()]);
-        job.gravadas++;
-      } catch (e) { job.erro = "SQL: " + e.message; }
-    }
+    if (f.tipo === "commons") await importarCommons(pool, chave, f, minimo);
+    else await importarWikidata(pool, chave, f, minimo);
     job.etapa = "concluída";
   } catch (e) {
     job.erro = e.message;
@@ -347,7 +520,7 @@ function montarCuradoria2(app, pool) {
 
   app.post("/api/curadoria2/importar", (req, res) => {
     if (!autorizado(req, res)) return;
-    const chave = req.body?.fonte || "museu_paulista";
+    const chave = req.body?.fonte || "museu_paulista_commons";
     if (!FONTES[chave]) return res.status(400).json({ error: "fonte desconhecida" });
     if (job.rodando) return res.json({ ok: false, msg: "já há uma importação em andamento", job });
     const minimo = Math.max(0, parseInt(req.body?.minimo || "1600", 10) || 1600);
@@ -492,7 +665,7 @@ function status(){
     if(!$('fonte').options.length){ s.fontes.forEach(function(f){ var o=document.createElement('option'); o.value=f.chave; o.textContent=f.nome; $('fonte').appendChild(o); }); }
     var j=s.job, t='';
     if(j && j.inicio){
-      t = (j.rodando?'⏳ ':'') + esc(j.fonte) + ' — ' + esc(j.etapa) + ' · ' + j.achadas + ' pinturas no Wikidata · ' + j.gravadas + ' gravadas';
+      t = (j.rodando?'⏳ ':'') + esc(j.fonte) + ' — ' + esc(j.etapa) + ' · ' + j.achadas + ' encontradas · ' + j.gravadas + ' gravadas';
       if(j.abaixo) t += ' · ' + j.abaixo + ' abaixo do mínimo';
       if(j.sem_imagem) t += ' · ' + j.sem_imagem + ' sem imagem válida';
       if(j.erro) t += ' · erro: ' + esc(j.erro);
@@ -515,7 +688,7 @@ function desenhar(itens){
     var lado=Math.max(it.largura,it.altura), m=parseInt($('minimo').value,10);
     var tri={verde:'🟢 domínio público',amarelo:'🟡 conferir direitos',vermelho:'🔴 autor protegido'}[it.triagem]||it.triagem;
     var s=selo(it.triagem,tri)+selo(lado>=m?'bom':'fraco',it.largura+' × '+it.altura+' px');
-    if(it.foto_oficial) s+=selo('bom','foto do museu');
+    if(it.foto_oficial) s+=selo('bom','foto institucional');
     if(it.reproducao_2d) s+=selo('bom','reprodução 2D');
     if(it.licenca) s+=selo('',esc(it.licenca));
     if(it.duplicata) s+=selo('amarelo','já há no site');
@@ -577,4 +750,4 @@ acompanhar();
 </script></body></html>`;
 }
 
-module.exports = { montarCuradoria2, semaforo, arquivoDe, montarConsulta };
+module.exports = { montarCuradoria2, semaforo, semaforoDe, lerArtista, arquivoDe, montarConsulta };
