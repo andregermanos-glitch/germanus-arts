@@ -990,8 +990,22 @@ export default function App() {
     return () => window.removeEventListener("resize", medirAbas);
   }, [lang, col.length, medirAbas]);
 
-  // Ping de visita — conta 1×/dia por navegador, sem guardar IP (lado do servidor)
-  useEffect(()=>{ fetch("/api/visita").catch(()=>{}); },[]);
+  // Ping de visita — conta 1×/dia por navegador, sem guardar IP (lado do servidor).
+  // Envia de onde a pessoa veio, a etiqueta utm_source do link, a página de entrada
+  // e o sinal de navegador automatizado; o servidor só guarda a classificação.
+  useEffect(()=>{
+    let qs = "";
+    try {
+      const u = new URLSearchParams(window.location.search);
+      qs = "?" + new URLSearchParams({
+        r: (document.referrer || "").slice(0, 300),
+        u: u.get("utm_source") || "",
+        p: window.location.pathname,
+        w: navigator.webdriver ? "1" : "0",
+      }).toString();
+    } catch {}
+    fetch("/api/visita" + qs).catch(()=>{});
+  },[]);
 
   const add    = useCallback(art=>setCol(p=>{if(p.find(a=>a.id===art.id))return p;const n=[art,...p];saveCol(n);return n;}),[]);
   const remove = useCallback(id=>setCol(p=>{const n=p.filter(a=>a.id!==id);saveCol(n);return n;}),[]);
