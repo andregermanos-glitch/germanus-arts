@@ -30,21 +30,39 @@ function montarTriagem(app, pool) {
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
-  // publicar (libera para o site)
+  // { id } ou { ids: [...] } (até 500)
+  const idsDe = (b) => (Array.isArray(b?.ids) ? b.ids : b?.id ? [b.id] : []).map(String).filter(Boolean).slice(0, 500);
+
+  // publicar (libera para o site): direitos 🟢 por decisão sua. Só vai ao site quem
+  // tem ala; sem ala, fica verde na Entrada e sobe quando a ala for aceita no /agente.
   app.post("/api/triagem/publicar", async (req, res) => {
     try {
-      const { id } = req.body || {};
-      await pool.query(`UPDATE artworks SET status='publicada', triagem='verde' WHERE id=$1`, [id]);
-      res.json({ ok: true });
+      const ids = idsDe(req.body);
+      if (!ids.length) return res.status(400).json({ error: "nenhuma obra" });
+      const alas = Object.keys(require("./agente_alas").ALAS);
+      const pub = await pool.query(
+        `UPDATE artworks SET status='publicada', triagem='verde'
+          WHERE id = ANY($1::text[]) AND ala_id = ANY($2::text[]) AND image_url IS NOT NULL AND image_url<>''`, [ids, alas]);
+      const ver = await pool.query(
+        `UPDATE artworks SET triagem='verde'
+          WHERE id = ANY($1::text[]) AND COALESCE(status,'publicada')<>'publicada'`, [ids]);
+      res.json({ ok: true, publicadas: pub.rowCount, sem_ala: ver.rowCount });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
-  // arquivar (descarta do site, mantém no banco)
+  // arquivar (descarta do site, mantém no banco); obras de exposição não são tocadas
   app.post("/api/triagem/arquivar", async (req, res) => {
     try {
-      const { id } = req.body || {};
-      await pool.query(`UPDATE artworks SET status='arquivada' WHERE id=$1`, [id]);
-      res.json({ ok: true });
+      const ids = idsDe(req.body);
+      if (!ids.length) return res.status(400).json({ error: "nenhuma obra" });
+      let r;
+      try {
+        r = await pool.query(`UPDATE artworks SET status='arquivada' WHERE id = ANY($1::text[])
+                                AND NOT EXISTS (SELECT 1 FROM colecao_obras co WHERE co.obra_id=artworks.id)`, [ids]);
+      } catch {
+        r = await pool.query(`UPDATE artworks SET status='arquivada' WHERE id = ANY($1::text[])`, [ids]);
+      }
+      res.json({ ok: true, arquivadas: r.rowCount });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
@@ -72,7 +90,7 @@ function montarTriagem(app, pool) {
         `SELECT id,title,artist,date,triagem,image_url,museum
            FROM artworks WHERE ${filtro}
           ORDER BY triagem DESC, indexed_at ASC
-          LIMIT 24 OFFSET ${offset}`, params
+          LIMIT 100 OFFSET ${offset}`, params
       );
       const tot = await pool.query(
         `SELECT COUNT(*) FILTER (WHERE triagem='amarelo') AS amarelo,
@@ -163,7 +181,7 @@ let faixaAtual = null, offset = 0;
 
 function card(o){
   const t = (o.triagem||'amarelo');
-  return \`<div class="card" id="card_\${o.id}">
+  return \`<div class="card" id="card_\${o.id}" data-sel-id="\${o.id}">
     <img src="\${o.image_url||''}" onerror="this.style.opacity=.2">
     <div class="b">
       <span class="tag \${t}">\${t==='vermelho'?'🔴 risco':'🟡 verificar'}</span>
@@ -198,7 +216,7 @@ async function mais(){
   document.getElementById('c_v').textContent = d.vermelho||0;
   document.getElementById('grid').insertAdjacentHTML('beforeend', (d.obras||[]).map(card).join(''));
   offset += (d.obras||[]).length;
-  document.getElementById('more').style.display = (d.obras||[]).length>=24 ? 'block' : 'none';
+  document.getElementById('more').style.display = (d.obras||[]).length>=100 ? 'block' : 'none';
 }
 function msg(id,txt){ const e=document.getElementById('ms_'+id); if(e) e.textContent=txt; }
 function some(id){ const c=document.getElementById('card_'+id); if(c){ c.style.opacity=.3; setTimeout(()=>c.remove(),400);} }
@@ -261,10 +279,10 @@ async function maisSug(){
     const d=await apiLote(conf?'/api/triagem/lote/conferir?offset='+sugOff:'/api/triagem/lote/sugestoes?faixa='+sugFaixa+'&offset='+sugOff);
     if(conf && !sugOff && !(d.obras||[]).length) document.getElementById('l_res').innerHTML='<p style="color:#777;padding:6px 0">Nenhuma obra publicada pelo lote com data posterior à morte do artista.</p>';
     document.getElementById('l_res').insertAdjacentHTML('beforeend',(d.obras||[]).map(r=>
-      '<div data-id="'+escL(r.id)+'" style="display:flex;gap:8px;padding:5px 0;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
+      '<div data-id="'+escL(r.id)+'" data-sel-id="'+escL(r.id)+'" style="display:flex;gap:8px;padding:5px 0 5px 40px;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
       '<div><span style="color:'+(conf?'#e0a23a':corF[sugFaixa])+'">●</span> '+escL(r.titulo)+' — <span style="color:#999">'+escL(r.artista)+'</span>'+(r.data?' · '+escL(r.data):'')+
       '<br><span style="color:#777">'+escL(r.motivo)+'</span>'+(conf?' <button onclick="arquivarConf(\\''+escL(r.id).replace(/'/g,'')+'\\',this)" style="margin-left:6px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button>':'')+'</div></div>').join(''));
-    sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=50?'inline-block':'none';
+    sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=100?'inline-block':'none';
   }catch(e){ alert(e.message); } }
 let npOnde='entrada', npOff=0, npLote=null;
 async function statusNP(){ try{ const d=await apiLote('/api/triagem/naopintura/contagem');
@@ -275,11 +293,11 @@ async function verNP(onde){ npOnde=onde; npOff=0; document.getElementById('np_re
 async function maisNP(){ try{ const d=await apiLote('/api/triagem/naopintura/lista?onde='+npOnde+'&offset='+npOff);
   if(!npOff && !(d.obras||[]).length) document.getElementById('np_res').innerHTML='<p style="color:#777">Nada aqui.</p>';
   document.getElementById('np_res').insertAdjacentHTML('beforeend',(d.obras||[]).map(r=>
-    '<div data-np="'+escL(r.id)+'" style="background:#111;border:1px solid #222;border-radius:6px;overflow:hidden;font-size:11px">'+
+    '<div data-np="'+escL(r.id)+'" data-sel-id="'+escL(r.id)+'" style="background:#111;border:1px solid #222;border-radius:6px;overflow:hidden;font-size:11px">'+
     '<a href="'+escL(r.image_url)+'" target="_blank" rel="noopener"><img src="'+escL(r.image_url)+'" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:contain;background:#000;display:block" onerror="this.style.opacity=.2"></a>'+
     '<div style="padding:5px 6px;color:#bbb">'+escL(r.titulo).slice(0,70)+'<br><span style="color:#e0a23a">'+escL(r.motivo)+'</span>'+
     '<br><button onclick="arquivarNP(this)" style="margin-top:4px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button></div></div>').join(''));
-  npOff+=(d.obras||[]).length; document.getElementById('np_mais').style.display=(d.obras||[]).length>=60?'inline-block':'none';
+  npOff+=(d.obras||[]).length; document.getElementById('np_mais').style.display=(d.obras||[]).length>=100?'inline-block':'none';
 }catch(e){ alert(e.message); } }
 async function arquivarNP(btn){ const box=btn.closest('[data-np]');
   try{ const d=await apiLote('/api/triagem/naopintura/arquivar',{method:'POST',body:JSON.stringify({ids:[box.dataset.np]})});
@@ -293,6 +311,29 @@ async function desfazerNP(){ if(!npLote||!confirm('Desfazer o último arquivamen
     alert(d.restauradas+' obras restauradas.'); statusNP(); }catch(e){ alert(e.message); } }
 try{ if(localStorage.getItem('germ_senha')){ acompanhar(); statusNP(); } }catch(e){}
 carregar(null);
+</script>
+<script src="/admin/selecao.js"></script>
+<script>
+Selecao.iniciar({ acoes: [
+  { rotulo: 'Publicar', classe: 'ouro',
+    fazer: function(ids){
+      return Selecao.emLotes(ids, 500, function(p){ return post('/api/triagem/publicar', { ids: p }); }).then(function(rs){
+        var pub = 0, sem = 0;
+        rs.forEach(function(r){ if (r.error) throw new Error(r.error); pub += r.publicadas || 0; sem += r.sem_ala || 0; });
+        try { acompanhar(); statusNP(); } catch(e){}
+        return { msg: pub + ' publicadas' + (sem ? ' · ' + sem + ' ficaram verdes na Entrada (sem ala ainda)' : '') };
+      });
+    } },
+  { rotulo: 'Arquivar', classe: 'perigo',
+    confirmar: function(n){ return 'Arquivar ' + n + ' obra(s)? Saem do site e ficam no banco (obras de exposição não são tocadas).'; },
+    fazer: function(ids){
+      return Selecao.emLotes(ids, 500, function(p){ return post('/api/triagem/arquivar', { ids: p }); }).then(function(rs){
+        var n = 0; rs.forEach(function(r){ if (r.error) throw new Error(r.error); n += r.arquivadas || 0; });
+        try { acompanhar(); statusNP(); } catch(e){}
+        return { msg: n + ' arquivadas' };
+      });
+    } },
+] });
 </script>
 </body></html>`);
   });

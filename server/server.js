@@ -40,6 +40,7 @@ const pool = new Pool({
 
 // ─── Administração: tranca as páginas e rotas de gestão (antes de qualquer rota)
 require("./admin").montarAdmin(app, pool);
+require("./selecao").montarSelecao(app);   // /admin/selecao.js — seleção em bloco das páginas de gestão
 
 // ─── Constantes ──────────────────────────────────────────────────────────────
 const KEYS = {

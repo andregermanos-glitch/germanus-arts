@@ -74,8 +74,7 @@ function card(o, aba, rotulos) {
        <button onclick="abrirEditor('${esc(o.id)}')">✎ corrigir ficha à mão</button>
        <button onclick="testar('${esc(o.id)}',this)">🔎 testar fonte</button>`
     : temProposta
-    ? `<label class="sel"><input type="checkbox" class="chk" value="${esc(o.id)}"> selecionar</label>
-       <button class="ok" onclick="aceitar(['${esc(o.id)}'],this)">✓ aceitar</button>
+    ? `<button class="ok" onclick="aceitar(['${esc(o.id)}'],this)">✓ aceitar</button>
        <button onclick="abrirEditor('${esc(o.id)}')">✎ editar</button>
        <button class="no" onclick="rejeitar(['${esc(o.id)}'],this)">✗ rejeitar</button>`
     : aceita
@@ -84,7 +83,8 @@ function card(o, aba, rotulos) {
       : `<button onclick="abrirEditor('${esc(o.id)}')">✎ corrigir à mão</button>
          <button onclick="testar('${esc(o.id)}',this)">🔎 testar fonte</button>`;
 
-  return `<div class="card" id="c_${esc(o.id)}">
+  const selecionavel = aba === "imagem" || temProposta;
+  return `<div class="card" id="c_${esc(o.id)}"${selecionavel ? ` data-sel-id="${esc(o.id)}"` : ""}>
     <div class="img ${comparar ? "duas" : ""}"><a href="${esc(o.hd_url || o.image_url)}" target="_blank" rel="noreferrer">
       ${comparar ? `<small>guardada no site</small>` : ""}
       <img src="${esc(thumb(o.image_url))}" loading="lazy" alt="" onerror="this.parentElement.parentElement.classList.add('err')"></a>
@@ -241,9 +241,7 @@ ${temEuropeana ? "" : `<div class="aviso">EUROPEANA_KEY não encontrada: as obra
 <div class="abas">${abas}</div>
 
 ${(aba === "alta" || aba === "media") && total ? `<div class="lote">
-  <button onclick="marcarTodas()">marcar todas da página</button>
-  <button class="ok" onclick="aceitarSel()">✓ aceitar marcadas</button>
-  <button class="no" onclick="rejeitarSel()">✗ rejeitar marcadas</button>
+  <span>Marque as fichas na caixa do canto; a barra de baixo aceita ou rejeita em bloco.</span>
   ${aba === "alta" ? `<button class="ok" onclick="aceitarTodasAlta()">✓ aceitar TODAS de alta confiança (${n(contagem.alta)})</button>` : ""}
 </div>` : ""}
 ${aba === "erro" || aba === "sem_fonte" || aba === "rejeitada" || aba === "ok" ? `<div class="lote">
@@ -357,6 +355,27 @@ async function acompanhar(){
   }catch(e){}
 }
 acompanhar();
+</script>
+<script src="/admin/selecao.js"></script>
+<script>
+(function(){
+  var ABA = ${JSON.stringify(aba)};
+  if (!document.querySelector('[data-sel-id]')) return;
+  function lote(url, ids){ return Selecao.emLotes(ids, 300, function(p){ return post(url, { ids: p }); }); }
+  var acoes = ABA === 'imagem' ? [
+    { rotulo: '✓ A imagem está certa', classe: 'ouro',
+      fazer: function(ids){ return lote('/api/fichas/imagem_ok', ids).then(function(){ return { msg: ids.length + ' confirmadas' }; }); } },
+    { rotulo: '↩ Mandar para a Entrada', classe: 'perigo',
+      confirmar: function(n){ return 'Tirar ' + n + ' obra(s) da ala e devolver para a Entrada?'; },
+      fazer: function(ids){ return lote('/api/fichas/para_entrada', ids).then(function(){ return { msg: ids.length + ' devolvidas à Entrada' }; }); } },
+  ] : [
+    { rotulo: '✓ Aceitar fichas', classe: 'ouro',
+      fazer: function(ids){ return lote('/api/fichas/aceitar', ids).then(function(){ return { msg: ids.length + ' fichas aceitas' }; }); } },
+    { rotulo: '✗ Rejeitar', classe: 'perigo',
+      fazer: function(ids){ return lote('/api/fichas/rejeitar', ids).then(function(){ return { msg: ids.length + ' rejeitadas' }; }); } },
+  ];
+  Selecao.iniciar({ acoes: acoes });
+})();
 </script>
 </body></html>`;
 }
