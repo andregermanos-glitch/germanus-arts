@@ -38,6 +38,9 @@ const pool = new Pool({
   ssl: { rejectUnauthorized: false }
 });
 
+// ─── Administração: tranca as páginas e rotas de gestão (antes de qualquer rota)
+require("./admin").montarAdmin(app, pool);
+
 // ─── Constantes ──────────────────────────────────────────────────────────────
 const KEYS = {
   rijks:     process.env.RIJKS_KEY     || "",
