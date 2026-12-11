@@ -219,6 +219,40 @@ async function chamarGemini(system, parts) {
   return JSON.parse(texto);
 }
 
+// ─── Sugestão avulsa (usada pela Curadoria 2) ────────────────────────────────
+// Mesmo prompt, mesmos critérios e exemplos; não grava nada em artworks.
+// o = { source, title, artist, date, medium, museum, description, image_url }
+async function sistemaAlas(pool) { return instrucoes(await exemplos(pool)); }
+
+async function sugerirAla(o, system) {
+  const img = await imagemParaModelo(o);
+  const ficha = [
+    `Título: ${o.title || "(sem título)"}`,
+    `Artista: ${o.artist || "(desconhecido)"}`,
+    `Data: ${o.date || "?"}`,
+    o.medium ? `Técnica: ${o.medium}` : "",
+    o.museum ? `Museu: ${o.museum}` : "",
+    o.description ? `Descrição do museu: ${String(o.description).slice(0, 600)}` : "",
+    img ? "" : "ATENÇÃO: a imagem não pôde ser carregada — decida só pela ficha e baixe a confiança.",
+  ].filter(Boolean).join("\n");
+  const parts = [{ text: ficha }];
+  if (img) parts.push({ inline_data: { mime_type: img.mime, data: img.data } });
+
+  const res = await chamarGemini(system, parts);
+  const ala  = IDS.includes(res.ala)  ? res.ala  : null;
+  let   ala2 = IDS.includes(res.ala2) ? res.ala2 : null;
+  if (ala2 === ala) ala2 = null;
+  let conf = Math.max(0, Math.min(1, Number(res.confianca) || 0));
+  if (!img) conf = Math.min(conf, 0.5);
+  if (!ala) throw new Error("resposta sem ala válida");
+  return {
+    ala, ala2, confianca: conf,
+    motivo: String(res.motivo || "").slice(0, 300),
+    tipo: ["pintura","desenho","gravura","fotografia","outro"].includes(res.tipo) ? res.tipo : "outro",
+    modelo: MODELO + (img ? "" : " (sem imagem)"),
+  };
+}
+
 // ─── Classificar uma obra ────────────────────────────────────────────────────
 async function classificar(pool, o, system) {
   const img = await imagemParaModelo(o);
@@ -1156,4 +1190,4 @@ async function acompanhar(){var t=setInterval(async function(){var rodando=await
 remessas(); status().then(function(r){carregar(); if(r) acompanhar()});
 </script></body></html>`;
 
-module.exports = { montarAgenteAlas, ALAS, miniatura };
+module.exports = { montarAgenteAlas, ALAS, miniatura, sistemaAlas, sugerirAla };
