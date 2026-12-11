@@ -296,4 +296,11 @@ ver();
   console.log("📏 Medidor montado — painel em /medidor");
 }
 
-module.exports = { montarMedidor };
+// mede uma lista avulsa de obras ({ id, url_medir }), em pequenos grupos paralelos
+async function medirLista(pool, obras) {
+  for (let i = 0; i < obras.length; i += PARALELO) {
+    await Promise.all(obras.slice(i, i + PARALELO).map(o => medirUma(pool, o)));
+  }
+}
+
+module.exports = { montarMedidor, medirLista };

@@ -755,7 +755,7 @@ function ZoomBtn({ children, onClick, close, rotulo }) {
 }
 
 // ─── Card de obra ─────────────────────────────────────────────────────────────
-function Card({ art, onAdd, onRemove, inCollection, onNavigate, onZoom, t, lang="en" }) {
+function Card({ art, onAdd, onRemove, inCollection, onNavigate, onZoom, onMorta, t, lang="en" }) {
   const [open,setOpen]    = useState(false);
   const [imgErr,setImgErr]= useState(false);
   const [imgOk,setImgOk]  = useState(false);
@@ -772,7 +772,7 @@ function Card({ art, onAdd, onRemove, inCollection, onNavigate, onZoom, t, lang=
         {art.imageUrl&&!imgErr?(
           <>
             {!imgOk&&<div style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", background:"#f2f0eb" }}><div style={{ width:20, height:20, border:"2px solid #ddd", borderTopColor:"#888", borderRadius:"50%", animation:"spin 1s linear infinite" }}/></div>}
-            <img src={art.imageUrl} alt={art.title} className="artwork-card__img" onClick={()=>onZoom?onZoom():setZoom(true)} loading="lazy" decoding="async" style={{ opacity:imgOk?1:0, transition:"opacity .3s", cursor:"zoom-in" }} onLoad={()=>setImgOk(true)} onError={()=>{ setImgErr(true); fetch("/api/obra/imagem-morta",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:art.id})}).catch(()=>{}); }}/>
+            <img src={art.imageUrl} alt={art.title} className="artwork-card__img" onClick={()=>onZoom?onZoom():setZoom(true)} loading="lazy" decoding="async" style={{ opacity:imgOk?1:0, transition:"opacity .3s", cursor:"zoom-in" }} onLoad={()=>setImgOk(true)} onError={()=>{ setImgErr(true); fetch("/api/obra/imagem-morta",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:art.id})}).catch(()=>{}); onMorta&&onMorta(art.id); }}/>
           </>
         ):(
           <div className="artwork-card__placeholder" style={{ display:"flex", flexDirection:"column", alignItems:"center", gap:6, padding:12, textAlign:"center" }}>
@@ -965,6 +965,13 @@ export default function App() {
   const [galTotal,setGalTotal] = useState(0);
   const [buscaTotal,setBuscaTotal] = useState(0); // total real da busca por texto
   const [zoomIdx,setZoomIdx] = useState(-1); // obra aberta no visor ampliado (-1 = fechado)
+  // obra cuja imagem não carrega sai da lista na hora (busca e alas); o aviso ao servidor continua
+  const tirarMorta = id => {
+    const i = results.findIndex(x => x.id === id);
+    if (i < 0) return;
+    setRes(r => r.filter(x => x.id !== id));
+    setZoomIdx(z => (z > i ? z - 1 : z === i ? -1 : z));
+  };
   const [loadingMore,setLoadingMore] = useState(false);
 
   useEffect(()=>{ setCol(loadCol()); },[]);
@@ -1164,7 +1171,7 @@ export default function App() {
 
             {results.length>0&&(
               <div className="artworks-grid" style={{ display:"grid",gap:18 }}>
-                {results.map((a,i)=><Card key={a.id} art={a} lang={lang} onAdd={add} inCollection={ids.has(a.id)} onNavigate={navigate} onZoom={()=>setZoomIdx(i)} t={t}/>)}
+                {results.map((a,i)=><Card key={a.id} art={a} lang={lang} onAdd={add} inCollection={ids.has(a.id)} onNavigate={navigate} onZoom={()=>setZoomIdx(i)} onMorta={tirarMorta} t={t}/>)}
               </div>
             )}
 

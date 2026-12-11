@@ -52,12 +52,12 @@ function autenticado(req) {
 // Páginas de gestão (e suas subrotas)
 const PAGINAS = ["/banco", "/censo", "/agente", "/atendente", "/curadoria", "/curadoria2", "/fichas",
                  "/triagem", "/enriquecimento", "/europeana", "/museus", "/medidor", "/consulta",
-                 "/noticias-admin", "/colecoes"];
+                 "/noticias-admin", "/colecoes", "/duplicatas"];
 // APIs de gestão: prefixos (tudo abaixo deles) e caminhos exatos
 const API_PREFIXOS = ["/api/admin/", "/api/agente/", "/api/curadoria/", "/api/curadoria2/", "/api/fichas/",
   "/api/triagem/", "/api/enriquecer/", "/api/europeana/", "/api/museus/", "/api/medidor/",
   "/api/consulta/", "/api/hd/", "/api/importar/", "/api/carregar/", "/api/cache/", "/api/semeador/",
-  "/api/commons/", "/api/r2/", "/api/noticias/", "/api/paginas/", "/api/colecoes/",
+  "/api/commons/", "/api/r2/", "/api/duplicatas/", "/api/noticias/", "/api/paginas/", "/api/colecoes/",
   "/api/atendente/verbete", "/api/atendente/perguntas"];
 const API_EXATAS = new Set(["/api/censo", "/api/visitas", "/api/obra/mortas"]);
 // exceções dentro dos prefixos acima (públicas ou de entrada)
@@ -91,7 +91,7 @@ function falhou(ip) {
 // ─── Abas ────────────────────────────────────────────────────────────────────
 const ABAS = [
   ["Acervo", [["curadoria2", "Curadoria 2", "/curadoria2"], ["curadoria", "Curadoria", "/curadoria"],
-              ["agente", "Agente de alas", "/agente"], ["fichas", "Fichas", "/fichas"],
+              ["agente", "Agente de alas", "/agente"], ["fichas", "Fichas", "/fichas"], ["duplicatas", "Duplicatas", "/duplicatas"],
               ["triagem", "Triagem", "/triagem"], ["colecoes", "Exposições", "/colecoes"],
               ["enriquecimento", "Enriquecimento", "/enriquecimento"]]],
   ["Importação", [["europeana", "Europeana", "/europeana"], ["museus", "Museus", "/museus"]]],

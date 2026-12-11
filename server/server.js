@@ -1148,7 +1148,8 @@ require("./censo").montarCenso(app, pool);
 require("./consulta").montarConsulta(app, pool);
 require("./triagem_lote").montarTriagemLote(app, pool);
 require("./compartilhar").montarCompartilhar(app, pool); // /exposicao/<slug> + cartões de pré-visualização
-require("./curadoria2").montarCuradoria2(app, pool);  // /curadoria2 — importação limpa (Museu Paulista), sem IA
+require("./curadoria2").montarCuradoria2(app, pool);
+require("./duplicatas").montarDuplicatas(app, pool);   // /duplicatas — uma pintura, uma ficha  // /curadoria2 — importação limpa (Museu Paulista), sem IA
 // ─── Frontend estático ────────────────────────────────────────────────────────
 const distPath = path.join(__dirname, "../dist");
 app.use(express.static(distPath));
