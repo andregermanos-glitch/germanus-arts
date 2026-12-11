@@ -113,10 +113,25 @@ const FONTES = {
     rotulos: ["Museu Imperial"],
     fotoOficial: /museu imperial|ibram|google art project/i,
   },
+  // Google Art Project: o Commons guarda, por museu, as reproduções em altíssima
+  // resolução que o Google fez com os museus parceiros (categoria-raiz abaixo,
+  // uma subcategoria por museu). Escolhe-se UM museu por vez, como na Europeana.
+  // Só entram pinturas: confirmadas pelo Wikidata (obra com P18 = o arquivo e
+  // P31 = pintura) ou, quando o arquivo não está ligado ao Wikidata, pelas
+  // categorias do Commons (pintura sim; gravura, desenho, foto, aquarela não).
+  google_art_project: {
+    tipo: "gap",
+    nome: "Google Art Project — por museu (Commons)",
+    credito: "reprodução: Google Art Project",
+    prefixo: "gap_",
+    raiz: "Google Art Project works by collection",
+    limite: 6000,
+    fotoOficial: /google art project/i,
+  },
 };
 
 let job = { rodando: false, fonte: null, etapa: "", achadas: 0, gravadas: 0,
-            abaixo: 0, sem_imagem: 0, erro: null, inicio: null, fim: null };
+            abaixo: 0, sem_imagem: 0, nao_pintura: 0, erro: null, inicio: null, fim: null };
 
 const pausa = ms => new Promise(r => setTimeout(r, ms));
 const agora = () => Math.floor(Date.now() / 1000);
@@ -249,7 +264,12 @@ function semaforo(o) { return semaforoDe([...o.autores.values()], ano(o.data)); 
 // ─── Gravação comum ──────────────────────────────────────────────────────────
 async function gravar(pool, chave, f, r, minimo) {
   if (Math.max(r.largura, r.altura) < minimo) job.abaixo++;
-  const credito = [f.credito, r.foto ? "foto: " + r.foto : "", r.licenca || ""].filter(Boolean).join(" · ");
+  const museu = r.museu || f.museu || "";
+  // nas fontes de museu brasileiro o crédito-base já nomeia o acervo; no Google
+  // Art Project o acervo muda a cada obra, então vem primeiro o museu que a guarda
+  const credito = (f.tipo === "gap"
+    ? [museu, f.credito, r.licenca || ""]
+    : [f.credito, r.foto ? "foto: " + r.foto : "", r.licenca || ""]).filter(Boolean).join(" · ");
   const hd = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(r.arquivo.replace(/ /g, "_"))}?width=${LARGURA_HD}`;
   try {
     await pool.query(
@@ -272,7 +292,7 @@ async function gravar(pool, chave, f, r, minimo) {
        r.morte || null, r.anoObra ? String(r.anoObra) : "", r.anoObra || null, r.tecnica || "", r.dims || "",
        r.inv || "", r.arquivo, r.tela, hd, r.pagina, r.largura, r.altura, r.licenca, r.licenca_url, r.foto || "",
        credito, f.fotoOficial.test([r.foto, r.creditoCommons, r.arquivo].join(" ")),
-       /digital representation of 2D work/i.test(r.categorias || ""), r.triagem, f.museu, agora()]);
+       /digital representation of 2D work/i.test(r.categorias || ""), r.triagem, museu, agora()]);
     job.gravadas++;
   } catch (e) { job.erro = "SQL: " + e.message; }
 }
@@ -412,13 +432,231 @@ async function importarCommons(pool, chave, f, minimo) {
   }
 }
 
+// ─── Modo Google Art Project (uma coleção do Commons por vez) ────────────────
+async function commonsGet(params) {
+  const u = new URL(COMMONS);
+  for (const [k, v] of Object.entries({ format: "json", ...params })) u.searchParams.set(k, v);
+  const r = await fetch(u, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) throw new Error("Commons HTTP " + r.status);
+  return r.json();
+}
+
+// Lista de museus (subcategorias da raiz), com o nº de arquivos de cada.
+// Guardada por 24 h: a lista muda pouco e evita consultar o Commons a cada clique.
+let cacheColecoes = { em: 0, lista: [] };
+async function colecoesGap(f) {
+  if (cacheColecoes.lista.length && agora() - cacheColecoes.em < 86400) return cacheColecoes.lista;
+  const lista = [];
+  let cont = null, guarda = 0;
+  do {
+    const d = await commonsGet({ action: "query", generator: "categorymembers",
+      gcmtitle: "Category:" + f.raiz, gcmtype: "subcat", gcmlimit: "500",
+      prop: "categoryinfo", ...(cont ? { gcmcontinue: cont } : {}) });
+    for (const pg of Object.values(d.query?.pages || {})) {
+      const cat = (pg.title || "").replace(/^Category:/, "");
+      lista.push({ categoria: cat,
+                   museu: cat.replace(/^Google Art Project works (in|at|from|by) /i, "").trim(),
+                   arquivos: pg.categoryinfo?.files || 0, subcats: pg.categoryinfo?.subcats || 0 });
+    }
+    cont = d.continue?.gcmcontinue || null;
+    await pausa(300);
+  } while (cont && ++guarda < 20);
+  lista.sort((a, b) => a.museu.localeCompare(b.museu));
+  cacheColecoes = { em: agora(), lista };
+  return lista;
+}
+
+// Arquivos de uma categoria (paginado), com tamanho, licença e metadados.
+async function arquivosDaCategoria(categoria, limite, acumulado) {
+  let cont = null, guarda = 0;
+  while (acumulado.size < limite && guarda++ < 400) {
+    let d;
+    try {
+      d = await commonsGet({ action: "query", generator: "categorymembers",
+        gcmtitle: "Category:" + categoria, gcmtype: "file", gcmlimit: "50",
+        ...(cont ? { gcmcontinue: cont } : {}),
+        prop: "imageinfo", iiprop: "url|size|mime|extmetadata", iiurlwidth: String(LARGURA_TELA),
+        iiextmetadatafilter: "ObjectName|Artist|DateTimeOriginal|Credit|LicenseShortName|LicenseUrl|UsageTerms|Categories|ImageDescription" });
+    } catch (e) { job.erro = e.message; await pausa(3000); if (guarda > 3 && !cont) break; continue; }
+    for (const pg of Object.values(d.query?.pages || {})) acumulado.set(pg.pageid, pg);
+    job.achadas = acumulado.size;
+    cont = d.continue?.gcmcontinue || null;
+    if (!cont) break;
+    await pausa(500);
+  }
+}
+
+// Endereço do arquivo como o Wikidata o grava em P18: espaços viram %20 e o resto
+// segue a codificação estrita de URI (parênteses e vírgulas também codificados).
+function iriCommons(nome) {
+  const cod = encodeURIComponent(nome.replace(/_/g, " "))
+    .replace(/[!'()*]/g, c => "%" + c.charCodeAt(0).toString(16).toUpperCase());
+  return "http://commons.wikimedia.org/wiki/Special:FilePath/" + cod;
+}
+
+// Para cada arquivo, a obra do Wikidata que o usa como imagem (P18), se houver.
+async function obrasPorArquivo(arquivos) {
+  const out = new Map();
+  for (let i = 0; i < arquivos.length; i += 40) {
+    const lote = arquivos.slice(i, i + 40);
+    const valores = lote.map(a => `("${a.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}" <${iriCommons(a)}>)`).join(" ");
+    const q = `
+SELECT ?arq ?obra ?obraLabel ?autor ?autorLabel ?morte ?data ?inv ?tecnicaLabel ?alt ?larg ?colLabel ?pintura WHERE {
+  VALUES (?arq ?img) { ${valores} }
+  ?obra wdt:P18 ?img .
+  BIND(EXISTS { ?obra wdt:P31/wdt:P279* wd:Q3305213 } AS ?pintura)
+  OPTIONAL { ?obra wdt:P170 ?autor . OPTIONAL { ?autor wdt:P570 ?morte } }
+  OPTIONAL { ?obra wdt:P571 ?data }
+  OPTIONAL { ?obra wdt:P217 ?inv }
+  OPTIONAL { ?obra wdt:P186 ?tecnica }
+  OPTIONAL { ?obra wdt:P2048 ?alt }
+  OPTIONAL { ?obra wdt:P2049 ?larg }
+  OPTIONAL { ?obra wdt:P195 ?col }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,pt-br,en,fr,es,it,de,nl". }
+}`;
+    try {
+      const r = await fetch(SPARQL, {
+        method: "POST",
+        headers: { "User-Agent": UA, "Accept": "application/sparql-results+json",
+                   "Content-Type": "application/x-www-form-urlencoded" },
+        body: "query=" + encodeURIComponent(q), signal: AbortSignal.timeout(60000),
+      });
+      if (!r.ok) throw new Error("Wikidata HTTP " + r.status);
+      const d = await r.json();
+      for (const l of d.results?.bindings || []) {
+        const arq = l.arq?.value; const qid = (l.obra?.value || "").split("/").pop();
+        if (!arq || !qid) continue;
+        let o = out.get(arq);
+        if (!o) {
+          o = { qid, titulo: l.obraLabel?.value || "", autores: new Map(), data: l.data?.value || "",
+                inv: l.inv?.value || "", tecnicas: new Set(), alt: l.alt?.value || "", larg: l.larg?.value || "",
+                colecoes: new Set(), pintura: false };
+          out.set(arq, o);
+        }
+        if (l.pintura?.value === "true") o.pintura = true;
+        if (l.autor?.value) {
+          const aq = l.autor.value.split("/").pop();
+          const prev = o.autores.get(aq) || { nome: l.autorLabel?.value || "", morte: null };
+          const m = ano(l.morte?.value);
+          if (m && (!prev.morte || m > prev.morte)) prev.morte = m;
+          o.autores.set(aq, prev);
+        }
+        if (l.tecnicaLabel?.value && !/^Q\d+$/.test(l.tecnicaLabel.value)) o.tecnicas.add(l.tecnicaLabel.value);
+        if (l.colLabel?.value && !/^Q\d+$/.test(l.colLabel.value)) o.colecoes.add(l.colLabel.value);
+      }
+    } catch (e) { job.erro = e.message; }
+    await pausa(500);
+  }
+  return out;
+}
+
+// Sem obra no Wikidata, decide pelas categorias e pela descrição do arquivo.
+const SIM_PINTURA = /paint|oil on|on canvas|on panel|tempera|[óo]leo|pintura|peinture|pittura|gem[äa]lde|schilderij/i;
+const NAO_PINTURA = /\b(prints?|engravings?|etchings?|lithograph\w*|woodcuts?|photograph\w*|stereograph\w*|drawings?|watercolou?rs?|sculptures?|manuscripts?|textiles?|ceramics?|coins?|aquarel\w*)\b/i;
+function pareceP(categorias, descricao) {
+  const t = categorias + " " + descricao;
+  return SIM_PINTURA.test(t) && !NAO_PINTURA.test(categorias);
+}
+
+function tituloDoArquivo(arquivo, autor) {
+  let t = arquivo.replace(/\.\w+$/, "").replace(/\s*-\s*Google Art Project.*$/i, "").replace(/\s*\(cropped\)/i, "");
+  const partes = t.split(/\s+-\s+/);
+  if (partes.length > 1 && autor && partes[0].toLowerCase().includes(autor.split(" ").pop().toLowerCase())) partes.shift();
+  return partes.join(" - ").trim();
+}
+
+async function importarGap(pool, chave, f, minimo, colecao) {
+  const lista = await colecoesGap(f);
+  const escolhida = lista.find(c => c.categoria === colecao);
+  if (!escolhida) throw new Error("museu não encontrado na lista do Google Art Project");
+  job.fonte = f.nome + " · " + escolhida.museu;
+
+  job.etapa = "listando os arquivos do museu no Commons";
+  const paginas = new Map();
+  await arquivosDaCategoria(escolhida.categoria, f.limite, paginas);
+  // alguns museus têm subcategorias (por artista, por sala): desce um nível
+  if (escolhida.subcats && paginas.size < f.limite) {
+    try {
+      const d = await commonsGet({ action: "query", list: "categorymembers",
+        cmtitle: "Category:" + escolhida.categoria, cmtype: "subcat", cmlimit: "200" });
+      for (const m of d.query?.categorymembers || []) {
+        if (paginas.size >= f.limite) break;
+        await arquivosDaCategoria(m.title.replace(/^Category:/, ""), f.limite, paginas);
+      }
+    } catch (e) { job.erro = e.message; }
+  }
+
+  const validas = [];
+  for (const pg of paginas.values()) {
+    const ii = pg.imageinfo?.[0];
+    if (!ii || !/^image\//.test(ii.mime || "") || !(ii.thumburl || ii.url)) { job.sem_imagem++; continue; }
+    validas.push({ pg, ii, arquivo: (pg.title || "").replace(/^File:/, "") });
+  }
+
+  job.etapa = "conferindo no Wikidata quais arquivos são pinturas";
+  const wd = await obrasPorArquivo(validas.map(v => v.arquivo));
+
+  // monta os registros; a mesma pintura em dois arquivos → fica o maior
+  const porObra = new Map();
+  for (const { pg, ii, arquivo } of validas) {
+    const md = ii.extmetadata || {};
+    const categorias = String(md.Categories?.value || "");
+    const o = wd.get(arquivo);
+    if (o ? !o.pintura : !pareceP(categorias, limpar(md.ImageDescription?.value))) { job.nao_pintura++; continue; }
+
+    const comum = {
+      arquivo, tela: ii.thumburl || ii.url, pagina: ii.descriptionurl || "",
+      largura: ii.width || 0, altura: ii.height || 0,
+      licenca: limpar(md.LicenseShortName?.value || md.UsageTerms?.value), licenca_url: limpar(md.LicenseUrl?.value),
+      foto: "", creditoCommons: limpar(md.Credit?.value), categorias,
+    };
+    let reg;
+    if (o) {
+      const autores = [...o.autores.values()];
+      const autor = autores.map(a => a.nome).filter(Boolean).join(", ");
+      // título: o do registro do museu que veio com a reprodução; na falta, o do Wikidata
+      const tituloWd = /^Q\d+$/.test(o.titulo) ? "" : o.titulo;
+      reg = { ...comum, chaveObra: o.qid, qid: o.qid,
+        titulo: limpar(md.ObjectName?.value) || tituloWd || tituloDoArquivo(arquivo, autor),
+        autor, morte: autores.map(a => a.morte).filter(Boolean).sort().pop() || null,
+        anoObra: ano(o.data), tecnica: [...o.tecnicas].join(", "),
+        dims: o.alt && o.larg ? `${Math.round(+o.alt * 10) / 10} × ${Math.round(+o.larg * 10) / 10} cm` : "",
+        inv: o.inv, museu: [...o.colecoes][0] || escolhida.museu,
+        triagem: semaforoDe(autores, ano(o.data)) };
+    } else {
+      const art = lerArtista(md.Artist?.value);
+      const anoTxt = (limpar(md.DateTimeOriginal?.value).match(/1[2-9]\d\d/) || [])[0];
+      reg = { ...comum, chaveObra: String(pg.pageid), qid: null,
+        titulo: limpar(md.ObjectName?.value) || tituloDoArquivo(arquivo, art.nome),
+        autor: art.nome, morte: art.morte, anoObra: anoTxt ? parseInt(anoTxt, 10) : null,
+        tecnica: "", dims: "", inv: "", museu: escolhida.museu, triagem: null };
+    }
+    const prev = porObra.get(reg.chaveObra);
+    if (!prev || Math.max(reg.largura, reg.altura) > Math.max(prev.largura, prev.altura)) porObra.set(reg.chaveObra, reg);
+  }
+  const regs = [...porObra.values()];
+
+  job.etapa = "conferindo datas de morte dos autores no Wikidata";
+  const semData = regs.filter(r => !r.qid && !r.morte).map(r => r.autor);
+  const mortes = semData.length ? await mortesNoWikidata(semData) : new Map();
+  job.etapa = "gravando";
+  for (const r of regs) {
+    if (!r.qid) {
+      if (!r.morte && mortes.has(r.autor)) r.morte = mortes.get(r.autor);
+      r.triagem = semaforoDe([{ nome: r.autor, morte: r.morte }], r.anoObra);
+    }
+    await gravar(pool, chave, f, r, minimo);
+  }
+}
+
 // ─── Importação (segundo plano) ──────────────────────────────────────────────
-async function importar(pool, chave, minimo) {
+async function importar(pool, chave, minimo, colecao) {
   const f = FONTES[chave];
   job = { rodando: true, fonte: f.nome, etapa: "começando", achadas: 0, gravadas: 0,
-          abaixo: 0, sem_imagem: 0, erro: null, inicio: agora(), fim: null };
+          abaixo: 0, sem_imagem: 0, nao_pintura: 0, erro: null, inicio: agora(), fim: null };
   try {
     if (f.tipo === "commons") await importarCommons(pool, chave, f, minimo);
+    else if (f.tipo === "gap") await importarGap(pool, chave, f, minimo, colecao);
     else await importarWikidata(pool, chave, f, minimo);
     job.etapa = "concluída";
   } catch (e) {
@@ -435,12 +673,14 @@ async function publicar(pool, it, ala) {
     `INSERT INTO artworks
        (id,source,title,artist,date,medium,dimensions,origin,museum,description,credit,
         image_url,hd_url,external_url,ala_id,status,curado,triagem,image_cached_at,indexed_at)
-     VALUES ($1,'wikimedia_commons',$2,$3,$4,$5,$6,'Brasil',$7,'',$8,$9,$10,$11,$12,
+     VALUES ($1,'wikimedia_commons',$2,$3,$4,$5,$6,$14,$7,'',$8,$9,$10,$11,$12,
              'publicada',TRUE,$13,0,EXTRACT(EPOCH FROM NOW())::BIGINT)
      ON CONFLICT (id) DO UPDATE SET ala_id=EXCLUDED.ala_id, status='publicada', curado=TRUE`,
     [it.id, it.titulo, it.autor, it.data_txt || "", it.tecnica || "", it.dimensoes || "",
      it.museu, it.credito, it.img_url, it.hd_url, it.commons_url || ("https://www.wikidata.org/wiki/" + it.qid),
-     ala, it.triagem === "verde" ? "verde" : "amarelo"]);
+     ala, it.triagem === "verde" ? "verde" : "amarelo",
+     // os museus brasileiros são de origem conhecida; os do Google Art Project, não
+     FONTES[it.fonte]?.tipo === "gap" ? "" : "Brasil"]);
   // medidas da imagem, se o medidor já criou as colunas
   await pool.query(`UPDATE artworks SET img_w=$2, img_h=$3 WHERE id=$1`, [it.id, it.largura, it.altura])
     .catch(() => {});
@@ -478,7 +718,7 @@ function montarCuradoria2(app, pool) {
         `SELECT status, COUNT(*)::int AS n FROM curadoria2 GROUP BY status`)).rows;
       const contagem = { pendente: 0, aprovada: 0, descartada: 0 };
       for (const r of c) contagem[r.status] = r.n;
-      res.json({ job, contagem, fontes: Object.entries(FONTES).map(([k, f]) => ({ chave: k, nome: f.nome })),
+      res.json({ job, contagem, fontes: Object.entries(FONTES).map(([k, f]) => ({ chave: k, nome: f.nome, tipo: f.tipo })),
                  temSenha: !!(process.env.FICHAS_SENHA || process.env.NOTICIAS_SENHA) });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -503,6 +743,15 @@ function montarCuradoria2(app, pool) {
       // possível duplicata: o mesmo arquivo do Commons já está no site por outra importação
       for (const it of itens) {
         it.duplicata = false;
+        // a mesma pintura já entrou no site por outra importação via Wikidata
+        if (it.qid) {
+          try {
+            const w = await pool.query(
+              `SELECT 1 FROM artworks WHERE id=$1 AND COALESCE(status,'publicada')='publicada' LIMIT 1`,
+              ["wikidata_" + it.qid]);
+            if (w.rowCount) { it.duplicata = true; continue; }
+          } catch {}
+        }
         if (!it.arquivo) continue;
         const sub = it.arquivo.replace(/ /g, "_");
         try {
@@ -524,8 +773,16 @@ function montarCuradoria2(app, pool) {
     if (!FONTES[chave]) return res.status(400).json({ error: "fonte desconhecida" });
     if (job.rodando) return res.json({ ok: false, msg: "já há uma importação em andamento", job });
     const minimo = Math.max(0, parseInt(req.body?.minimo || "1600", 10) || 1600);
-    importar(pool, chave, minimo); // segundo plano
+    const colecao = String(req.body?.colecao || "").trim();
+    if (FONTES[chave].tipo === "gap" && !colecao) return res.status(400).json({ error: "escolha o museu" });
+    importar(pool, chave, minimo, colecao); // segundo plano
     res.json({ ok: true, msg: "importação iniciada" });
+  });
+
+  // museus disponíveis no Google Art Project (subcategorias do Commons)
+  app.get("/api/curadoria2/gap/colecoes", async (req, res) => {
+    try { res.json({ colecoes: await colecoesGap(FONTES.google_art_project) }); }
+    catch (e) { res.status(502).json({ error: e.message }); }
   });
 
   app.post("/api/curadoria2/decidir", async (req, res) => {
@@ -621,6 +878,7 @@ a{color:#c9a96e}
   <div class="sub">Importação limpa, sem IA. Nada vai ao site antes da sua aprovação.</div>
   <div class="barra">
     <select id="fonte"></select>
+    <select id="colecao" style="display:none;max-width:320px"></select>
     <button class="ouro" id="btImportar">Importar</button>
     <span class="sub">mínimo</span>
     <select id="minimo"><option value="1200">1.200 px</option><option value="1600" selected>1.600 px</option><option value="2000">2.000 px</option><option value="2500">2.500 px</option></select>
@@ -662,12 +920,13 @@ function minimo(){ return $('fBaixa').checked ? 0 : parseInt($('minimo').value,1
 function status(){
   return api('/api/curadoria2/status').then(function(s){
     $('nP').textContent=s.contagem.pendente; $('nA').textContent=s.contagem.aprovada; $('nD').textContent=s.contagem.descartada;
-    if(!$('fonte').options.length){ s.fontes.forEach(function(f){ var o=document.createElement('option'); o.value=f.chave; o.textContent=f.nome; $('fonte').appendChild(o); }); }
+    if(!$('fonte').options.length){ s.fontes.forEach(function(f){ var o=document.createElement('option'); o.value=f.chave; o.textContent=f.nome; o.dataset.tipo=f.tipo||''; $('fonte').appendChild(o); }); trocarFonte(); }
     var j=s.job, t='';
     if(j && j.inicio){
       t = (j.rodando?'⏳ ':'') + esc(j.fonte) + ' — ' + esc(j.etapa) + ' · ' + j.achadas + ' encontradas · ' + j.gravadas + ' gravadas';
       if(j.abaixo) t += ' · ' + j.abaixo + ' abaixo do mínimo';
       if(j.sem_imagem) t += ' · ' + j.sem_imagem + ' sem imagem válida';
+      if(j.nao_pintura) t += ' · ' + j.nao_pintura + ' não são pintura';
       if(j.erro) t += ' · erro: ' + esc(j.erro);
     }
     $('prog').innerHTML=t; $('btImportar').disabled=!!(j&&j.rodando);
@@ -740,7 +999,21 @@ document.addEventListener('click',function(e){
 });
 $('zFechar').onclick=function(){ $('zoom').style.display='none'; $('zImg').src=''; };
 $('zImg').onclick=function(){ this.classList.toggle('real'); };
-$('btImportar').onclick=function(){ api('/api/curadoria2/importar',{fonte:$('fonte').value,minimo:$('minimo').value}).then(function(r){ $('prog').textContent=r.msg; setTimeout(acompanhar,1500); }).catch(function(e){ alert(e.message); }); };
+function tipoFonte(){ var o=$('fonte').options[$('fonte').selectedIndex]; return o?o.dataset.tipo:''; }
+function trocarFonte(){
+  var gap = tipoFonte()==='gap'; $('colecao').style.display = gap ? '' : 'none';
+  if(!gap || $('colecao').options.length) return;
+  $('colecao').innerHTML='<option value="">carregando os museus…</option>';
+  api('/api/curadoria2/gap/colecoes').then(function(d){
+    var h='<option value="">— escolha o museu —</option>';
+    d.colecoes.forEach(function(c){ h+='<option value="'+esc(c.categoria)+'">'+esc(c.museu)+' ('+c.arquivos+(c.subcats?' + '+c.subcats+' subcat.':'')+')</option>'; });
+    $('colecao').innerHTML=h;
+  }).catch(function(e){ $('colecao').innerHTML='<option value="">erro: '+esc(e.message)+'</option>'; });
+}
+$('fonte').onchange=trocarFonte;
+$('btImportar').onclick=function(){
+  if(tipoFonte()==='gap' && !$('colecao').value){ alert('Escolha o museu.'); return; }
+  api('/api/curadoria2/importar',{fonte:$('fonte').value,minimo:$('minimo').value,colecao:$('colecao').value}).then(function(r){ $('prog').textContent=r.msg; setTimeout(acompanhar,1500); }).catch(function(e){ alert(e.message); }); };
 $('fTri').onchange=$('fBaixa').onchange=$('minimo').onchange=function(){ estado.offset=0; carregar(); };
 $('btAprovarLote').onclick=function(){ if(!$('alaLote').value){ alert('Escolha a ala.'); return; } decidir(Object.keys(estado.sel),'aprovar',$('alaLote').value); };
 $('btDescartarLote').onclick=function(){ decidir(Object.keys(estado.sel),'descartar'); };
