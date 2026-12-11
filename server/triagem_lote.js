@@ -57,6 +57,9 @@ const PROFISSOES_ARTE = new Set([
   "Q644687",  // ilustrador(a)
 ]);
 
+// Escopo: as 🟡 e as obras que nunca passaram pela triagem (vazio). As 🔴 não são tocadas.
+const PILHA = `COALESCE(triagem,'') IN ('','amarelo')`;
+
 let est = { rodando: false, modo: null, alvo: 0, feitas: 0,
             verde: 0, vermelho: 0, amarelo: 0,
             inicio: null, fim: null, erro: null, resultados: [] };
@@ -204,6 +207,33 @@ function regua(morte, fonte) {
            motivo: `morte ${morte} · ${fonte}${verde ? "" : ` · domínio público só em ${morte + REGUA_PD + 1}`}` };
 }
 
+// ─── A ficha do PRÓPRIO MUSEU (Met e Cleveland gravam a morte do artista) ────
+// Só autoria direta: "atribuído a", "oficina de", "seguidor de" não usam a morte do mestre.
+// Coautoria: vale a morte do último coautor (Lei 9.610/98, art. 42); se faltar uma, não decide.
+const ATRIBUIDA = /attributed|workshop|studio|circle|follower|school|manner|after|copy|atribu|oficina|seguidor|escola/i;
+const anoNum = (v) => { const m = String(v || "").match(/\b(1[2-9]\d{2}|20[0-2]\d)\b/); return m ? parseInt(m[1], 10) : null; };
+async function morteNaFonte(o) {
+  const id = String(o.id || "");
+  if (o.source === "met" && /^met_\d+$/.test(id)) {
+    const j = await pegarJson(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${id.slice(4)}`);
+    if (!j || ATRIBUIDA.test(j.artistPrefix || "") || ATRIBUIDA.test(j.artistRole || "")) return null;
+    const fins = String(j.artistEndDate || "").split("|").map((x) => x.trim()).filter(Boolean);
+    if (!fins.length) return null;
+    const anos = fins.map(anoNum);
+    if (anos.some((a) => !a)) return null;
+    return { morte: Math.max(...anos), fonte: "ficha do Met" };
+  }
+  if (o.source === "cleveland" && /^cleveland_\d+$/.test(id)) {
+    const j = await pegarJson(`https://openaccess-api.clevelandart.org/api/artworks/${id.slice(10)}`);
+    const cr = (j?.data?.creators || []).filter((c) => !c.role || /artist|painter/i.test(c.role));
+    if (!cr.length || cr.some((c) => ATRIBUIDA.test(`${c.qualifier || ""} ${c.description || ""}`))) return null;
+    const anos = cr.map((c) => anoNum(c.death_year));
+    if (anos.some((a) => !a)) return null;
+    return { morte: Math.max(...anos), fonte: "ficha do Cleveland" };
+  }
+  return null;
+}
+
 // ─── Classificação de UMA obra ───────────────────────────────────────────────
 // Usa a ficha ATUAL (título/artista/data já corrigidos) e, quando existir, a
 // proposta do agente de fichas (dados rebuscados na fonte, ainda não aceitos).
@@ -250,6 +280,11 @@ async function classificarBase(o) {
   const anoObra = anoFicha || anoProp;
   if (anoObra && anoObra < ANTIGA_SEGURA)
     return { faixa: "verde", motivo: `obra de ${anoObra} (anterior a ${ANTIGA_SEGURA})${anoFicha ? "" : " · data da fonte"}` };
+  // 2b. A ficha do próprio museu (Met, Cleveland)
+  try {
+    const f = await morteNaFonte(o);
+    if (f?.morte) return regua(f.morte, f.fonte);
+  } catch { /* museu fora do ar: segue para o Wikidata */ }
   // 3. A própria obra no Wikidata
   const qidObra = o.wikidata_id || prop.wikidata;
   if (qidObra) {
@@ -277,13 +312,16 @@ async function analisar(pool, refazer) {
   est = { rodando: true, modo: "análise", alvo: 0, feitas: 0, verde: 0, vermelho: 0, amarelo: 0,
           inicio: new Date().toISOString(), fim: null, erro: null, resultados: [] };
   try {
-    if (refazer) await pool.query(`UPDATE artworks SET triagem_lote=NULL WHERE triagem='amarelo'`);
+    if (refazer) await pool.query(`UPDATE artworks SET triagem_lote=NULL WHERE ${PILHA}`);
     const cols = new Set((await pool.query(
       `SELECT column_name FROM information_schema.columns WHERE table_name='artworks'`)).rows.map((x) => x.column_name));
     const extra = ["wikidata_id", "ficha_proposta"].filter((c) => cols.has(c)).join(", ");
+    // primeiro as que estão esperando na Entrada (já aceitas numa ala), depois as demais
     const lista = (await pool.query(
-      `SELECT id, title, artist, date${extra ? ", " + extra : ""} FROM artworks
-        WHERE triagem = 'amarelo' AND triagem_lote IS NULL ORDER BY artist, id`)).rows;
+      `SELECT id, source, title, artist, date${extra ? ", " + extra : ""} FROM artworks
+        WHERE ${PILHA} AND triagem_lote IS NULL
+        ORDER BY (COALESCE(status,'publicada')='rascunho' AND ala_id IS NOT NULL AND ala_id<>'entrada') DESC,
+                 artist, id`)).rows;
     est.alvo = lista.length;
     for (const o of lista) {
       if (!est.rodando) break;
@@ -293,7 +331,7 @@ async function analisar(pool, refazer) {
       est[r.faixa]++;
       // falha de rede não vira sugestão: a obra volta na próxima análise
       if (!r.falhou) await pool.query(
-        `UPDATE artworks SET triagem_lote=$2, triagem_motivo=$3 WHERE id=$1 AND triagem='amarelo'`,
+        `UPDATE artworks SET triagem_lote=$2, triagem_motivo=$3 WHERE id=$1 AND ${PILHA}`,
         [o.id, r.faixa, r.motivo]);
       est.resultados.push({ id: o.id, titulo: o.title, artista: String(o.artist || "").split("\n")[0].slice(0, 80),
                             data: o.date, faixa: r.faixa, motivo: r.motivo });
@@ -307,15 +345,39 @@ async function analisar(pool, refazer) {
 
 // ─── Aplicação (instantânea) ─────────────────────────────────────────────────
 // Aplica as sugestões já analisadas: 🟢 publica, 🔴 vira risco (não publica).
+// Só vai ao site quem está pronto para ser visto: ala de verdade (aceita), imagem
+// funcionando e o agente sem dizer que não é pintura. As demais 🟢 ficam verdes na
+// Entrada e são publicadas quando você aceitar a ala no /agente.
 async function aplicar(pool) {
-  const v = await pool.query(
-    `UPDATE artworks SET triagem='verde',
-            status = CASE WHEN COALESCE(status,'publicada')='rascunho' THEN 'publicada' ELSE status END
-      WHERE triagem='amarelo' AND triagem_lote='verde'`);
+  const alas = Object.keys(require("./agente_alas").ALAS);
+  const cols = new Set((await pool.query(
+    `SELECT column_name FROM information_schema.columns WHERE table_name='artworks'`)).rows.map((x) => x.column_name));
+  const pronta = [
+    `ala_id = ANY($1::text[])`, `image_url IS NOT NULL`, `image_url <> ''`,
+    cols.has("img_retirada_em") ? `img_retirada_em IS NULL` : null,
+    cols.has("falhas_imagem") ? `COALESCE(falhas_imagem,0) = 0` : null,
+    cols.has("ala_tipo") ? `COALESCE(ala_tipo,'pintura') = 'pintura'` : null,
+  ].filter(Boolean).join(" AND ");
+  const pub = await pool.query(
+    `UPDATE artworks SET triagem='verde', status='publicada'
+      WHERE ${PILHA} AND triagem_lote='verde' AND COALESCE(status,'publicada')='rascunho' AND ${pronta}`, [alas]);
+  const ver = await pool.query(
+    `UPDATE artworks SET triagem='verde' WHERE ${PILHA} AND triagem_lote='verde'`);
   const r = await pool.query(
-    `UPDATE artworks SET triagem='vermelho' WHERE triagem='amarelo' AND triagem_lote='vermelho'`);
-  console.log(`⚖️  Aplicação 🟡 — ${v.rowCount} liberadas e publicadas, ${r.rowCount} para 🔴`);
-  return { publicadas: v.rowCount, vermelhas: r.rowCount };
+    `UPDATE artworks SET triagem='vermelho' WHERE ${PILHA} AND triagem_lote='vermelho'`);
+  // "publicadas" que ninguém vê (sem ala): voltam para a Entrada, onde o agente as classifica.
+  // Obras de exposição não são tocadas.
+  let devolvidas = 0;
+  try {
+    devolvidas = (await pool.query(
+      `UPDATE artworks a SET status='rascunho'
+        WHERE COALESCE(a.status,'publicada')='publicada' AND a.image_url IS NOT NULL AND a.image_url<>''
+          AND (a.ala_id IS NULL OR NOT (a.ala_id = ANY($1::text[])))
+          AND NOT EXISTS (SELECT 1 FROM colecao_obras co WHERE co.obra_id=a.id)`, [alas])).rowCount;
+  } catch { /* sem tabela de exposições: não devolve nada */ }
+  const out = { publicadas: pub.rowCount, verdes_na_entrada: ver.rowCount, vermelhas: r.rowCount, devolvidas };
+  console.log(`⚖️  Aplicação 🟡 — ${JSON.stringify(out)}`);
+  return out;
 }
 
 async function contagem(pool) {
@@ -325,7 +387,7 @@ async function contagem(pool) {
             count(*) FILTER (WHERE triagem_lote='verde')::int sugere_verde,
             count(*) FILTER (WHERE triagem_lote='vermelho')::int sugere_vermelho,
             count(*) FILTER (WHERE triagem_lote='amarelo')::int sugere_amarelo
-       FROM artworks WHERE triagem='amarelo'`)).rows[0];
+       FROM artworks WHERE ${PILHA}`)).rows[0];
 }
 
 function senhaOk(req, res) {
@@ -397,7 +459,7 @@ function montarTriagemLote(app, pool) {
       const r = await pool.query(
         `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\n', 1) AS artista, date AS data,
                 image_url, triagem_motivo AS motivo
-           FROM artworks WHERE triagem='amarelo' AND triagem_lote=$1
+           FROM artworks WHERE ${PILHA} AND triagem_lote=$1
           ORDER BY artist, id LIMIT 50 OFFSET $2`, [faixa, offset]);
       res.json({ faixa, offset, obras: r.rows });
     } catch (e) { res.status(500).json({ error: e.message }); }
