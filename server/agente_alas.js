@@ -986,10 +986,12 @@ function montarAgenteAlas(app, pool) {
   // publica as já aceitas cuja triagem ficou 🟢 depois
   app.post("/api/agente/publicar-triadas", async (req, res) => {
     try {
+      const np = await require("./nao_pintura").fragmentos(pool, 1);
       const r = await pool.query(`
         UPDATE artworks SET status='publicada'
          WHERE COALESCE(status,'publicada')='rascunho' AND triagem='verde'
-           AND ala_decisao IN ('1','2','outra') AND ala_id IS NOT NULL AND ala_id<>'entrada'`);
+           AND ala_decisao IN ('1','2','outra') AND ala_id IS NOT NULL AND ala_id<>'entrada'
+           AND NOT ${np.suspeita}`, np.params.slice(0, 3));
       res.json({ ok: true, publicadas: r.rowCount });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });

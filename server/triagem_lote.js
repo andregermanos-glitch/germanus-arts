@@ -358,9 +358,13 @@ async function aplicar(pool) {
     cols.has("falhas_imagem") ? `COALESCE(falhas_imagem,0) = 0` : null,
     cols.has("ala_tipo") ? `COALESCE(ala_tipo,'pintura') = 'pintura'` : null,
   ].filter(Boolean).join(" AND ");
+  // e só o que é PINTURA: nada que pareça manuscrito, documento, mapa, foto ou gravura,
+  // e com confirmação (a IA viu, a técnica diz pintura, ou a fonte só traz pintura)
+  const np = await require("./nao_pintura").fragmentos(pool, 2);
   const pub = await pool.query(
     `UPDATE artworks SET triagem='verde', status='publicada'
-      WHERE ${PILHA} AND triagem_lote='verde' AND COALESCE(status,'publicada')='rascunho' AND ${pronta}`, [alas]);
+      WHERE ${PILHA} AND triagem_lote='verde' AND COALESCE(status,'publicada')='rascunho' AND ${pronta}
+        AND NOT ${np.suspeita} AND ${np.confirmada}`, [alas, ...np.params]);
   const ver = await pool.query(
     `UPDATE artworks SET triagem='verde' WHERE ${PILHA} AND triagem_lote='verde'`);
   const r = await pool.query(

@@ -131,6 +131,19 @@ a{color:#378ADD;text-decoration:none}
     <button onclick="aplicarLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #1D9E7555;background:#1D9E7522;color:#1D9E75;font-size:12px">✓ 2. Aplicar (publicar 🟢)</button>
   </div>
   <div id="l_st" style="margin-top:10px;color:#ccc"></div>
+  <div style="margin-top:12px;padding-top:10px;border-top:1px solid #222">
+    <b style="color:#fff">🧾 Não parecem pintura</b>
+    <p style="color:#888;font-size:12px;margin:4px 0 8px">Manuscritos, cartas, documentos, mapas, fotos, gravuras e desenhos: pelo título, pela técnica ou pelo que o agente viu. O passo 2 não publica nenhuma delas. Confira as miniaturas e arquive.</p>
+    <div id="np_st" style="color:#ccc;margin-bottom:8px"></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap">
+      <button onclick="verNP('entrada')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver na Entrada</button>
+      <button onclick="arquivarNPTodas()" style="padding:8px 14px;border-radius:8px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:12px">Arquivar todas as da Entrada</button>
+      <button onclick="verNP('site')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver as que já estão no site</button>
+      <button id="np_desf" onclick="desfazerNP()" style="display:none;padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#888;font-size:12px">Desfazer último arquivamento</button>
+    </div>
+    <div id="np_res" style="margin-top:8px;max-height:520px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px"></div>
+    <button id="np_mais" onclick="maisNP()" style="display:none;margin-top:8px;padding:6px 12px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Mais</button>
+  </div>
   <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">
     <button onclick="verSug('verde')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🟢 sugeridas</button>
     <button onclick="verSug('vermelho')" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">Ver 🔴 sugeridas</button>
@@ -253,7 +266,32 @@ async function maisSug(){
       '<br><span style="color:#777">'+escL(r.motivo)+'</span>'+(conf?' <button onclick="arquivarConf(\\''+escL(r.id).replace(/'/g,'')+'\\',this)" style="margin-left:6px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button>':'')+'</div></div>').join(''));
     sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=50?'inline-block':'none';
   }catch(e){ alert(e.message); } }
-try{ if(localStorage.getItem('germ_senha')) acompanhar(); }catch(e){}
+let npOnde='entrada', npOff=0, npLote=null;
+async function statusNP(){ try{ const d=await apiLote('/api/triagem/naopintura/contagem');
+  npLote=d.ultimo_lote; document.getElementById('np_desf').style.display=npLote?'inline-block':'none';
+  document.getElementById('np_st').textContent=(d.entrada||0)+' na Entrada · '+(d.site||0)+' já publicadas'+(npLote?' · último arquivamento: '+npLote.n+' obras':'');
+}catch(e){ document.getElementById('np_st').textContent=e.message; } }
+async function verNP(onde){ npOnde=onde; npOff=0; document.getElementById('np_res').innerHTML=''; await maisNP(); }
+async function maisNP(){ try{ const d=await apiLote('/api/triagem/naopintura/lista?onde='+npOnde+'&offset='+npOff);
+  if(!npOff && !(d.obras||[]).length) document.getElementById('np_res').innerHTML='<p style="color:#777">Nada aqui.</p>';
+  document.getElementById('np_res').insertAdjacentHTML('beforeend',(d.obras||[]).map(r=>
+    '<div data-np="'+escL(r.id)+'" style="background:#111;border:1px solid #222;border-radius:6px;overflow:hidden;font-size:11px">'+
+    '<a href="'+escL(r.image_url)+'" target="_blank" rel="noopener"><img src="'+escL(r.image_url)+'" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:contain;background:#000;display:block" onerror="this.style.opacity=.2"></a>'+
+    '<div style="padding:5px 6px;color:#bbb">'+escL(r.titulo).slice(0,70)+'<br><span style="color:#e0a23a">'+escL(r.motivo)+'</span>'+
+    '<br><button onclick="arquivarNP(this)" style="margin-top:4px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button></div></div>').join(''));
+  npOff+=(d.obras||[]).length; document.getElementById('np_mais').style.display=(d.obras||[]).length>=60?'inline-block':'none';
+}catch(e){ alert(e.message); } }
+async function arquivarNP(btn){ const box=btn.closest('[data-np]');
+  try{ const d=await apiLote('/api/triagem/naopintura/arquivar',{method:'POST',body:JSON.stringify({ids:[box.dataset.np]})});
+    box.style.opacity=.25; btn.remove(); statusNP(); }catch(e){ alert(e.message); } }
+async function arquivarNPTodas(){ const n=(document.getElementById('np_st').textContent.match(/^(\\d+)/)||[])[1]||'?';
+  if(!confirm('Arquivar as '+n+' obras da Entrada que não parecem pintura?\\n\\nNada no site é tocado, nem obras de exposição. Dá para desfazer.')) return;
+  try{ const d=await apiLote('/api/triagem/naopintura/arquivar',{method:'POST',body:JSON.stringify({todas:'entrada'})});
+    alert(d.arquivadas+' obras arquivadas.'); document.getElementById('np_res').innerHTML=''; statusNP(); acompanhar(); }catch(e){ alert(e.message); } }
+async function desfazerNP(){ if(!npLote||!confirm('Desfazer o último arquivamento ('+npLote.n+' obras)?')) return;
+  try{ const d=await apiLote('/api/triagem/naopintura/desfazer',{method:'POST',body:JSON.stringify({lote:Number(npLote.lote)})});
+    alert(d.restauradas+' obras restauradas.'); statusNP(); }catch(e){ alert(e.message); } }
+try{ if(localStorage.getItem('germ_senha')){ acompanhar(); statusNP(); } }catch(e){}
 carregar(null);
 </script>
 </body></html>`);
