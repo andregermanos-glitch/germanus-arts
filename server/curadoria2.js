@@ -686,6 +686,62 @@ async function publicar(pool, it, ala) {
     .catch(() => {});
 }
 
+// ─── Sugestão de ala pela IA (mesmo agente das remessas) ─────────────────────
+// A IA só SUGERE: grava a ala sugerida na própria tabela curadoria2 e pré-seleciona
+// o seletor do cartão. Nada vai ao site sem "Aprovar" (obra a obra ou em lote).
+// Usa os critérios fixos das alas, as regras de desempate e os exemplos já curados
+// do agente_alas.js (Gemini, GEMINI_API_KEY).
+const PAUSA_IA_MS = 1200;
+let sug = { rodando: false, alvo: 0, feitas: 0, erros: 0, ultimo_erro: null, cota: false,
+            inicio: null, fim: null, parar: false };
+
+async function sugerirLote(pool, alvo, refazer) {
+  if (sug.rodando) return;
+  const agente = require("./agente_alas");
+  sug = { rodando: true, alvo, feitas: 0, erros: 0, ultimo_erro: null, cota: false,
+          inicio: agora(), fim: null, parar: false };
+  try {
+    if (!process.env.GEMINI_API_KEY) throw new Error("Falta GEMINI_API_KEY no Railway");
+    const system = await agente.sistemaAlas(pool);
+    const r = await pool.query(
+      `SELECT * FROM curadoria2
+        WHERE status='pendente' AND img_url IS NOT NULL AND img_url<>''
+          ${refazer ? "" : "AND sugerida_em IS NULL"}
+        ORDER BY foto_oficial DESC, GREATEST(largura,altura) DESC, autor, titulo
+        LIMIT $1`, [alvo]);
+    for (const it of r.rows) {
+      if (sug.parar) break;
+      try {
+        const s = await agente.sugerirAla({
+          source: "wikimedia_commons", title: it.titulo, artist: it.autor, date: it.data_txt,
+          medium: it.tecnica, museum: it.museu, description: "", image_url: it.img_url,
+        }, system);
+        await pool.query(
+          `UPDATE curadoria2 SET ala_sugerida=$2, ala_sugerida2=$3, ala_confianca=$4,
+                  ala_motivo=$5, ala_tipo=$6, ala_modelo=$7, sugerida_em=$8 WHERE id=$1`,
+          [it.id, s.ala, s.ala2, s.confianca, s.motivo, s.tipo, s.modelo, agora()]);
+        sug.feitas++;
+      } catch (e) {
+        sug.erros++; sug.ultimo_erro = `${it.id}: ${e.message}`;
+        if (e.cota) { sug.cota = true; sug.ultimo_erro = "Cota do Gemini esgotada — parei. " + e.message; break; }
+        // marca para não travar a fila na mesma obra
+        await pool.query(`UPDATE curadoria2 SET sugerida_em=$2, ala_motivo=$3 WHERE id=$1 AND ala_sugerida IS NULL`,
+                         [it.id, agora(), "erro: " + e.message.slice(0, 200)]).catch(() => {});
+      }
+      await pausa(PAUSA_IA_MS);
+    }
+  } catch (e) { sug.ultimo_erro = e.message; }
+  sug.rodando = false;
+  sug.fim = agora();
+  console.log(`🧭 Curadoria 2 — IA: ${sug.feitas} sugestões, ${sug.erros} erros`);
+}
+
+// critério do botão "Aprovar sugestões": só pintura, só 🟢, confiança mínima
+function filtroProntas(confMin) {
+  return { sql: `status='pendente' AND ala_sugerida IS NOT NULL AND ala_tipo='pintura'
+                 AND triagem='verde' AND ala_confianca >= $1`, params: [confMin] };
+}
+
 // ─── Senha ───────────────────────────────────────────────────────────────────
 function autorizado(req, res) {
   const s = (process.env.FICHAS_SENHA || process.env.NOTICIAS_SENHA || "").trim();
@@ -709,6 +765,13 @@ function montarCuradoria2(app, pool) {
       criado_em BIGINT DEFAULT 0, decidido_em BIGINT DEFAULT 0
     );
     CREATE INDEX IF NOT EXISTS idx_c2_status ON curadoria2(status);
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_sugerida TEXT;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_sugerida2 TEXT;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_confianca REAL;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_motivo TEXT;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_tipo TEXT;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS ala_modelo TEXT;
+    ALTER TABLE curadoria2 ADD COLUMN IF NOT EXISTS sugerida_em BIGINT;
   `).then(() => console.log("🖼️  Curadoria 2 — tabela pronta"))
     .catch(e => console.log("🖼️  Curadoria 2 — migração:", e.message));
 
@@ -718,7 +781,13 @@ function montarCuradoria2(app, pool) {
         `SELECT status, COUNT(*)::int AS n FROM curadoria2 GROUP BY status`)).rows;
       const contagem = { pendente: 0, aprovada: 0, descartada: 0 };
       for (const r of c) contagem[r.status] = r.n;
-      res.json({ job, contagem, fontes: Object.entries(FONTES).map(([k, f]) => ({ chave: k, nome: f.nome, tipo: f.tipo })),
+      const ia = (await pool.query(
+        `SELECT COUNT(*) FILTER (WHERE sugerida_em IS NULL)::int AS sem_sugestao,
+                COUNT(*) FILTER (WHERE ala_sugerida IS NOT NULL)::int AS com_sugestao,
+                COUNT(*) FILTER (WHERE ala_sugerida IS NOT NULL AND ala_tipo='pintura'
+                                   AND triagem='verde' AND ala_confianca >= 0.6)::int AS prontas
+           FROM curadoria2 WHERE status='pendente'`)).rows[0];
+      res.json({ job, contagem, sug, ia, ia_ok: !!process.env.GEMINI_API_KEY, fontes: Object.entries(FONTES).map(([k, f]) => ({ chave: k, nome: f.nome, tipo: f.tipo })),
                  temSenha: !!(process.env.FICHAS_SENHA || process.env.NOTICIAS_SENHA) });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -727,11 +796,16 @@ function montarCuradoria2(app, pool) {
     const status = ["pendente", "aprovada", "descartada"].includes(req.query.status) ? req.query.status : "pendente";
     const min = Math.max(0, parseInt(req.query.min || "0", 10) || 0);
     const tri = ["verde", "amarelo", "vermelho"].includes(req.query.tri) ? req.query.tri : null;
+    const ia = String(req.query.ia || "");
     const offset = Math.max(0, parseInt(req.query.offset || "0", 10) || 0);
     try {
       const filtros = ["status=$1", "GREATEST(largura,altura) >= $2"];
       const params = [status, min];
       if (tri) { params.push(tri); filtros.push(`triagem=$${params.length}`); }
+      if (ia === "prontas") filtros.push(`ala_sugerida IS NOT NULL AND ala_tipo='pintura' AND triagem='verde' AND ala_confianca >= 0.6`);
+      else if (ia === "duvida") filtros.push(`ala_sugerida IS NOT NULL AND (ala_confianca < 0.6 OR ala_tipo<>'pintura')`);
+      else if (ia === "sem") filtros.push(`ala_sugerida IS NULL`);
+      else if (ALAS_VALIDAS.has(ia)) { params.push(ia); filtros.push(`ala_sugerida=$${params.length}`); }
       const where = filtros.join(" AND ");
       const total = (await pool.query(`SELECT COUNT(*)::int AS n FROM curadoria2 WHERE ${where}`, params)).rows[0].n;
       params.push(POR_PAGINA, offset);
@@ -815,6 +889,45 @@ function montarCuradoria2(app, pool) {
     res.json({ ok: true, feitas, erros });
   });
 
+  // IA: sugerir ala para as pendentes ainda sem sugestão
+  app.post("/api/curadoria2/sugerir", (req, res) => {
+    if (!autorizado(req, res)) return;
+    if (!process.env.GEMINI_API_KEY) return res.status(400).json({ error: "Falta GEMINI_API_KEY no Railway" });
+    if (sug.rodando) return res.json({ ok: false, msg: "a IA já está trabalhando", sug });
+    const alvo = Math.min(Math.max(1, parseInt(req.body?.quantidade || "100", 10) || 100), 3000);
+    sugerirLote(pool, alvo, !!req.body?.refazer); // segundo plano
+    res.json({ ok: true, msg: "IA iniciada" });
+  });
+  app.post("/api/curadoria2/sugerir/parar", (req, res) => {
+    if (!autorizado(req, res)) return;
+    sug.parar = true;
+    res.json({ ok: true });
+  });
+
+  // aprovar em lote as sugestões seguras (pintura, 🟢, confiança ≥ conf_min)
+  app.post("/api/curadoria2/aceitar-sugestoes", async (req, res) => {
+    if (!autorizado(req, res)) return;
+    const confMin = Math.min(1, Math.max(0.3, Number(req.body?.conf_min) || 0.6));
+    const limite = Math.min(Math.max(1, parseInt(req.body?.limite || "500", 10) || 500), 500);
+    const f = filtroProntas(confMin);
+    try {
+      const itens = (await pool.query(
+        `SELECT * FROM curadoria2 WHERE ${f.sql} ORDER BY ala_confianca DESC LIMIT $2`,
+        [...f.params, limite])).rows;
+      let feitas = 0; const erros = [];
+      for (const it of itens) {
+        if (!ALAS_VALIDAS.has(it.ala_sugerida)) continue;
+        try {
+          await publicar(pool, it, it.ala_sugerida);
+          await pool.query(`UPDATE curadoria2 SET status='aprovada', ala_destino=$2, decidido_em=$3 WHERE id=$1`,
+                           [it.id, it.ala_sugerida, agora()]);
+          feitas++;
+        } catch (e) { erros.push(it.id + ": " + e.message); }
+      }
+      res.json({ ok: true, feitas, erros: erros.slice(0, 20) });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
   app.get("/curadoria2", (req, res) => {
     res.set("Cache-Control", "no-store");
     res.send(PAGINA());
@@ -875,7 +988,7 @@ a{color:#c9a96e}
 </style></head><body>
 <header>
   <h1>Curadoria 2</h1>
-  <div class="sub">Importação limpa, sem IA. Nada vai ao site antes da sua aprovação.</div>
+  <div class="sub">Importação limpa. A IA só sugere a ala; nada vai ao site antes da sua aprovação.</div>
   <div class="barra">
     <select id="fonte"></select>
     <select id="colecao" style="display:none;max-width:320px"></select>
@@ -885,10 +998,18 @@ a{color:#c9a96e}
   </div>
   <div id="prog"></div>
   <div class="barra">
+    <select id="qtdIA"><option value="100">100 obras</option><option value="500" selected>500 obras</option><option value="1000">1.000 obras</option><option value="3000">todas (até 3.000)</option></select>
+    <button class="ouro" id="btSugerir">🧭 Sugerir alas (IA)</button>
+    <button id="btPararIA" style="display:none">Parar</button>
+    <button id="btAceitarIA" title="Aprova de uma vez as sugestões de pintura, com direitos 🟢 e confiança de 60% ou mais (até 500 por clique). As demais ficam para você.">Aprovar sugestões seguras <b id="nProntas">0</b></button>
+  </div>
+  <div id="progIA" class="sub" style="min-height:16px;margin-top:6px"></div>
+  <div class="barra">
     <button data-st="pendente" class="ativo">Pendentes <b id="nP">0</b></button>
     <button data-st="aprovada">Aprovadas <b id="nA">0</b></button>
     <button data-st="descartada">Descartadas <b id="nD">0</b></button>
     <select id="fTri"><option value="">Direitos: todos</option><option value="verde">🟢 verde</option><option value="amarelo">🟡 amarelo</option><option value="vermelho">🔴 vermelho</option></select>
+    <select id="fIA"><option value="">IA: todas</option><option value="prontas">IA: seguras (🟢, ≥ 60%)</option><option value="duvida">IA: em dúvida</option><option value="sem">IA: ainda sem sugestão</option>${ALAS.map(([k, v]) => `<option value="${k}">IA sugeriu: ${v}</option>`).join("")}</select>
     <label class="sub"><input type="checkbox" id="fBaixa"> mostrar abaixo do mínimo</label>
   </div>
 </header>
@@ -904,6 +1025,7 @@ a{color:#c9a96e}
 <div id="zoom"><div class="topo"><span id="zInfo"></span><span><a id="zFonte" target="_blank" rel="noopener">Commons ↗</a> &nbsp; <button id="zFechar">Fechar</button></span></div><div class="area"><img id="zImg" alt=""></div></div>
 <script>
 var OPC_ALA = ${JSON.stringify(opcoesAla)};
+var NOME_ALA = ${JSON.stringify(Object.fromEntries(ALAS))};
 var estado = { st:'pendente', offset:0, sel:{}, total:0, porPag:36 };
 function $(id){ return document.getElementById(id); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
@@ -930,13 +1052,24 @@ function status(){
       if(j.erro) t += ' · erro: ' + esc(j.erro);
     }
     $('prog').innerHTML=t; $('btImportar').disabled=!!(j&&j.rodando);
+    var g=s.sug||{}, ia=s.ia||{}, u='';
+    $('nProntas').textContent=ia.prontas||0;
+    if(!s.ia_ok) u='IA indisponível: falta GEMINI_API_KEY no Railway.';
+    else {
+      if(g.inicio) u=(g.rodando?'⏳ IA sugerindo · ':'IA · ')+g.feitas+' de '+g.alvo+' sugeridas'+(g.erros?' · '+g.erros+' erros':'')+(g.ultimo_erro&&(g.cota||!g.rodando)?' · '+esc(g.ultimo_erro):'')+' · ';
+      u+=(ia.com_sugestao||0)+' pendentes com sugestão · '+(ia.sem_sugestao||0)+' sem sugestão';
+    }
+    $('progIA').innerHTML=u;
+    $('btSugerir').disabled=!s.ia_ok||!!g.rodando; $('btPararIA').style.display=g.rodando?'':'none';
+    $('btAceitarIA').disabled=!(ia.prontas>0)||estado.st!=='pendente';
+    if(j) j.ia_rodando=!!g.rodando;
     return j;
   });
 }
-function acompanhar(){ status().then(function(j){ if(j&&j.rodando) setTimeout(acompanhar,3000); else carregar(); }).catch(function(){}); }
+function acompanhar(){ status().then(function(j){ if(j&&(j.rodando||j.ia_rodando)) setTimeout(acompanhar,3000); else carregar(); }).catch(function(){}); }
 
 function carregar(){
-  var u='/api/curadoria2/itens?status='+estado.st+'&min='+minimo()+'&offset='+estado.offset+($('fTri').value?'&tri='+$('fTri').value:'');
+  var u='/api/curadoria2/itens?status='+estado.st+'&min='+minimo()+'&offset='+estado.offset+($('fTri').value?'&tri='+$('fTri').value:'')+($('fIA').value?'&ia='+$('fIA').value:'');
   api(u).then(function(d){ estado.total=d.total; estado.porPag=d.por_pagina; desenhar(d.itens); }).catch(function(e){ $('grade').innerHTML='<div class="vazio">'+esc(e.message)+'</div>'; });
 }
 function selo(cls,txt){ return '<span class="selo '+cls+'">'+txt+'</span>'; }
@@ -951,7 +1084,14 @@ function desenhar(itens){
     if(it.reproducao_2d) s+=selo('bom','reprodução 2D');
     if(it.licenca) s+=selo('',esc(it.licenca));
     if(it.duplicata) s+=selo('amarelo','já há no site');
-    if(it.status==='aprovada' && it.ala_destino) s+=selo('bom','→ '+esc(it.ala_destino));
+    if(it.status==='aprovada' && it.ala_destino) s+=selo('bom','→ '+esc(NOME_ALA[it.ala_destino]||it.ala_destino));
+    var ia='';
+    if(it.ala_sugerida){
+      var pc=Math.round((it.ala_confianca||0)*100);
+      s+=selo(pc>=60?'bom':'amarelo','IA: '+esc(NOME_ALA[it.ala_sugerida]||it.ala_sugerida)+' · '+pc+'%');
+      if(it.ala_tipo && it.ala_tipo!=='pintura') s+=selo('fraco','IA: parece '+esc(it.ala_tipo));
+      ia='<div class="meta"><i>'+esc(it.ala_motivo||'')+(it.ala_sugerida2?' — 2ª opção: '+esc(NOME_ALA[it.ala_sugerida2]||it.ala_sugerida2):'')+'</i></div>';
+    } else if(it.ala_motivo && /^erro/.test(it.ala_motivo)) s+=selo('fraco','IA falhou');
     var meta=[it.data_txt, it.tecnica, it.dimensoes, it.inventario?('inv. '+it.inventario):'', it.autor_morte?('autor † '+it.autor_morte):''].filter(Boolean).map(esc).join(' · ');
     var acoes = it.status==='pendente'
       ? '<select data-ala="'+esc(it.id)+'"><option value="">— ala —</option>'+OPC_ALA+'</select><button class="ouro" data-ok="'+esc(it.id)+'">Aprovar</button><button data-no="'+esc(it.id)+'">✕</button>'
@@ -959,10 +1099,11 @@ function desenhar(itens){
     h+='<div class="card'+(estado.sel[it.id]?' sel':'')+'" id="c_'+esc(it.id)+'">'
       +'<div class="img" data-z="'+esc(it.id)+'"><input type="checkbox" class="chk" data-sel="'+esc(it.id)+'"'+(estado.sel[it.id]?' checked':'')+'><img loading="lazy" src="'+esc(it.img_url)+'" alt=""></div>'
       +'<div class="corpo"><div class="tit">'+esc(it.titulo)+'</div><div class="aut">'+esc(it.autor)+'</div><div class="meta">'+meta+'</div>'
-      +'<div class="meta">'+esc(it.credito)+'</div><div class="selos">'+s+'</div></div>'
+      +'<div class="meta">'+esc(it.credito)+'</div>'+ia+'<div class="selos">'+s+'</div></div>'
       +'<div class="acoes">'+acoes+'</div></div>';
   });
   $('grade').innerHTML=h;
+  itens.forEach(function(it){ if(it.status==='pendente' && it.ala_sugerida){ var sl=document.querySelector('select[data-ala="'+CSS.escape(it.id)+'"]'); if(sl) sl.value=it.ala_sugerida; } });
   window._itens={}; itens.forEach(function(it){ window._itens[it.id]=it; });
   var pg=Math.floor(estado.offset/estado.porPag)+1, tot=Math.max(1,Math.ceil(estado.total/estado.porPag));
   $('pag').innerHTML='<button id="ant"'+(estado.offset?'':' disabled')+'>← Anterior</button> <span>'+pg+' / '+tot+' · '+estado.total+' obras</span> <button id="prox"'+(pg<tot?'':' disabled')+'>Próxima →</button>';
@@ -1014,7 +1155,19 @@ $('fonte').onchange=trocarFonte;
 $('btImportar').onclick=function(){
   if(tipoFonte()==='gap' && !$('colecao').value){ alert('Escolha o museu.'); return; }
   api('/api/curadoria2/importar',{fonte:$('fonte').value,minimo:$('minimo').value,colecao:$('colecao').value}).then(function(r){ $('prog').textContent=r.msg; setTimeout(acompanhar,1500); }).catch(function(e){ alert(e.message); }); };
-$('fTri').onchange=$('fBaixa').onchange=$('minimo').onchange=function(){ estado.offset=0; carregar(); };
+$('fTri').onchange=$('fIA').onchange=$('fBaixa').onchange=$('minimo').onchange=function(){ estado.offset=0; carregar(); };
+$('btSugerir').onclick=function(){
+  var q=$('qtdIA').value;
+  if(!confirm('A IA vai olhar até '+q+' obras pendentes ainda sem sugestão e sugerir a ala de cada uma (Gemini, cerca de US$ 1 a 3 por mil obras).\\n\\nNada vai ao site: a sugestão só pré-seleciona a ala no cartão.')) return;
+  api('/api/curadoria2/sugerir',{quantidade:q}).then(function(r){ $('progIA').textContent=r.msg; setTimeout(acompanhar,1500); }).catch(function(e){ alert(e.message); }); };
+$('btPararIA').onclick=function(){ api('/api/curadoria2/sugerir/parar',{}).then(function(){ status(); }).catch(function(e){ alert(e.message); }); };
+$('btAceitarIA').onclick=function(){
+  var n=$('nProntas').textContent;
+  if(!confirm('Aprovar '+n+' obra(s) na ala sugerida pela IA (até 500 por vez)?\\n\\nSó entram pinturas com direitos 🟢 e confiança de 60% ou mais. Elas vão ao site; dá para desfazer em “Aprovadas”.')) return;
+  api('/api/curadoria2/aceitar-sugestoes',{conf_min:0.6}).then(function(r){
+    if(r.erros&&r.erros.length) alert('Erros:\\n'+r.erros.join('\\n'));
+    alert(r.feitas+' obra(s) aprovada(s).'); status(); carregar();
+  }).catch(function(e){ alert(e.message); }); };
 $('btAprovarLote').onclick=function(){ if(!$('alaLote').value){ alert('Escolha a ala.'); return; } decidir(Object.keys(estado.sel),'aprovar',$('alaLote').value); };
 $('btDescartarLote').onclick=function(){ decidir(Object.keys(estado.sel),'descartar'); };
 $('btDesfazerLote').onclick=function(){ decidir(Object.keys(estado.sel),'desfazer'); };
