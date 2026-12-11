@@ -133,7 +133,7 @@ async function painel(pool) {
                COUNT(*) FILTER (WHERE ficha_estado='aceita')::int AS aceitas
           FROM artworks`),
     um(`SELECT COUNT(*) FILTER (WHERE ${NO_SITE} AND COALESCE(triagem,'')<>'verde')::int AS site_nao_verde,
-               COUNT(*) FILTER (WHERE ${ST}='rascunho' AND triagem='amarelo')::int AS entrada_amarela
+               COUNT(*) FILTER (WHERE ${ST}='rascunho' AND COALESCE(triagem,'') IN ('','amarelo'))::int AS entrada_amarela
           FROM artworks`, [ids]),
     um(`SELECT COUNT(*) FILTER (WHERE status='pendente')::int AS pendentes,
                COUNT(*) FILTER (WHERE status='pendente' AND ala_sugerida IS NOT NULL AND ala_tipo='pintura'

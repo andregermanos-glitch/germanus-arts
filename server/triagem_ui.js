@@ -124,7 +124,7 @@ a{color:#378ADD;text-decoration:none}
 
 <div id="lote" style="background:#141414;border:1px solid #2a2a2a;border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:13px">
   <b style="color:#fff">Re-verificar todos os 🟡 de uma vez</b>
-  <p style="color:#888;font-size:12px;margin:4px 0 10px"><b>1. Analisar</b> lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata. Só grava a sugestão: nada muda no site. Se parar ou o servidor reiniciar, é só analisar de novo que continua de onde parou. <b>2. Aplicar</b> publica as 🟢 sugeridas (morte há mais de 70 anos) e marca as 🔴 sugeridas como risco. As 🔴 atuais não são tocadas.</p>
+  <p style="color:#888;font-size:12px;margin:4px 0 10px"><b>1. Analisar</b> lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata. Só grava a sugestão: nada muda no site. Se parar ou o servidor reiniciar, é só analisar de novo que continua de onde parou. <b>2. Aplicar</b> publica as 🟢 sugeridas (morte há mais de 70 anos) que já têm ala e imagem boa; as outras 🟢 ficam verdes na Entrada, esperando a ala. Marca as 🔴 sugeridas como risco. Entram também as obras que nunca passaram pela triagem. As 🔴 atuais não são tocadas.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
     <button onclick="analisarLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">🔍 1. Analisar</button>
     <button onclick="pararLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#888">Parar</button>
@@ -227,7 +227,7 @@ async function aplicarLote(){
     if(!confirm('Publicar '+b.sugere_verde+' obras 🟢 e marcar '+b.sugere_vermelho+' como 🔴?'+(b.analisadas<b.amarelas?'\\n\\n('+(b.amarelas-b.analisadas)+' 🟡 ainda não foram analisadas e continuam como estão.)':''))) return;
     const d=await apiLote('/api/triagem/lote/aplicar',{method:'POST'});
     if(!d.ok){ alert(d.mensagem); return; }
-    alert('Pronto: '+d.publicadas+' publicadas, '+d.vermelhas+' marcadas 🔴.'); acompanhar(); carregar(faixaAtual);
+    alert('Pronto: '+d.publicadas+' publicadas no site · '+d.verdes_na_entrada+' 🟢 ficaram na Entrada (ainda sem ala aceita ou com imagem/tipo a conferir) · '+d.vermelhas+' marcadas 🔴 · '+d.devolvidas+' publicadas sem ala voltaram para a Entrada.'); acompanhar(); carregar(faixaAtual);
   }catch(e){ alert(e.message); } }
 async function acompanhar(){
   clearTimeout(timerLote);
