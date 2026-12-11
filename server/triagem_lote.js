@@ -449,7 +449,7 @@ function montarTriagemLote(app, pool) {
             AND substring(date from '[0-9]{4}') IS NOT NULL
             AND substring(date from '[0-9]{4}')::int > substring(triagem_motivo from '^morte ([0-9]{4})')::int + 2
           ORDER BY (title ~* $2) DESC, (substring(date from '[0-9]{4}')::int >= 1990), artist, id
-          LIMIT 50 OFFSET $1`, [offset, DERIVADA.source.replace(/\\b/g, "\\m")]);
+          LIMIT 100 OFFSET $1`, [offset, DERIVADA.source.replace(/\\b/g, "\\m")]);
       res.json({ offset, obras: r.rows });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -464,7 +464,7 @@ function montarTriagemLote(app, pool) {
         `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\n', 1) AS artista, date AS data,
                 image_url, triagem_motivo AS motivo
            FROM artworks WHERE ${PILHA} AND triagem_lote=$1
-          ORDER BY artist, id LIMIT 50 OFFSET $2`, [faixa, offset]);
+          ORDER BY artist, id LIMIT 100 OFFSET $2`, [faixa, offset]);
       res.json({ faixa, offset, obras: r.rows });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });

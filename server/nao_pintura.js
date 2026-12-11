@@ -105,7 +105,7 @@ function montarNaoPintura(app, pool) {
         `SELECT id, title AS titulo, split_part(COALESCE(artist,''), E'\\n', 1) AS artista, date AS data,
                 image_url, ${f.med} AS tecnica, ${f.motivo} AS motivo
            FROM artworks WHERE ${onde} AND ${f.suspeita}
-          ORDER BY source, id LIMIT 60 OFFSET $1`, [offset, ...f.params.slice(0, 3)]);
+          ORDER BY source, id LIMIT 100 OFFSET $1`, [offset, ...f.params.slice(0, 3)]);
       res.json({ offset, obras: r.rows });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });

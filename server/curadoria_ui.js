@@ -16,7 +16,7 @@
 //     require("./curadoria_ui").montarCuradoria(app, pool);
 // ─────────────────────────────────────────────────────────────────────────────
 
-const LIMIT = 18;
+const LIMIT = 100; // quadros por página (seleção em bloco para publicar/arquivar)
 
 const ALA_LABEL = {
   retratos: "Retratos", pessoas_reais: "Personnages", historico: "Histoire",

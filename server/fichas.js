@@ -740,7 +740,7 @@ function montarFichas(app, pool) {
     try {
       const aba = ["alta", "media", "imagem", "sem_fonte", "erro", "aceita", "rejeitada", "ok"].includes(req.query.aba) ? req.query.aba : "alta";
       const offset = Math.max(0, parseInt(req.query.offset || "0", 10) || 0);
-      const LIMIT = 18;
+      const LIMIT = 50;
       let filtro = `ficha_estado=$1`; let params = [aba];
       if (aba === "alta" || aba === "media") { filtro = `ficha_estado='proposta' AND COALESCE(ficha_proposta->>'confianca','media')=$1`; }
       if (aba === "imagem") { filtro = `imagem_check->>'status' = ANY($1::text[]) AND COALESCE(status,'publicada')='publicada'`; params = [["diverge", "duvidosa"]]; }

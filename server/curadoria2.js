@@ -34,7 +34,7 @@
 const UA = "GermanusArt/1.0 (https://germanus.art; contato@germanus.art)";
 const SPARQL = "https://query.wikidata.org/sparql";
 const COMMONS = "https://commons.wikimedia.org/w/api.php";
-const POR_PAGINA = 36;
+const POR_PAGINA = 100;
 const LARGURA_TELA = 1280;   // imagem usada no site
 const LARGURA_HD = 2500;     // imagem para o zoom
 
@@ -1026,7 +1026,7 @@ a{color:#c9a96e}
 <script>
 var OPC_ALA = ${JSON.stringify(opcoesAla)};
 var NOME_ALA = ${JSON.stringify(Object.fromEntries(ALAS))};
-var estado = { st:'pendente', offset:0, sel:{}, total:0, porPag:36 };
+var estado = { st:'pendente', offset:0, sel:{}, total:0, porPag:100 };
 function $(id){ return document.getElementById(id); }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
 function senha(){ var x=''; try{ x=localStorage.getItem('germ_senha')||''; }catch(e){}

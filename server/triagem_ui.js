@@ -90,7 +90,7 @@ function montarTriagem(app, pool) {
         `SELECT id,title,artist,date,triagem,image_url,museum
            FROM artworks WHERE ${filtro}
           ORDER BY triagem DESC, indexed_at ASC
-          LIMIT 24 OFFSET ${offset}`, params
+          LIMIT 100 OFFSET ${offset}`, params
       );
       const tot = await pool.query(
         `SELECT COUNT(*) FILTER (WHERE triagem='amarelo') AS amarelo,
@@ -216,7 +216,7 @@ async function mais(){
   document.getElementById('c_v').textContent = d.vermelho||0;
   document.getElementById('grid').insertAdjacentHTML('beforeend', (d.obras||[]).map(card).join(''));
   offset += (d.obras||[]).length;
-  document.getElementById('more').style.display = (d.obras||[]).length>=24 ? 'block' : 'none';
+  document.getElementById('more').style.display = (d.obras||[]).length>=100 ? 'block' : 'none';
 }
 function msg(id,txt){ const e=document.getElementById('ms_'+id); if(e) e.textContent=txt; }
 function some(id){ const c=document.getElementById('card_'+id); if(c){ c.style.opacity=.3; setTimeout(()=>c.remove(),400);} }
@@ -282,7 +282,7 @@ async function maisSug(){
       '<div data-id="'+escL(r.id)+'" data-sel-id="'+escL(r.id)+'" style="display:flex;gap:8px;padding:5px 0 5px 40px;border-bottom:1px solid #1d1d1d"><img src="'+escL(r.image_url)+'" style="width:56px;height:42px;object-fit:cover;border-radius:4px;background:#222" onerror="this.style.opacity=.2">'+
       '<div><span style="color:'+(conf?'#e0a23a':corF[sugFaixa])+'">●</span> '+escL(r.titulo)+' — <span style="color:#999">'+escL(r.artista)+'</span>'+(r.data?' · '+escL(r.data):'')+
       '<br><span style="color:#777">'+escL(r.motivo)+'</span>'+(conf?' <button onclick="arquivarConf(\\''+escL(r.id).replace(/'/g,'')+'\\',this)" style="margin-left:6px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button>':'')+'</div></div>').join(''));
-    sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=50?'inline-block':'none';
+    sugOff+=(d.obras||[]).length; document.getElementById('l_mais').style.display=(d.obras||[]).length>=100?'inline-block':'none';
   }catch(e){ alert(e.message); } }
 let npOnde='entrada', npOff=0, npLote=null;
 async function statusNP(){ try{ const d=await apiLote('/api/triagem/naopintura/contagem');
@@ -297,7 +297,7 @@ async function maisNP(){ try{ const d=await apiLote('/api/triagem/naopintura/lis
     '<a href="'+escL(r.image_url)+'" target="_blank" rel="noopener"><img src="'+escL(r.image_url)+'" loading="lazy" style="width:100%;aspect-ratio:1/1;object-fit:contain;background:#000;display:block" onerror="this.style.opacity=.2"></a>'+
     '<div style="padding:5px 6px;color:#bbb">'+escL(r.titulo).slice(0,70)+'<br><span style="color:#e0a23a">'+escL(r.motivo)+'</span>'+
     '<br><button onclick="arquivarNP(this)" style="margin-top:4px;padding:2px 8px;border-radius:6px;border:1px solid #E24B4A55;background:#E24B4A22;color:#E24B4A;font-size:11px">Arquivar</button></div></div>').join(''));
-  npOff+=(d.obras||[]).length; document.getElementById('np_mais').style.display=(d.obras||[]).length>=60?'inline-block':'none';
+  npOff+=(d.obras||[]).length; document.getElementById('np_mais').style.display=(d.obras||[]).length>=100?'inline-block':'none';
 }catch(e){ alert(e.message); } }
 async function arquivarNP(btn){ const box=btn.closest('[data-np]');
   try{ const d=await apiLote('/api/triagem/naopintura/arquivar',{method:'POST',body:JSON.stringify({ids:[box.dataset.np]})});

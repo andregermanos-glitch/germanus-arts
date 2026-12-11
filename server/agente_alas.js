@@ -921,7 +921,7 @@ function montarAgenteAlas(app, pool) {
            AND COALESCE(ala_confianca,0) >= $2
            AND ($3::text IS NULL OR COALESCE(ala_tipo,'pintura')<>'pintura')
          ORDER BY ala_confianca DESC NULLS LAST, id
-         LIMIT 60 OFFSET $4`, [ala, min, tipo, offset]);
+         LIMIT 100 OFFSET $4`, [ala, min, tipo, offset]);
       res.json({ obras: r.rows.map(o => ({ ...o, thumb: miniatura(o.image_url) })) });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -1095,7 +1095,7 @@ async function status(){
 function st(v,l){return '<div class="st"><b>'+v+'</b><span>'+l+'</span></div>'}
 function setAla(a){filtroAla=a;offset=0;carregar();status()}
 function toggleNP(){soNP=!soNP;document.getElementById('bNP').style.borderColor=soNP?'#1D9E75':'';offset=0;carregar()}
-function mais(){offset+=60;carregar(true)}
+function mais(){offset+=100;carregar(true)}
 
 async function carregar(append){
   var q='?min='+document.getElementById('min').value+'&offset='+offset+(filtroAla?'&ala='+filtroAla:'')+(soNP?'&tipo=nao_pintura':'');
