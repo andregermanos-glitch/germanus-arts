@@ -163,7 +163,7 @@ function montarCuradoria(app, pool) {
         const descCurta = desc.length > 240 ? desc.slice(0, 240) + "…" : desc;
         const meta = [o.artist, o.date].filter(Boolean).map(esc).join(" · ");
         const tagAla = isEntrada && o.ala_id ? `<span style="color:#BA7517">${esc(o.ala_id)}</span>` : "";
-        return `<div class="card">
+        return `<div class="card" data-sel-id="${esc(o.id)}">
           <div class="thumb"><img src="${img}" data-orig="${esc(o.image_url)}" loading="lazy" alt="${esc(o.title)}"
                onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://api.europeana.eu/thumbnail/v2/url.json?type=IMAGE&size=w400&uri='+encodeURIComponent(this.dataset.orig);}else{this.parentElement.classList.add('err');}"></div>
           <div class="info">
@@ -366,6 +366,28 @@ async function enviarMover(){
   if(d.ok){ let msg="Movidas: "+d.movidas; if(d.erros&&d.erros.length) msg+="\\nFalhas: "+d.erros.length+" (verifique ID/ala)"; alert(msg); location.reload(); }
   else alert("Erro: "+(d.error||""));
 }
+</script>
+<script src="/admin/selecao.js"></script>
+<script>
+Selecao.iniciar({
+  extra: '<select data-sel-ala><option value="">— ala —</option>${ORDER.map(a => `<option value="${a}">${esc(ALA_LABEL[a])}</option>`).join("")}</select>',
+  acoes: [
+    { rotulo: ${JSON.stringify(isEntrada ? "Publicar na ala" : "Mover para a ala")}, classe: 'ouro',
+      fazer: function(ids, barra){
+        var ala = barra.querySelector('[data-sel-ala]').value;
+        if (!ala) throw new Error('Escolha a ala na barra de baixo.');
+        return fetch('/api/curadoria/mover', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ movimentos: ids.map(function(id){ return { id: id, ala: ala }; }) }) })
+          .then(function(r){ return r.json(); }).then(function(d){ if (!d.ok) throw new Error(d.error || 'erro'); return { msg: d.movidas + ' na ala' }; });
+      } },
+    { rotulo: 'Arquivar', classe: 'perigo',
+      confirmar: function(n){ return 'Arquivar ' + n + ' obra(s)? Saem do site e ficam no banco (reversível).'; },
+      fazer: function(ids){
+        return fetch('/api/curadoria/arquivar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ids: ids }) })
+          .then(function(r){ return r.json(); }).then(function(d){ if (!d.ok) throw new Error(d.error || 'erro'); return { msg: d.arquivadas + ' arquivadas' }; });
+      } },
+  ],
+});
 </script>
 </body></html>`);
     } catch (e) {

@@ -1109,7 +1109,7 @@ function card(o){
   var tags=(o.ala_tipo&&o.ala_tipo!=='pintura'?'<span class="tag">'+esc(o.ala_tipo)+'</span> ':'')+
            (o.triagem!=='verde'?'<span class="tag tri">triagem '+(o.triagem?esc(o.triagem):'pendente')+'</span>':'');
   var id=esc(o.id);
-  return '<div class="card" id="c_'+id+'"><div class="img"><img loading="lazy" src="'+esc(o.thumb)+'" data-orig="'+esc(o.image_url)+'" '+
+  return '<div class="card" id="c_'+id+'" data-sel-id="'+id+'"><div class="img"><img loading="lazy" src="'+esc(o.thumb)+'" data-orig="'+esc(o.image_url)+'" '+
     'onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src=\\'https://api.europeana.eu/thumbnail/v2/url.json?type=IMAGE&size=w400&uri=\\'+encodeURIComponent(this.dataset.orig)}"></div>'+
     '<div class="info"><div class="t">'+esc(o.title)+'</div><div class="m">'+esc(o.artist)+(o.date?' · '+esc(o.date):'')+'<br>'+esc(o.museum||o.source)+
     (o.external_url?' · <a target="_blank" href="'+esc(o.external_url)+'">ficha</a>':'')+'</div>'+
@@ -1190,6 +1190,30 @@ async function fonte(f,v){await j('/api/agente/fonte',{fonte:f,ativa:v}); remess
 setInterval(function(){remessas(); status()},10000);
 async function acompanhar(){var t=setInterval(async function(){var rodando=await status(); if(!rodando){clearInterval(t);carregar()}},2000)}
 remessas(); status().then(function(r){carregar(); if(r) acompanhar()});
+</script>
+<script src="/admin/selecao.js"></script>
+<script>
+Selecao.iniciar({ acoes: [
+  { rotulo: 'Publicar na ala escolhida', classe: 'ouro',
+    fazer: function(ids){
+      var itens = ids.map(function(id){ var s = document.getElementById('s_'+id); return { id: id, ala: s ? s.value : null }; })
+                     .filter(function(x){ return x.ala; });
+      return Selecao.emLotes(itens, 500, function(p){ return j('/api/agente/aceitar', { itens: p }); }).then(function(rs){
+        var pub = 0, ag = 0;
+        rs.forEach(function(r){ if (r.error) throw new Error(r.error); pub += r.publicadas || 0; ag += r.aguardando_triagem || 0; });
+        status();
+        return { msg: pub + ' publicadas' + (ag ? ' · ' + ag + ' aceitas na ala, esperando triagem 🟢' : '') };
+      });
+    } },
+  { rotulo: 'Arquivar', classe: 'perigo',
+    confirmar: function(n){ return 'Arquivar ' + n + ' obra(s)? Saem da fila e ficam no banco.'; },
+    fazer: function(ids){
+      return Selecao.emLotes(ids, 500, function(p){ return j('/api/agente/arquivar', { ids: p }); }).then(function(rs){
+        var n = 0; rs.forEach(function(r){ if (r.error) throw new Error(r.error); n += r.arquivadas || 0; });
+        status(); return { msg: n + ' arquivadas' };
+      });
+    } },
+] });
 </script></body></html>`;
 
 module.exports = { montarAgenteAlas, ALAS, miniatura, sistemaAlas, sugerirAla };
