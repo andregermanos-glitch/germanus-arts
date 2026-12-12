@@ -40,12 +40,16 @@ function montarTriagem(app, pool) {
       const ids = idsDe(req.body);
       if (!ids.length) return res.status(400).json({ error: "nenhuma obra" });
       const alas = Object.keys(require("./agente_alas").ALAS);
+      // ala: a que a obra já tem; se está na Entrada, a sugerida pelo agente (vira decisão sua)
       const pub = await pool.query(
-        `UPDATE artworks SET status='publicada', triagem='verde'
-          WHERE id = ANY($1::text[]) AND ala_id = ANY($2::text[]) AND image_url IS NOT NULL AND image_url<>''`, [ids, alas]);
+        `UPDATE artworks SET status='publicada', triagem='verde',
+                ala_id      = CASE WHEN ala_id = ANY($2::text[]) THEN ala_id ELSE ala_sugerida END,
+                ala_decisao = CASE WHEN ala_id = ANY($2::text[]) THEN ala_decisao ELSE COALESCE(ala_decisao,'1') END
+          WHERE id = ANY($1::text[]) AND (ala_id = ANY($2::text[]) OR ala_sugerida = ANY($2::text[]))
+            AND image_url IS NOT NULL AND image_url<>''`, [ids, alas]);
       const ver = await pool.query(
         `UPDATE artworks SET triagem='verde'
-          WHERE id = ANY($1::text[]) AND COALESCE(status,'publicada')<>'publicada'`, [ids]);
+          WHERE id = ANY($1::text[]) AND COALESCE(status,'publicada') NOT IN ('publicada','arquivada')`, [ids]);
       res.json({ ok: true, publicadas: pub.rowCount, sem_ala: ver.rowCount });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
@@ -143,6 +147,7 @@ a{color:#378ADD;text-decoration:none}
 <div id="lote" style="background:#141414;border:1px solid #2a2a2a;border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:13px">
   <b style="color:#fff">Re-verificar todos os 🟡 de uma vez</b>
   <p style="color:#888;font-size:12px;margin:4px 0 10px"><b>1. Analisar</b> lê as datas de vida que o museu gravou junto do nome do artista e procura a data de morte no Wikidata. Só grava a sugestão: nada muda no site. Se parar ou o servidor reiniciar, é só analisar de novo que continua de onde parou. <b>2. Aplicar</b> publica as 🟢 sugeridas (morte há mais de 70 anos) que já têm ala e imagem boa; as outras 🟢 ficam verdes na Entrada, esperando a ala. Marca as 🔴 sugeridas como risco. Entram também as obras que nunca passaram pela triagem. As 🔴 atuais não são tocadas.</p>
+  <p style="margin:6px 0 10px"><a href="/aprovacao" style="color:#c9a96e">→ Aprovar as 🟢 da Entrada em tamanho grande, separadas (pintura ocidental, não ocidental, texto, desenho…)</a></p>
   <div style="display:flex;gap:8px;flex-wrap:wrap">
     <button onclick="analisarLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px">🔍 1. Analisar</button>
     <button onclick="pararLote()" style="padding:8px 14px;border-radius:8px;border:1px solid #2a2a2a;background:#161616;color:#ccc;font-size:12px;color:#888">Parar</button>

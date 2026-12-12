@@ -177,6 +177,10 @@ async function painel(pool) {
 
 // ─── Montagem ────────────────────────────────────────────────────────────────
 function montarAdmin(app, pool) {
+  // Aprovação: primeira aba do Acervo, atrás da senha
+  PAGINAS.push("/aprovacao");
+  API_PREFIXOS.push("/api/aprovacao/");
+  ABAS[0][1].unshift(["aprovacao", "Aprovação", "/aprovacao"]);
   if (!senhaAdmin()) console.log("🔐 Administração: SEM senha configurada (FICHAS_SENHA) — páginas de gestão abertas");
 
   // trava (vem antes de todas as rotas)
