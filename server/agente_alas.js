@@ -192,7 +192,7 @@ const SCHEMA = {
   required: ["tipo", "ala", "ala2", "confianca", "motivo"],
 };
 
-async function chamarGemini(system, parts) {
+async function chamarGemini(system, parts, schema = SCHEMA) {
   const r = await fetch(`${API}/${MODELO}:generateContent`, {
     method: "POST",
     headers: { "content-type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY },
@@ -203,7 +203,7 @@ async function chamarGemini(system, parts) {
         temperature: 0.2,
         maxOutputTokens: 300,
         responseMimeType: "application/json",
-        responseSchema: SCHEMA,
+        responseSchema: schema,
       },
     }),
     signal: AbortSignal.timeout(45000),
@@ -250,6 +250,55 @@ async function sugerirAla(o, system) {
     motivo: String(res.motivo || "").slice(0, 300),
     tipo: ["pintura","desenho","gravura","fotografia","outro"].includes(res.tipo) ? res.tipo : "outro",
     modelo: MODELO + (img ? "" : " (sem imagem)"),
+  };
+}
+
+// ─── Análise da Aprovação: ala + o que a imagem É + tradição ─────────────────
+// Uma chamada só: a sugestão de ala (mesmos critérios) e a separação que o André
+// pediu (12/12/2026): pintura ocidental × não ocidental × texto × desenho × foto × objeto.
+const SCHEMA_ANALISE = {
+  type: "OBJECT",
+  properties: {
+    ...SCHEMA.properties,
+    categoria: { type: "STRING", enum: ["pintura", "texto", "desenho_gravura", "fotografia", "objeto", "outro"] },
+    tradicao:  { type: "STRING", enum: ["ocidental", "nao_ocidental", "incerta"] },
+  },
+  required: [...SCHEMA.required, "categoria", "tradicao"],
+};
+const INSTRUCAO_ANALISE = `
+
+ALÉM DA ALA, diga o que a IMAGEM é:
+- categoria: "pintura" (pintura de cavalete, painel, retábulo, afresco, miniatura pintada avulsa);
+  "texto" (a escrita domina a imagem: manuscrito, página de livro, documento, carta, mapa, caligrafia,
+  inscrição — mesmo que tenha ilustração); "desenho_gravura" (desenho, esboço, gravura, litografia, estampa);
+  "fotografia"; "objeto" (escultura, cerâmica, têxtil, móvel, moeda, joia, peça arqueológica); "outro".
+- tradicao: "ocidental" (Europa e Américas na tradição europeia: medieval, renascentista, barroca,
+  acadêmica, colonial, moderna) ou "nao_ocidental" (Ásia, Índia, mundo islâmico, África, Oceania; arte
+  budista e hindu, thangkas, pintura chinesa, japonesa e coreana, miniaturas persas, mogóis e rajputs) ou "incerta".
+Uma imagem de Buda, bodisatva ou divindade asiática é "nao_ocidental", mesmo que pareça desenho.
+Uma página com escrita em sânscrito, tibetano, árabe, chinês etc. é "texto" e "nao_ocidental".`;
+
+async function analisarObra(o, system) {
+  const img = await imagemParaModelo(o);
+  const ficha = [
+    `Título: ${o.title || "(sem título)"}`, `Artista: ${o.artist || "(desconhecido)"}`, `Data: ${o.date || "?"}`,
+    o.medium ? `Técnica: ${o.medium}` : "", o.museum ? `Museu: ${o.museum}` : "",
+    img ? "" : "ATENÇÃO: a imagem não pôde ser carregada — decida só pela ficha e baixe a confiança.",
+  ].filter(Boolean).join("\n");
+  const parts = [{ text: ficha }];
+  if (img) parts.push({ inline_data: { mime_type: img.mime, data: img.data } });
+  const res = await chamarGemini(system + INSTRUCAO_ANALISE, parts, SCHEMA_ANALISE);
+  const ala = IDS.includes(res.ala) ? res.ala : null;
+  let ala2 = IDS.includes(res.ala2) ? res.ala2 : null;
+  if (ala2 === ala) ala2 = null;
+  let conf = Math.max(0, Math.min(1, Number(res.confianca) || 0));
+  if (!img) conf = Math.min(conf, 0.5);
+  return {
+    ala, ala2, confianca: conf, motivo: String(res.motivo || "").slice(0, 300),
+    tipo: ["pintura","desenho","gravura","fotografia","outro"].includes(res.tipo) ? res.tipo : "outro",
+    categoria: SCHEMA_ANALISE.properties.categoria.enum.includes(res.categoria) ? res.categoria : "outro",
+    tradicao: ["ocidental","nao_ocidental","incerta"].includes(res.tradicao) ? res.tradicao : "incerta",
+    sem_imagem: !img, modelo: MODELO + (img ? "" : " (sem imagem)"),
   };
 }
 
@@ -1216,4 +1265,4 @@ Selecao.iniciar({ acoes: [
 ] });
 </script></body></html>`;
 
-module.exports = { montarAgenteAlas, ALAS, miniatura, sistemaAlas, sugerirAla };
+module.exports = { montarAgenteAlas, ALAS, miniatura, thumbEuropeana, sistemaAlas, sugerirAla, analisarObra };

@@ -58,7 +58,8 @@ const PROFISSOES_ARTE = new Set([
 ]);
 
 // Escopo: as 🟡 e as obras que nunca passaram pela triagem (vazio). As 🔴 não são tocadas.
-const PILHA = `COALESCE(triagem,'') IN ('','amarelo')`;
+// Arquivadas nunca entram: arquivou, sai das listas, das contagens e das análises de vez.
+const PILHA = `COALESCE(triagem,'') IN ('','amarelo') AND COALESCE(status,'publicada') <> 'arquivada'`;
 
 let est = { rodando: false, modo: null, alvo: 0, feitas: 0,
             verde: 0, vermelho: 0, amarelo: 0,
@@ -444,7 +445,7 @@ function montarTriagemLote(app, pool) {
                      WHEN substring(date from '[0-9]{4}')::int >= 1990 THEN 'provável data de inclusão · '
                      ELSE 'data posterior à morte · ' END || triagem_motivo AS motivo
            FROM artworks
-          WHERE triagem='verde' AND triagem_lote IS NOT NULL
+          WHERE triagem='verde' AND triagem_lote IS NOT NULL AND COALESCE(status,'publicada') <> 'arquivada'
             AND triagem_motivo ~ '^morte [0-9]{4}'
             AND substring(date from '[0-9]{4}') IS NOT NULL
             AND substring(date from '[0-9]{4}')::int > substring(triagem_motivo from '^morte ([0-9]{4})')::int + 2

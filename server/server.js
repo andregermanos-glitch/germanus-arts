@@ -1148,7 +1148,8 @@ require("./fichas").montarFichas(app, pool);
 require("./censo").montarCenso(app, pool);
 require("./consulta").montarConsulta(app, pool);
 require("./triagem_lote").montarTriagemLote(app, pool);
-require("./nao_pintura").montarNaoPintura(app, pool);   // manuscritos, mapas, fotos, gravuras fora do site
+require("./nao_pintura").montarNaoPintura(app, pool);
+require("./aprovacao").montarAprovacao(app, pool);   // /aprovacao — 🟢 da Entrada em tamanho grande, por categoria   // manuscritos, mapas, fotos, gravuras fora do site
 require("./compartilhar").montarCompartilhar(app, pool); // /exposicao/<slug> + cartões de pré-visualização
 require("./curadoria2").montarCuradoria2(app, pool);  // /curadoria2 — importação limpa (Museu Paulista), sem IA
 // ─── Frontend estático ────────────────────────────────────────────────────────

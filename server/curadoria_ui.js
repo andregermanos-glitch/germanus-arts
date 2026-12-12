@@ -370,12 +370,15 @@ async function enviarMover(){
 <script src="/admin/selecao.js"></script>
 <script>
 Selecao.iniciar({
-  extra: '<select data-sel-ala><option value="">— ala —</option>${ORDER.map(a => `<option value="${a}">${esc(ALA_LABEL[a])}</option>`).join("")}</select>',
+  extra: '<select data-sel-ala><option value="">ala indicada de cada obra</option>${ORDER.map(a => `<option value="${a}">${esc(ALA_LABEL[a])}</option>`).join("")}</select>',
   acoes: [
     { rotulo: ${JSON.stringify(isEntrada ? "Publicar na ala" : "Mover para a ala")}, classe: 'ouro',
       fazer: function(ids, barra){
         var ala = barra.querySelector('[data-sel-ala]').value;
-        if (!ala) throw new Error('Escolha a ala na barra de baixo.');
+        if (!ala) return fetch('/api/aprovacao/publicar', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ids: ids }) }).then(function(r){ return r.json(); }).then(function(d){
+            if (d.error) throw new Error(d.error);
+            return { ids: d.ids, msg: d.publicadas + ' publicadas na ala indicada' + (d.sem_ala ? ' · ' + d.sem_ala + ' sem ala indicada (escolha na barra)' : '') }; });
         return fetch('/api/curadoria/mover', { method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ movimentos: ids.map(function(id){ return { id: id, ala: ala }; }) }) })
           .then(function(r){ return r.json(); }).then(function(d){ if (!d.ok) throw new Error(d.error || 'erro'); return { msg: d.movidas + ' na ala' }; });
