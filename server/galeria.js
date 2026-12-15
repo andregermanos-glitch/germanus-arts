@@ -20,6 +20,13 @@
 // então movimentos feitos em /curadoria aparecem sem deploy. Para forçar:
 //     GET /api/galeria/:ala?page=0&refresh=1
 //
+// ALAS COM CURADORIA FIXA (tabelas ala_salas / ala_config, ver acervo_curado.js):
+// a sequência vem das salas gravadas, cada sala é uma página e mantém o seu número.
+// Obras que chegam depois entram na última sala (a "aberta") e, quando ela chega
+// a 18, abrem a seguinte — na ordem de qualidade abaixo. Obras marcadas "só na
+// busca" (so_busca) ficam fora das salas, mas continuam na busca.
+// A ordem das salas segue a regra da ala (ala_config.politica). Hoje: "fixa".
+//
 // USO (frontend):  GET /api/galeria/:ala?page=0   (page 1, 2… = próximos 18)
 // Diagnóstico:     GET /api/galeria/:ala/sequencia  (ids, nota e bloco de cada obra)
 //
@@ -31,7 +38,7 @@ const PAGE = 18;
 const MAX_POR_ARTISTA = 2;
 const TTL_MS = 10 * 60 * 1000;
 
-const cache = new Map(); // ala -> { seq: [{id, nota, bloco}], n, em }
+const cache = new Map(); // ala -> { seq: [{id, nota, bloco, sala, zona}], paginas: [[...]], n, em }
 let colunas = null;      // colunas existentes em artworks (detectadas uma vez)
 
 // Hash determinístico (FNV-1a) — desempate estável, igual para todos
@@ -204,36 +211,101 @@ function montarSequencia(rows) {
   return seq;
 }
 
+// Salas gravadas da ala (curadoria fixa) — null quando a ala não tem
+async function salasCuradas(pool, ala) {
+  try {
+    const c = await pool.query(`SELECT politica, versao FROM ala_config WHERE ala_id = $1`, [ala]);
+    if (!c.rows.length) return null;
+    const s = await pool.query(`SELECT n, zona, obras, aberta FROM ala_salas WHERE ala_id = $1 ORDER BY n`, [ala]);
+    if (!s.rows.length) return null;
+    return { politica: c.rows[0].politica || "fixa", versao: c.rows[0].versao, salas: s.rows };
+  } catch { return null; } // tabelas ainda não criadas
+}
+
+// Regra de apresentação: em que ordem as salas aparecem.
+// "fixa" = na ordem dos números. Outras regras (ex.: sorteio com semente por visita,
+// primeira sala fixa, sem dois momentos iguais em sequência) entram aqui, sem mexer nas salas.
+function ordemDasSalas(politica, salas) {
+  switch (politica) {
+    case "fixa":
+    default: return salas;
+  }
+}
+
+// Monta as páginas de uma ala curada: as salas gravadas (só com obras visíveis hoje)
+// + as obras novas, que completam a sala aberta e depois abrem salas novas de 18.
+function paginasCuradas(cur, rows) {
+  const visiveis = new Map(rows.map(r => [r.id, r]));
+  const nas = new Set();
+  const salas = [];
+  for (const s of cur.salas) {
+    const obras = (s.obras || []).filter(id => visiveis.has(id));
+    for (const id of s.obras || []) nas.add(id);
+    salas.push({ n: s.n, zona: s.zona, aberta: s.aberta, obras });
+  }
+  const novas = montarSequencia(rows.filter(r => !nas.has(r.id))).map(o => o.id);
+  if (novas.length) {
+    let aberta = salas.find(s => s.aberta) || salas[salas.length - 1];
+    let prox = Math.max(0, ...salas.map(s => s.n)) + 1;
+    for (const id of novas) {
+      if (!aberta || aberta.obras.length >= PAGE) {
+        aberta = { n: prox++, zona: "arco", aberta: true, obras: [] };
+        salas.push(aberta);
+      }
+      aberta.obras.push(id);
+    }
+  }
+  const ordem = ordemDasSalas(cur.politica, salas.filter(s => s.obras.length));
+  const seq = [], paginas = [];
+  ordem.forEach((s, i) => {
+    const pag = s.obras.map(id => ({ id, nota: Number(visiveis.get(id).nota) || 0, bloco: i, sala: s.n, zona: s.zona }));
+    paginas.push(pag); seq.push(...pag);
+  });
+  return { seq, paginas };
+}
+
 async function sequenciaDaAla(pool, ala, forcar) {
-  const ct = await pool.query(`SELECT COUNT(*) AS n FROM artworks WHERE ${FILTRO}`, [ala]);
+  const cols = await lerColunas(pool);
+  const filtro = cols.has("so_busca") ? `${FILTRO} AND NOT COALESCE(so_busca, false)` : FILTRO;
+  const ct = await pool.query(`SELECT COUNT(*) AS n FROM artworks WHERE ${filtro}`, [ala]);
   const n = parseInt(ct.rows[0].n, 10);
   const c = cache.get(ala);
-  if (!forcar && c && c.n === n && Date.now() - c.em < TTL_MS) return c.seq;
+  if (!forcar && c && c.n === n && Date.now() - c.em < TTL_MS) return c;
 
-  const cols = await lerColunas(pool);
   const r = await pool.query(
-    `SELECT id, artist, date, museum, source, (${notaSql(cols)}) AS nota FROM artworks WHERE ${FILTRO}`, [ala]);
-  const seq = montarSequencia(r.rows);
-  cache.set(ala, { seq, n: seq.length, em: Date.now() });
-  return seq;
+    `SELECT id, artist, date, museum, source, (${notaSql(cols)}) AS nota FROM artworks WHERE ${filtro}`, [ala]);
+  const cur = await salasCuradas(pool, ala);
+  let seq, paginas;
+  if (cur) ({ seq, paginas } = paginasCuradas(cur, r.rows));
+  else {
+    seq = montarSequencia(r.rows);
+    paginas = [];
+    for (let i = 0; i < seq.length; i += PAGE) paginas.push(seq.slice(i, i + PAGE));
+  }
+  const out = { seq, paginas, curada: !!cur, n: seq.length, em: Date.now() };
+  cache.set(ala, out);
+  return out;
 }
+
+function limparCache() { cache.clear(); colunas = null; }
 
 function montarGaleria(app, pool) {
   app.get("/api/galeria/:ala", async (req, res) => {
     try {
       const ala  = req.params.ala;
       const page = Math.max(0, parseInt(req.query.page || "0", 10) || 0);
-      const seq  = await sequenciaDaAla(pool, ala, req.query.refresh === "1");
+      const { seq, paginas, curada } = await sequenciaDaAla(pool, ala, req.query.refresh === "1");
       const N = seq.length;
-      const fatia = seq.slice(page * PAGE, page * PAGE + PAGE);
-      if (!fatia.length) return res.json({ results: [], total: N, page, hasMore: false });
+      const fatia = paginas[page] || [];
+      if (!fatia.length) return res.json({ results: [], total: N, page, hasMore: false, salas: paginas.length });
 
       const ids = fatia.map(o => o.id);
       const r = await pool.query(`SELECT * FROM artworks WHERE id = ANY($1::text[])`, [ids]);
       const porId = new Map(r.rows.map(row => [row.id, row]));
       const results = ids.map(id => porId.get(id)).filter(Boolean).map(mapRow);
+      const sala = { n: curada ? fatia[0].sala : page + 1, zona: fatia[0].zona || null, curada };
 
-      res.json({ results, total: N, page, hasMore: (page + 1) * PAGE < N });
+      res.json({ results, total: N, page, hasMore: page + 1 < paginas.length, salas: paginas.length, sala });
     } catch (e) {
       res.status(500).json({ error: e.message });
     }
@@ -243,17 +315,40 @@ function montarGaleria(app, pool) {
   app.get("/api/galeria/:ala/sequencia", async (req, res) => {
     try {
       const ala = req.params.ala;
-      const seq = await sequenciaDaAla(pool, ala, req.query.refresh === "1");
+      const { seq } = await sequenciaDaAla(pool, ala, req.query.refresh === "1");
       const r = await pool.query(`SELECT id, title, artist, date, museum FROM artworks WHERE id = ANY($1::text[])`, [seq.map(o => o.id)]);
       const porId = new Map(r.rows.map(row => [row.id, row]));
       res.json({ ala, total: seq.length, sequencia: seq.map((o, i) => ({
-        pos: i + 1, bloco: o.bloco + 1, nota: o.nota, id: o.id,
+        pos: i + 1, bloco: o.bloco + 1, sala: o.sala ?? o.bloco + 1, zona: o.zona || null, nota: o.nota, id: o.id,
         titulo: porId.get(o.id)?.title, artista: porId.get(o.id)?.artist, data: porId.get(o.id)?.date,
         museu: porId.get(o.id)?.museum,
       })) });
     } catch (e) {
       res.status(500).json({ error: e.message });
     }
+  });
+
+  // Em que página (sala) da ala está uma obra — para abrir o site direto nela
+  app.get("/api/galeria/:ala/onde/:id", async (req, res) => {
+    try {
+      const { paginas, curada } = await sequenciaDaAla(pool, req.params.ala, false);
+      for (let p = 0; p < paginas.length; p++) {
+        const i = paginas[p].findIndex(o => o.id === req.params.id);
+        if (i >= 0) return res.json({ page: p, pos: i, sala: curada ? paginas[p][0].sala : p + 1 });
+      }
+      res.status(404).json({ error: "obra fora das salas desta ala" });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  // Página de uma sala pelo número (o número da sala não muda com a ordem de apresentação)
+  app.get("/api/galeria/:ala/sala/:n", async (req, res) => {
+    try {
+      const n = parseInt(req.params.n, 10);
+      const { paginas, curada } = await sequenciaDaAla(pool, req.params.ala, false);
+      const p = curada ? paginas.findIndex(pg => pg[0] && pg[0].sala === n) : n - 1;
+      if (p < 0 || !paginas[p]) return res.status(404).json({ error: "sala não encontrada" });
+      res.json({ page: p, sala: n, salas: paginas.length });
+    } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
   // Instituições e portais do acervo (para a lista que rola no rodapé do site).
@@ -304,7 +399,7 @@ function montarGaleria(app, pool) {
     }
   });
 
-  console.log("🖼  Galeria (sequência curada em blocos de 18) montada — /api/galeria/:ala");
+  console.log("🖼  Galeria (salas curadas ou blocos de 18) montada — /api/galeria/:ala");
 }
 
-module.exports = { montarGaleria, montarSequencia };
+module.exports = { montarGaleria, montarSequencia, sequenciaDaAla, limparCache, mapRow };

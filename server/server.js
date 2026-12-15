@@ -1152,6 +1152,8 @@ require("./nao_pintura").montarNaoPintura(app, pool);
 require("./aprovacao").montarAprovacao(app, pool);   // /aprovacao — 🟢 da Entrada em tamanho grande, por categoria   // manuscritos, mapas, fotos, gravuras fora do site
 require("./compartilhar").montarCompartilhar(app, pool); // /exposicao/<slug> + cartões de pré-visualização
 require("./curadoria2").montarCuradoria2(app, pool);  // /curadoria2 — importação limpa (Museu Paulista), sem IA
+require("./acervo_curado").montarAcervoCurado(app, pool); // momentos, núcleos, salas fixas; /aplicar-curadoria
+require("./paginas_publicas").montarPaginasPublicas(app, pool); // /obra/:id, /:ala/sala/:n, sitemap.xml, robots.txt
 // ─── Frontend estático ────────────────────────────────────────────────────────
 const distPath = path.join(__dirname, "../dist");
 app.use(express.static(distPath));

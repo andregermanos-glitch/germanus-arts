@@ -52,7 +52,7 @@ function autenticado(req) {
 // Páginas de gestão (e suas subrotas)
 const PAGINAS = ["/banco", "/censo", "/agente", "/atendente", "/curadoria", "/curadoria2", "/fichas",
                  "/triagem", "/enriquecimento", "/europeana", "/museus", "/medidor", "/consulta",
-                 "/noticias-admin", "/colecoes"];
+                 "/noticias-admin", "/colecoes", "/aplicar-curadoria"];
 // APIs de gestão: prefixos (tudo abaixo deles) e caminhos exatos
 const API_PREFIXOS = ["/api/admin/", "/api/agente/", "/api/curadoria/", "/api/curadoria2/", "/api/fichas/",
   "/api/triagem/", "/api/enriquecer/", "/api/europeana/", "/api/museus/", "/api/medidor/",
@@ -93,7 +93,8 @@ const ABAS = [
   ["Acervo", [["curadoria2", "Curadoria 2", "/curadoria2"], ["curadoria", "Curadoria", "/curadoria"],
               ["agente", "Agente de alas", "/agente"], ["fichas", "Fichas", "/fichas"],
               ["triagem", "Triagem", "/triagem"], ["colecoes", "Exposições", "/colecoes"],
-              ["enriquecimento", "Enriquecimento", "/enriquecimento"]]],
+              ["enriquecimento", "Enriquecimento", "/enriquecimento"],
+              ["aplicar", "Aplicar curadoria", "/aplicar-curadoria"]]],
   ["Importação", [["europeana", "Europeana", "/europeana"], ["museus", "Museus", "/museus"]]],
   ["Dados", [["banco", "Banco e visitas", "/banco"], ["censo", "Censo", "/censo"],
              ["medidor", "Medidor", "/medidor"], ["consulta", "Consulta", "/consulta"]]],
