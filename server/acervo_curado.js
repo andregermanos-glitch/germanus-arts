@@ -19,7 +19,8 @@
 //   /aplicar-curadoria            — página com os botões (atrás da senha do /admin)
 //   GET  /api/admin/curadoria/:pacote/simular   — mostra o que mudaria, sem gravar nada
 //   POST /api/admin/curadoria/:pacote/aplicar   — grava; guarda os valores antigos de cada obra
-//   POST /api/admin/curadoria/:pacote/desfazer  — volta as obras ao que eram antes do pacote
+//   POST /api/admin/curadoria/:pacote/desfazer  — desfaz a versão em vigor na ala e volta à anterior
+//                                                 (v2 → v1 → como era antes de qualquer curadoria)
 //   POST /api/admin/curadoria/imagens/iniciar   — sobe as imagens novas para o R2, em segundo plano
 //   GET  /api/admin/curadoria/imagens/estado    — progresso das imagens
 //   GET  /api/admin/curadoria/:pacote/novas     — baixa as obras da ala que o pacote não conhece
@@ -31,7 +32,9 @@
 //   • só mexe em obras que estão hoje na ala do pacote (ou que o próprio pacote já moveu);
 //     obras que outra ferramenta mudou de lugar desde então são listadas e ficam como estão;
 //   • nenhuma obra é apagada: o que sai da ala vai para outra ala ou fica "arquivada" com motivo;
-//   • os valores anteriores ficam em curadoria_anterior (só na primeira aplicação), para desfazer.
+//   • os valores de antes da primeira curadoria ficam em curadoria_anterior; cada versão nova
+//     guarda o estado da versão anterior em curadoria_pilha (e as salas em curadoria_aplicacoes.antes),
+//     então "Desfazer" volta um passo de cada vez.
 //
 // COMO LIGAR (1 linha no server.js, ANTES do app.get("*")):
 //     require("./acervo_curado").montarAcervoCurado(app, pool);
@@ -81,11 +84,12 @@ function migrar(pool) {
         id SERIAL PRIMARY KEY, pacote TEXT, versao TEXT, acao TEXT, resumo JSONB,
         em BIGINT DEFAULT EXTRACT(EPOCH FROM NOW())::BIGINT
       );
+      ALTER TABLE curadoria_aplicacoes ADD COLUMN IF NOT EXISTS antes JSONB;
     `);
     for (const c of ["momento_id TEXT", "estado_hist TEXT", "governante TEXT", "cred TEXT", "cred_motivo TEXT",
                      "nota_procedencia JSONB", "instituicao TEXT", "inst_acc TEXT", "tipo_obra TEXT",
                      "so_busca BOOLEAN DEFAULT FALSE", "imagem_nova JSONB", "curadoria_versao TEXT",
-                     "curadoria_anterior JSONB", "status TEXT DEFAULT 'publicada'", "hd_url TEXT",
+                     "curadoria_anterior JSONB", "curadoria_pilha JSONB", "status TEXT DEFAULT 'publicada'", "hd_url TEXT",
                      "arquivo_motivo TEXT", "status_antes_arquivo TEXT", "medida_em BIGINT DEFAULT 0"])
       await pool.query(`ALTER TABLE artworks ADD COLUMN IF NOT EXISTS ${c}`);
     await pool.query(`CREATE INDEX IF NOT EXISTS idx_art_momento ON artworks(momento_id)`);
@@ -183,13 +187,26 @@ async function aplicar(pool, pac) {
       for (const k of CAMPOS_GUARDADOS) anterior[k] = p.atual[k] ?? null;
       const valores = cols.map(k => (k === "nota_procedencia" || k === "imagem_nova") ? JSON.stringify(p.set[k]) : p.set[k]);
       const sets = cols.map((k, i) => `${k} = $${i + 2}`);
+      const params = [p.id, ...valores, pac.versao, JSON.stringify(anterior)];
       sets.push(`curadoria_versao = $${cols.length + 2}`);
       sets.push(`curadoria_anterior = COALESCE(curadoria_anterior, $${cols.length + 3}::jsonb)`);
-      await cliente.query(`UPDATE artworks SET ${sets.join(", ")} WHERE id = $1`,
-        [p.id, ...valores, pac.versao, JSON.stringify(anterior)]);
+      const versaoAntes = p.atual.curadoria_versao;
+      if (versaoAntes && versaoAntes !== pac.versao) {
+        // obra já curada por outra versão: guarda como ela estava, para o Desfazer voltar a essa versão
+        params.push(JSON.stringify([{ versao: versaoAntes, campos: { ...anterior, imagem_nova: p.atual.imagem_nova ?? null } }]));
+        sets.push(`curadoria_pilha = COALESCE(curadoria_pilha, '[]'::jsonb) || $${params.length}::jsonb`);
+      }
+      await cliente.query(`UPDATE artworks SET ${sets.join(", ")} WHERE id = $1`, params);
     }
-    // salas: a sequência curada inteira é regravada; só as obras que existem no banco entram
+    // salas: a sequência curada inteira é regravada; só as obras que existem no banco entram.
+    // Se a ala estava em outra versão, as salas e a configuração dela ficam guardadas no registro.
     const existe = new Set([...atuais.keys()]);
+    const cfgAntes = (await cliente.query(`SELECT politica, versao, novas_visiveis FROM ala_config WHERE ala_id = $1`, [pac.ala])).rows[0];
+    let antes = null;
+    if (cfgAntes && cfgAntes.versao && cfgAntes.versao !== pac.versao) {
+      const sl = await cliente.query(`SELECT n, zona, obras, aberta, versao FROM ala_salas WHERE ala_id = $1 ORDER BY n`, [pac.ala]);
+      antes = { config: cfgAntes, salas: sl.rows };
+    }
     await cliente.query(`DELETE FROM ala_salas WHERE ala_id = $1`, [pac.ala]);
     for (const s of pac.salas)
       await cliente.query(`INSERT INTO ala_salas (ala_id, n, zona, obras, aberta, versao) VALUES ($1,$2,$3,$4,$5,$6)`,
@@ -200,8 +217,8 @@ async function aplicar(pool, pac) {
          atualizado_em=EXTRACT(EPOCH FROM NOW())::BIGINT`,
       [pac.ala, pac.politica || "fixa", pac.versao]);
     const resumo = resumir(pac, pl);
-    await cliente.query(`INSERT INTO curadoria_aplicacoes (pacote, versao, acao, resumo) VALUES ($1,$2,'aplicar',$3)`,
-      [pac.ala, pac.versao, JSON.stringify(resumo)]);
+    await cliente.query(`INSERT INTO curadoria_aplicacoes (pacote, versao, acao, resumo, antes) VALUES ($1,$2,'aplicar',$3,$4)`,
+      [pac.ala, pac.versao, JSON.stringify(resumo), antes ? JSON.stringify(antes) : null]);
     await cliente.query("COMMIT");
     return resumo;
   } catch (e) {
@@ -212,27 +229,63 @@ async function aplicar(pool, pac) {
   }
 }
 
+// Desfaz a versão em vigor na ala (não a do arquivo): volta à versão anterior, se houver,
+// ou a como as obras eram antes de qualquer curadoria.
 async function desfazer(pool, pac) {
   await migrar(pool);
+  const cfg = (await pool.query(`SELECT versao FROM ala_config WHERE ala_id = $1`, [pac.ala])).rows[0];
+  const versao = (cfg && cfg.versao) || pac.versao;
   const r = await pool.query(
-    `SELECT id, curadoria_anterior FROM artworks WHERE curadoria_versao = $1 AND curadoria_anterior IS NOT NULL`, [pac.versao]);
+    `SELECT id, curadoria_anterior, curadoria_pilha FROM artworks
+      WHERE curadoria_versao = $1 AND curadoria_anterior IS NOT NULL`, [versao]);
+  const log = (await pool.query(
+    `SELECT antes FROM curadoria_aplicacoes WHERE pacote = $1 AND versao = $2 AND acao = 'aplicar' AND antes IS NOT NULL
+      ORDER BY id DESC LIMIT 1`, [pac.ala, versao])).rows[0];
+  const antes = log && log.antes;
   const cliente = await pool.connect();
+  let voltaramVersao = 0, voltaramOriginal = 0;
   try {
     await cliente.query("BEGIN");
-    for (const { id, curadoria_anterior: a } of r.rows) {
-      const cols = CAMPOS_GUARDADOS.filter(k => k in a);
-      const valores = cols.map(k => (k === "nota_procedencia" && a[k] !== null) ? JSON.stringify(a[k]) : a[k]);
-      await cliente.query(
-        `UPDATE artworks SET ${cols.map((k, i) => `${k} = $${i + 2}`).join(", ")},
-           imagem_nova = NULL, curadoria_versao = NULL, curadoria_anterior = NULL WHERE id = $1`,
-        [id, ...valores]);
+    for (const { id, curadoria_anterior: orig, curadoria_pilha: pilha } of r.rows) {
+      const topo = Array.isArray(pilha) && pilha.length ? pilha[pilha.length - 1] : null;
+      const jsonb = k => k === "nota_procedencia" || k === "imagem_nova";
+      if (topo && topo.versao !== versao) {
+        const a = topo.campos || {};
+        const cols = [...CAMPOS_GUARDADOS, "imagem_nova"].filter(k => k in a);
+        const valores = cols.map(k => (jsonb(k) && a[k] !== null) ? JSON.stringify(a[k]) : a[k]);
+        await cliente.query(
+          `UPDATE artworks SET ${cols.map((k, i) => `${k} = $${i + 2}`).join(", ")},
+             curadoria_versao = $${cols.length + 2}, curadoria_pilha = $${cols.length + 3}::jsonb WHERE id = $1`,
+          [id, ...valores, topo.versao, JSON.stringify(pilha.slice(0, -1))]);
+        voltaramVersao++;
+      } else {
+        const cols = CAMPOS_GUARDADOS.filter(k => k in orig);
+        const valores = cols.map(k => (jsonb(k) && orig[k] !== null) ? JSON.stringify(orig[k]) : orig[k]);
+        await cliente.query(
+          `UPDATE artworks SET ${cols.map((k, i) => `${k} = $${i + 2}`).join(", ")},
+             imagem_nova = NULL, curadoria_versao = NULL, curadoria_anterior = NULL, curadoria_pilha = NULL WHERE id = $1`,
+          [id, ...valores]);
+        voltaramOriginal++;
+      }
     }
-    await cliente.query(`DELETE FROM ala_salas WHERE ala_id = $1 AND versao = $2`, [pac.ala, pac.versao]);
-    await cliente.query(`DELETE FROM ala_config WHERE ala_id = $1 AND versao = $2`, [pac.ala, pac.versao]);
+    await cliente.query(`DELETE FROM ala_salas WHERE ala_id = $1`, [pac.ala]);
+    if (antes && antes.config) {
+      for (const s of antes.salas || [])
+        await cliente.query(`INSERT INTO ala_salas (ala_id, n, zona, obras, aberta, versao) VALUES ($1,$2,$3,$4,$5,$6)`,
+          [pac.ala, s.n, s.zona, s.obras, s.aberta, s.versao]);
+      await cliente.query(
+        `UPDATE ala_config SET politica = $2, versao = $3, novas_visiveis = $4,
+           atualizado_em = EXTRACT(EPOCH FROM NOW())::BIGINT WHERE ala_id = $1`,
+        [pac.ala, antes.config.politica, antes.config.versao, antes.config.novas_visiveis !== false]);
+    } else {
+      await cliente.query(`DELETE FROM ala_config WHERE ala_id = $1`, [pac.ala]);
+    }
+    const resumo = { versao_desfeita: versao, volta_para: antes && antes.config ? antes.config.versao : "antes da curadoria",
+                     obras_na_versao_anterior: voltaramVersao, obras_restauradas_ao_original: voltaramOriginal };
     await cliente.query(`INSERT INTO curadoria_aplicacoes (pacote, versao, acao, resumo) VALUES ($1,$2,'desfazer',$3)`,
-      [pac.ala, pac.versao, JSON.stringify({ obras_restauradas: r.rows.length })]);
+      [pac.ala, versao, JSON.stringify(resumo)]);
     await cliente.query("COMMIT");
-    return { obras_restauradas: r.rows.length };
+    return resumo;
   } catch (e) {
     await cliente.query("ROLLBACK").catch(() => {});
     throw e;
@@ -423,7 +476,7 @@ button{cursor:pointer;margin:4px 6px 4px 0}button.forte{background:#7A5C4A;color
 pre{background:#fff;border:1px solid #e3ddd3;border-radius:6px;padding:12px;white-space:pre-wrap;word-break:break-word;font-size:13px;min-height:40px}
 </style></head><body><main>
 <h1>Aplicar curadoria</h1>
-<p>1. Simule e confira. 2. Aplique. 3. Suba as imagens novas. Nada é apagado: cada obra guarda o que era antes, e "Desfazer" volta tudo.</p>
+<p>1. Simule e confira. 2. Aplique. 3. Suba as imagens novas. Nada é apagado: cada obra guarda o que era antes, e "Desfazer" volta à versão anterior (um passo por clique).</p>
 <h2>Pacote</h2><select id="p">${opcoes}</select>
 <div><button id="sim">1 · Simular</button><button id="apl" class="forte">2 · Aplicar</button><button id="des">Desfazer</button></div>
 <pre id="out">Escolha o pacote e simule.</pre>
@@ -441,7 +494,7 @@ function mostrar(el,d){el.textContent=JSON.stringify(d,null,2)}
 async function chamar(m,u){var r=await fetch(u,{method:m});var d=await r.json().catch(function(){return{error:'resposta inválida'}});return d}
 $('sim').onclick=async function(){$('out').textContent='Simulando…';mostrar($('out'),await chamar('GET','/api/admin/curadoria/'+$('p').value+'/simular'))};
 $('apl').onclick=async function(){if(!confirm('Aplicar o pacote '+$('p').value+'?'))return;$('out').textContent='Aplicando…';mostrar($('out'),await chamar('POST','/api/admin/curadoria/'+$('p').value+'/aplicar'))};
-$('des').onclick=async function(){if(!confirm('Desfazer o pacote '+$('p').value+'? As obras voltam ao que eram antes.'))return;$('out').textContent='Desfazendo…';mostrar($('out'),await chamar('POST','/api/admin/curadoria/'+$('p').value+'/desfazer'))};
+$('des').onclick=async function(){if(!confirm('Desfazer a versão em vigor? A ala volta à versão anterior da curadoria.'))return;$('out').textContent='Desfazendo…';mostrar($('out'),await chamar('POST','/api/admin/curadoria/'+$('p').value+'/desfazer'))};
 $('ini').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/iniciar'))};
 $('rep').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/iniciar?repetir_erros=1'))};
 $('par').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/parar'))};
