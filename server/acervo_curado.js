@@ -22,6 +22,10 @@
 //   POST /api/admin/curadoria/:pacote/desfazer  — volta as obras ao que eram antes do pacote
 //   POST /api/admin/curadoria/imagens/iniciar   — sobe as imagens novas para o R2, em segundo plano
 //   GET  /api/admin/curadoria/imagens/estado    — progresso das imagens
+//   GET  /api/admin/curadoria/:pacote/novas     — baixa as obras da ala que o pacote não conhece
+//                                                 (entraram depois): o arquivo volta para curadoria
+//   POST /api/admin/curadoria/:pacote/novas/visiveis?valor=0|1 — esconde (0) ou mostra (1) essas
+//                                                 obras nas salas; na busca elas aparecem sempre
 //
 // Regras de segurança da aplicação:
 //   • só mexe em obras que estão hoje na ala do pacote (ou que o próprio pacote já moveu);
@@ -72,6 +76,7 @@ function migrar(pool) {
         ala_id TEXT PRIMARY KEY, politica TEXT NOT NULL DEFAULT 'fixa', versao TEXT,
         atualizado_em BIGINT DEFAULT EXTRACT(EPOCH FROM NOW())::BIGINT
       );
+      ALTER TABLE ala_config ADD COLUMN IF NOT EXISTS novas_visiveis BOOLEAN NOT NULL DEFAULT TRUE;
       CREATE TABLE IF NOT EXISTS curadoria_aplicacoes (
         id SERIAL PRIMARY KEY, pacote TEXT, versao TEXT, acao TEXT, resumo JSONB,
         em BIGINT DEFAULT EXTRACT(EPOCH FROM NOW())::BIGINT
@@ -305,7 +310,7 @@ function montarAcervoCurado(app, pool) {
       await migrar(pool);
       const pac = lerPacote(req.params.pacote);
       const atuais = await carregarAtuais(pool, pac.obras.map(o => o.id));
-      res.json({ simulacao: true, ...resumir(pac, planejar(pac, atuais)) });
+      res.json({ simulacao: true, ...resumir(pac, planejar(pac, atuais)), obras_na_ala_fora_do_pacote: (await novasDaAla(pac)).length });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
@@ -317,6 +322,55 @@ function montarAcervoCurado(app, pool) {
   app.post("/api/admin/curadoria/:pacote/desfazer", async (req, res) => {
     try { const r = await desfazer(pool, lerPacote(req.params.pacote)); galeria(); res.json({ ok: true, ...r }); }
     catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  // Obras da ala que não estão no pacote (entraram depois da curadoria)
+  const novasDaAla = async pac => {
+    const conhecidas = pac.obras.map(o => o.id);
+    const r = await pool.query(
+      `SELECT * FROM artworks WHERE ala_id = $1 AND NOT (id = ANY($2::text[]))
+         AND image_url IS NOT NULL AND image_url <> '' AND COALESCE(status,'publicada') = 'publicada'
+       ORDER BY id`, [pac.ala, conhecidas]);
+    return r.rows;
+  };
+
+  app.get("/api/admin/curadoria/:pacote/novas", async (req, res) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      await migrar(pool);
+      const pac = lerPacote(req.params.pacote);
+      const rows = await novasDaAla(pac);
+      const { mapRow } = require("./galeria");
+      const lista = rows.map(r => ({ ...mapRow(r), wikidataId: r.wikidata_id || null, imgW: r.img_w || null, imgH: r.img_h || null,
+                                     soBusca: !!r.so_busca, indexadaEm: r.indexed_at || null }));
+      if (req.query.contar === "1") return res.json({ ala: pac.ala, novas: lista.length });
+      res.set("Content-Disposition", `attachment; filename="${pac.ala}_novas_${new Date().toISOString().slice(0, 10)}.json"`);
+      res.type("application/json").send(JSON.stringify({ ala: pac.ala, pacote: pac.versao, gerado_em: new Date().toISOString(),
+                                                         total: lista.length, obras: lista }, null, 1));
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  app.post("/api/admin/curadoria/:pacote/novas/visiveis", async (req, res) => {
+    try {
+      await migrar(pool);
+      const pac = lerPacote(req.params.pacote);
+      const valor = req.query.valor !== "0";
+      const r = await pool.query(`UPDATE ala_config SET novas_visiveis = $2 WHERE ala_id = $1 RETURNING novas_visiveis`, [pac.ala, valor]);
+      if (!r.rows.length) return res.status(400).json({ error: "aplique o pacote antes" });
+      galeria();
+      res.json({ ok: true, ala: pac.ala, novas_visiveis: r.rows[0].novas_visiveis });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
+  app.get("/api/admin/curadoria/:pacote/novas/visiveis", async (req, res) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      await migrar(pool);
+      const pac = lerPacote(req.params.pacote);
+      const r = await pool.query(`SELECT novas_visiveis FROM ala_config WHERE ala_id = $1`, [pac.ala]);
+      res.json({ ala: pac.ala, aplicado: !!r.rows.length, novas_visiveis: r.rows.length ? r.rows[0].novas_visiveis : null,
+                 novas: (await novasDaAla(pac)).length });
+    } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
   app.post("/api/admin/curadoria/imagens/iniciar", async (req, res) => {
@@ -373,6 +427,10 @@ pre{background:#fff;border:1px solid #e3ddd3;border-radius:6px;padding:12px;whit
 <h2>Pacote</h2><select id="p">${opcoes}</select>
 <div><button id="sim">1 · Simular</button><button id="apl" class="forte">2 · Aplicar</button><button id="des">Desfazer</button></div>
 <pre id="out">Escolha o pacote e simule.</pre>
+<h2>Obras que entraram depois</h2>
+<p>Obras que estão na ala mas não passaram por esta curadoria. Baixe o arquivo e mande para a curadoria; enquanto isso, você pode tirá-las das salas (elas continuam na busca).</p>
+<div><a id="baixar" href="#"><button>Baixar obras não curadas</button></a><button id="esc">Esconder das salas</button><button id="mos">Mostrar nas salas</button></div>
+<pre id="nov">—</pre>
 <h2>Imagens novas</h2>
 <p>Sobem uma por vez para o R2. Pode fechar a página: continua no servidor.</p>
 <div><button id="ini" class="forte">3 · Subir imagens</button><button id="rep">Repetir as que deram erro</button><button id="par">Parar</button></div>
@@ -387,6 +445,11 @@ $('des').onclick=async function(){if(!confirm('Desfazer o pacote '+$('p').value+
 $('ini').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/iniciar'))};
 $('rep').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/iniciar?repetir_erros=1'))};
 $('par').onclick=async function(){mostrar($('img'),await chamar('POST','/api/admin/curadoria/imagens/parar'))};
+function novas(){var p=$('p').value;$('baixar').href='/api/admin/curadoria/'+p+'/novas';chamar('GET','/api/admin/curadoria/'+p+'/novas/visiveis').then(function(d){
+  $('nov').textContent=d.error?d.error:(d.novas+' obras não curadas · '+(d.aplicado?(d.novas_visiveis?'aparecem nas salas':'escondidas das salas (só na busca)'):'pacote ainda não aplicado'))})}
+$('esc').onclick=async function(){await chamar('POST','/api/admin/curadoria/'+$('p').value+'/novas/visiveis?valor=0');novas()};
+$('mos').onclick=async function(){await chamar('POST','/api/admin/curadoria/'+$('p').value+'/novas/visiveis?valor=1');novas()};
+$('p').onchange=novas;novas();
 async function estado(){try{mostrar($('img'),await chamar('GET','/api/admin/curadoria/imagens/estado'))}catch(e){}}
 estado();setInterval(estado,5000);
 </script></main></body></html>`;

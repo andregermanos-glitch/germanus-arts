@@ -24,7 +24,8 @@
 // a sequência vem das salas gravadas, cada sala é uma página e mantém o seu número.
 // Obras que chegam depois entram na última sala (a "aberta") e, quando ela chega
 // a 18, abrem a seguinte — na ordem de qualidade abaixo. Obras marcadas "só na
-// busca" (so_busca) ficam fora das salas, mas continuam na busca.
+// busca" (so_busca) ficam fora das salas, mas continuam na busca. A ala pode também
+// esconder das salas as obras que ainda não passaram pela curadoria (novas_visiveis).
 // A ordem das salas segue a regra da ala (ala_config.politica). Hoje: "fixa".
 //
 // USO (frontend):  GET /api/galeria/:ala?page=0   (page 1, 2… = próximos 18)
@@ -214,11 +215,12 @@ function montarSequencia(rows) {
 // Salas gravadas da ala (curadoria fixa) — null quando a ala não tem
 async function salasCuradas(pool, ala) {
   try {
-    const c = await pool.query(`SELECT politica, versao FROM ala_config WHERE ala_id = $1`, [ala]);
+    const c = await pool.query(`SELECT * FROM ala_config WHERE ala_id = $1`, [ala]);
     if (!c.rows.length) return null;
     const s = await pool.query(`SELECT n, zona, obras, aberta FROM ala_salas WHERE ala_id = $1 ORDER BY n`, [ala]);
     if (!s.rows.length) return null;
-    return { politica: c.rows[0].politica || "fixa", versao: c.rows[0].versao, salas: s.rows };
+    return { politica: c.rows[0].politica || "fixa", versao: c.rows[0].versao, salas: s.rows,
+             novasVisiveis: c.rows[0].novas_visiveis !== false };
   } catch { return null; } // tabelas ainda não criadas
 }
 
@@ -243,7 +245,9 @@ function paginasCuradas(cur, rows) {
     for (const id of s.obras || []) nas.add(id);
     salas.push({ n: s.n, zona: s.zona, aberta: s.aberta, obras });
   }
-  const novas = montarSequencia(rows.filter(r => !nas.has(r.id))).map(o => o.id);
+  // obras que entraram depois da curadoria: completam a sala aberta — a não ser que a ala
+  // esteja com elas escondidas (ala_config.novas_visiveis = false); aí ficam só na busca
+  const novas = cur.novasVisiveis ? montarSequencia(rows.filter(r => !nas.has(r.id))).map(o => o.id) : [];
   if (novas.length) {
     let aberta = salas.find(s => s.aberta) || salas[salas.length - 1];
     let prox = Math.max(0, ...salas.map(s => s.n)) + 1;
@@ -270,7 +274,7 @@ async function sequenciaDaAla(pool, ala, forcar) {
   const ct = await pool.query(`SELECT COUNT(*) AS n FROM artworks WHERE ${filtro}`, [ala]);
   const n = parseInt(ct.rows[0].n, 10);
   const c = cache.get(ala);
-  if (!forcar && c && c.n === n && Date.now() - c.em < TTL_MS) return c;
+  if (!forcar && c && c.nDb === n && Date.now() - c.em < TTL_MS) return c;
 
   const r = await pool.query(
     `SELECT id, artist, date, museum, source, (${notaSql(cols)}) AS nota FROM artworks WHERE ${filtro}`, [ala]);
@@ -282,7 +286,7 @@ async function sequenciaDaAla(pool, ala, forcar) {
     paginas = [];
     for (let i = 0; i < seq.length; i += PAGE) paginas.push(seq.slice(i, i + PAGE));
   }
-  const out = { seq, paginas, curada: !!cur, n: seq.length, em: Date.now() };
+  const out = { seq, paginas, curada: !!cur, n: seq.length, nDb: n, em: Date.now() };
   cache.set(ala, out);
   return out;
 }
