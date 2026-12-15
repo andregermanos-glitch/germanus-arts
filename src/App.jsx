@@ -1012,15 +1012,41 @@ export default function App() {
 
   // Abre uma ala no início da sua sequência curada (igual para todos).
   // Clicar de novo na mesma ala volta ao começo.
-  async function clickAla(ala) {
+  // page/zoom: usados quando o site abre por um endereço de sala (/retratos/sala/12)
+  // ou de obra (/obra/<id>) — a ala abre direto naquela sala, com a obra ampliada.
+  async function clickAla(ala, page = 0, zoom = -1) {
     if (phase==="searching") return;
     setAla(ala);setRes([]);setErr("");setPhase("searching");setTab("buscar");setHasMore(false);
-    setMode("ala");setGalPage(0);setGalTotal(0);setZoomIdx(-1);setQuery("");
+    setMode("ala");setGalPage(page);setGalTotal(0);setZoomIdx(-1);setQuery("");
     try {
-      const { results: arts, hasMore: more, total } = await fetchGaleria(ala.id, 0);
+      const { results: arts, hasMore: more, total } = await fetchGaleria(ala.id, page);
       setRes(arts);setHasMore(more);setGalTotal(total);setPhase("done");
+      if (zoom >= 0 && zoom < arts.length) setZoomIdx(zoom);
     } catch(e){setErr(e.message);setPhase("error");}
   }
+
+  // Endereços próprios: /obra/<id> e /<ala>/sala/<n> abrem a ala no lugar certo
+  useEffect(()=>{
+    const p = window.location.pathname;
+    let m = p.match(/^\/obra\/([^/?#]+)/);
+    if (m) {
+      fetch(`/api/obra/${m[1]}/lugar`).then(r=>r.ok?r.json():null).then(d=>{
+        if (!d || d.page==null) return;
+        const ala = ALAS.find(a=>a.id===d.ala);
+        if (ala) clickAla(ala, d.page, d.pos);
+      }).catch(()=>{});
+      return;
+    }
+    m = p.match(/^\/([a-z_]+)\/sala\/(\d+)\/?$/);
+    if (m) {
+      const ala = ALAS.find(a=>a.id===m[1]);
+      if (!ala) return;
+      fetch(`/api/galeria/${m[1]}/sala/${m[2]}`).then(r=>r.ok?r.json():null).then(d=>{
+        if (d) clickAla(ala, d.page);
+      }).catch(()=>{});
+    }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  },[]);
 
   // "Mostrar mais": acrescenta os próximos 18 da sequência, sem tirar os que já estão na tela.
   // Devolve a lista nova (o visor ampliado usa isso para seguir adiante).

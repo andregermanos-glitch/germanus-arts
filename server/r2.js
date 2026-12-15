@@ -67,7 +67,9 @@ async function jaExisteNoR2(key) {
 // Baixa a imagem da URL de origem e envia ao R2.
 // Devolve a URL pública do R2 em caso de sucesso, ou null em caso de falha.
 // Códigos de falha são propagados via throw para o chamador poder tratar 429.
-async function enviarParaR2(id, urlOrigem) {
+// opcoes.sufixo: grava com outro nome (ex.: "_v2") — usado nas trocas de imagem,
+// para não esbarrar na imagem antiga, que tem o mesmo id.
+async function enviarParaR2(id, urlOrigem, opcoes = {}) {
   if (!r2Ativo()) return null;
   if (!urlOrigem) return null;
 
@@ -78,7 +80,7 @@ async function enviarParaR2(id, urlOrigem) {
 
   // 1) Baixar da fonte
   const res = await fetch(urlOrigem, {
-    signal: AbortSignal.timeout(20000),
+    signal: AbortSignal.timeout(opcoes.timeout || 20000),
     headers: { "User-Agent": UA },
   });
   if (res.status === 429) { const e = new Error("HTTP_429"); e.code = 429; throw e; }
@@ -92,7 +94,7 @@ async function enviarParaR2(id, urlOrigem) {
 
   const { ext, mime } = deduzirTipo(urlOrigem, contentType);
   const safeId = String(id).replace(/[^a-zA-Z0-9_-]/g, "_");
-  const key = `obras/${safeId}.${ext}`;
+  const key = `obras/${safeId}${opcoes.sufixo || ""}.${ext}`;
 
   // 2) Enviar ao R2 (só se ainda não existir)
   if (!(await jaExisteNoR2(key))) {
@@ -109,4 +111,14 @@ async function enviarParaR2(id, urlOrigem) {
   return `${PUBLIC_URL}/${key}`;
 }
 
-module.exports = { enviarParaR2, r2Ativo, jaExisteNoR2 };
+// Envia bytes já em mãos (ex.: uma imagem recortada que veio no repositório)
+async function enviarBufferParaR2(key, buf, mime) {
+  if (!r2Ativo()) return null;
+  await getClient().send(new PutObjectCommand({
+    Bucket: BUCKET, Key: key, Body: buf, ContentType: mime || "image/jpeg",
+    CacheControl: "public, max-age=31536000, immutable",
+  }));
+  return `${PUBLIC_URL}/${key}`;
+}
+
+module.exports = { enviarParaR2, enviarBufferParaR2, r2Ativo, jaExisteNoR2 };
