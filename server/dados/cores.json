@@ -1,5 +1,5 @@
 {
- "versao": "cores-2026-12-17",
+ "versao": "cores-2026-12-17-c2",
  "ala": "cores",
  "politica": "fixa",
  "gerado_em": "2026-12-17",
@@ -21,13 +21,213 @@
   "cores (aguardando sala)": 3,
   "lugares": 3
  },
- "momentos": [],
+ "momentos": [
+  {
+   "id": "belgica-entre-guerras",
+   "nome": "Bélgica entre guerras",
+   "estado": "Bélgica",
+   "ano_ini": 1910,
+   "ano_fim": 1939
+  },
+  {
+   "id": "belgica-independente",
+   "nome": "Bélgica independente",
+   "ano_ini": 1881,
+   "ano_fim": 1909,
+   "estado": "Flandres"
+  },
+  {
+   "id": "canada-sec-xx",
+   "nome": "Canadá, séc. XX",
+   "estado": "Canadá",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "dinamarca-sec-xx",
+   "nome": "Dinamarca, séc. XX",
+   "estado": "Dinamarca",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "era-progressista-e-entreguerras",
+   "nome": "Era Progressista e entreguerras",
+   "ano_ini": 1900,
+   "ano_fim": 1929,
+   "estado": "EUA"
+  },
+  {
+   "id": "espanha-no-sec-xx",
+   "nome": "Espanha no séc. XX",
+   "ano_ini": 1904,
+   "ano_fim": 1931,
+   "estado": "Espanha"
+  },
+  {
+   "id": "finlandia-independente",
+   "nome": "Finlândia independente",
+   "ano_ini": 1917,
+   "ano_fim": 1945,
+   "estado": "Finlândia"
+  },
+  {
+   "id": "franca-entre-guerras",
+   "nome": "França entre guerras",
+   "ano_ini": 1914,
+   "ano_fim": 1950,
+   "estado": "França"
+  },
+  {
+   "id": "grao-ducado-da-finlandia",
+   "nome": "Grão-Ducado da Finlândia",
+   "ano_ini": 1809,
+   "ano_fim": 1917,
+   "estado": "Finlândia"
+  },
+  {
+   "id": "hungria-sec-xix",
+   "nome": "Hungria, séc. XIX",
+   "ano_ini": 1801,
+   "ano_fim": 1900,
+   "estado": "Hungria"
+  },
+  {
+   "id": "hungria-sec-xx",
+   "nome": "Hungria, séc. XX",
+   "estado": "Hungria",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "imperio-alemao",
+   "nome": "Império alemão",
+   "ano_ini": 1874,
+   "ano_fim": 1917,
+   "estado": "Alemanha/Áustria"
+  },
+  {
+   "id": "inglaterra-eduardiana-e-sec-xx",
+   "nome": "Inglaterra eduardiana e séc. XX",
+   "ano_ini": 1906,
+   "ano_fim": 1918,
+   "estado": "Inglaterra"
+  },
+  {
+   "id": "inglaterra-vitoriana",
+   "nome": "Inglaterra vitoriana",
+   "ano_ini": 1850,
+   "ano_fim": 1869,
+   "estado": "Inglaterra"
+  },
+  {
+   "id": "italia-unificada",
+   "nome": "Itália unificada",
+   "ano_ini": 1875,
+   "ano_fim": 1923,
+   "estado": "Itália"
+  },
+  {
+   "id": "noruega-independente",
+   "nome": "Noruega independente",
+   "ano_ini": 1905,
+   "ano_fim": 1939,
+   "estado": "Noruega"
+  },
+  {
+   "id": "noruega-na-uniao-sueca",
+   "nome": "Noruega na união sueca",
+   "ano_ini": 1841,
+   "ano_fim": 1904,
+   "estado": "Noruega"
+  },
+  {
+   "id": "paises-baixos-no-sec-xx",
+   "nome": "Países Baixos no séc. XX",
+   "ano_ini": 1901,
+   "ano_fim": 1939,
+   "estado": "Países Baixos"
+  },
+  {
+   "id": "reconstrucao-e-era-dourada",
+   "nome": "Reconstrução e Era Dourada",
+   "ano_ini": 1868,
+   "ano_fim": 1899,
+   "estado": "EUA"
+  },
+  {
+   "id": "reino-dos-paises-baixos-sec-xix",
+   "nome": "Reino dos Países Baixos (séc. XIX)",
+   "ano_ini": 1815,
+   "ano_fim": 1900,
+   "estado": "Países Baixos"
+  },
+  {
+   "id": "republica-de-weimar-e-depois",
+   "nome": "República de Weimar e depois",
+   "ano_ini": 1918,
+   "ano_fim": 1936,
+   "estado": "Alemanha/Áustria"
+  },
+  {
+   "id": "segunda-republica-e-segundo-imperio",
+   "nome": "Segunda República e Segundo Império",
+   "ano_ini": 1848,
+   "ano_fim": 1869,
+   "estado": "França"
+  },
+  {
+   "id": "suecia-do-sec-xix",
+   "nome": "Suécia do séc. XIX",
+   "ano_ini": 1830,
+   "ano_fim": 1895,
+   "estado": "Suécia"
+  },
+  {
+   "id": "suecia-no-sec-xx",
+   "nome": "Suécia no séc. XX",
+   "ano_ini": 1901,
+   "ano_fim": 1930,
+   "estado": "Suécia"
+  },
+  {
+   "id": "suica-sec-xx",
+   "nome": "Suíça, séc. XX",
+   "estado": "Suíça",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "taiti-colonial",
+   "nome": "Taiti colonial (Polinésia Francesa)",
+   "estado": "Polinésia Francesa",
+   "ano_ini": 1880,
+   "ano_fim": 1903
+  },
+  {
+   "id": "tchequia-sec-xx",
+   "nome": "Tchéquia, séc. XX",
+   "ano_ini": 1901,
+   "ano_fim": 2000,
+   "estado": "Tchéquia"
+  },
+  {
+   "id": "terceira-republica-e-belle-epoque",
+   "nome": "Terceira República e Belle Époque",
+   "ano_ini": 1870,
+   "ano_fim": 1913,
+   "estado": "França"
+  }
+ ],
  "obras": [
   {
    "id": "curated_met_met_435868",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
@@ -42,7 +242,10 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -59,7 +262,10 @@
    "id": "curated_met_met_437654",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP375450_cropped.jpg",
@@ -75,7 +281,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -91,14 +300,20 @@
     "museum": "Musée d'Art moderne de Troyes"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_438817",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -109,7 +324,10 @@
     "museum": "Rijksdienst voor het Cultureel Erfgoed"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar"
    }
   },
   {
@@ -119,7 +337,10 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -130,7 +351,10 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -140,7 +364,10 @@
     "title": "Gasometers at Clichy"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -151,7 +378,10 @@
     "museum": "Osthaus Museum Hagen"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -167,7 +397,10 @@
     "museum": "Hungarian National Gallery"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xix",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -177,7 +410,10 @@
     "title": "Enclosed Field with Ploughman"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -188,14 +424,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II"
    }
   },
   {
    "id": "curated_met_met_459100",
    "ala": "nudes",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34475-001.jpg",
@@ -210,7 +452,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -225,14 +470,20 @@
     "museum": "Pola Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_436155",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -242,14 +493,20 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "gap_Q20786910",
    "ala": "cores",
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
@@ -259,7 +516,10 @@
     "title": "Falls, Montreal River"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xx",
+    "governante": "Jorge V"
    }
   },
   {
@@ -269,7 +529,10 @@
     "museum": "Dallas Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -279,7 +542,10 @@
     "title": "Canal of Overschie"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -289,7 +555,10 @@
     "title": "Moored Boats and Trees"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -299,7 +568,10 @@
     "title": "On the Banks of a River"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -309,14 +581,20 @@
     "title": "Harmony in Flesh Colour and Red"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória"
    }
   },
   {
    "id": "gap_Q52086875",
    "ala": "cores",
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -326,7 +604,10 @@
     "title": "Study for Le Bec du Hoc, Grandcamp"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -336,7 +617,10 @@
     "title": "Trunks and Foliage"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar"
    }
   },
   {
@@ -346,7 +630,10 @@
     "title": "Field with Poppies"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -356,14 +643,20 @@
     "title": "Three Fishing Boats"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_436159",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -373,7 +666,10 @@
     "museum": "National Gallery of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -383,7 +679,10 @@
     "title": "View of the Seine at Herblay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -393,7 +692,10 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -403,7 +705,10 @@
     "title": "Port of Saint-Cast"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -413,7 +718,10 @@
     "museum": "Musée d’Art moderne de Troyes"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -423,7 +731,10 @@
     "title": "Fatata te Miti"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -433,7 +744,10 @@
     "museum": "Musée des Beaux-Arts de Chartres"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -443,7 +757,10 @@
     "title": "Landscape"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -453,7 +770,10 @@
     "title": "Hiva Oa"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -463,7 +783,10 @@
     "title": "Mountains Mont Sainte-Victoire Seen from the Bibémus Quarry"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -473,14 +796,20 @@
     "title": "Expressive firs"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar"
    }
   },
   {
    "id": "curated_met_aic_27992",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
@@ -496,7 +825,10 @@
     "title": "Mountain near Metzinger"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar"
    }
   },
   {
@@ -512,7 +844,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -522,7 +857,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -532,7 +870,10 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -542,7 +883,10 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -552,7 +896,10 @@
     "title": "Delightful Land (Te Nave Nave Fenua)"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -562,7 +909,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -572,7 +922,10 @@
     "title": "Landscape from Bretagne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -582,14 +935,20 @@
     "museum": "San Francisco Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "curated_met_aic_122130",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/1686,/0/default.jpg",
@@ -605,7 +964,10 @@
     "museum": "Brooklyn Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "William H. Taft"
    }
   },
   {
@@ -615,7 +977,10 @@
     "museum": "Palais des Beaux-Arts de Lille"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -626,7 +991,10 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -637,17 +1005,24 @@
     "museum": "Kröller-Müller Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
    "id": "gap_Q24064157",
    "ala": "cores",
    "ficha": {
-    "title": "The Schelde near Veere"
+    "title": "The Schelde near Veere",
+    "artist": "Jan Toorop"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -658,7 +1033,10 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II"
    }
   },
   {
@@ -674,7 +1052,10 @@
     "museum": "Whitney Museum of American Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Calvin Coolidge"
    }
   },
   {
@@ -687,7 +1068,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -702,7 +1086,10 @@
     "museum": "Moravian Gallery in Brno"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -712,7 +1099,10 @@
     "museum": "Annonciade Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -722,7 +1112,10 @@
     "title": "The Black Pigs"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -732,7 +1125,10 @@
     "museum": "Kunstsammlung Nordrhein-Westfalen"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -742,7 +1138,10 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -752,7 +1151,10 @@
     "museum": "MuMa Museum of modern art André Malraux"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -762,7 +1164,10 @@
     "title": "Woman of the Mango"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -772,14 +1177,20 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_10468",
    "ala": "familiar",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland"
    }
   },
   {
@@ -791,7 +1202,9 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xx"
    }
   },
   {
@@ -802,7 +1215,10 @@
     "date": "c.1880–c.1923"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III"
    }
   },
   {
@@ -812,14 +1228,20 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
    "id": "gap_29860667",
    "ala": "cores",
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xx",
+    "governante": "Jorge V"
    }
   },
   {
@@ -830,7 +1252,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -840,7 +1265,10 @@
     "title": "Autumn"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-no-sec-xx",
+    "governante": "Gustavo V"
    }
   },
   {
@@ -848,7 +1276,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II"
    }
   },
   {
@@ -856,7 +1287,10 @@
    "ala": "retratos",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República"
    }
   },
   {
@@ -864,7 +1298,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -874,7 +1311,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -884,7 +1324,10 @@
     "museum": "National Gallery of Denmark"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -895,7 +1338,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -905,7 +1351,10 @@
     "museum": "Tate"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -915,7 +1364,10 @@
     "museum": "Kunsthalle Bremen"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II"
    }
   },
   {
@@ -925,7 +1377,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -935,7 +1390,10 @@
     "title": "Woman with a Birdcage"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xix",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -945,7 +1403,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -955,7 +1416,10 @@
     "title": "Mahana Maà (II)"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -965,7 +1429,10 @@
     "museum": "Moravian Gallery in Brno"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -988,7 +1455,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Finlândia"
    }
   },
   {
@@ -999,14 +1467,20 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
    "id": "europeana_90402_SK_A_4989",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -1016,7 +1490,10 @@
     "museum": "Mart, Rovereto"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III"
    }
   },
   {
@@ -1038,7 +1515,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -1047,7 +1527,10 @@
    "so_busca": true,
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1057,7 +1540,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1067,7 +1553,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1077,7 +1566,10 @@
     "museum": "Museum of Modern Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1088,7 +1580,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1096,7 +1591,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1106,7 +1604,10 @@
     "artist": "J. A. Malmström"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau I"
    }
   },
   {
@@ -1116,7 +1617,10 @@
     "museum": "Západočeská galerie v Plzni"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1126,7 +1630,10 @@
     "museum": "National Museum of Fine Arts, Argentina"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III"
    }
   },
   {
@@ -1138,7 +1645,10 @@
    "id": "cleveland_135512",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1958.51/1958.51_print.jpg",
@@ -1156,20 +1666,29 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_191564",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/527417cf-28b5-45f0-8afe-20af0dcc1418/full/1686,/0/default.jpg",
     "hd": "https://www.artic.edu/iiif/2/527417cf-28b5-45f0-8afe-20af0dcc1418/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (CC0)",
     "dim": "4828×7319"
+   },
+   "ficha": {
+    "artist": "Paul Cézanne"
    }
   },
   {
@@ -1182,7 +1701,10 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -1192,7 +1714,10 @@
     "title": "Panel-Picture for the Schiffer Villa"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1202,7 +1727,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -1215,7 +1743,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -1226,7 +1757,10 @@
     "date": "1909"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1236,7 +1770,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1246,7 +1783,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II"
    }
   },
   {
@@ -1257,7 +1797,10 @@
     "date": "1915"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1267,7 +1810,10 @@
     "museum": "Philadelphia Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1278,7 +1824,10 @@
     "museum": "Österreichische Galerie Belvedere"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1288,7 +1837,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III"
    }
   },
   {
@@ -1296,7 +1848,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1306,7 +1861,10 @@
     "museum": "Musée des Beaux-Arts de la ville de Paris"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1316,7 +1874,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -1327,7 +1888,10 @@
     "date": "1898"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1335,14 +1899,18 @@
    "ala": "femininas",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA"
    }
   },
   {
    "id": "cleveland_75763",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/2020.108/2020.108_print.jpg",
@@ -1356,14 +1924,18 @@
    "ala": "femininas",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Suécia"
    }
   },
   {
    "id": "aic_96559",
    "ala": "luz_sol",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
@@ -1379,7 +1951,10 @@
     "museum": "Columbus Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson"
    }
   },
   {
@@ -1391,7 +1966,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Finlândia"
    }
   },
   {
@@ -1402,14 +1978,20 @@
     "museum": "Indianapolis Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
    "id": "met_438821",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -1419,7 +2001,10 @@
     "museum": "Musée Renoir"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1430,7 +2015,10 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
@@ -1438,7 +2026,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1451,7 +2042,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Finlândia"
    }
   },
   {
@@ -1461,14 +2053,20 @@
     "museum": "MuMa Museum of modern art André Malraux"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "cleveland_135310",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
@@ -1484,7 +2082,10 @@
     "museum": "Munch Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII"
    }
   },
   {
@@ -1494,7 +2095,10 @@
     "museum": "Musée de la Chartreuse de Douai"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1504,14 +2108,20 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
    "id": "aic_876",
    "ala": "natureza",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/1686,/0/default.jpg",
@@ -1525,7 +2135,10 @@
    "ala": "cidades",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1541,7 +2154,10 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1553,7 +2169,10 @@
     "date": "c. 1910"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1561,7 +2180,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1572,7 +2194,10 @@
     "date": "1918"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1585,7 +2210,10 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1596,7 +2224,10 @@
     "museum": "Castlemaine Art Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-eduardiana-e-sec-xx",
+    "governante": "Jorge V"
    }
   },
   {
@@ -1606,7 +2237,10 @@
     "museum": "Tate"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1615,7 +2249,10 @@
    "so_busca": true,
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1625,7 +2262,10 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1636,7 +2276,8 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Espanha"
    }
   },
   {
@@ -1646,14 +2287,20 @@
     "museum": "Tate"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_16648",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/38f866cb-9000-de5a-e655-d3fb4d8dc056/full/1686,/0/default.jpg",
@@ -1670,14 +2317,20 @@
     "museum": "Galerie umění Karlovy Vary"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
    "id": "met_436529",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1688,7 +2341,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1698,7 +2354,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1706,7 +2365,10 @@
    "ala": "cidades",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República"
    }
   },
   {
@@ -1717,7 +2379,10 @@
     "date": "1913"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1728,7 +2393,10 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1738,7 +2406,9 @@
     "artist": "Meri Genetz"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente"
    }
   },
   {
@@ -1749,7 +2419,10 @@
     "museum": "Geelong Gallery"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-eduardiana-e-sec-xx",
+    "governante": "Jorge V"
    }
   },
   {
@@ -1760,7 +2433,10 @@
     "date": "1925"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Bélgica",
+    "momento_id": "belgica-entre-guerras",
+    "governante": "Alberto I"
    }
   },
   {
@@ -1771,14 +2447,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-sec-xx",
+    "governante": "Cristiano X"
    }
   },
   {
    "id": "europeana_90402_SK_C_1105",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -1789,14 +2471,20 @@
     "museum": "Gallery of Modern Art in Hradec Králové"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
    "id": "aic_59927",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
@@ -1810,7 +2498,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1820,7 +2511,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1831,7 +2525,10 @@
     "museum": "Metropolitan Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1841,14 +2538,20 @@
     "museum": "Matisse Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_19339",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/1686,/0/default.jpg",
@@ -1864,7 +2567,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1875,7 +2581,10 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1885,7 +2594,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1895,7 +2607,10 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I"
    }
   },
   {
@@ -1912,7 +2627,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1923,7 +2641,10 @@
     "date": "1915"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1934,7 +2655,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -1946,7 +2670,10 @@
     "date": "1910"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -1957,14 +2684,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
    "id": "aic_27281",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/1686,/0/default.jpg",
@@ -1980,7 +2713,10 @@
     "museum": "Dallas Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -1991,7 +2727,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -2001,7 +2740,10 @@
     "museum": "National Gallery"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2009,7 +2751,10 @@
    "ala": "povo",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII"
    }
   },
   {
@@ -2022,7 +2767,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Finlândia"
    }
   },
   {
@@ -2032,7 +2778,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2040,7 +2789,10 @@
    "ala": "natureza",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I"
    }
   },
   {
@@ -2048,7 +2800,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2064,7 +2819,10 @@
     "date": "1915"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -2080,7 +2838,9 @@
     "date": "1937"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente"
    }
   },
   {
@@ -2092,14 +2852,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_153798",
    "ala": "femininas",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/1686,/0/default.jpg",
@@ -2114,14 +2880,20 @@
    "so_busca": true,
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII"
    }
   },
   {
    "id": "aic_153799",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/1686,/0/default.jpg",
@@ -2138,14 +2910,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
    "id": "aic_8983",
    "ala": "cidades",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
@@ -2161,7 +2939,10 @@
     "museum": "Musée des Augustins"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2172,7 +2953,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2182,7 +2966,10 @@
     "museum": "Palais des Beaux-Arts de Lille"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2190,7 +2977,10 @@
    "ala": "femininas",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
@@ -2201,7 +2991,10 @@
     "date": "1890"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Flandres",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II"
    }
   },
   {
@@ -2211,7 +3004,10 @@
     "museum": "Musée d'art moderne de Paris"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2222,7 +3018,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2232,7 +3031,10 @@
     "museum": "Pushkin Museum of Fine Arts"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2248,7 +3050,10 @@
     "date": "1912"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -2259,7 +3064,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2270,7 +3078,10 @@
     "date": "1899"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -2282,14 +3093,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_16560",
    "ala": "luz_sol",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
@@ -2306,14 +3123,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
    "id": "aic_81558",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/1686,/0/default.jpg",
@@ -2330,14 +3153,23 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
    "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36626",
    "ala": "historico",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar II"
+   },
+   "ficha": {
+    "artist": "Ernst Josephson (cópia)"
    }
   },
   {
@@ -2347,7 +3179,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2359,7 +3194,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2370,7 +3208,10 @@
     "museum": "Artizon Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2380,7 +3221,10 @@
     "museum": "Scottish National Gallery"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2390,7 +3234,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2401,7 +3248,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2411,7 +3261,10 @@
     "museum": "Musée National d'Art Moderne"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2423,7 +3276,10 @@
    "id": "aic_81555",
    "ala": "luz_sol",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
@@ -2441,7 +3297,10 @@
    "id": "aic_81545",
    "ala": "luz_sol",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
@@ -2459,7 +3318,10 @@
    "id": "aic_81552",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
@@ -2483,7 +3345,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Finlândia"
    }
   },
   {
@@ -2495,14 +3358,18 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Alemanha/Áustria"
    }
   },
   {
    "id": "europeana_90402_SK_C_1666",
    "ala": "familiar",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III"
    }
   },
   {
@@ -2512,7 +3379,10 @@
     "date": "1888–1895"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III"
    }
   },
   {
@@ -2522,7 +3392,10 @@
     "museum": "La Boverie"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2534,7 +3407,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2544,7 +3420,10 @@
     "museum": "Buffalo AKG Art Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2554,7 +3433,10 @@
     "museum": "MASP – Museu de Arte de São Paulo"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -2564,7 +3446,10 @@
     "museum": "Musée d’Art moderne de Troyes"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2576,7 +3461,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2586,7 +3474,10 @@
     "museum": "Barber Institute of Fine Arts"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2598,14 +3489,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_66144",
    "ala": "luz_sol",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/0558d3c0-dd86-7d26-2e55-126c1470ca41/full/1686,/0/default.jpg",
@@ -2621,7 +3518,10 @@
     "artist": "Richard Roland Holst"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -2629,14 +3529,20 @@
    "ala": "povo",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_9148",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/1686,/0/default.jpg",
@@ -2654,14 +3560,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_121377",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/56a4af78-1d23-3e2a-6119-8aa47e0cf285/full/1686,/0/default.jpg",
@@ -2679,7 +3591,10 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)"
+    "cred_motivo": "obra em coleção particular (registro de leilão)",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar"
    }
   },
   {
@@ -2690,7 +3605,10 @@
     "date": "1888–1895"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III"
    }
   },
   {
@@ -2698,7 +3616,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -2709,7 +3630,10 @@
     "date": "1870"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II"
    }
   },
   {
@@ -2720,7 +3644,10 @@
     "museum": "Metropolitan Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2731,7 +3658,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2744,7 +3674,10 @@
     "date": "1926"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2756,14 +3689,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_27980",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2773,7 +3712,10 @@
     "museum": "Dallas Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2784,7 +3726,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2794,7 +3739,10 @@
     "museum": "Villa Flora"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2805,14 +3753,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_14650",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/1686,/0/default.jpg",
@@ -2828,7 +3782,10 @@
     "museum": "Foundation E.G. Bührle"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -2848,7 +3805,10 @@
     "artist": "Richard Roland Holst"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -2861,14 +3821,18 @@
    "ala": "retratos",
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Suécia"
    }
   },
   {
    "id": "cleveland_84371",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/2020.106/2020.106_print.jpg",
@@ -2885,7 +3849,8 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "Alemanha/Áustria"
    }
   },
   {
@@ -2895,7 +3860,10 @@
     "museum": "Pomeranian State Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2903,7 +3871,10 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2913,7 +3884,10 @@
     "museum": "Van Gogh Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2924,7 +3898,8 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA"
    }
   },
   {
@@ -2933,7 +3908,10 @@
    "so_busca": true,
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2943,14 +3921,20 @@
     "museum": "Musée des Beaux-Arts d'Orléans"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_27984",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/1686,/0/default.jpg",
@@ -2967,7 +3951,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -2977,7 +3964,10 @@
     "artist": "Richard Roland Holst"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -2987,7 +3977,10 @@
     "museum": "National Gallery of Athens"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -2995,14 +3988,20 @@
    "ala": "natureza",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt"
    }
   },
   {
    "id": "aic_14655",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1686,/0/default.jpg",
@@ -3019,7 +4018,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3029,7 +4031,10 @@
     "artist": "Richard Roland Holst"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -3041,7 +4046,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    }
   },
   {
@@ -3052,14 +4060,20 @@
     "date": "1874–1945"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III"
    }
   },
   {
    "id": "cleveland_142792",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg",
@@ -3072,7 +4086,10 @@
    "id": "cleveland_93234",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_print.jpg",
@@ -3089,7 +4106,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3100,7 +4120,10 @@
     "museum": "Cincinnati Art Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3108,7 +4131,10 @@
    "ala": "natureza",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3118,7 +4144,10 @@
     "museum": "Metropolitan Museum of Art"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3129,7 +4158,9 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada"
    }
   },
   {
@@ -3139,14 +4170,20 @@
     "museum": "Musée d'art moderne de Paris"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_27949",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
@@ -3163,7 +4200,10 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt"
    }
   },
   {
@@ -3173,7 +4213,10 @@
     "artist": "Richard Roland Holst"
    },
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina"
    }
   },
   {
@@ -3184,14 +4227,20 @@
     "museum": "Hermitage Museum"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_28560",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
@@ -3205,14 +4254,20 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "cleveland_139814",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1963.573/1963.573_print.jpg",
@@ -3227,14 +4282,18 @@
    "so_busca": true,
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "Itália"
    }
   },
   {
    "id": "seed_aic_9021",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/6829aab0-8d0e-9438-aebf-a1a379572951/full/1686,/0/default.jpg",
@@ -3248,14 +4307,20 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_437837",
    "ala": "povo",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1924.jpg",
@@ -3276,7 +4341,10 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
@@ -3285,13 +4353,19 @@
    "so_busca": true,
    "extra": {
     "cred": "Média",
-    "cred_motivo": "sem data registrada"
+    "cred_motivo": "sem data registrada",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1972.281/1972.281_print.jpg",
     "hd": "https://openaccess-cdn.clevelandart.org/1972.281/1972.281_print.jpg",
     "fonte": "Cleveland Museum of Art (Open Access, CC0)",
     "dim": "3400×2251"
+   },
+   "ficha": {
+    "artist": "Adolphe Joseph Thomas Monticelli"
    }
   },
   {
@@ -3302,14 +4376,20 @@
     "museum": "Musée d'Orsay"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_aic_87045",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/d0049e0b-bd55-020e-aa8c-b137d06ae7df/full/1686,/0/default.jpg",
@@ -3327,14 +4407,18 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA"
    }
   },
   {
    "id": "aic_16496",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/2adb35ce-8e94-cda5-210e-b04d488bbdc8/full/1686,/0/default.jpg",
@@ -3351,14 +4435,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt"
    }
   },
   {
    "id": "cleveland_144964",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1970.159/1970.159_print.jpg",
@@ -3376,14 +4466,18 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA"
    }
   },
   {
    "id": "seed_met_436533",
    "ala": "objetos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
@@ -3396,14 +4490,20 @@
    "ala": "cores",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_436532",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
@@ -3421,14 +4521,20 @@
    "ala": "natureza",
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_459117",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
@@ -3440,19 +4546,28 @@
    "id": "seed_met_438014",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
     "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   },
+   "ficha": {
+    "artist": "Pierre-Auguste Renoir"
    }
   },
   {
    "id": "seed_met_437658",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
@@ -3464,12 +4579,18 @@
    "id": "seed_met_437430",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
     "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   },
+   "ficha": {
+    "artist": "Pierre-Auguste Renoir"
    }
   },
   {
@@ -3480,14 +4601,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_459123",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DT3154.jpg",
@@ -3503,14 +4630,20 @@
     "museum": "National Gallery Prague"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
    "id": "seed_met_436528",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
@@ -3526,14 +4659,18 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "EUA"
    }
   },
   {
    "id": "aic_27943",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/1686,/0/default.jpg",
@@ -3551,14 +4688,20 @@
    },
    "extra": {
     "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "aic_111062",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/1686,/0/default.jpg",
@@ -3571,7 +4714,10 @@
    "id": "seed_met_435885",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1937.jpg",
@@ -3587,14 +4733,20 @@
     "museum": "Ny Carlsberg Glyptotek"
    },
    "extra": {
-    "cred": "Média"
+    "cred": "Média",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    }
   },
   {
    "id": "seed_met_459092",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34470-001.jpg",
@@ -3606,7 +4758,10 @@
    "id": "cleveland_148297",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://openaccess-cdn.clevelandart.org/1975.263/1975.263_print.jpg",
@@ -3619,12 +4774,18 @@
    "id": "seed_met_459112",
    "ala": "familiar",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
     "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   },
+   "ficha": {
+    "artist": "Pierre-Auguste Renoir"
    }
   },
   {
@@ -3636,7 +4797,10 @@
    "id": "seed_met_435876",
    "ala": "retratos",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320128.jpg",
@@ -3648,7 +4812,10 @@
    "id": "seed_aic_60812",
    "ala": "cores",
    "extra": {
-    "cred": "Alta"
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/1686,/0/default.jpg",
@@ -3673,24 +4840,24 @@
    "n": 1,
    "zona": "abertura",
    "obras": [
-    "wikidata_Q6455615",
+    "seed_aic_9021",
     "wikidata_Q60815125",
     "wikidata_Q7190121",
-    "gap_Q64211980",
+    "europeana_90402_SK_A_4989",
     "curated_met_aic_27992",
     "aic_121377",
-    "cleveland_75763",
     "cleveland_139814",
-    "aic_27949",
-    "cleveland_135512",
     "aic_59927",
+    "cleveland_135512",
     "commons_186774875",
     "aic_16496",
     "commons_176337293",
     "aic_191564",
+    "seed_met_436528",
     "aic_16648",
     "gap_Q28797057",
-    "wikidata_Q97274468"
+    "wikidata_Q97274468",
+    "wikidata_Q1437492"
    ],
    "aberta": false
   },
@@ -3698,24 +4865,24 @@
    "n": 2,
    "zona": "abertura",
    "obras": [
-    "wikidata_Q130599080",
-    "curated_met_met_437654",
-    "wikidata_Q3745698",
-    "gap_Q20635124",
-    "seed_aic_9021",
-    "wikidata_Q28541252",
-    "commons_151391",
-    "aic_27943",
-    "cleveland_142792",
-    "commons_158884",
-    "wikidata_Q3795198",
+    "wikidata_Q921429",
+    "wikidata_Q28549286",
     "commons_87130053",
-    "seed_met_436532",
-    "seed_met_436528",
-    "wikidata_Q1437492",
-    "commons_99958221",
-    "commons_32046151",
-    "cleveland_84371"
+    "gap_Q52086875",
+    "wikidata_Q61652622",
+    "seed_met_436159",
+    "aic_19339",
+    "met_438821",
+    "curated_met_aic_122130",
+    "met_436529",
+    "cleveland_93234",
+    "gap_Q20539818",
+    "commons_186773449",
+    "gap_Q64211980",
+    "aic_27949",
+    "cleveland_75763",
+    "gap_Q28798152",
+    "wikidata_Q7727514"
    ],
    "aberta": false
   },
@@ -3723,24 +4890,24 @@
    "n": 3,
    "zona": "abertura",
    "obras": [
-    "wikidata_Q921429",
+    "wikidata_Q130599080",
+    "wikidata_Q3745698",
+    "wikidata_Q6455615",
+    "curated_met_met_437654",
+    "gap_Q20635124",
+    "wikidata_Q28541252",
+    "commons_151391",
+    "aic_27943",
+    "cleveland_142792",
+    "commons_158884",
     "gap_Q20422159",
-    "wikidata_Q28549286",
-    "gap_Q52086875",
-    "wikidata_Q61652622",
+    "wikidata_Q3795198",
+    "seed_met_436532",
     "aic_28560",
-    "seed_met_436159",
-    "aic_19339",
-    "met_438821",
-    "curated_met_aic_122130",
-    "met_436529",
-    "europeana_90402_SK_A_4989",
-    "cleveland_93234",
-    "gap_Q20539818",
-    "commons_186773449",
-    "gap_Q28798152",
-    "wikidata_Q7727514",
-    "commons_28842440"
+    "commons_99958221",
+    "commons_28842440",
+    "commons_32046151",
+    "cleveland_84371"
    ],
    "aberta": false
   },
@@ -3748,24 +4915,24 @@
    "n": 4,
    "zona": "arco",
    "obras": [
-    "wikidata_Q61387897",
-    "commons_154617",
+    "commons_186992674",
     "europeana_2021012__0F07BF1D3D4376A6082007C62417E4CE",
-    "wikidata_Q634122",
-    "gap_Q682750",
+    "wikidata_Q60813053",
+    "seed_met_435885",
     "gap_Q20554826",
     "wikidata_Q61387370",
-    "commons_154223",
     "gap_Q28797019",
     "seed_met_437658",
     "seed_met_459117",
-    "wikidata_Q28537189",
     "europeana_2021012__010D4B2B0B02970924A62639E01A3722",
+    "wikidata_Q28537189",
     "seed_aic_87045",
     "gap_Q22205318",
     "aic_111062",
     "cleveland_135310",
-    "gap_Q28796011"
+    "gap_Q26221157",
+    "gap_Q28796011",
+    "wikidata_Q125395741"
    ],
    "aberta": false
   },
@@ -3778,19 +4945,19 @@
     "wikidata_Q47348358",
     "commons_121565297",
     "commons_186219594",
+    "commons_186417259",
     "gap_Q28797821",
-    "aic_14655",
     "gap_Q5412116",
-    "wikidata_Q60812545",
-    "seed_met_435885",
-    "gap_Q26221157",
-    "wikidata_Q125395741",
+    "wikidata_Q61387897",
+    "wikidata_Q26220182",
+    "gap_Q682750",
+    "gap_Q18685714",
     "wikidata_Q94652093",
     "wikidata_Q4657634",
-    "wikidata_Q2179157",
     "europeana_2021012__0D432C82F9C1CDAA72510BAD4CFB1FEC",
     "commons_72869358",
-    "commons_27103471"
+    "commons_27103471",
+    "wikidata_Q16987384"
    ],
    "aberta": false
   },
@@ -3798,24 +4965,24 @@
    "n": 6,
    "zona": "arco",
    "obras": [
-    "commons_186417259",
+    "aic_14655",
     "commons_106464132",
     "gap_Q28797824",
-    "wikidata_Q26220182",
     "aic_27984",
     "wikidata_Q125996422",
     "commons_99960372",
+    "commons_154617",
+    "wikidata_Q60812545",
     "cleveland_148297",
-    "commons_186992674",
     "commons_7170275",
     "gap_Q20554931",
-    "gap_Q18685714",
     "seed_aic_60812",
     "seed_met_459092",
-    "gap_Q50734518",
-    "wikidata_Q60813053",
     "gap_Q20630410",
-    "wikidata_Q16987384"
+    "wikidata_Q634122",
+    "gap_Q50734518",
+    "commons_154223",
+    "wikidata_Q2179157"
    ],
    "aberta": false
   },
@@ -3823,24 +4990,24 @@
    "n": 7,
    "zona": "arco",
    "obras": [
-    "commons_192275009",
     "wikidata_Q19883480",
     "commons_115952002",
-    "commons_106492860",
     "gap_Q20785404",
     "commons_124919118",
     "commons_23294349",
+    "gap_Q28797823",
     "commons_45945358",
     "commons_17452299",
-    "commons_151393",
     "gap_Q113541192",
+    "commons_151393",
+    "commons_59025068",
     "wikidata_Q80989465",
     "wikidata_Q104423960",
-    "gap_Q24064157",
-    "commons_30720574",
     "commons_149901",
     "commons_181114100",
-    "wikidata_Q121141681"
+    "wikidata_Q61387988",
+    "wikidata_Q121141681",
+    "seed_met_459123"
    ],
    "aberta": false
   },
@@ -3848,12 +5015,13 @@
    "n": 8,
    "zona": "arco",
    "obras": [
+    "wikidata_Q46932395",
     "commons_3416371",
-    "gap_Q28797823",
+    "gap_Q24064157",
+    "commons_30720574",
     "commons_152008126",
     "gap_21997011",
     "commons_154222",
-    "seed_met_459123",
     "wikidata_Q19883482",
     "wikidata_Q7447987",
     "commons_106492450",
@@ -3864,8 +5032,7 @@
     "wikidata_Q26220242",
     "wikidata_Q17494877",
     "commons_13884117",
-    "wikidata_Q66480894",
-    "wikidata_Q60829659"
+    "wikidata_Q66480894"
    ],
    "aberta": false
   },
@@ -3876,20 +5043,20 @@
     "commons_18643018",
     "commons_115952774",
     "aic_27980",
-    "commons_154231",
     "wikidata_Q125334290",
+    "commons_154231",
+    "commons_192275009",
     "gap_Q4354644",
     "wikidata_Q114615391",
     "gap_29860667",
     "europeana_2021012__03A08B93D995576E148A73E473D3A7A8",
     "wikidata_Q61386805",
-    "wikidata_Q46932395",
     "gap_Q18357854",
-    "europeana_2021012__01E8A4757CA866055E1C2F70960B4406",
+    "commons_106492860",
     "commons_9677314",
-    "commons_59025068",
-    "wikidata_Q61387988",
+    "europeana_2021012__01E8A4757CA866055E1C2F70960B4406",
     "commons_7478299",
+    "wikidata_Q60829659",
     "wikidata_Q47344441"
    ],
    "aberta": false
@@ -3905,17 +5072,17 @@
     "commons_157425232",
     "commons_153827444",
     "gap_22264216",
+    "commons_97867378",
     "commons_4537592",
     "wikidata_Q121077943",
-    "commons_4543561",
+    "commons_116866580",
     "commons_2492136",
-    "wikidata_Q125374890",
     "commons_115952783",
     "commons_166281326",
-    "gap_Q28810676",
-    "commons_181099269",
     "commons_32091512",
-    "commons_9677040"
+    "commons_107171530",
+    "commons_14629414",
+    "wikidata_Q7063305"
    ],
    "aberta": false
   },
@@ -3923,20 +5090,20 @@
    "n": 11,
    "zona": "arco",
    "obras": [
-    "commons_97867378",
-    "commons_116866580",
+    "commons_4543561",
     "commons_168989822",
     "commons_124502430",
+    "wikidata_Q125374890",
     "commons_124649436",
+    "gap_Q28810676",
     "commons_186571663",
+    "commons_181099269",
     "commons_38444105",
     "commons_166281332",
-    "commons_107171530",
     "commons_166281331",
     "commons_45945536",
-    "commons_14629414",
     "wikidata_Q122451988",
-    "wikidata_Q7063305"
+    "commons_9677040"
    ],
    "aberta": true
   }
