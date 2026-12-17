@@ -1,0 +1,3949 @@
+{
+ "versao": "cores-2026-12-17",
+ "ala": "cores",
+ "politica": "fixa",
+ "gerado_em": "2026-12-17",
+ "resumo": {
+  "povo": 19,
+  "cores": 194,
+  "cores (arquivar)": 30,
+  "nudes": 6,
+  "luz_sol": 14,
+  "femininas": 14,
+  "retratos": 22,
+  "familiar": 5,
+  "cores (só busca)": 22,
+  "cidades": 4,
+  "esoterico": 4,
+  "natureza": 17,
+  "objetos": 2,
+  "historico": 1,
+  "cores (aguardando sala)": 3,
+  "lugares": 3
+ },
+ "momentos": [],
+ "obras": [
+  {
+   "id": "curated_met_met_435868",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "wikidata_Q3795198",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "curated_met_aic_27943",
+   "ala": "cores",
+   "arquivar": "duplicata de 348 (mesma obra do AIC; 348 tem imagem maior)"
+  },
+  {
+   "id": "commons_19520367",
+   "ala": "cores",
+   "arquivar": "imagem é um selo dos Correios alemães (2012), não a pintura"
+  },
+  {
+   "id": "curated_met_met_437654",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP375450_cropped.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP375450_cropped.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_28842440",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Blue Foals"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "curated_met_aic_28560",
+   "ala": "cores",
+   "arquivar": "duplicata de 317 (mesma obra do AIC; 317 tem imagem maior)"
+  },
+  {
+   "id": "commons_158884",
+   "ala": "cores",
+   "ficha": {
+    "date": "c. 1882",
+    "museum": "Musée d'Art moderne de Troyes"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_438817",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_192275009",
+   "ala": "cores",
+   "ficha": {
+    "title": "Leba Harbour at Sunset",
+    "museum": "Rijksdienst voor het Cultureel Erfgoed"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q19883440",
+   "ala": "nudes",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_149901",
+   "ala": "cores",
+   "ficha": {
+    "date": "1908",
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20422159",
+   "ala": "cores",
+   "ficha": {
+    "title": "Gasometers at Clichy"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_87130053",
+   "ala": "cores",
+   "ficha": {
+    "title": "Group of Artists",
+    "museum": "Osthaus Museum Hagen"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20792032",
+   "ala": "cores",
+   "arquivar": "duplicata de 221 (mesma pintura; 221 vem do museu)"
+  },
+  {
+   "id": "commons_22588037",
+   "ala": "luz_sol",
+   "ficha": {
+    "title": "Picnic in May",
+    "museum": "Hungarian National Gallery"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20630410",
+   "ala": "cores",
+   "ficha": {
+    "title": "Enclosed Field with Ploughman"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_115952783",
+   "ala": "cores",
+   "ficha": {
+    "title": "Man and Woman"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "curated_met_met_459100",
+   "ala": "nudes",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34475-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34475-001.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "wikidata_Q7727514",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "curated_met_met_438821",
+   "ala": "cores",
+   "arquivar": "duplicata de 144 (mesma pintura; 144 é a imagem oficial do Met em alta)"
+  },
+  {
+   "id": "wikidata_Q121141681",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Pola Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_436155",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q47296805",
+   "ala": "nudes",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20786910",
+   "ala": "cores",
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q113541192",
+   "ala": "cores",
+   "ficha": {
+    "title": "Falls, Montreal River"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q79158918",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "Dallas Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28797057",
+   "ala": "cores",
+   "ficha": {
+    "title": "Canal of Overschie"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q18685714",
+   "ala": "cores",
+   "ficha": {
+    "title": "Moored Boats and Trees"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q64211980",
+   "ala": "cores",
+   "ficha": {
+    "title": "On the Banks of a River"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20635124",
+   "ala": "cores",
+   "ficha": {
+    "title": "Harmony in Flesh Colour and Red"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q52086875",
+   "ala": "cores",
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q50734518",
+   "ala": "cores",
+   "ficha": {
+    "title": "Study for Le Bec du Hoc, Grandcamp"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28797824",
+   "ala": "cores",
+   "ficha": {
+    "title": "Trunks and Foliage"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q26221157",
+   "ala": "cores",
+   "ficha": {
+    "title": "Field with Poppies"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q22205318",
+   "ala": "cores",
+   "ficha": {
+    "title": "Three Fishing Boats"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_436159",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q3745698",
+   "ala": "cores",
+   "ficha": {
+    "museum": "National Gallery of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20554826",
+   "ala": "cores",
+   "ficha": {
+    "title": "View of the Seine at Herblay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q19883480",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20554931",
+   "ala": "cores",
+   "ficha": {
+    "title": "Port of Saint-Cast"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q97274468",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d’Art moderne de Troyes"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q4354644",
+   "ala": "cores",
+   "ficha": {
+    "title": "Fatata te Miti"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q60815125",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée des Beaux-Arts de Chartres"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28797019",
+   "ala": "cores",
+   "ficha": {
+    "title": "Landscape"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q5412116",
+   "ala": "cores",
+   "ficha": {
+    "title": "Hiva Oa"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q682750",
+   "ala": "cores",
+   "ficha": {
+    "title": "Mountains Mont Sainte-Victoire Seen from the Bibémus Quarry"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28797821",
+   "ala": "cores",
+   "ficha": {
+    "title": "Expressive firs"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "curated_met_aic_27992",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "9310×6237"
+   }
+  },
+  {
+   "id": "gap_Q28797823",
+   "ala": "cores",
+   "ficha": {
+    "title": "Mountain near Metzinger"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_166281353",
+   "ala": "cores",
+   "arquivar": "duplicata de 159 (mesma pintura; 159 tem imagem maior)"
+  },
+  {
+   "id": "commons_97867378",
+   "ala": "cores",
+   "ficha": {
+    "date": "1905"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_99960372",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_7170275",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q19883482",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28797047",
+   "ala": "nudes",
+   "ficha": {
+    "title": "Delightful Land (Te Nave Nave Fenua)"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q47348358",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_21997011",
+   "ala": "cores",
+   "ficha": {
+    "title": "Landscape from Bretagne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q1437492",
+   "ala": "cores",
+   "ficha": {
+    "museum": "San Francisco Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "curated_met_aic_122130",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/43fcfad0-8256-4923-9f9c-03ca90417907/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "3000×1960"
+   }
+  },
+  {
+   "id": "commons_10189539",
+   "ala": "povo",
+   "ficha": {
+    "museum": "Brooklyn Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q66480894",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Palais des Beaux-Arts de Lille"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20539818",
+   "ala": "cores",
+   "ficha": {
+    "title": "Woman in a Park"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "commons_13884117",
+   "ala": "cores",
+   "ficha": {
+    "title": "Family in an Orchard",
+    "museum": "Kröller-Müller Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q24064157",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Schelde near Veere"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_87986220",
+   "ala": "povo",
+   "ficha": {
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "europeana_2020903_KKS18092",
+   "ala": "cores",
+   "arquivar": "desenho/estudo em papel (não é pintura); autor sem nome na ficha"
+  },
+  {
+   "id": "commons_75742520",
+   "ala": "retratos",
+   "ficha": {
+    "date": "c. 1926–1936",
+    "museum": "Whitney Museum of American Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_21576003",
+   "ala": "cores",
+   "arquivar": "duplicata de 12 (mesma pintura, foto com moldura)"
+  },
+  {
+   "id": "commons_107171530",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_99958544",
+   "ala": "cores",
+   "arquivar": "duplicata de 90 (mesma pintura)"
+  },
+  {
+   "id": "commons_106464132",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Moravian Gallery in Brno"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q120143775",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Annonciade Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28796011",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Black Pigs"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q114615391",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Kunstsammlung Nordrhein-Westfalen"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_30720574",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q130599080",
+   "ala": "cores",
+   "ficha": {
+    "museum": "MuMa Museum of modern art André Malraux"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q18357854",
+   "ala": "cores",
+   "ficha": {
+    "title": "Woman of the Mango"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q7190121",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_10468",
+   "ala": "familiar",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_17452299",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Two Children",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_3550",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "date": "c.1880–c.1923"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_186219594",
+   "ala": "cores",
+   "ficha": {
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_29860667",
+   "ala": "cores",
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_59025068",
+   "ala": "cores",
+   "ficha": {
+    "title": "Players"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "gap_22264216",
+   "ala": "cores",
+   "ficha": {
+    "title": "Autumn"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_115952002",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_190286872",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_7478299",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_186773449",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q7447987",
+   "ala": "cores",
+   "ficha": {
+    "museum": "National Gallery of Denmark"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_158982",
+   "ala": "luz_sol",
+   "ficha": {
+    "title": "The Seine at Suresnes"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q28549286",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Tate"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_37795333",
+   "ala": "cidades",
+   "ficha": {
+    "museum": "Kunsthalle Bremen"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q60488927",
+   "ala": "nudes",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q28798152",
+   "ala": "cores",
+   "ficha": {
+    "title": "Woman with a Birdcage"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q17494877",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_Q20785404",
+   "ala": "cores",
+   "ficha": {
+    "title": "Mahana Maà (II)"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_106492860",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Moravian Gallery in Brno"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "gap_22491656",
+   "ala": "cores",
+   "arquivar": "duplicata de 56 (mesma pintura)"
+  },
+  {
+   "id": "commons_152008116",
+   "ala": "cores",
+   "arquivar": "duplicata de 85 (mesma pintura)"
+  },
+  {
+   "id": "europeana_2021012__1030B3CBB9BF549B20BBFECE5532AFEE",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Verner Thomé",
+    "date": ""
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "commons_181114100",
+   "ala": "cores",
+   "ficha": {
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4989",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_72869358",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Mart, Rovereto"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2020903_KKS18241",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "date": "1929–1932"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_115952774",
+   "ala": "cores",
+   "ficha": {
+    "title": "Two Models"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_85492519",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q921429",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_5503807",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q6455615",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Modern Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_159011",
+   "ala": "luz_sol",
+   "ficha": {
+    "title": "Orchard in Spring"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q121077943",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__0006A6352E78A8D85FF07B03CB4DA503",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "J. A. Malmström"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_9677314",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Západočeská galerie v Plzni"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q25334125",
+   "ala": "povo",
+   "ficha": {
+    "museum": "National Museum of Fine Arts, Argentina"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_8966544",
+   "ala": "cores",
+   "arquivar": "duplicata de 83 (mesma pintura)"
+  },
+  {
+   "id": "cleveland_135512",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1958.51/1958.51_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1958.51/1958.51_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2144"
+   }
+  },
+  {
+   "id": "commons_124649436",
+   "ala": "cores",
+   "ficha": {
+    "date": "1925",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "aic_191564",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/527417cf-28b5-45f0-8afe-20af0dcc1418/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/527417cf-28b5-45f0-8afe-20af0dcc1418/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "4828×7319"
+   }
+  },
+  {
+   "id": "commons_181099269",
+   "ala": "cores",
+   "ficha": {
+    "title": "Still Life with Gloxinia, Fruit and Portrait of Lotte",
+    "date": "1917",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "gap_Q28810676",
+   "ala": "cores",
+   "ficha": {
+    "title": "Panel-Picture for the Schiffer Villa"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_99958221",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__0CBC4DC4A78497AC22597CE623788DCA",
+   "ala": "cores",
+   "arquivar": "desenho a lápis/aquarela (não é pintura)"
+  },
+  {
+   "id": "commons_43695795",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__0F07BF1D3D4376A6082007C62417E4CE",
+   "ala": "cores",
+   "ficha": {
+    "artist": "Akseli Gallen-Kallela",
+    "date": "1909"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q2179157",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_99942636",
+   "ala": "retratos",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__0F62324AEBAFB61F59986DE0DAF82600",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "William Lönnberg",
+    "date": "1915"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q15130000",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "Philadelphia Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_106492450",
+   "ala": "cores",
+   "ficha": {
+    "title": "Landscape with Little Church",
+    "museum": "Österreichische Galerie Belvedere"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q681876",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_186571663",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q81726378",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "Musée des Beaux-Arts de la ville de Paris"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_186992674",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__0D432C82F9C1CDAA72510BAD4CFB1FEC",
+   "ala": "cores",
+   "ficha": {
+    "artist": "Alfred William Finch",
+    "date": "1898"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_1410931",
+   "ala": "femininas",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "cleveland_75763",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/2020.108/2020.108_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/2020.108/2020.108_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "2797×3400"
+   }
+  },
+  {
+   "id": "commons_75785325",
+   "ala": "femininas",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_96559",
+   "ala": "luz_sol",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "8101×6456"
+   }
+  },
+  {
+   "id": "commons_182126563",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "Columbus Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__0700D59CCF9E23D7D94BBD9470C41308",
+   "ala": "femininas",
+   "ficha": {
+    "artist": "Maria Wiik",
+    "date": ""
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "commons_18643018",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Serruys Sisters",
+    "museum": "Indianapolis Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "met_438821",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q66363788",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "Musée Renoir"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_23294349",
+   "ala": "cores",
+   "ficha": {
+    "title": "Beach at Heist",
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q125996422",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__005DB7B18B44A774D1BF00B03CAA096C",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Verner Thomé",
+    "date": ""
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "wikidata_Q125395741",
+   "ala": "cores",
+   "ficha": {
+    "museum": "MuMa Museum of modern art André Malraux"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "cleveland_135310",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1958.32/1958.32_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "2543×3400"
+   }
+  },
+  {
+   "id": "commons_186774875",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Munch Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q122011709",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "Musée de la Chartreuse de Douai"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_152008126",
+   "ala": "cores",
+   "ficha": {
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_876",
+   "ala": "natureza",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "2733×2250"
+   }
+  },
+  {
+   "id": "commons_4176355",
+   "ala": "cidades",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_met_438821",
+   "ala": "cores",
+   "arquivar": "duplicata de 144 (mesma pintura; 144 é a imagem oficial em alta)"
+  },
+  {
+   "id": "commons_166281326",
+   "ala": "cores",
+   "ficha": {
+    "title": "Child by the Forest",
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__017AA80F0E47F7274331DE4B20F70C64",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Magnus Enckell",
+    "date": "c. 1910"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_191189644",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__077345868A4F8FDBAFB3569FAC62D6B0",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Amedeo Modigliani",
+    "date": "1918"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_14629414",
+   "ala": "cores",
+   "ficha": {
+    "title": "Fisherman on a Cliff",
+    "date": "c. 1900–1904",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "commons_181046339",
+   "ala": "femininas",
+   "ficha": {
+    "title": "Sunset at Chelsea",
+    "museum": "Castlemaine Art Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q28537189",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Tate"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_6385322",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q21244925",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_38104493",
+   "ala": "natureza",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q28541252",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Tate"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_16648",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/38f866cb-9000-de5a-e655-d3fb4d8dc056/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/38f866cb-9000-de5a-e655-d3fb4d8dc056/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "11416×13538"
+   }
+  },
+  {
+   "id": "commons_27103471",
+   "ala": "cores",
+   "ficha": {
+    "title": "Circus",
+    "museum": "Galerie umění Karlovy Vary"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "met_436529",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_32091512",
+   "ala": "cores",
+   "ficha": {
+    "title": "Café"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q61652622",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_191795852",
+   "ala": "cidades",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__08A9332C273A23492557304D24A17FD8",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Jalmari Ruokokoski",
+    "date": "1913"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_166281331",
+   "ala": "cores",
+   "ficha": {
+    "title": "Self-Portrait with Cigarette",
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__03501f1f_f4d8_4c8a_9183_cc2c640f88c9",
+   "ala": "femininas",
+   "ficha": {
+    "artist": "Meri Genetz"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_181046192",
+   "ala": "femininas",
+   "ficha": {
+    "title": "The Thames at Chelsea",
+    "museum": "Geelong Gallery"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__03A08B93D995576E148A73E473D3A7A8",
+   "ala": "cores",
+   "ficha": {
+    "artist": "James Ensor",
+    "date": "1925"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_38444105",
+   "ala": "cores",
+   "ficha": {
+    "title": "Football Players"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_1105",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_124919118",
+   "ala": "cores",
+   "ficha": {
+    "title": "Harlequin and Columbine",
+    "museum": "Gallery of Modern Art in Hradec Králové"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_59927",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/eaf98472-70cc-0005-c2c9-6109f549f24a/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6050×4824"
+   }
+  },
+  {
+   "id": "commons_9677040",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q61387988",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_176337293",
+   "ala": "cores",
+   "ficha": {
+    "title": "Cypresses",
+    "museum": "Metropolitan Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q121277239",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Matisse Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_19339",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/ae6ac285-6887-dd76-4570-d379c786dfae/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "21953×17361"
+   }
+  },
+  {
+   "id": "wikidata_Q61387866",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_166281332",
+   "ala": "cores",
+   "ficha": {
+    "title": "Red Ace",
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q60813053",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_186417259",
+   "ala": "cores",
+   "ficha": {
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__0C2DE33B965C9E23ED2007AEC40A5BC1",
+   "ala": "cores",
+   "arquivar": "duplicata de 158 (mesma aquarela)"
+  },
+  {
+   "id": "commons_32046151",
+   "ala": "cores",
+   "ficha": {
+    "title": "Landscape with Disc",
+    "date": "1906–1907",
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "europeana_2021012__03E4A2B364D98AE213841D455E2CE55F",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Alfred William Finch",
+    "date": "1915"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_154222",
+   "ala": "cores",
+   "ficha": {
+    "title": "House in a Garden"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__106DBEBA0F764F89A65B487571B0D690",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Verner Thomé",
+    "date": "1910"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_154223",
+   "ala": "cores",
+   "ficha": {
+    "title": "Bright House"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_27281",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "1832×2250"
+   }
+  },
+  {
+   "id": "wikidata_Q15020316",
+   "ala": "povo",
+   "ficha": {
+    "museum": "Dallas Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_154231",
+   "ala": "cores",
+   "ficha": {
+    "title": "Girls in the Green"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q14942039",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "National Gallery"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_10194042",
+   "ala": "povo",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__07117202FFD629C5E91F92627BAFCB5E",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Verner Thomé",
+    "date": ""
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "wikidata_Q60812545",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_94592239",
+   "ala": "natureza",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q60814332",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_127793595",
+   "ala": "cores",
+   "arquivar": "obra de 2018 de autora viva: fora da regra de domínio público"
+  },
+  {
+   "id": "europeana_2021012__0C9D9E28AE893D9D0A837E648F1A94CD",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Kosti Meriläinen",
+    "date": "1915"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_127793593",
+   "ala": "cores",
+   "arquivar": "obra de 2018 de autora viva: fora da regra de domínio público"
+  },
+  {
+   "id": "europeana_2021012__11E32FEC53018960EAE4C31552243CD6",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Hjalmar Hagelstam",
+    "date": "1937"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_143660723",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Femme à l'éventail"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_153798",
+   "ala": "femininas",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6571×8791"
+   }
+  },
+  {
+   "id": "commons_10190952",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_153799",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "2877×2250"
+   }
+  },
+  {
+   "id": "commons_153827444",
+   "ala": "cores",
+   "ficha": {
+    "title": "Lady in Aquamarine"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_8983",
+   "ala": "cidades",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "9871×7247"
+   }
+  },
+  {
+   "id": "wikidata_Q14940548",
+   "ala": "femininas",
+   "ficha": {
+    "museum": "Musée des Augustins"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2492084",
+   "ala": "povo",
+   "ficha": {
+    "title": "Grief"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q72164911",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "Palais des Beaux-Arts de Lille"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_1764327",
+   "ala": "femininas",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__010D4B2B0B02970924A62639E01A3722",
+   "ala": "cores",
+   "ficha": {
+    "artist": "Alfred William Finch",
+    "date": "1890"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q125374890",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d'art moderne de Paris"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2492136",
+   "ala": "cores",
+   "ficha": {
+    "title": "Sails at Sunset"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q60829659",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Pushkin Museum of Fine Arts"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_22941620",
+   "ala": "cores",
+   "arquivar": "duplicata de 325 (mesmo autorretrato; 325 tem reprodução mais fiel)"
+  },
+  {
+   "id": "europeana_2021012__01E8A4757CA866055E1C2F70960B4406",
+   "ala": "cores",
+   "ficha": {
+    "artist": "Wilho Sjöström",
+    "date": "1912"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_151400",
+   "ala": "objetos",
+   "ficha": {
+    "title": "Still Life"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "europeana_2021012__0B44B86245BC163E2028CBFA4AD52F6A",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Akseli Gallen-Kallela",
+    "date": "1899"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_75358013",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Nude"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "aic_16560",
+   "ala": "luz_sol",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "9618×6751"
+   }
+  },
+  {
+   "id": "commons_154617",
+   "ala": "cores",
+   "ficha": {
+    "title": "Deer"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "aic_81558",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "24170×32315"
+   }
+  },
+  {
+   "id": "commons_96129247",
+   "ala": "retratos",
+   "ficha": {
+    "title": "Portrait of the Artist's Mother"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36626",
+   "ala": "historico",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q61387897",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2492116",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Rays"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "wikidata_Q122451988",
+   "ala": "cores",
+   "ficha": {
+    "title": "Collioure",
+    "museum": "Artizon Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_121565297",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Scottish National Gallery"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q47344441",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2491984",
+   "ala": "retratos",
+   "ficha": {
+    "title": "Portrait of Charles Cottet"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q61387370",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée National d'Art Moderne"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_142620634",
+   "ala": "cores",
+   "arquivar": "obra de 2023: fora da regra de domínio público"
+  },
+  {
+   "id": "aic_81555",
+   "ala": "luz_sol",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "16463×13730"
+   }
+  },
+  {
+   "id": "commons_2492106",
+   "ala": "cores",
+   "arquivar": "duplicata de 263 (mesma pintura)"
+  },
+  {
+   "id": "aic_81545",
+   "ala": "luz_sol",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6031×3896"
+   }
+  },
+  {
+   "id": "commons_191189290",
+   "ala": "cores",
+   "arquivar": "duplicata de 345 (mesma pintura; 345 é a reprodução do museu, Galeria Nacional de Praga)"
+  },
+  {
+   "id": "aic_81552",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "9704×12136"
+   }
+  },
+  {
+   "id": "commons_168908189",
+   "ala": "cores",
+   "arquivar": "autora morreu em 2012: fora da regra de domínio público"
+  },
+  {
+   "id": "europeana_2021012__05FE984E7B485AFCAB513B269ACBE079",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Verner Thomé",
+    "date": ""
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "commons_157478268",
+   "ala": "natureza",
+   "ficha": {
+    "title": "View over the Flensburg Fjord",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_1666",
+   "ala": "familiar",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4741",
+   "ala": "natureza",
+   "ficha": {
+    "date": "1888–1895"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q61386805",
+   "ala": "cores",
+   "ficha": {
+    "museum": "La Boverie"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_5204102",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q7063305",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Buffalo AKG Art Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_3416371",
+   "ala": "cores",
+   "ficha": {
+    "museum": "MASP – Museu de Arte de São Paulo"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "wikidata_Q125334290",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d’Art moderne de Troyes"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_155894",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Courtyard Scene"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "wikidata_Q80989465",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Barber Institute of Fine Arts"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_155895",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Figures in a Park"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "aic_66144",
+   "ala": "luz_sol",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/0558d3c0-dd86-7d26-2e55-126c1470ca41/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/0558d3c0-dd86-7d26-2e55-126c1470ca41/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "3000×1781"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4739",
+   "ala": "natureza",
+   "ficha": {
+    "artist": "Richard Roland Holst"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_83988781",
+   "ala": "povo",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_9148",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "2229×2250"
+   }
+  },
+  {
+   "id": "commons_2492596",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Sailors"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_121377",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/56a4af78-1d23-3e2a-6119-8aa47e0cf285/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/56a4af78-1d23-3e2a-6119-8aa47e0cf285/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "9449×6841"
+   }
+  },
+  {
+   "id": "commons_116866580",
+   "ala": "cores",
+   "ficha": {
+    "title": "At the Harbour of Malcesine",
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "obra em coleção particular (registro de leilão)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4742",
+   "ala": "povo",
+   "ficha": {
+    "artist": "Richard Roland Holst",
+    "date": "1888–1895"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_154629",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_2021012__0EE8D75322BDFE020934E01AAB774DAD",
+   "ala": "povo",
+   "ficha": {
+    "artist": "Albert Edelfelt",
+    "date": "1870"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q20182015",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "museum": "Metropolitan Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_105229017",
+   "ala": "retratos",
+   "ficha": {
+    "title": "Figures in an Interior"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q94652093",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Museum of Grenoble",
+    "title": "Idylle",
+    "artist": "Francis Picabia",
+    "date": "1926"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_155892",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Fête galante"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "aic_27980",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q26220242",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Dallas Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2492536",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Douarnenez"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q26220182",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Villa Flora"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_2492068",
+   "ala": "povo",
+   "ficha": {
+    "title": "The Market"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_14650",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "13143×15752"
+   }
+  },
+  {
+   "id": "commons_157425232",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Foundation E.G. Bührle"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_342996",
+   "ala": "cores",
+   "arquivar": "desenho anatômico (não é pintura)"
+  },
+  {
+   "id": "commons_64786372",
+   "ala": "cores",
+   "arquivar": "obra de 2017: fora da regra de domínio público"
+  },
+  {
+   "id": "europeana_90402_SK_A_4744",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Richard Roland Holst"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_64786458",
+   "ala": "cores",
+   "arquivar": "obra de 2017: fora da regra de domínio público"
+  },
+  {
+   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32535",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "cleveland_84371",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/2020.106/2020.106_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/2020.106/2020.106_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×3023"
+   }
+  },
+  {
+   "id": "commons_144774577",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "coleção particular"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   }
+  },
+  {
+   "id": "wikidata_Q4657634",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Pomeranian State Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_4537592",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q634122",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Van Gogh Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_3318310",
+   "ala": "natureza",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q60826278",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "commons_7146662",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée des Beaux-Arts d'Orléans"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_27984",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/d0e36029-27fc-bf4e-357a-55cfbaf7bdfd/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "16613×13264"
+   }
+  },
+  {
+   "id": "commons_124502430",
+   "ala": "cores",
+   "ficha": {
+    "title": "Maternity (II)"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4747",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Richard Roland Holst"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q136295813",
+   "ala": "luz_sol",
+   "ficha": {
+    "museum": "National Gallery of Athens"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_3318287",
+   "ala": "natureza",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_14655",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "19848×24629"
+   }
+  },
+  {
+   "id": "commons_4636618",
+   "ala": "retratos",
+   "ficha": {
+    "title": "Self-Portrait"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4735",
+   "ala": "povo",
+   "ficha": {
+    "artist": "Richard Roland Holst"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "commons_181099234",
+   "ala": "nudes",
+   "ficha": {
+    "title": "Two Bathing Women",
+    "artist": "Max Pechstein"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4843",
+   "ala": "natureza",
+   "ficha": {
+    "artist": "Jan van der Linde",
+    "date": "1874–1945"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "cleveland_142792",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1966.49/1966.49_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2902"
+   }
+  },
+  {
+   "id": "cleveland_93234",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1926.1653/1926.1653_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2581"
+   }
+  },
+  {
+   "id": "commons_151250",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "wikidata_Q46932395",
+   "ala": "cores",
+   "ficha": {
+    "date": "1904",
+    "museum": "Cincinnati Art Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_157425221",
+   "ala": "natureza",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q16987384",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Metropolitan Museum of Art"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "commons_3318154",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Grez-sur-Loing"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "wikidata_Q104423960",
+   "ala": "cores",
+   "ficha": {
+    "museum": "Musée d'art moderne de Paris"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_27949",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "8676×10963"
+   }
+  },
+  {
+   "id": "commons_3318424",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Shawangunk Valley"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4737",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Richard Roland Holst"
+   },
+   "extra": {
+    "cred": "Alta"
+   }
+  },
+  {
+   "id": "wikidata_Q16937070",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "museum": "Hermitage Museum"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_28560",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/6644829f-f292-c5c4-a73c-0356a6fdbf0d/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "12614×9875"
+   }
+  },
+  {
+   "id": "commons_4543561",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "cleveland_139814",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1963.573/1963.573_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1963.573/1963.573_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2736"
+   }
+  },
+  {
+   "id": "commons_12146328",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_aic_9021",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/6829aab0-8d0e-9438-aebf-a1a379572951/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/6829aab0-8d0e-9438-aebf-a1a379572951/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6100×8830"
+   }
+  },
+  {
+   "id": "commons_45945536",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_met_437837",
+   "ala": "povo",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1924.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1924.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_677912",
+   "ala": "cores",
+   "arquivar": "duplicata de 335 (mesma pintura; 335 tem imagem maior)"
+  },
+  {
+   "id": "commons_151393",
+   "ala": "cores",
+   "ficha": {
+    "title": "Self-Portrait with Hat",
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "cleveland_146873",
+   "ala": "cores",
+   "so_busca": true,
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem data registrada"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1972.281/1972.281_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1972.281/1972.281_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2251"
+   }
+  },
+  {
+   "id": "commons_151391",
+   "ala": "cores",
+   "ficha": {
+    "title": "Self-Portrait with Yellow Christ",
+    "museum": "Musée d'Orsay"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_aic_87045",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/d0049e0b-bd55-020e-aa8c-b137d06ae7df/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/d0049e0b-bd55-020e-aa8c-b137d06ae7df/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "8855×11010"
+   }
+  },
+  {
+   "id": "commons_3318231",
+   "ala": "lugares",
+   "ficha": {
+    "date": "",
+    "title": "Varenna (Lake Como)"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_16496",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/2adb35ce-8e94-cda5-210e-b04d488bbdc8/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/2adb35ce-8e94-cda5-210e-b04d488bbdc8/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6727×4922"
+   }
+  },
+  {
+   "id": "commons_3318242",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Twilight"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "cleveland_144964",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1970.159/1970.159_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1970.159/1970.159_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "2529×3400"
+   }
+  },
+  {
+   "id": "commons_3318272",
+   "ala": "lugares",
+   "ficha": {
+    "date": "",
+    "title": "Bruges"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_met_436533",
+   "ala": "objetos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_45945358",
+   "ala": "cores",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_met_436532",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1502_cropped2.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_aic_27980",
+   "ala": "cores",
+   "arquivar": "duplicata de 275 (mesma obra do AIC; 275 tem imagem maior)"
+  },
+  {
+   "id": "commons_45945650",
+   "ala": "natureza",
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "seed_met_459117",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_met_438014",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_met_437658",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_met_437430",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_151325",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
+   }
+  },
+  {
+   "id": "seed_met_459123",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DT3154.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DT3154.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_168989822",
+   "ala": "cores",
+   "ficha": {
+    "title": "The Judgement of Paris",
+    "museum": "National Gallery Prague"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_436528",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_3318220",
+   "ala": "natureza",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_27943",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/a4bef587-48a4-d186-813d-f297441b1ab3/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "6609×4930"
+   }
+  },
+  {
+   "id": "commons_149055",
+   "ala": "cores",
+   "so_busca": true,
+   "ficha": {
+    "title": "Boy in a Red Vest"
+   },
+   "extra": {
+    "cred": "Baixa",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
+   }
+  },
+  {
+   "id": "aic_111062",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/916405d1-1407-d90e-1be8-f8c77f26f546/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "16263×12830"
+   }
+  },
+  {
+   "id": "seed_met_435885",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1937.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1937.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "commons_151320",
+   "ala": "familiar",
+   "ficha": {
+    "title": "The Painter's Family in the Garden, Rue Carcel",
+    "museum": "Ny Carlsberg Glyptotek"
+   },
+   "extra": {
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "seed_met_459092",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34470-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34470-001.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "cleveland_148297",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1975.263/1975.263_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1975.263/1975.263_print.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3400×2695"
+   }
+  },
+  {
+   "id": "seed_met_459112",
+   "ala": "familiar",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_aic_16496",
+   "ala": "cores",
+   "arquivar": "duplicata de 330 (mesma obra do AIC; 330 tem imagem maior)"
+  },
+  {
+   "id": "seed_met_435876",
+   "ala": "retratos",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320128.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP320128.jpg",
+    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   }
+  },
+  {
+   "id": "seed_aic_60812",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (CC0)",
+    "dim": "4678×6655"
+   }
+  },
+  {
+   "id": "seed_aic_27943",
+   "ala": "cores",
+   "arquivar": "duplicata de 348 (mesma obra do AIC)"
+  },
+  {
+   "id": "seed_aic_19339",
+   "ala": "cores",
+   "arquivar": "duplicata de 187 (mesma obra do AIC; 187 tem imagem maior)"
+  }
+ ],
+ "salas": [
+  {
+   "n": 1,
+   "zona": "abertura",
+   "obras": [
+    "wikidata_Q6455615",
+    "wikidata_Q60815125",
+    "wikidata_Q7190121",
+    "gap_Q64211980",
+    "curated_met_aic_27992",
+    "aic_121377",
+    "cleveland_75763",
+    "cleveland_139814",
+    "aic_27949",
+    "cleveland_135512",
+    "aic_59927",
+    "commons_186774875",
+    "aic_16496",
+    "commons_176337293",
+    "aic_191564",
+    "aic_16648",
+    "gap_Q28797057",
+    "wikidata_Q97274468"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 2,
+   "zona": "abertura",
+   "obras": [
+    "wikidata_Q130599080",
+    "curated_met_met_437654",
+    "wikidata_Q3745698",
+    "gap_Q20635124",
+    "seed_aic_9021",
+    "wikidata_Q28541252",
+    "commons_151391",
+    "aic_27943",
+    "cleveland_142792",
+    "commons_158884",
+    "wikidata_Q3795198",
+    "commons_87130053",
+    "seed_met_436532",
+    "seed_met_436528",
+    "wikidata_Q1437492",
+    "commons_99958221",
+    "commons_32046151",
+    "cleveland_84371"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 3,
+   "zona": "abertura",
+   "obras": [
+    "wikidata_Q921429",
+    "gap_Q20422159",
+    "wikidata_Q28549286",
+    "gap_Q52086875",
+    "wikidata_Q61652622",
+    "aic_28560",
+    "seed_met_436159",
+    "aic_19339",
+    "met_438821",
+    "curated_met_aic_122130",
+    "met_436529",
+    "europeana_90402_SK_A_4989",
+    "cleveland_93234",
+    "gap_Q20539818",
+    "commons_186773449",
+    "gap_Q28798152",
+    "wikidata_Q7727514",
+    "commons_28842440"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 4,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q61387897",
+    "commons_154617",
+    "europeana_2021012__0F07BF1D3D4376A6082007C62417E4CE",
+    "wikidata_Q634122",
+    "gap_Q682750",
+    "gap_Q20554826",
+    "wikidata_Q61387370",
+    "commons_154223",
+    "gap_Q28797019",
+    "seed_met_437658",
+    "seed_met_459117",
+    "wikidata_Q28537189",
+    "europeana_2021012__010D4B2B0B02970924A62639E01A3722",
+    "seed_aic_87045",
+    "gap_Q22205318",
+    "aic_111062",
+    "cleveland_135310",
+    "gap_Q28796011"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 5,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q21244925",
+    "wikidata_Q120143775",
+    "wikidata_Q47348358",
+    "commons_121565297",
+    "commons_186219594",
+    "gap_Q28797821",
+    "aic_14655",
+    "gap_Q5412116",
+    "wikidata_Q60812545",
+    "seed_met_435885",
+    "gap_Q26221157",
+    "wikidata_Q125395741",
+    "wikidata_Q94652093",
+    "wikidata_Q4657634",
+    "wikidata_Q2179157",
+    "europeana_2021012__0D432C82F9C1CDAA72510BAD4CFB1FEC",
+    "commons_72869358",
+    "commons_27103471"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 6,
+   "zona": "arco",
+   "obras": [
+    "commons_186417259",
+    "commons_106464132",
+    "gap_Q28797824",
+    "wikidata_Q26220182",
+    "aic_27984",
+    "wikidata_Q125996422",
+    "commons_99960372",
+    "cleveland_148297",
+    "commons_186992674",
+    "commons_7170275",
+    "gap_Q20554931",
+    "gap_Q18685714",
+    "seed_aic_60812",
+    "seed_met_459092",
+    "gap_Q50734518",
+    "wikidata_Q60813053",
+    "gap_Q20630410",
+    "wikidata_Q16987384"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 7,
+   "zona": "arco",
+   "obras": [
+    "commons_192275009",
+    "wikidata_Q19883480",
+    "commons_115952002",
+    "commons_106492860",
+    "gap_Q20785404",
+    "commons_124919118",
+    "commons_23294349",
+    "commons_45945358",
+    "commons_17452299",
+    "commons_151393",
+    "gap_Q113541192",
+    "wikidata_Q80989465",
+    "wikidata_Q104423960",
+    "gap_Q24064157",
+    "commons_30720574",
+    "commons_149901",
+    "commons_181114100",
+    "wikidata_Q121141681"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 8,
+   "zona": "arco",
+   "obras": [
+    "commons_3416371",
+    "gap_Q28797823",
+    "commons_152008126",
+    "gap_21997011",
+    "commons_154222",
+    "seed_met_459123",
+    "wikidata_Q19883482",
+    "wikidata_Q7447987",
+    "commons_106492450",
+    "commons_43695795",
+    "wikidata_Q61387866",
+    "commons_154629",
+    "gap_Q20786910",
+    "wikidata_Q26220242",
+    "wikidata_Q17494877",
+    "commons_13884117",
+    "wikidata_Q66480894",
+    "wikidata_Q60829659"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 9,
+   "zona": "arco",
+   "obras": [
+    "commons_18643018",
+    "commons_115952774",
+    "aic_27980",
+    "commons_154231",
+    "wikidata_Q125334290",
+    "gap_Q4354644",
+    "wikidata_Q114615391",
+    "gap_29860667",
+    "europeana_2021012__03A08B93D995576E148A73E473D3A7A8",
+    "wikidata_Q61386805",
+    "wikidata_Q46932395",
+    "gap_Q18357854",
+    "europeana_2021012__01E8A4757CA866055E1C2F70960B4406",
+    "commons_9677314",
+    "commons_59025068",
+    "wikidata_Q61387988",
+    "commons_7478299",
+    "wikidata_Q47344441"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 10,
+   "zona": "arco",
+   "obras": [
+    "commons_191189644",
+    "commons_7146662",
+    "wikidata_Q60814332",
+    "wikidata_Q121277239",
+    "commons_157425232",
+    "commons_153827444",
+    "gap_22264216",
+    "commons_4537592",
+    "wikidata_Q121077943",
+    "commons_4543561",
+    "commons_2492136",
+    "wikidata_Q125374890",
+    "commons_115952783",
+    "commons_166281326",
+    "gap_Q28810676",
+    "commons_181099269",
+    "commons_32091512",
+    "commons_9677040"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 11,
+   "zona": "arco",
+   "obras": [
+    "commons_97867378",
+    "commons_116866580",
+    "commons_168989822",
+    "commons_124502430",
+    "commons_124649436",
+    "commons_186571663",
+    "commons_38444105",
+    "commons_166281332",
+    "commons_107171530",
+    "commons_166281331",
+    "commons_45945536",
+    "commons_14629414",
+    "wikidata_Q122451988",
+    "wikidata_Q7063305"
+   ],
+   "aberta": true
+  }
+ ],
+ "aguardando_sala": [
+  "wikidata_Q20182015",
+  "wikidata_Q16937070",
+  "wikidata_Q60826278"
+ ]
+}
