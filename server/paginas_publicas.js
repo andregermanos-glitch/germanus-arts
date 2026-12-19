@@ -20,6 +20,7 @@
 const fs   = require("fs");
 const path = require("path");
 const { sequenciaDaAla } = require("./galeria");
+const { textosDaObra, obrasComTexto, quandoMudar, IDIOMAS } = require("./textos_obras");
 
 const NOMES = require("../src/alas_nomes.json").pt;
 const ALAS = new Set(Object.keys(NOMES));
@@ -39,14 +40,17 @@ const VISIVEL = `image_url IS NOT NULL AND image_url <> '' AND COALESCE(status,'
 function semAutor(a) { return !a || /^(unknown|anonymous|anônimo|anonimo|anonyme|desconhecido)/i.test(a); }
 
 // Escreve título, descrição, etiquetas e o conteúdo dentro do index.html
-function montarHtml(html, { titulo, descricao, url, imagem, jsonld, corpo, anterior, proxima }) {
+const LOCALE = { pt: "pt_BR", en: "en_US", fr: "fr_FR", es: "es_ES", it: "it_IT", de: "de_DE" };
+const HTML_LANG = { pt: "pt-BR", en: "en", fr: "fr", es: "es", it: "it", de: "de" };
+function montarHtml(html, { titulo, descricao, url, imagem, jsonld, corpo, anterior, proxima, lang = "pt", alternativas = null, raiz = "" }) {
   const m = (p, v) => `<meta property="${p}" content="${esc(v)}" />`;
   const n = (p, v) => `<meta name="${p}" content="${esc(v)}" />`;
   const tags = [
     `<link rel="canonical" href="${esc(url)}" />`,
     anterior ? `<link rel="prev" href="${esc(anterior)}" />` : "",
     proxima ? `<link rel="next" href="${esc(proxima)}" />` : "",
-    m("og:type", "website"), m("og:site_name", "GERMANUS.Art"), m("og:locale", "pt_BR"),
+    ...(alternativas ? Object.entries(alternativas).map(([l, u]) => `<link rel="alternate" hreflang="${l === "x-default" ? l : HTML_LANG[l]}" href="${esc(u)}" />`) : []),
+    m("og:type", "website"), m("og:site_name", "GERMANUS.Art"), m("og:locale", LOCALE[lang] || "pt_BR"),
     m("og:title", titulo), m("og:description", descricao), m("og:url", url),
     imagem ? m("og:image", imagem) : "", n("twitter:card", "summary_large_image"),
     n("twitter:title", titulo), n("twitter:description", descricao), imagem ? n("twitter:image", imagem) : "",
@@ -58,7 +62,8 @@ function montarHtml(html, { titulo, descricao, url, imagem, jsonld, corpo, anter
   out = out.includes('<meta charset="UTF-8" />')
     ? out.replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n    ${tags}`)
     : out.replace("<head>", `<head>\n    ${tags}`);
-  return out.replace('<div id="root"></div>', `<div id="root">${corpo}</div>`);
+  if (lang !== "pt") out = out.replace(/<html lang="[^"]*"/, `<html lang="${HTML_LANG[lang]}"`);
+  return out.replace('<div id="root"></div>', `<div id="root"${raiz}>${corpo}</div>`);
 }
 
 const ESTILO = `style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:Georgia,serif;color:#111"`;
@@ -118,6 +123,41 @@ function montarPaginasPublicas(app, pool) {
         ["Técnica", o.medium], ["Momento histórico", mom ? `${mom.nome} (${mom.ano_ini}–${mom.ano_fim})` : ""],
         ["Contexto", [o.estado_hist, o.governante].filter(Boolean).join(" · ")],
       ].filter(([, v]) => v);
+      const textos = await textosDaObra(pool, o.id);
+      if (Object.keys(textos).length) {
+        const pedido = IDIOMAS.includes(req.query.lang) ? req.query.lang : "pt";
+        const L = textos[pedido] ? pedido : (textos.pt ? "pt" : Object.keys(textos)[0]);
+        const urlDe = l => l === "pt" ? url : `${url}?lang=${l}`;
+        const alternativas = Object.fromEntries(Object.keys(textos).map(l => [l, urlDe(l)]));
+        alternativas["x-default"] = urlDe(textos.pt ? "pt" : L);
+        const t = textos[L];
+        const tit = t.titulo || o.title;
+        const paras = t.texto.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+        const resumoTxt = paras.join(" ").replace(/\s+/g, " ");
+        const desc = (resumoTxt.length > 280 ? resumoTxt.slice(0, 277).replace(/\s+\S*$/, "") + "…" : resumoTxt);
+        const ROT = { pt: ["Ver a obra na sala", "Ficha", "Ler em"], en: ["See the work in its room", "Details", "Read in"], fr: ["Voir l'œuvre dans sa salle", "Fiche", "Lire en"],
+                      es: ["Ver la obra en su sala", "Ficha", "Leer en"], it: ["Vedi l'opera nella sua sala", "Scheda", "Leggi in"], de: ["Das Werk im Saal ansehen", "Angaben", "Lesen auf"] }[L];
+        const NOME_L = { pt: "Português", en: "English", fr: "Français", es: "Español", it: "Italiano", de: "Deutsch" };
+        const jsonldT = { ...jsonld, url: urlDe(L), inLanguage: HTML_LANG[L], description: desc,
+          subjectOf: { "@type": "Article", headline: tit, inLanguage: HTML_LANG[L], url: urlDe(L),
+                       publisher: { "@type": "Organization", name: "GERMANUS.Art" },
+                       ...(t.atualizado_em ? { dateModified: new Date(t.atualizado_em).toISOString() } : {}) } };
+        const outros = Object.keys(textos).filter(l => l !== L);
+        const corpoT = `<main style="max-width:720px;margin:0 auto;padding:28px 18px 64px;font-family:Georgia,'Times New Roman',serif;color:#1b1714;line-height:1.65;font-size:19px">
+<p style="font-family:system-ui,sans-serif;font-size:14px;color:#6b625a"><a href="/" style="color:#7a2430">GERMANUS.Art</a> · ${urlSala ? `<a href="${esc(urlSala)}" style="color:#7a2430">${esc(ala)} — sala ${lugar.sala}</a>` : esc(ala)}</p>
+<h1 style="font-size:34px;line-height:1.15;margin:8px 0 6px">${esc(tit)}</h1>
+<p style="font-family:system-ui,sans-serif;font-size:16px;color:#6b625a;margin:0 0 20px">${esc(autor)}${o.date ? `, ${esc(o.date)}` : ""}</p>
+<figure style="margin:0 0 24px"><img src="${esc(o.hd_url || o.image_url)}" alt="${esc(`${o.title} — ${autor}`)}" style="max-width:100%;height:auto;display:block"></figure>
+<article>${paras.map(x => `<p>${esc(x).replace(/\n/g, "<br>")}</p>`).join("\n")}</article>
+<h2 style="font-size:20px;margin:36px 0 8px">${ROT[1]}</h2>
+<dl style="font-family:system-ui,sans-serif;font-size:15px">${linhas.map(([k, v]) => `<dt style="color:#6b625a">${esc(k)}</dt><dd style="margin:0 0 8px">${esc(v)}</dd>`).join("")}</dl>
+<p style="font-family:system-ui,sans-serif;font-size:16px">${urlSala ? `<a href="${esc(urlSala)}?obra=${encodeURIComponent(o.id)}" style="color:#7a2430">${ROT[0]} →</a>` : ""}${o.external_url ? ` · <a href="${esc(o.external_url)}" rel="noopener" style="color:#7a2430">${L === "pt" ? "Acervo de origem" : "Source collection"}</a>` : ""}</p>
+${outros.length ? `<p style="font-family:system-ui,sans-serif;font-size:14px;color:#6b625a">${ROT[2]}: ${outros.map(l => `<a href="${esc(urlDe(l))}" hreflang="${HTML_LANG[l]}" lang="${HTML_LANG[l]}" style="color:#7a2430">${NOME_L[l]}</a>`).join(" · ")}</p>` : ""}
+</main>`;
+        res.set("Cache-Control", "public, max-age=600");
+        return res.send(montarHtml(html, { titulo: `${tit} — ${autor} · GERMANUS.Art`, descricao: desc, url: urlDe(L), imagem: o.image_url,
+          jsonld: jsonldT, corpo: corpoT, lang: L, alternativas, raiz: ' data-pagina="texto"' }));
+      }
       const corpo = `<main ${ESTILO}>
 <p><a href="/">GERMANUS.Art</a> · ${urlSala ? `<a href="${esc(urlSala)}">${esc(ala)} — sala ${lugar.sala}</a>` : esc(ala)}</p>
 <h1 style="font-size:32px;line-height:1.15">${esc(o.title)}</h1>
@@ -190,25 +230,39 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
     }
   });
 
-  // Mapa do site
+  // Mapa do site — só o que tem conteúdo próprio: a página inicial, as exposições
+  // publicadas, a sala de abertura das alas escolhidas e as obras com texto publicado
+  // (uma entrada por idioma, com as versões nos outros idiomas ligadas por hreflang).
+  // As demais páginas continuam no ar; só não são oferecidas ao Google pelo sitemap.
+  const ALAS_ABERTURA = ["retratos", "historico", "pessoas_reais", "cores"];
   let mapa = { em: 0, xml: null };
+  quandoMudar(() => { mapa = { em: 0, xml: null }; });
   app.get("/sitemap.xml", async (req, res) => {
     try {
-      if (!mapa.xml || Date.now() - mapa.em > 6 * 3600 * 1000) {
+      if (!mapa.xml || Date.now() - mapa.em > 3600 * 1000) {
         const b = base(req);
-        const urls = [`${b}/`];
-        let curadas = [];
-        try { curadas = (await pool.query(`SELECT ala_id FROM ala_config`)).rows.map(x => x.ala_id); } catch {}
-        for (const ala of curadas) {
+        const entradas = [`<url><loc>${esc(b)}/</loc></url>`];
+        try {
+          const ex = await pool.query(`SELECT slug FROM colecoes WHERE publicada ORDER BY ordem, slug`);
+          for (const { slug } of ex.rows) entradas.push(`<url><loc>${esc(`${b}/exposicao/${encodeURIComponent(slug)}`)}</loc></url>`);
+        } catch {}
+        for (const ala of ALAS_ABERTURA) {
           try {
             const { paginas, curada } = await sequenciaDaAla(pool, ala, false);
-            paginas.forEach((pg, i) => urls.push(`${b}/${ala}/sala/${curada ? pg[0].sala : i + 1}`));
+            if (curada && paginas[0] && paginas[0][0]) entradas.push(`<url><loc>${esc(`${b}/${ala}/sala/${paginas[0][0].sala}`)}</loc></url>`);
           } catch {}
         }
-        const r = await pool.query(`SELECT id FROM artworks WHERE ${VISIVEL} ORDER BY id`);
-        for (const { id } of r.rows) urls.push(`${b}/obra/${encodeURIComponent(id)}`);
-        mapa = { em: Date.now(), xml: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
-          urls.slice(0, 50000).map(u => `<url><loc>${esc(u)}</loc></url>`).join("\n") + `\n</urlset>\n` };
+        const HL = { pt: "pt-BR", en: "en", fr: "fr", es: "es", it: "it", de: "de" };
+        for (const ob of await obrasComTexto(pool)) {
+          const u = `${b}/obra/${encodeURIComponent(ob.obra_id)}`;
+          const de = l => l === "pt" ? u : `${u}?lang=${l}`;
+          const alts = ob.langs.map(l => `<xhtml:link rel="alternate" hreflang="${HL[l]}" href="${esc(de(l))}"/>`).join("") +
+            `<xhtml:link rel="alternate" hreflang="x-default" href="${esc(de(ob.langs.includes("pt") ? "pt" : ob.langs[0]))}"/>`;
+          const mod = ob.atualizado_em ? `<lastmod>${new Date(ob.atualizado_em).toISOString().slice(0, 10)}</lastmod>` : "";
+          for (const l of ob.langs) entradas.push(`<url><loc>${esc(de(l))}</loc>${mod}${ob.langs.length > 1 ? alts : ""}</url>`);
+        }
+        mapa = { em: Date.now(), xml: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n` +
+          entradas.join("\n") + `\n</urlset>\n` };
       }
       res.type("application/xml").set("Cache-Control", "public, max-age=3600").send(mapa.xml);
     } catch (e) { res.status(500).type("text/plain").send(e.message); }
@@ -225,6 +279,7 @@ Disallow: /banco
 Disallow: /curadoria
 Disallow: /fichas
 Disallow: /triagem
+Disallow: /textos
 Sitemap: ${base(req)}/sitemap.xml
 `);
   });
