@@ -1153,6 +1153,7 @@ require("./aprovacao").montarAprovacao(app, pool);   // /aprovacao — 🟢 da E
 require("./compartilhar").montarCompartilhar(app, pool); // /exposicao/<slug> + cartões de pré-visualização
 require("./curadoria2").montarCuradoria2(app, pool);  // /curadoria2 — importação limpa (Museu Paulista), sem IA
 require("./acervo_curado").montarAcervoCurado(app, pool); // momentos, núcleos, salas fixas; /aplicar-curadoria
+require("./textos_obras").montarTextosObras(app, pool);   // /textos — textos das obras em 6 idiomas
 require("./paginas_publicas").montarPaginasPublicas(app, pool); // /obra/:id, /:ala/sala/:n, sitemap.xml, robots.txt
 // ─── Frontend estático ────────────────────────────────────────────────────────
 const distPath = path.join(__dirname, "../dist");
