@@ -106,7 +106,7 @@ const T = {
     footer: "18 GALLERIES · PUBLIC-DOMAIN ART FROM MUSEUMS WORLDWIDE",
     erro: "Error",
     hd: "Loading high resolution…",
-    ant: "Previous work", prox: "Next work",
+    ant: "Previous work", prox: "Next work", lerTexto: "Read the text",
     zoomMais: "Zoom in", zoomMenos: "Zoom out", zoomReset: "Actual size", fechar: "Close",
     recarregar: "Home", topo: "Back to top",
     alas: ALAS_NOMES.en,
@@ -151,7 +151,7 @@ const T = {
     footer: "18 GALERIES · ART DU DOMAINE PUBLIC DES MUSÉES DU MONDE ENTIER",
     erro: "Erreur",
     hd: "Chargement en haute résolution…",
-    ant: "Œuvre précédente", prox: "Œuvre suivante",
+    ant: "Œuvre précédente", prox: "Œuvre suivante", lerTexto: "Lire le texte",
     zoomMais: "Agrandir", zoomMenos: "Réduire", zoomReset: "Taille d'origine", fechar: "Fermer",
     recarregar: "Accueil", topo: "Haut de page",
     alas: ALAS_NOMES.fr,
@@ -196,7 +196,7 @@ const T = {
     footer: "18 GALERÍAS · ARTE DE DOMINIO PÚBLICO DE MUSEOS DE TODO EL MUNDO",
     erro: "Error",
     hd: "Cargando en alta resolución…",
-    ant: "Obra anterior", prox: "Obra siguiente",
+    ant: "Obra anterior", prox: "Obra siguiente", lerTexto: "Leer el texto",
     zoomMais: "Ampliar", zoomMenos: "Reducir", zoomReset: "Tamaño original", fechar: "Cerrar",
     recarregar: "Inicio", topo: "Volver arriba",
     alas: ALAS_NOMES.es,
@@ -241,7 +241,7 @@ const T = {
     footer: "18 GALERIAS · MUSEUS MUNDIAIS · COLEÇÃO PESSOAL",
     erro: "Erro",
     hd: "Carregando alta resolução…",
-    ant: "Obra anterior", prox: "Próxima obra",
+    ant: "Obra anterior", prox: "Próxima obra", lerTexto: "Ler o texto",
     zoomMais: "Ampliar", zoomMenos: "Reduzir", zoomReset: "Tamanho original", fechar: "Fechar",
     recarregar: "Página inicial", topo: "Voltar ao topo",
     alas: ALAS_NOMES.pt,
@@ -286,7 +286,7 @@ const T = {
     footer: "18 GALLERIE · ARTE DI PUBBLICO DOMINIO DAI MUSEI DI TUTTO IL MONDO",
     erro: "Errore",
     hd: "Caricamento in alta risoluzione…",
-    ant: "Opera precedente", prox: "Opera successiva",
+    ant: "Opera precedente", prox: "Opera successiva", lerTexto: "Leggi il testo",
     zoomMais: "Ingrandisci", zoomMenos: "Riduci", zoomReset: "Dimensione originale", fechar: "Chiudi",
     recarregar: "Pagina iniziale", topo: "Torna su",
     alas: ALAS_NOMES.it,
@@ -331,7 +331,7 @@ const T = {
     footer: "18 GALERIEN · GEMEINFREIE KUNST AUS MUSEEN IN ALLER WELT",
     erro: "Fehler",
     hd: "Hohe Auflösung wird geladen …",
-    ant: "Vorheriges Werk", prox: "Nächstes Werk",
+    ant: "Vorheriges Werk", prox: "Nächstes Werk", lerTexto: "Text lesen",
     zoomMais: "Vergrößern", zoomMenos: "Verkleinern", zoomReset: "Originalgröße", fechar: "Schließen",
     recarregar: "Startseite", topo: "Nach oben",
     alas: ALAS_NOMES.de,
@@ -633,11 +633,42 @@ function AlaBtn({ name, ala, active, onClick }) {
   );
 }
 
+// ─── Texto da obra (só o idioma em que o site está; sem texto → null) ────────
+const cacheTextos = new Map();
+function buscarTexto(id, lang) {
+  const k = `${id}|${lang}`;
+  if (!cacheTextos.has(k)) {
+    cacheTextos.set(k, fetch(`/api/obra/${encodeURIComponent(id)}/texto?lang=${lang}`)
+      .then(r => r.ok ? r.json() : null)
+      .then(d => (d && d.paragrafos && d.paragrafos.length) ? d : null)
+      .catch(() => { cacheTextos.delete(k); return null; }));
+  }
+  return cacheTextos.get(k);
+}
+// Endereço próprio da obra aberta no visor (o mesmo que o Google indexa)
+export const urlObra = (id, lang) => `/obra/${encodeURIComponent(id)}${lang && lang !== "pt" ? `?lang=${lang}` : ""}`;
+
 // ─── Visor de zoom em alta resolução (com setas: anterior / próxima) ─────────
 // onPrev/onNext opcionais: quando presentes, mostra setas, aceita ← → do teclado
 // e o gesto de deslizar no celular. pos/total exibem "37 / 1.240".
+// Quando a obra tem texto no idioma do site, o visor vira a página da obra:
+// a imagem ocupa a primeira tela e o texto vem logo abaixo, rolando a página.
+// As setas trocam imagem e texto juntos. Sem texto, o visor fica como sempre.
 function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], lang = "en" }) {
   const t = T[lang] || T.en;
+  const [texto, setTexto]   = useState(null);
+  const [lendo, setLendo]   = useState(false); // rolou até o texto → setas laterais somem
+  const rolagem = useRef(null);
+  const textoRef = useRef(null);
+
+  useEffect(() => {
+    let vivo = true;
+    setTexto(null); setLendo(false);
+    if (rolagem.current) rolagem.current.scrollTop = 0;
+    buscarTexto(art.id, lang).then(d => { if (vivo) setTexto(d); });
+    neighbors.forEach(n => { if (n) buscarTexto(n.id, lang); });
+    return () => { vivo = false; };
+  }, [art.id, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [scale, setScale]   = useState(1);
   const [pos2, setPos]      = useState({ x: 0, y: 0 });
   const [drag, setDrag]     = useState(null);
@@ -669,6 +700,8 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
   }, [onClose, onPrev, onNext]);
 
   const onWheel = e => {
+    // com texto, a rodinha rola a página até o texto; o zoom fica no Ctrl+rodinha e nos botões
+    if (texto && !e.ctrlKey && scale <= 1) return;
     e.preventDefault();
     const delta = e.deltaY > 0 ? -0.3 : 0.3;
     setScale(s => Math.min(Math.max(s + delta, 1), 8));
@@ -691,6 +724,8 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
     }
   };
 
+  const navTexto = { background:"none", border:"none", padding:"6px 0", cursor:"pointer", color:"#7a2430",
+    fontFamily:"Verdana,sans-serif", fontSize:11, letterSpacing:1, textTransform:"uppercase" };
   const arrow = side => ({
     position:"fixed", top:"50%", [side]:12, transform:"translateY(-50%)", zIndex:100000,
     width:48, height:64, borderRadius:6, border:"1px solid rgba(255,255,255,0.3)",
@@ -698,12 +733,24 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
     cursor:"pointer", display:"flex", alignItems:"center", justifyContent:"center",
   });
 
+  const irAoTexto = e => {
+    e.stopPropagation();
+    if (textoRef.current && rolagem.current) rolagem.current.scrollTo({ top: textoRef.current.offsetTop, behavior: "smooth" });
+  };
+  const onRolar = e => {
+    const el = e.currentTarget;
+    setLendo(el.scrollTop > el.clientHeight * 0.45);
+  };
+  const tituloTexto = texto && (texto.titulo || art.title);
+
   return createPortal(
-    <div onClick={onClose}
+    <div ref={rolagem} onClick={onClose} onScroll={texto ? onRolar : undefined}
       style={{ position:"fixed", top:0, left:0, right:0, bottom:0, width:"100vw", height:"100vh",
         zIndex:99999, background:"rgba(10,10,10,0.95)",
-        display:"flex", alignItems:"center", justifyContent:"center",
+        overflowX:"hidden", overflowY: texto ? "auto" : "hidden", WebkitOverflowScrolling:"touch",
         cursor: scale > 1 ? (drag ? "grabbing" : "grab") : "default" }}>
+     <div style={{ position:"relative", width:"100%", height:"100vh", flexShrink:0,
+        display:"flex", alignItems:"center", justifyContent:"center" }}>
       <div onClick={e => e.stopPropagation()} onWheel={onWheel}
         onMouseDown={onMouseDown} onMouseMove={onMouseMove} onMouseUp={onMouseUp} onMouseLeave={onMouseUp}
         onTouchStart={onTouchStart} onTouchEnd={onTouchEnd}
@@ -725,22 +772,57 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
 
       {/* legenda: título · artista · posição na sequência */}
       <div onClick={e => e.stopPropagation()}
-        style={{ position:"fixed", left:0, right:0, bottom:14, textAlign:"center", zIndex:100000, padding:"0 70px", pointerEvents:"none" }}>
+        style={{ position:"absolute", left:0, right:0, bottom: texto ? 8 : 14, textAlign:"center", zIndex:100000, padding:"0 70px", pointerEvents:"none" }}>
         <p style={{ margin:0, color:"#eee", fontFamily:"'Cormorant Garamond',serif", fontSize:17, fontStyle:"italic",
           whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{art.title}</p>
         <p style={{ margin:"2px 0 0", color:"#999", fontFamily:"Verdana,sans-serif", fontSize:10.5, letterSpacing:.5 }}>
           {[art.artist, art.date].filter(Boolean).join(" · ")}
           {pos && total ? `  ·  ${pos.toLocaleString()} / ${total.toLocaleString()}` : ""}
         </p>
+        {texto && (
+          <button onClick={irAoTexto}
+            style={{ pointerEvents:"auto", marginTop:6, background:"none", border:"none", color:"#d8cfbf", cursor:"pointer",
+              fontFamily:"Verdana,sans-serif", fontSize:10, letterSpacing:1.5, textTransform:"uppercase", padding:"4px 10px" }}>
+            {t.lerTexto} ↓
+          </button>
+        )}
       </div>
+     </div>
 
-      {onPrev && <button aria-label={t.ant} title={t.ant} onClick={e => { e.stopPropagation(); onPrev(); }} style={arrow("left")}>‹</button>}
-      {onNext && <button aria-label={t.prox} title={t.prox} onClick={e => { e.stopPropagation(); onNext(); }} style={arrow("right")}>›</button>}
+      {/* página da obra: o texto, logo abaixo da imagem */}
+      {texto && (
+        <section ref={textoRef} lang={LANG_HTML[lang] || lang} onClick={e => e.stopPropagation()}
+          style={{ background:"#f7f4ee", color:"#1b1714", cursor:"auto", padding:"56px 22px 72px" }}>
+          <article style={{ maxWidth:680, margin:"0 auto" }}>
+            <h2 style={{ margin:"0 0 6px", fontFamily:"'Cormorant Garamond',serif", fontWeight:500, fontStyle:"italic",
+              fontSize:30, lineHeight:1.15, textAlign:"center" }}>{tituloTexto}</h2>
+            <p style={{ margin:"0 0 34px", fontFamily:"Verdana,sans-serif", fontSize:11, letterSpacing:1, color:"#7a7064",
+              textAlign:"center", textTransform:"uppercase" }}>
+              {[art.artist, art.date].filter(Boolean).join(" · ")}
+            </p>
+            {texto.paragrafos.map((p, i) => (
+              <p key={i} style={{ margin:"0 0 1.05em", fontFamily:"'Cormorant Garamond',serif", fontSize:20.5, lineHeight:1.6,
+                textAlign:"justify", textJustify:"inter-word", hyphens:"auto", WebkitHyphens:"auto" }}>{p}</p>
+            ))}
+            {(onPrev || onNext) && (
+              <nav style={{ display:"flex", justifyContent:"space-between", gap:12, marginTop:44, paddingTop:18, borderTop:"1px solid #ddd5c7" }}>
+                <span>{onPrev && <button onClick={e => { e.stopPropagation(); onPrev(); }} style={navTexto}>‹ {t.ant}</button>}</span>
+                <span>{onNext && <button onClick={e => { e.stopPropagation(); onNext(); }} style={navTexto}>{t.prox} ›</button>}</span>
+              </nav>
+            )}
+          </article>
+        </section>
+      )}
+
+      {onPrev && !lendo && <button aria-label={t.ant} title={t.ant} onClick={e => { e.stopPropagation(); onPrev(); }} style={arrow("left")}>‹</button>}
+      {onNext && !lendo && <button aria-label={t.prox} title={t.prox} onClick={e => { e.stopPropagation(); onNext(); }} style={arrow("right")}>›</button>}
 
       <div style={{ position:"fixed", top:16, right:16, display:"flex", gap:8, zIndex:100000 }}>
+        {!lendo && <>
         <ZoomBtn rotulo={t.zoomMais} onClick={e => { e.stopPropagation(); setScale(s => Math.min(s + 0.5, 8)); }}>+</ZoomBtn>
         <ZoomBtn rotulo={t.zoomMenos} onClick={e => { e.stopPropagation(); setScale(s => Math.max(s - 0.5, 1)); }}>−</ZoomBtn>
         <ZoomBtn rotulo={t.zoomReset} onClick={e => { e.stopPropagation(); reset(); }}>⟲</ZoomBtn>
+        </>}
         <ZoomBtn rotulo={t.fechar} onClick={e => { e.stopPropagation(); onClose(); }} close>✕</ZoomBtn>
       </div>
     </div>,
@@ -1086,6 +1168,44 @@ export default function App() {
     } catch(e){ setErr(e.message); return null; }
     finally { setLoadingMore(false); }
   }
+
+  // Obra aberta no visor = endereço próprio (/obra/<id>), o mesmo que o Google indexa.
+  // Abrir empurra o endereço no histórico; as setas só trocam o endereço; fechar volta.
+  // O "voltar" do navegador (ou do celular) fecha a obra e devolve à sala.
+  const zoomHist = useRef({ aberto:false, empurrado:false, voltar:"/" });
+  useEffect(()=>{
+    const h = zoomHist.current;
+    const art = zoomIdx>=0 ? results[zoomIdx] : null;
+    try {
+      const atual = window.location.pathname + window.location.search;
+      if (art) {
+        const url = urlObra(art.id, lang);
+        if (!h.aberto) {
+          h.aberto = true;
+          if (window.location.pathname.startsWith("/obra/")) {   // o site abriu por esse endereço
+            h.empurrado = false; h.voltar = "/";
+            if (atual !== url) window.history.replaceState({ obra:art.id }, "", url);
+          } else {
+            h.empurrado = true; h.voltar = atual;
+            window.history.pushState({ obra:art.id }, "", url);
+          }
+        } else if (atual !== url) window.history.replaceState({ obra:art.id }, "", url);
+      } else if (h.aberto) {
+        h.aberto = false;
+        if (h.empurrado && window.history.state && window.history.state.obra) window.history.back();
+        else window.history.replaceState(null, "", h.voltar || "/");
+        h.empurrado = false;
+      }
+    } catch {}
+  },[zoomIdx, results, lang]);
+  useEffect(()=>{
+    const f=()=>{
+      const h = zoomHist.current;
+      if (h.aberto && !window.location.pathname.startsWith("/obra/")) { h.aberto=false; h.empurrado=false; setZoomIdx(-1); }
+    };
+    window.addEventListener("popstate",f);
+    return ()=>window.removeEventListener("popstate",f);
+  },[]);
 
   // Setas do visor ampliado: seguem a mesma sequência da grade; na última obra
   // carregada, busca o próximo bloco de 18 e continua.

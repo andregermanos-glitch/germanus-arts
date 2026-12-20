@@ -124,7 +124,10 @@ function montarPaginasPublicas(app, pool) {
         ["Contexto", [o.estado_hist, o.governante].filter(Boolean).join(" · ")],
       ].filter(([, v]) => v);
       const textos = await textosDaObra(pool, o.id);
-      if (Object.keys(textos).length) {
+      // ?lang=xx pedido num idioma que ainda não tem texto → a ficha, sem texto de outro idioma
+      // (o site abre por cima, no idioma do visitante)
+      const semTextoNoIdioma = IDIOMAS.includes(req.query.lang) && !textos[req.query.lang];
+      if (Object.keys(textos).length && !semTextoNoIdioma) {
         const pedido = IDIOMAS.includes(req.query.lang) ? req.query.lang : "pt";
         const L = textos[pedido] ? pedido : (textos.pt ? "pt" : Object.keys(textos)[0]);
         const urlDe = l => l === "pt" ? url : `${url}?lang=${l}`;
