@@ -65,8 +65,71 @@ async function obrasComTexto(pool) {
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;")
   .replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
+// Textos entregues por André em arquivo (server/dados/textos_*.json): cada um é gravado
+// uma única vez, já publicado, na obra que casa com o título, o autor e a data.
+// A tabela obra_textos_sementes guarda o que já foi aplicado — se André apagar ou mudar
+// o texto em /textos depois, a semente não volta a escrever por cima.
+async function aplicarSementes(pool) {
+  const dir = require("path").join(__dirname, "dados");
+  const fs = require("fs");
+  let arquivos = [];
+  try { arquivos = fs.readdirSync(dir).filter(f => /^textos_.*\.json$/.test(f)); } catch { return; }
+  await pool.query(`CREATE TABLE IF NOT EXISTS obra_textos_sementes (
+    chave TEXT PRIMARY KEY, obra_id TEXT, aplicado_em TIMESTAMPTZ NOT NULL DEFAULT NOW())`);
+  let gravados = 0;
+  for (const arq of arquivos) {
+    let lista = [];
+    try { lista = JSON.parse(fs.readFileSync(require("path").join(dir, arq), "utf8")); } catch (e) {
+      console.log(`✍️  Sementes de texto — ${arq} ilegível:`, e.message); continue;
+    }
+    for (const s of lista) {
+      try {
+        const ja = await pool.query(`SELECT 1 FROM obra_textos_sementes WHERE chave = $1`, [s.chave]);
+        if (ja.rows.length) continue;
+        const r = await pool.query(`
+          SELECT id, title, artist, date FROM artworks
+          WHERE title ILIKE ANY($1::text[]) AND artist ILIKE ANY($2::text[])
+            AND image_url IS NOT NULL AND image_url <> '' AND COALESCE(status,'publicada') = 'publicada'
+          ORDER BY (ala_id IS NOT NULL AND ala_id <> 'entrada') DESC,
+                   (COALESCE(date,'') ILIKE $3) DESC,
+                   (lower(title) = lower($4)) DESC,
+                   (COALESCE(instituicao, museum, '') <> '') DESC, id
+          LIMIT 5`, [s.busca.titulos, s.busca.autores, s.busca.data || "%", s.titulo]);
+        if (!r.rows.length) { console.log(`✍️  Semente "${s.chave}": nenhuma obra encontrada — cole o texto em /textos`); continue; }
+        const o = r.rows[0];
+        if (r.rows.length > 1) console.log(`✍️  Semente "${s.chave}": ${r.rows.length} candidatas, escolhida ${o.id} (${o.title}, ${o.date || "s/d"})`);
+        const tem = await pool.query(`SELECT 1 FROM obra_textos WHERE obra_id = $1 AND lang = 'pt'`, [o.id]);
+        if (!tem.rows.length) {
+          await pool.query(`INSERT INTO obra_textos (obra_id, lang, titulo, texto, publicado) VALUES ($1, 'pt', $2, $3, TRUE)`,
+            [o.id, s.titulo, s.texto]);
+          gravados++;
+        }
+        await pool.query(`INSERT INTO obra_textos_sementes (chave, obra_id) VALUES ($1, $2) ON CONFLICT DO NOTHING`, [s.chave, o.id]);
+        console.log(`✍️  Semente "${s.chave}" → obra ${o.id} (${o.title})`);
+      } catch (e) { console.log(`✍️  Semente "${s.chave}":`, e.message); }
+    }
+  }
+  if (gravados) aoMudar();
+}
+
 function montarTextosObras(app, pool) {
-  garantirTabela(pool).catch(e => console.log("✍️  Textos das obras — tabela:", e.message));
+  garantirTabela(pool)
+    .then(() => aplicarSementes(pool))
+    .catch(e => console.log("✍️  Textos das obras — tabela:", e.message));
+
+  // Texto publicado de uma obra num idioma, para a página da obra no site.
+  // Sem texto nesse idioma → 404 (o visitante vê a obra ampliada, como sempre).
+  app.get("/api/obra/:id/texto", async (req, res) => {
+    const lang = IDIOMAS.includes(req.query.lang) ? req.query.lang : "pt";
+    try {
+      const r = await pool.query(`SELECT titulo, texto FROM obra_textos WHERE obra_id = $1 AND lang = $2 AND publicado`,
+        [req.params.id, lang]);
+      res.set("Cache-Control", "public, max-age=300");
+      if (!r.rows[0]) return res.status(404).json({ texto: null });
+      const t = r.rows[0];
+      res.json({ titulo: t.titulo || null, paragrafos: t.texto.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean) });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
 
   app.get("/api/admin/textos", async (req, res) => {
     try {
