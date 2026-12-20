@@ -106,7 +106,7 @@ const T = {
     footer: "18 GALLERIES · PUBLIC-DOMAIN ART FROM MUSEUMS WORLDWIDE",
     erro: "Error",
     hd: "Loading high resolution…",
-    ant: "Previous work", prox: "Next work", lerTexto: "Read the text",
+    ant: "Previous work", prox: "Next work", lerTexto: "Read the text", verFicha: "Catalogue entry", ficha: "Catalogue entry",
     zoomMais: "Zoom in", zoomMenos: "Zoom out", zoomReset: "Actual size", fechar: "Close",
     recarregar: "Home", topo: "Back to top",
     alas: ALAS_NOMES.en,
@@ -151,7 +151,7 @@ const T = {
     footer: "18 GALERIES · ART DU DOMAINE PUBLIC DES MUSÉES DU MONDE ENTIER",
     erro: "Erreur",
     hd: "Chargement en haute résolution…",
-    ant: "Œuvre précédente", prox: "Œuvre suivante", lerTexto: "Lire le texte",
+    ant: "Œuvre précédente", prox: "Œuvre suivante", lerTexto: "Lire le texte", verFicha: "Notice de l’œuvre", ficha: "Notice de l’œuvre",
     zoomMais: "Agrandir", zoomMenos: "Réduire", zoomReset: "Taille d'origine", fechar: "Fermer",
     recarregar: "Accueil", topo: "Haut de page",
     alas: ALAS_NOMES.fr,
@@ -196,7 +196,7 @@ const T = {
     footer: "18 GALERÍAS · ARTE DE DOMINIO PÚBLICO DE MUSEOS DE TODO EL MUNDO",
     erro: "Error",
     hd: "Cargando en alta resolución…",
-    ant: "Obra anterior", prox: "Obra siguiente", lerTexto: "Leer el texto",
+    ant: "Obra anterior", prox: "Obra siguiente", lerTexto: "Leer el texto", verFicha: "Ficha de la obra", ficha: "Ficha de la obra",
     zoomMais: "Ampliar", zoomMenos: "Reducir", zoomReset: "Tamaño original", fechar: "Cerrar",
     recarregar: "Inicio", topo: "Volver arriba",
     alas: ALAS_NOMES.es,
@@ -241,7 +241,7 @@ const T = {
     footer: "18 GALERIAS · MUSEUS MUNDIAIS · COLEÇÃO PESSOAL",
     erro: "Erro",
     hd: "Carregando alta resolução…",
-    ant: "Obra anterior", prox: "Próxima obra", lerTexto: "Ler o texto",
+    ant: "Obra anterior", prox: "Próxima obra", lerTexto: "Ler o texto", verFicha: "Ficha da obra", ficha: "Ficha da obra",
     zoomMais: "Ampliar", zoomMenos: "Reduzir", zoomReset: "Tamanho original", fechar: "Fechar",
     recarregar: "Página inicial", topo: "Voltar ao topo",
     alas: ALAS_NOMES.pt,
@@ -286,7 +286,7 @@ const T = {
     footer: "18 GALLERIE · ARTE DI PUBBLICO DOMINIO DAI MUSEI DI TUTTO IL MONDO",
     erro: "Errore",
     hd: "Caricamento in alta risoluzione…",
-    ant: "Opera precedente", prox: "Opera successiva", lerTexto: "Leggi il testo",
+    ant: "Opera precedente", prox: "Opera successiva", lerTexto: "Leggi il testo", verFicha: "Scheda dell’opera", ficha: "Scheda dell’opera",
     zoomMais: "Ingrandisci", zoomMenos: "Riduci", zoomReset: "Dimensione originale", fechar: "Chiudi",
     recarregar: "Pagina iniziale", topo: "Torna su",
     alas: ALAS_NOMES.it,
@@ -331,7 +331,7 @@ const T = {
     footer: "18 GALERIEN · GEMEINFREIE KUNST AUS MUSEEN IN ALLER WELT",
     erro: "Fehler",
     hd: "Hohe Auflösung wird geladen …",
-    ant: "Vorheriges Werk", prox: "Nächstes Werk", lerTexto: "Text lesen",
+    ant: "Vorheriges Werk", prox: "Nächstes Werk", lerTexto: "Text lesen", verFicha: "Angaben zum Werk", ficha: "Angaben zum Werk",
     zoomMais: "Vergrößern", zoomMenos: "Verkleinern", zoomReset: "Originalgröße", fechar: "Schließen",
     recarregar: "Startseite", topo: "Nach oben",
     alas: ALAS_NOMES.de,
@@ -633,17 +633,22 @@ function AlaBtn({ name, ala, active, onClick }) {
   );
 }
 
-// ─── Texto da obra (só o idioma em que o site está; sem texto → null) ────────
-const cacheTextos = new Map();
-function buscarTexto(id, lang) {
+// ─── Página da obra: o texto no idioma do site (se houver) e a ficha ────────
+const cachePaginas = new Map();
+function buscarPagina(id, lang) {
   const k = `${id}|${lang}`;
-  if (!cacheTextos.has(k)) {
-    cacheTextos.set(k, fetch(`/api/obra/${encodeURIComponent(id)}/texto?lang=${lang}`)
+  if (!cachePaginas.has(k)) {
+    cachePaginas.set(k, fetch(`/api/obra/${encodeURIComponent(id)}/pagina?lang=${lang}`)
       .then(r => r.ok ? r.json() : null)
-      .then(d => (d && d.paragrafos && d.paragrafos.length) ? d : null)
-      .catch(() => { cacheTextos.delete(k); return null; }));
+      .then(d => {
+        if (!d) return null;
+        const texto = d.texto && d.texto.paragrafos && d.texto.paragrafos.length ? d.texto : null;
+        const ficha = d.ficha && d.ficha.campos && d.ficha.campos.length ? d.ficha : null;
+        return (texto || ficha) ? { texto, ficha } : null;
+      })
+      .catch(() => { cachePaginas.delete(k); return null; }));
   }
-  return cacheTextos.get(k);
+  return cachePaginas.get(k);
 }
 // Endereço próprio da obra aberta no visor (o mesmo que o Google indexa)
 export const urlObra = (id, lang) => `/obra/${encodeURIComponent(id)}${lang && lang !== "pt" ? `?lang=${lang}` : ""}`;
@@ -651,22 +656,22 @@ export const urlObra = (id, lang) => `/obra/${encodeURIComponent(id)}${lang && l
 // ─── Visor de zoom em alta resolução (com setas: anterior / próxima) ─────────
 // onPrev/onNext opcionais: quando presentes, mostra setas, aceita ← → do teclado
 // e o gesto de deslizar no celular. pos/total exibem "37 / 1.240".
-// Quando a obra tem texto no idioma do site, o visor vira a página da obra:
-// a imagem ocupa a primeira tela e o texto vem logo abaixo, rolando a página.
-// As setas trocam imagem e texto juntos. Sem texto, o visor fica como sempre.
+// O visor é a página da obra: a imagem ocupa a primeira tela e, rolando para baixo,
+// vem o texto no idioma do site (quando houver) e a ficha da obra.
+// As setas trocam imagem, texto e ficha juntos.
 function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], lang = "en" }) {
   const t = T[lang] || T.en;
-  const [texto, setTexto]   = useState(null);
+  const [pagina, setPagina] = useState(null);  // { texto, ficha } — null enquanto carrega
   const [lendo, setLendo]   = useState(false); // rolou até o texto → setas laterais somem
   const rolagem = useRef(null);
   const textoRef = useRef(null);
 
   useEffect(() => {
     let vivo = true;
-    setTexto(null); setLendo(false);
+    setPagina(null); setLendo(false);
     if (rolagem.current) rolagem.current.scrollTop = 0;
-    buscarTexto(art.id, lang).then(d => { if (vivo) setTexto(d); });
-    neighbors.forEach(n => { if (n) buscarTexto(n.id, lang); });
+    buscarPagina(art.id, lang).then(d => { if (vivo) setPagina(d); });
+    neighbors.forEach(n => { if (n) buscarPagina(n.id, lang); });
     return () => { vivo = false; };
   }, [art.id, lang]); // eslint-disable-line react-hooks/exhaustive-deps
   const [scale, setScale]   = useState(1);
@@ -700,8 +705,8 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
   }, [onClose, onPrev, onNext]);
 
   const onWheel = e => {
-    // com texto, a rodinha rola a página até o texto; o zoom fica no Ctrl+rodinha e nos botões
-    if (texto && !e.ctrlKey && scale <= 1) return;
+    // a rodinha rola a página até o texto e a ficha; o zoom fica no Ctrl+rodinha e nos botões
+    if (pagina && !e.ctrlKey && scale <= 1) return;
     e.preventDefault();
     const delta = e.deltaY > 0 ? -0.3 : 0.3;
     setScale(s => Math.min(Math.max(s + delta, 1), 8));
@@ -741,13 +746,15 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
     const el = e.currentTarget;
     setLendo(el.scrollTop > el.clientHeight * 0.45);
   };
-  const tituloTexto = texto && (texto.titulo || art.title);
+  const texto = pagina && pagina.texto;
+  const ficha = pagina && pagina.ficha;
+  const tituloPagina = (texto && texto.titulo) || (ficha && ficha.titulo) || art.title;
 
   return createPortal(
-    <div ref={rolagem} onClick={onClose} onScroll={texto ? onRolar : undefined}
+    <div ref={rolagem} onClick={onClose} onScroll={pagina ? onRolar : undefined}
       style={{ position:"fixed", top:0, left:0, right:0, bottom:0, width:"100vw", height:"100vh",
         zIndex:99999, background:"rgba(10,10,10,0.95)",
-        overflowX:"hidden", overflowY: texto ? "auto" : "hidden", WebkitOverflowScrolling:"touch",
+        overflowX:"hidden", overflowY: pagina ? "auto" : "hidden", WebkitOverflowScrolling:"touch",
         cursor: scale > 1 ? (drag ? "grabbing" : "grab") : "default" }}>
      <div style={{ position:"relative", width:"100%", height:"100vh", flexShrink:0,
         display:"flex", alignItems:"center", justifyContent:"center" }}>
@@ -772,38 +779,66 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
 
       {/* legenda: título · artista · posição na sequência */}
       <div onClick={e => e.stopPropagation()}
-        style={{ position:"absolute", left:0, right:0, bottom: texto ? 8 : 14, textAlign:"center", zIndex:100000, padding:"0 70px", pointerEvents:"none" }}>
+        style={{ position:"absolute", left:0, right:0, bottom: pagina ? 8 : 14, textAlign:"center", zIndex:100000, padding:"0 70px", pointerEvents:"none" }}>
         <p style={{ margin:0, color:"#eee", fontFamily:"'Cormorant Garamond',serif", fontSize:17, fontStyle:"italic",
           whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{art.title}</p>
         <p style={{ margin:"2px 0 0", color:"#999", fontFamily:"Verdana,sans-serif", fontSize:10.5, letterSpacing:.5 }}>
           {[art.artist, art.date].filter(Boolean).join(" · ")}
           {pos && total ? `  ·  ${pos.toLocaleString()} / ${total.toLocaleString()}` : ""}
         </p>
-        {texto && (
+        {pagina && (
           <button onClick={irAoTexto}
             style={{ pointerEvents:"auto", marginTop:6, background:"none", border:"none", color:"#d8cfbf", cursor:"pointer",
               fontFamily:"Verdana,sans-serif", fontSize:10, letterSpacing:1.5, textTransform:"uppercase", padding:"4px 10px" }}>
-            {t.lerTexto} ↓
+            {texto ? t.lerTexto : t.verFicha} ↓
           </button>
         )}
       </div>
      </div>
 
-      {/* página da obra: o texto, logo abaixo da imagem */}
-      {texto && (
+      {/* página da obra: o texto (se houver no idioma do site) e a ficha, logo abaixo da imagem */}
+      {pagina && (
         <section ref={textoRef} lang={LANG_HTML[lang] || lang} onClick={e => e.stopPropagation()}
           style={{ background:"#f7f4ee", color:"#1b1714", cursor:"auto", padding:"56px 22px 72px" }}>
+          <style>{`
+            .obra-ficha { margin:0; display:grid; grid-template-columns:150px 1fr; gap:9px 18px; overflow-wrap:anywhere; }
+            .obra-ficha dt { font-family:Verdana,sans-serif; font-size:8.5px; letter-spacing:1.4px; text-transform:uppercase;
+              color:#9a9184; padding-top:5px; }
+            .obra-ficha dd { margin:0; font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; line-height:1.45; color:#2a2622; }
+            .obra-ficha a { color:#2a2622; text-decoration:underline; text-decoration-color:#cfc8bb; text-underline-offset:3px; }
+            @media (max-width:560px) {
+              .obra-ficha { grid-template-columns:1fr; gap:0; }
+              .obra-ficha dt { padding-top:11px } .obra-ficha dt:first-child { padding-top:0 }
+            }
+          `}</style>
           <article style={{ maxWidth:680, margin:"0 auto" }}>
             <h2 style={{ margin:"0 0 6px", fontFamily:"'Cormorant Garamond',serif", fontWeight:500, fontStyle:"italic",
-              fontSize:30, lineHeight:1.15, textAlign:"center" }}>{tituloTexto}</h2>
+              fontSize:30, lineHeight:1.15, textAlign:"center" }}>{tituloPagina}</h2>
             <p style={{ margin:"0 0 34px", fontFamily:"Verdana,sans-serif", fontSize:11, letterSpacing:1, color:"#7a7064",
               textAlign:"center", textTransform:"uppercase" }}>
               {[art.artist, art.date].filter(Boolean).join(" · ")}
             </p>
-            {texto.paragrafos.map((p, i) => (
+            {texto && texto.paragrafos.map((p, i) => (
               <p key={i} style={{ margin:"0 0 1.05em", fontFamily:"'Cormorant Garamond',serif", fontSize:20.5, lineHeight:1.6,
                 textAlign:"justify", textJustify:"inter-word", hyphens:"auto", WebkitHyphens:"auto" }}>{p}</p>
             ))}
+            {ficha && (
+              <div style={texto ? { marginTop:44, paddingTop:26, borderTop:"1px solid #ddd5c7" } : undefined}>
+                {texto && <h3 style={{ margin:"0 0 16px", fontFamily:"Verdana,sans-serif", fontSize:9.5, fontWeight:400,
+                  letterSpacing:2, textTransform:"uppercase", color:"#9a9184" }}>{t.ficha}</h3>}
+                <dl className="obra-ficha">
+                  {ficha.campos.map(([rotulo, valor]) => (
+                    <div key={rotulo} style={{ display:"contents" }}><dt>{rotulo}</dt><dd>{valor}</dd></div>
+                  ))}
+                  {ficha.fonte && (
+                    <div style={{ display:"contents" }}>
+                      <dt>{ficha.fonte.rotulo}</dt>
+                      <dd><a href={ficha.fonte.url} target="_blank" rel="noopener noreferrer">{ficha.fonte.nome} ↗</a></dd>
+                    </div>
+                  )}
+                </dl>
+              </div>
+            )}
             {(onPrev || onNext) && (
               <nav style={{ display:"flex", justifyContent:"space-between", gap:12, marginTop:44, paddingTop:18, borderTop:"1px solid #ddd5c7" }}>
                 <span>{onPrev && <button onClick={e => { e.stopPropagation(); onPrev(); }} style={navTexto}>‹ {t.ant}</button>}</span>

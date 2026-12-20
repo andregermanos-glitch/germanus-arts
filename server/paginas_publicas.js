@@ -218,6 +218,61 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
     }
   });
 
+  // Página da obra no site (visor ampliado): o texto no idioma pedido, se houver,
+  // e sempre a ficha, com os rótulos no idioma do visitante.
+  const ROT_FICHA = {
+    pt: { registrado:"Título registrado", artista:"Artista", data:"Data", tecnica:"Técnica", dimensoes:"Dimensões",
+          acervo:"Acervo", inv:"inv.", origem:"Origem", estilo:"Estilo", momento:"Momento histórico", contexto:"Contexto",
+          procedencia:"Procedência", credito:"Crédito", fonte:"Acervo de origem", ver:"Ver o registro", desconhecido:"Autor desconhecido" },
+    en: { registrado:"Recorded title", artista:"Artist", data:"Date", tecnica:"Medium", dimensoes:"Dimensions",
+          acervo:"Collection", inv:"inv.", origem:"Origin", estilo:"Style", momento:"Historical moment", contexto:"Context",
+          procedencia:"Provenance", credito:"Credit", fonte:"Source collection", ver:"See the record", desconhecido:"Unknown artist" },
+    fr: { registrado:"Titre enregistré", artista:"Artiste", data:"Date", tecnica:"Technique", dimensoes:"Dimensions",
+          acervo:"Collection", inv:"inv.", origem:"Origine", estilo:"Style", momento:"Moment historique", contexto:"Contexte",
+          procedencia:"Provenance", credito:"Crédit", fonte:"Collection d'origine", ver:"Voir la notice", desconhecido:"Artiste inconnu" },
+    es: { registrado:"Título registrado", artista:"Artista", data:"Fecha", tecnica:"Técnica", dimensoes:"Dimensiones",
+          acervo:"Colección", inv:"inv.", origem:"Origen", estilo:"Estilo", momento:"Momento histórico", contexto:"Contexto",
+          procedencia:"Procedencia", credito:"Crédito", fonte:"Colección de origen", ver:"Ver el registro", desconhecido:"Autor desconocido" },
+    it: { registrado:"Titolo registrato", artista:"Artista", data:"Data", tecnica:"Tecnica", dimensoes:"Dimensioni",
+          acervo:"Collezione", inv:"inv.", origem:"Origine", estilo:"Stile", momento:"Momento storico", contexto:"Contesto",
+          procedencia:"Provenienza", credito:"Crediti", fonte:"Collezione d'origine", ver:"Vedi la scheda", desconhecido:"Autore sconosciuto" },
+    de: { registrado:"Erfasster Titel", artista:"Künstler", data:"Datierung", tecnica:"Technik", dimensoes:"Maße",
+          acervo:"Sammlung", inv:"Inv.", origem:"Herkunft", estilo:"Stil", momento:"Historischer Moment", contexto:"Kontext",
+          procedencia:"Provenienz", credito:"Bildnachweis", fonte:"Herkunftssammlung", ver:"Zum Eintrag", desconhecido:"Unbekannter Künstler" },
+  };
+  app.get("/api/obra/:id/pagina", async (req, res) => {
+    const L = IDIOMAS.includes(req.query.lang) ? req.query.lang : "pt";
+    const R = ROT_FICHA[L];
+    try {
+      const o = (await pool.query(`SELECT * FROM artworks WHERE id = $1`, [req.params.id])).rows[0];
+      if (!o) return res.status(404).json({ error: "obra não encontrada" });
+      const textos = await textosDaObra(pool, o.id);
+      const t = textos[L];
+      const texto = t ? { titulo: t.titulo || null, paragrafos: t.texto.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean) } : null;
+      const tituloL = (o.ficha_titulos && o.ficha_titulos[L]) || o.title;
+      const acervo = o.instituicao || o.museum || "";
+      const mom = L === "pt" ? await momentoDe(pool, o.momento_id) : null;   // momentos e contexto estão em português
+      const nota = o.nota_procedencia && typeof o.nota_procedencia === "object" ? (o.nota_procedencia[L] || "") : "";
+      const campos = [
+        tituloL !== o.title ? [R.registrado, o.title] : null,
+        [R.artista, semAutor(o.artist) ? R.desconhecido : o.artist],
+        [R.data, o.date],
+        [R.tecnica, o.medium],
+        [R.dimensoes, o.dimensions],
+        [R.acervo, acervo ? acervo + (o.inst_acc ? ` — ${R.inv} ${o.inst_acc}` : "") : ""],
+        [R.origem, o.origin],
+        [R.estilo, o.style],
+        mom ? [R.momento, `${mom.nome} (${mom.ano_ini}–${mom.ano_fim})`] : null,
+        L === "pt" ? [R.contexto, [o.estado_hist, o.governante].filter(Boolean).join(" · ")] : null,
+        [R.procedencia, nota],
+        [R.credito, o.credit],
+      ].filter(c => c && c[1] && String(c[1]).trim());
+      res.set("Cache-Control", "public, max-age=300");
+      res.json({ texto, ficha: { titulo: tituloL, campos,
+        fonte: o.external_url ? { rotulo: R.fonte, nome: R.ver, url: o.external_url } : null } });
+    } catch (e) { res.status(500).json({ error: e.message }); }
+  });
+
   // Onde a obra está (o site abre direto nela)
   app.get("/api/obra/:id/lugar", async (req, res) => {
     try {
