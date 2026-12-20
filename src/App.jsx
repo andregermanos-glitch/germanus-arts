@@ -9,19 +9,28 @@ import ALAS_NOMES from "./alas_nomes.json";
 const loadCol  = () => { try { return JSON.parse(localStorage.getItem("germ_col")||"[]"); } catch { return []; } };
 const saveCol  = col => { try { localStorage.setItem("germ_col", JSON.stringify(col)); } catch {} };
 // Idiomas do site: inglês, francês, espanhol, português, italiano e alemão.
-// O inglês é a primeira opção do seletor, mas o site abre em português — no desktop e no celular.
-// Quem escolher outro idioma fica com ele nas próximas visitas (chave "germ_idioma_v2";
-// as chaves antigas "germ_idioma" e "germ_lang" são ignoradas de propósito, para que todos
-// voltem a abrir em português uma vez).
+// O inglês é a primeira opção do seletor. O site abre no idioma do navegador do visitante,
+// se for um dos seis; em qualquer outro idioma, abre em inglês.
+// Quem escolher outro idioma na bandeira fica com ele nas próximas visitas (chave "germ_idioma_v2").
 export const IDIOMAS = ["en", "fr", "es", "pt", "it", "de"];
-export const IDIOMA_PADRAO = "pt";
+export const IDIOMA_PADRAO = "en";
 // Variante de cada idioma para o navegador (corretor, leitor de tela)
 export const LANG_HTML = { en:"en-US", fr:"fr-FR", es:"es", pt:"pt-BR", it:"it-IT", de:"de-DE" };
-// Sem idioma escolhido antes, vale o do link compartilhado (?lang=en) e, por fim, o padrão.
+// Idioma principal do navegador, sem a variante regional (pt-PT → pt, es-MX → es, en-GB → en…).
+// Se não for um dos seis, o site abre em inglês.
+const idiomaDoNavegador = () => {
+  try {
+    const principal = (navigator.languages && navigator.languages[0]) || navigator.language;
+    const base = String(principal || "").toLowerCase().split(/[-_]/)[0];
+    if (IDIOMAS.includes(base)) return base;
+  } catch {}
+  return null;
+};
+// Ordem: idioma escolhido antes na bandeira → link compartilhado (?lang=en) → navegador → inglês.
 export const loadLang = () => {
   try { const l = localStorage.getItem("germ_idioma_v2"); if (IDIOMAS.includes(l)) return l; } catch {}
   try { const p = new URLSearchParams(window.location.search).get("lang"); if (IDIOMAS.includes(p)) return p; } catch {}
-  return IDIOMA_PADRAO;
+  return idiomaDoNavegador() || IDIOMA_PADRAO;
 };
 const naExposicao = () => /^\/exposicao\//.test(window.location.pathname);
 export const saveLang = l => { try { localStorage.setItem("germ_idioma_v2", l); } catch {} };
