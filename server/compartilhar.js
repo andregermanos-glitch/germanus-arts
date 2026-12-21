@@ -437,12 +437,38 @@ function montarCompartilhar(app, pool) {
       if (!d) return res.send(html);
       const R = ROT[L] || ROT.pt;
       const titulo = tit(d.c, L);
-      const descricao = resumo(txt(d.c, L), 260) || `${titulo} — ${R.de}`;
+      const descricao = resumo(txt(d.c, L), 158) || `${titulo} — ${R.de}`;
       const b = base(req);
-      const url = `${b}/exposicao/${encodeURIComponent(d.c.slug)}?lang=${L}`;
+      // Canônico: o português sem ?lang (o endereço que está no sitemap); os outros idiomas com ?lang
+      const urlDe = l => `${b}/exposicao/${encodeURIComponent(d.c.slug)}${l === "pt" ? "" : `?lang=${l}`}`;
+      const url = urlDe(L);
+      const comTexto = IDIOMAS.filter(l => d.c[`texto_${l}`]);
+      const alternativas = comTexto.map(l => `<link rel="alternate" hreflang="${HTML_LANG[l]}" href="${esc(urlDe(l))}" />`)
+        .concat(`<link rel="alternate" hreflang="x-default" href="${esc(urlDe("pt"))}" />`).join("\n    ");
       const imagem = `${b}/og/exposicao/${encodeURIComponent(d.c.slug)}/cartao.jpg?lang=${L}&v=${d.versao}`;
       const tags = etiquetas({ titulo: `${titulo} — ${R.expo} · GERMANUS.Art`, descricao, url, imagem,
-                               alt: `${titulo} — ${R.de}`, L });
+                               alt: `${titulo} — ${R.de}`, L }) + "\n    " + alternativas;
+      // Corpo para quem lê o HTML (o Google): o texto curatorial e as obras, com links.
+      // O site abre por cima com a exposição, como sempre.
+      let obrasEx = [];
+      try {
+        obrasEx = (await pool.query(`SELECT a.id, a.title, a.artist, a.date, a.image_url FROM colecao_obras co
+          JOIN artworks a ON a.id = co.obra_id WHERE co.colecao = $1 AND a.image_url IS NOT NULL AND a.image_url <> ''
+          ORDER BY co.ordem, a.title`, [d.c.slug])).rows;
+      } catch {}
+      const curto = a => String(a || "").replace(/\s*\([^)]*\)\s*/g, " ").trim();
+      const paras = String(txt(d.c, L) || "").split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+      const sufixo = L === "pt" ? "" : `?lang=${L}`;
+      const corpo = `<main style="max-width:760px;margin:0 auto;padding:24px 16px;font-family:Georgia,serif;color:#111">
+<p><a href="/">GERMANUS.Art</a> · ${esc(R.expo)}</p>
+<h1 style="font-size:32px">${esc(titulo)}</h1>
+${d.c.curador ? `<p>${esc(d.c.curador)}</p>` : ""}
+${paras.map(x => `<p>${esc(x)}</p>`).join("\n")}
+<ol style="list-style:none;padding:0">${obrasEx.map(o => `<li style="margin:0 0 18px"><a href="/obra/${encodeURIComponent(o.id)}${sufixo}"><img src="${esc(o.image_url)}" alt="${esc(`${o.title} — ${curto(o.artist)}`)}" loading="lazy" style="max-width:240px;height:auto;display:block;margin:0 0 6px">${esc(o.title)}</a> — ${esc(curto(o.artist))}${o.date ? `, ${esc(o.date)}` : ""}</li>`).join("")}</ol>
+</main>`;
+      const jsonld = { "@context": "https://schema.org", "@type": "CollectionPage", name: titulo, url, inLanguage: HTML_LANG[L], description: descricao,
+        mainEntity: { "@type": "ItemList", numberOfItems: obrasEx.length,
+          itemListElement: obrasEx.map((o, i) => ({ "@type": "ListItem", position: i + 1, url: `${b}/obra/${encodeURIComponent(o.id)}`, name: o.title })) } };
       let out = html
         .replace(/<html lang="[^"]*"/, `<html lang="${HTML_LANG[L]}"`)
         .replace(/<title>[^<]*<\/title>/, `<title>${esc(titulo)} · GERMANUS.Art</title>`)
@@ -450,6 +476,8 @@ function montarCompartilhar(app, pool) {
       out = out.includes('<meta charset="UTF-8" />')
         ? out.replace('<meta charset="UTF-8" />', `<meta charset="UTF-8" />\n    ${tags}`)
         : out.replace("<head>", `<head>\n    ${tags}`);
+      out = out.replace("</head>", `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, "\\u003c")}</script>\n</head>`)
+        .replace('<div id="root"></div>', `<div id="root">${corpo}</div>`);
       res.set("Cache-Control", "public, max-age=300");
       res.send(out);
     } catch (e) {

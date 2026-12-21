@@ -37,6 +37,18 @@ const base = req => (process.env.SITE_URL || `https://${req.get("host")}`).repla
 const VISIVEL = `image_url IS NOT NULL AND image_url <> '' AND COALESCE(status,'publicada') = 'publicada'
                  AND ala_id IS NOT NULL AND ala_id <> 'entrada'`;
 
+// Autor sem o parêntese de nacionalidade e datas ("Albert Schindler (Austrian, 1805–1861)"),
+// e sem a forma longa ("Velázquez (Diego Rodríguez de Silva y Velázquez)"). Entidades que
+// não são pintores (companhias, governos) ficam de fora das listas de autores.
+function autorCurto(a) { return String(a || "").replace(/\s*\([^)]*\)\s*/g, " ").replace(/\s+/g, " ").trim(); }
+function ehPessoa(a) { return !semAutor(a) && !/compagnie|company|companhia|governo|government|staten|stad |city of|museum/i.test(a); }
+// Título que cabe no que o Google mostra (~60 caracteres)
+function tituloCurto(...cands) { const ok = cands.find(c => c.length <= 65); return ok || cands[cands.length - 1]; }
+// Descrição que cabe no que o Google mostra (~155 caracteres), cortada numa palavra
+function descCurta(t, max = 158) {
+  t = String(t || "").replace(/\s+/g, " ").trim();
+  return t.length <= max ? t : t.slice(0, max - 1).replace(/\s+\S*$/, "").replace(/[,;:—–-]$/, "") + "…";
+}
 function semAutor(a) { return !a || /^(unknown|anonymous|anônimo|anonimo|anonyme|desconhecido)/i.test(a); }
 
 // Escreve título, descrição, etiquetas e o conteúdo dentro do index.html
@@ -102,7 +114,7 @@ function montarPaginasPublicas(app, pool) {
       const autor = semAutor(o.artist) ? "Autor desconhecido" : o.artist;
       const acervo = o.instituicao || o.museum || "";
       const nota = (o.nota_procedencia && (o.nota_procedencia.pt || Object.values(o.nota_procedencia)[0])) || "";
-      const titulo = `${o.title} — ${autor} · GERMANUS.Art`;
+      const titulo = tituloCurto(`${o.title} — ${autorCurto(autor)} · GERMANUS.Art`, `${o.title} — ${autorCurto(autor)}`, o.title);
       const descricao = [`${o.title}, ${autor}${o.date ? `, ${o.date}` : ""}.`, acervo ? `${acervo}.` : "",
         `Ala ${ala}${lugar.sala ? `, sala ${lugar.sala}` : ""} da GERMANUS.Art.`, mom ? `Momento histórico: ${mom.nome}.` : ""]
         .filter(Boolean).join(" ").slice(0, 300);
@@ -137,7 +149,24 @@ function montarPaginasPublicas(app, pool) {
         const tit = t.titulo || o.title;
         const paras = t.texto.split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
         const resumoTxt = paras.join(" ").replace(/\s+/g, " ");
-        const desc = (resumoTxt.length > 280 ? resumoTxt.slice(0, 277).replace(/\s+\S*$/, "") + "…" : resumoTxt);
+        const desc = descCurta(resumoTxt);
+        const ac = autorCurto(autor);
+        // Ligações internas: as exposições em que a obra está e outros textos no mesmo idioma
+        let expos = [], outrosTextos = [];
+        try {
+          expos = (await pool.query(`SELECT c.slug, COALESCE(c.titulo_${L}, c.titulo_pt) AS titulo FROM colecao_obras co
+                    JOIN colecoes c ON c.slug = co.colecao WHERE co.obra_id = $1 AND c.publicada ORDER BY c.ordem`, [o.id])).rows;
+        } catch {}
+        try {
+          outrosTextos = (await pool.query(`SELECT t.obra_id, COALESCE(t.titulo, a.title) AS titulo, a.artist FROM obra_textos t
+                    JOIN artworks a ON a.id = t.obra_id WHERE t.publicado AND t.lang = $1 AND t.obra_id <> $2
+                    ORDER BY t.atualizado_em DESC LIMIT 8`, [L, o.id])).rows;
+        } catch {}
+        const ROT2 = { pt: ["Na exposição", "Outros textos"], en: ["In the exhibition", "More essays"], fr: ["Dans l'exposition", "Autres textes"],
+                       es: ["En la exposición", "Otros textos"], it: ["Nella mostra", "Altri testi"], de: ["In der Ausstellung", "Weitere Texte"] }[L];
+        const linkL = id => `/obra/${encodeURIComponent(id)}${L === "pt" ? "" : `?lang=${L}`}`;
+        const blocoLigacoes = (expos.length ? `<p style="font-family:system-ui,sans-serif;font-size:16px">${ROT2[0]}: ${expos.map(e => `<a href="/exposicao/${encodeURIComponent(e.slug)}${L === "pt" ? "" : `?lang=${L}`}" style="color:#7a2430">${esc(e.titulo)}</a>`).join(" · ")}</p>` : "") +
+          (outrosTextos.length ? `<h2 style="font-size:20px;margin:28px 0 8px">${ROT2[1]}</h2><ul style="font-family:system-ui,sans-serif;font-size:15px;padding-left:18px">${outrosTextos.map(x => `<li style="margin:0 0 6px"><a href="${linkL(x.obra_id)}" style="color:#7a2430">${esc(x.titulo)}</a> — ${esc(autorCurto(x.artist))}</li>`).join("")}</ul>` : "");
         const ROT = { pt: ["Ver a obra na sala", "Ficha", "Ler em"], en: ["See the work in its room", "Details", "Read in"], fr: ["Voir l'œuvre dans sa salle", "Fiche", "Lire en"],
                       es: ["Ver la obra en su sala", "Ficha", "Leer en"], it: ["Vedi l'opera nella sua sala", "Scheda", "Leggi in"], de: ["Das Werk im Saal ansehen", "Angaben", "Lesen auf"] }[L];
         const NOME_L = { pt: "Português", en: "English", fr: "Français", es: "Español", it: "Italiano", de: "Deutsch" };
@@ -149,16 +178,17 @@ function montarPaginasPublicas(app, pool) {
         const corpoT = `<main style="max-width:720px;margin:0 auto;padding:28px 18px 64px;font-family:Georgia,'Times New Roman',serif;color:#1b1714;line-height:1.65;font-size:19px">
 <p style="font-family:system-ui,sans-serif;font-size:14px;color:#6b625a"><a href="/" style="color:#7a2430">GERMANUS.Art</a> · ${urlSala ? `<a href="${esc(urlSala)}" style="color:#7a2430">${esc(ala)} — sala ${lugar.sala}</a>` : esc(ala)}</p>
 <h1 style="font-size:34px;line-height:1.15;margin:8px 0 6px">${esc(tit)}</h1>
-<p style="font-family:system-ui,sans-serif;font-size:16px;color:#6b625a;margin:0 0 20px">${esc(autor)}${o.date ? `, ${esc(o.date)}` : ""}</p>
+<p style="font-family:system-ui,sans-serif;font-size:16px;color:#6b625a;margin:0 0 20px">${esc(ac)}${o.date ? `, ${esc(o.date)}` : ""}</p>
 <figure style="margin:0 0 24px"><img src="${esc(o.hd_url || o.image_url)}" alt="${esc(`${o.title} — ${autor}`)}" style="max-width:100%;height:auto;display:block"></figure>
 <article>${paras.map(x => `<p>${esc(x).replace(/\n/g, "<br>")}</p>`).join("\n")}</article>
 <h2 style="font-size:20px;margin:36px 0 8px">${ROT[1]}</h2>
 <dl style="font-family:system-ui,sans-serif;font-size:15px">${linhas.map(([k, v]) => `<dt style="color:#6b625a">${esc(k)}</dt><dd style="margin:0 0 8px">${esc(v)}</dd>`).join("")}</dl>
 <p style="font-family:system-ui,sans-serif;font-size:16px">${urlSala ? `<a href="${esc(urlSala)}?obra=${encodeURIComponent(o.id)}" style="color:#7a2430">${ROT[0]} →</a>` : ""}${o.external_url ? ` · <a href="${esc(o.external_url)}" rel="noopener" style="color:#7a2430">${L === "pt" ? "Acervo de origem" : "Source collection"}</a>` : ""}</p>
+${blocoLigacoes}
 ${outros.length ? `<p style="font-family:system-ui,sans-serif;font-size:14px;color:#6b625a">${ROT[2]}: ${outros.map(l => `<a href="${esc(urlDe(l))}" hreflang="${HTML_LANG[l]}" lang="${HTML_LANG[l]}" style="color:#7a2430">${NOME_L[l]}</a>`).join(" · ")}</p>` : ""}
 </main>`;
         res.set("Cache-Control", "public, max-age=600");
-        return res.send(montarHtml(html, { titulo: `${tit} — ${autor} · GERMANUS.Art`, descricao: desc, url: urlDe(L), imagem: o.image_url,
+        return res.send(montarHtml(html, { titulo: tituloCurto(`${tit} — ${ac} · GERMANUS.Art`, `${tit} — ${ac}`, tit), descricao: desc, url: urlDe(L), imagem: o.image_url,
           jsonld: jsonldT, corpo: corpoT, lang: L, alternativas, raiz: ' data-pagina="texto"' }));
       }
       const corpo = `<main ${ESTILO}>
@@ -175,6 +205,38 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
       console.log("📄 Página da obra:", e.message);
       res.send(html);
     }
+  });
+
+  // Página inicial: título e descrição em português, canônico e, no HTML, os caminhos
+  // para o que tem conteúdo próprio (exposições, salas de abertura, textos das obras).
+  // O site abre por cima, como sempre.
+  app.get("/", async (req, res, next) => {
+    const html = lerIndex();
+    if (!html) return next();
+    try {
+      const b = base(req);
+      let expos = [], textos = [], salas = [];
+      try { expos = (await pool.query(`SELECT slug, titulo_pt FROM colecoes WHERE publicada ORDER BY ordem, slug`)).rows; } catch {}
+      try { textos = (await pool.query(`SELECT t.obra_id, COALESCE(t.titulo, a.title) AS titulo, a.artist FROM obra_textos t
+                JOIN artworks a ON a.id = t.obra_id WHERE t.publicado AND t.lang = 'pt' ORDER BY t.atualizado_em DESC LIMIT 30`)).rows; } catch {}
+      for (const ala of ["retratos", "historico", "pessoas_reais", "cores"]) {
+        try { const { paginas, curada } = await sequenciaDaAla(pool, ala, false);
+              if (curada && paginas[0] && paginas[0][0]) salas.push([ala, paginas[0][0].sala]); } catch {}
+      }
+      const titulo = "GERMANUS.Art — arte clássica em domínio público, em salas com curadoria";
+      const descricao = "Acervo de arte clássica em domínio público, de museus do mundo inteiro, organizado em alas e salas com curadoria, com exposições e textos sobre as obras.";
+      const jsonld = { "@context": "https://schema.org", "@type": "WebSite", name: "GERMANUS.Art", url: `${b}/`, inLanguage: "pt-BR",
+        publisher: { "@type": "Organization", name: "GERMANUS.Art", url: `${b}/` } };
+      const corpo = `<main ${ESTILO}>
+<h1 style="font-size:32px">GERMANUS.Art</h1>
+<p>${esc(descricao)}</p>
+${expos.length ? `<h2>Exposições</h2><ul>${expos.map(e => `<li><a href="/exposicao/${encodeURIComponent(e.slug)}">${esc(e.titulo_pt)}</a></li>`).join("")}</ul>` : ""}
+${salas.length ? `<h2>Alas</h2><ul>${salas.map(([a, n]) => `<li><a href="/${a}/sala/${n}">${esc(NOMES[a] || a)}</a></li>`).join("")}</ul>` : ""}
+${textos.length ? `<h2>Textos sobre as obras</h2><ul>${textos.map(x => `<li><a href="/obra/${encodeURIComponent(x.obra_id)}">${esc(x.titulo)}</a> — ${esc(autorCurto(x.artist))}</li>`).join("")}</ul>` : ""}
+</main>`;
+      res.set("Cache-Control", "public, max-age=600");
+      res.send(montarHtml(html, { titulo, descricao, url: `${b}/`, imagem: null, jsonld, corpo }));
+    } catch (e) { console.log("📄 Página inicial:", e.message); next(); }
   });
 
   // Sala de uma ala
@@ -196,9 +258,9 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
       const numDe = i => paginas[i][0].sala;
       const anterior = p > 0 ? `${b}/${ala}/sala/${numDe(p - 1)}` : null;
       const proxima = p + 1 < paginas.length ? `${b}/${ala}/sala/${numDe(p + 1)}` : null;
-      const autores = [...new Set(obras.map(o => o.artist).filter(a => !semAutor(a)))].slice(0, 6);
+      const autores = [...new Set(obras.map(o => o.artist).filter(ehPessoa).map(autorCurto))].slice(0, 5);
       const titulo = `${nome} — sala ${n} · GERMANUS.Art`;
-      const descricao = `${obras.length} obras na sala ${n} da ala ${nome}${autores.length ? `: ${autores.join(", ")}` : ""}.`.slice(0, 300);
+      const descricao = descCurta(`${obras.length} obras na sala ${n} da ala ${nome}${autores.length ? `: ${autores.join(", ")}` : ""}.`);
       const jsonld = {
         "@context": "https://schema.org", "@type": "CollectionPage", name: `${nome} — sala ${n}`, url,
         mainEntity: { "@type": "ItemList", numberOfItems: obras.length,
@@ -207,7 +269,7 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
       const corpo = `<main ${ESTILO}>
 <p><a href="/">GERMANUS.Art</a> · ${esc(nome)}</p>
 <h1 style="font-size:32px">${esc(nome)} — sala ${n}</h1>
-<ol>${obras.map(o => `<li><a href="/obra/${encodeURIComponent(o.id)}">${esc(o.title)}</a> — ${esc(semAutor(o.artist) ? "autor desconhecido" : o.artist)}${o.date ? `, ${esc(o.date)}` : ""}</li>`).join("")}</ol>
+<ol style="list-style:none;padding:0">${obras.map(o => `<li style="margin:0 0 18px"><a href="/obra/${encodeURIComponent(o.id)}"><img src="${esc(o.image_url)}" alt="${esc(`${o.title} — ${semAutor(o.artist) ? "autor desconhecido" : autorCurto(o.artist)}`)}" loading="lazy" style="max-width:240px;height:auto;display:block;margin:0 0 6px">${esc(o.title)}</a> — ${esc(semAutor(o.artist) ? "autor desconhecido" : autorCurto(o.artist))}${o.date ? `, ${esc(o.date)}` : ""}</li>`).join("")}</ol>
 <p>${anterior ? `<a href="${esc(anterior)}">← sala anterior</a>` : ""} ${proxima ? `<a href="${esc(proxima)}">próxima sala →</a>` : ""}</p>
 </main>`;
       res.set("Cache-Control", "public, max-age=600");
