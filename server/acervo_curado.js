@@ -120,7 +120,9 @@ function planejar(pac, atuais) {
     if (!a) { ausentes.push(o.id); continue; }
     const jaAplicada = a.curadoria_versao === pac.versao;
     const naAla = a.ala_id === pac.ala || (a.curadoria_versao && a.curadoria_anterior && a.curadoria_anterior.ala_id === pac.ala);
-    if (!naAla && !jaAplicada) { fora.push({ id: o.id, ala_hoje: a.ala_id, titulo: a.title }); continue; }
+    // "de": alas de onde o pacote pode buscar esta obra de propósito (ela já tinha saído da ala por outra versão)
+    const deOutraAla = Array.isArray(o.de) && o.de.includes(a.ala_id);
+    if (!naAla && !jaAplicada && !deOutraAla) { fora.push({ id: o.id, ala_hoje: a.ala_id, titulo: a.title }); continue; }
     const set = {};
     if (o.ala && o.ala !== a.ala_id) set.ala_id = o.ala;
     if (o.arquivar) {
