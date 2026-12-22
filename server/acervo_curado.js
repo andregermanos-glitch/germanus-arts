@@ -106,7 +106,7 @@ function lerPacote(nome) {
   return JSON.parse(fs.readFileSync(f, "utf-8"));
 }
 
-const CAMPOS_FICHA = ["title", "artist", "date", "museum"];
+const CAMPOS_FICHA = ["title", "artist", "date", "museum", "medium", "dimensions"];
 const CAMPOS_EXTRA = ["momento_id", "estado_hist", "governante", "cred", "cred_motivo", "nota_procedencia",
                       "instituicao", "inst_acc", "tipo_obra"];
 const CAMPOS_GUARDADOS = ["ala_id", "status", "arquivo_motivo", "status_antes_arquivo", "so_busca",
@@ -154,7 +154,7 @@ function resumir(pac, { plano, fora, ausentes }) {
     if (p.set.ala_id) soma(`muda de ala → ${p.set.ala_id}`);
     if (p.set.status === "arquivada") soma("arquivada (sai do site, não é apagada)");
     if (p.set.so_busca === true) soma("só na busca (fora das salas)");
-    if (CAMPOS_FICHA.some(k => k in p.set)) soma("ficha corrigida (título, autor, data ou museu)");
+    if (CAMPOS_FICHA.some(k => k in p.set)) soma("ficha corrigida (título, autor, data, museu, técnica ou dimensões)");
     if ("momento_id" in p.set) soma("recebe momento histórico");
     if ("nota_procedencia" in p.set) soma("recebe nota de procedência");
     if (p.set.imagem_nova) soma("troca de imagem (fica pendente até subir ao R2)");

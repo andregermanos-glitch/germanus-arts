@@ -1,5 +1,5 @@
 {
- "versao": "sacro-2026-12-22",
+ "versao": "sacro-2026-12-22b",
  "ala": "sacro",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
@@ -10779,7 +10779,8 @@
    "id": "gap_Q28797796",
    "ala": "sacro",
    "ficha": {
-    "title": "Abraham sacrificing his son Isaac"
+    "title": "Abraham sacrificing his son Isaac",
+    "medium": "Oil on canvas (grisaille imitating a stone relief)"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -10794,7 +10795,9 @@
    "id": "gap_Q28797797",
    "ala": "sacro",
    "ficha": {
-    "title": "Moses elects the Council of Seventy Elders"
+    "title": "Moses elects the Council of Seventy Elders",
+    "medium": "Oil on canvas",
+    "dimensions": "5.94 × 13.71 m"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -10815,13 +10818,18 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Royal Palace Amsterdam"
+   },
+   "ficha": {
+    "medium": "Oil on canvas (grisaille imitating a stone relief)",
+    "title": "Elisha refusing the gifts of Naaman (Rejection of worldly goods)"
    }
   },
   {
    "id": "gap_23689520",
    "ala": "sacro",
    "ficha": {
-    "title": "Wisdom represented by Joseph"
+    "title": "Wisdom represented by Joseph",
+    "medium": "Oil on canvas (grisaille imitating a stone relief)"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -21567,8 +21575,8 @@
     "seed_met_437489",
     "gap_29716675",
     "gap_Q28809123",
-    "gap_Q28797796",
-    "gap_29797743",
+    "aic_16333",
+    "met_435579",
     "gap_Q28801633",
     "gap_Q20175897",
     "gap_Q20808487",
@@ -21787,8 +21795,10 @@
    "n": 10,
    "zona": "arco",
    "obras": [
+    "gap_Q28797796",
     "gap_23689520",
     "gap_Q28797797",
+    "gap_29797743",
     "gap_110686837",
     "seed_met_437180",
     "gap_Q19863049",
@@ -21802,9 +21812,7 @@
     "seed_met_13200",
     "europeana_90402_SK_A_4828",
     "met_12569",
-    "cleveland_124414",
-    "gap_Q20776718",
-    "europeana_2021012__06A6A9BD65A3A8BD335ACCC2F615F893"
+    "cleveland_124414"
    ],
    "aberta": false
   },
@@ -21812,6 +21820,8 @@
    "n": 11,
    "zona": "arco",
    "obras": [
+    "gap_Q20776718",
+    "europeana_2021012__06A6A9BD65A3A8BD335ACCC2F615F893",
     "cleveland_129803",
     "cleveland_129805",
     "europeana_990_item_YNEBSW45KCGPGVRVAQQYWBAH4XC3BAEW",
@@ -21827,9 +21837,7 @@
     "cleveland_150046",
     "mnba_Q49843848",
     "mnba_Q49849588",
-    "commons_164413411",
-    "met_435848",
-    "seed_met_436244"
+    "commons_164413411"
    ],
    "aberta": false
   },
@@ -21837,6 +21845,8 @@
    "n": 12,
    "zona": "arco",
    "obras": [
+    "met_435848",
+    "seed_met_436244",
     "gap_Q28797814",
     "mnba_Q125267130",
     "gap_29825590",
@@ -21852,9 +21862,7 @@
     "gap_Q114938083",
     "gap_Q114937429",
     "gap_Q18688417",
-    "cleveland_135659",
-    "met_719486",
-    "met_853450"
+    "cleveland_135659"
    ],
    "aberta": false
   },
@@ -21862,6 +21870,8 @@
    "n": 13,
    "zona": "arco",
    "obras": [
+    "met_719486",
+    "met_853450",
     "commons_45993586",
     "europeana_2021012__0E40F475A2DFA484A3FDE339DAF5362F",
     "cleveland_147696",
@@ -21875,10 +21885,8 @@
     "gap_92602682",
     "cleveland_122223",
     "seed_met_435899",
-    "met_435579",
     "seed_met_436966",
     "seed_met_458977",
-    "aic_16333",
     "cleveland_130981"
    ],
    "aberta": false
