@@ -3462,7 +3462,7 @@
   },
   {
    "id": "gap_Q137485170",
-   "ala": "natureza",
+   "ala": "perspectiva",
    "extra": {
     "estado_hist": "Espanha",
     "momento_id": "espanha-do-sec-xix",
@@ -3470,6 +3470,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museo del Romanticismo"
+   },
+   "ficha": {
+    "title": "Egyptian Landscape"
    }
   },
   {
