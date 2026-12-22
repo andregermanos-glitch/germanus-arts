@@ -1,13 +1,13 @@
 {
- "versao": "objetos-2026-12-22",
+ "versao": "objetos-2026-12-22b",
  "ala": "objetos",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-22T19:31:12.287606+00:00",
  "resumo": {
-  "objetos": 461,
+  "objetos": 462,
   "objetos (arquivar)": 218,
   "natureza": 10,
-  "retratos": 2,
+  "retratos": 1,
   "objetos (só busca)": 8,
   "femininas": 13,
   "familiar": 3,
@@ -1220,16 +1220,17 @@
   },
   {
    "id": "gap_Q125794477",
-   "ala": "retratos",
+   "ala": "objetos",
    "ficha": {
-    "title": "Portrait of a Man - Memento Mori"
+    "title": "Memento Mori (verso of Portrait of a Man)",
+    "date": "c. 1502"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Poldi Pezzoli"
+    "cred": "Alta",
+    "cred_motivo": "reprodução do Museo Poldi Pezzoli (Google Art Project)",
+    "instituicao": "Museo Poldi Pezzoli, Milão"
    }
   },
   {
@@ -6025,15 +6026,19 @@
    "id": "commons_139550286",
    "ala": "retratos",
    "ficha": {
-    "title": "Portrait of Rachel Ruysch",
-    "artist": "Michiel van Musscher"
+    "title": "Rachel Ruysch (1664–1750)",
+    "artist": "Rachel Ruysch e Michiel van Musscher",
+    "date": "1692"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "cred_motivo": "obra do Metropolitan Museum of Art (inv. 2023.91); Ruysch pintou as flores e Van Musscher, a figura",
+    "instituicao": "Metropolitan Museum of Art, Nova York, EUA",
+    "inst_acc": "2023.91",
+    "tipo_obra": "Retrato"
    }
   },
   {
@@ -8202,6 +8207,7 @@
    "n": 14,
    "zona": "arco",
    "obras": [
+    "gap_Q125794477",
     "gap_Q28802801",
     "gap_Q28797063",
     "cleveland_153368",
@@ -8218,7 +8224,6 @@
     "cleveland_150017",
     "cleveland_150140",
     "gap_29825686",
-    "seed_met_436637",
     "gap_29829239"
    ],
    "aberta": false
@@ -8512,7 +8517,8 @@
     "pin_Q124620698",
     "seed_met_436533",
     "aic_156596",
-    "mnba_Q98925430"
+    "mnba_Q98925430",
+    "seed_met_436637"
    ],
    "aberta": true
   }
