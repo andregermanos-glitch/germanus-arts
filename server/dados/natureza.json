@@ -1,23 +1,23 @@
 {
- "versao": "natureza-2026-12-22b",
+ "versao": "natureza-2026-12-22c",
  "ala": "natureza",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "natureza": 636,
-  "perspectiva": 2,
+  "natureza": 628,
+  "historico": 10,
   "familiar": 7,
   "natureza (arquivar)": 569,
   "lugares": 221,
   "esoterico": 8,
   "femininas": 14,
   "natureza (só busca)": 32,
+  "perspectiva": 1,
   "retratos": 4,
   "povo": 1,
   "sacro": 1,
   "luz_sol": 1,
   "objetos": 2,
-  "historico": 1,
   "lugares (só busca)": 3
  },
  "momentos": [
@@ -562,7 +562,7 @@
   },
   {
    "id": "europeana_90402_SK_C_453",
-   "ala": "perspectiva",
+   "ala": "historico",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -4204,7 +4204,7 @@
   },
   {
    "id": "pin_Q59873793",
-   "ala": "natureza",
+   "ala": "historico",
    "ficha": {
     "title": "Couraçado São Paulo",
     "artist": "Atribuído a Eduardo de Martino"
@@ -7164,7 +7164,7 @@
   },
   {
    "id": "met_20768",
-   "ala": "natureza",
+   "ala": "historico",
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "antes-da-guerra-civil-e-guerra-civil",
@@ -7414,7 +7414,7 @@
   },
   {
    "id": "europeana_90402_SK_A_453",
-   "ala": "natureza",
+   "ala": "historico",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -8739,7 +8739,7 @@
   },
   {
    "id": "europeana_90402_SK_C_429",
-   "ala": "natureza",
+   "ala": "historico",
    "ficha": {
     "title": "Our Pioneers: Seventeenth-Century Ships at Sea",
     "artist": "Jacob Eduard van Heemskerck van Beest"
@@ -11578,7 +11578,7 @@
   },
   {
    "id": "europeana_90402_SK_C_524",
-   "ala": "natureza",
+   "ala": "historico",
    "ficha": {
     "date": "1670–1700"
    },
@@ -13503,7 +13503,7 @@
   },
   {
    "id": "europeana_90402_SK_C_1707",
-   "ala": "natureza",
+   "ala": "historico",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -13514,7 +13514,7 @@
   },
   {
    "id": "cleveland_148368",
-   "ala": "natureza",
+   "ala": "historico",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
@@ -13575,7 +13575,7 @@
   },
   {
    "id": "europeana_90402_SK_C_244",
-   "ala": "natureza",
+   "ala": "historico",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
@@ -15763,11 +15763,8 @@
     "europeana_90402_SK_A_4977",
     "gap_Q28797426",
     "europeana_90402_SK_C_1632",
-    "europeana_90402_SK_A_453",
     "europeana_90402_SK_C_253",
     "europeana_90402_SK_C_245",
-    "europeana_90402_SK_C_1707",
-    "europeana_90402_SK_C_524",
     "europeana_90402_SK_C_247",
     "europeana_90402_SK_A_4856",
     "gap_Q66556276",
@@ -15775,7 +15772,10 @@
     "met_13001",
     "commons_99370125",
     "commons_99370089",
-    "pin_Q59826082"
+    "pin_Q59826082",
+    "seed_met_438954",
+    "europeana_90402_SK_A_4644",
+    "europeana_90402_SK_C_261"
    ],
    "aberta": false
   },
@@ -15785,13 +15785,9 @@
    "obras": [
     "europeana_90402_SK_A_723",
     "europeana_90402_SK_A_722",
-    "seed_met_438954",
-    "europeana_90402_SK_A_4644",
-    "europeana_90402_SK_C_261",
     "seed_met_437854",
     "commons_38119105",
     "mnba_Q126894851",
-    "met_20768",
     "curated_met_met_11050",
     "europeana_2021012__121429C8DBD8CAADC5D4CB66ACCE0437",
     "cleveland_98000",
@@ -15800,7 +15796,11 @@
     "gap_Q75661166",
     "seed_met_460049",
     "met_11979",
-    "seed_aic_889"
+    "seed_aic_889",
+    "met_11321",
+    "aic_68792",
+    "gap_21885790",
+    "pin_Q116994834"
    ],
    "aberta": false
   },
@@ -15808,14 +15808,7 @@
    "n": 7,
    "zona": "arco",
    "obras": [
-    "europeana_90402_SK_C_244",
-    "cleveland_148368",
-    "met_11321",
-    "aic_68792",
-    "gap_21885790",
-    "pin_Q116994834",
     "aic_81557",
-    "europeana_90402_SK_C_429",
     "gap_Q28798168",
     "met_11981",
     "met_10155",
@@ -15825,7 +15818,14 @@
     "seed_met_11125",
     "mnba_Q129264002",
     "europeana_90402_SK_A_4671",
-    "cleveland_134863"
+    "cleveland_134863",
+    "cleveland_134862",
+    "mnba_Q141499479",
+    "commons_10189626",
+    "met_11911",
+    "mnba_Q54979502",
+    "commons_141697028",
+    "gap_Q111249769"
    ],
    "aberta": false
   },
@@ -15835,13 +15835,6 @@
    "obras": [
     "met_11980",
     "commons_23596728",
-    "cleveland_134862",
-    "mnba_Q141499479",
-    "commons_10189626",
-    "met_11911",
-    "mnba_Q54979502",
-    "commons_141697028",
-    "gap_Q111249769",
     "met_435570",
     "cleveland_143272",
     "europeana_2021012__040517DB65D1D5B0F4DC6B3DC80BC6DA",
@@ -15850,7 +15843,14 @@
     "aic_120296",
     "commons_69706468",
     "commons_10549532",
-    "commons_187952682"
+    "commons_187952682",
+    "seed_met_437979",
+    "met_10215",
+    "mnba_Q124157327",
+    "mnba_Q124157162",
+    "europeana_90402_SK_C_1726",
+    "cleveland_106088",
+    "commons_179496482"
    ],
    "aberta": false
   },
@@ -15858,13 +15858,6 @@
    "n": 9,
    "zona": "arco",
    "obras": [
-    "seed_met_437979",
-    "met_10215",
-    "mnba_Q124157327",
-    "mnba_Q124157162",
-    "europeana_90402_SK_C_1726",
-    "cleveland_106088",
-    "commons_179496482",
     "met_11974",
     "pin_Q129312077",
     "pin_Q129263095",
@@ -15872,17 +15865,9 @@
     "pin_Q135900513",
     "europeana_2021012__0A54F2B5DE535E677DC27A4FF12D62F8",
     "commons_143011902",
-    "pin_Q59873793",
     "cleveland_162090",
     "commons_108236843",
-    "commons_468944"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 10,
-   "zona": "arco",
-   "obras": [
+    "commons_468944",
     "cleveland_106958",
     "commons_188329644",
     "gap_Q20176833",
@@ -15890,7 +15875,14 @@
     "cleveland_150697",
     "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_31782",
     "europeana_90402_SK_A_834",
-    "aic_16568",
+    "aic_16568"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 10,
+   "zona": "arco",
+   "obras": [
     "cleveland_147464",
     "europeana_90402_SK_C_108",
     "seed_met_436556",
@@ -15900,7 +15892,15 @@
     "europeana_90402_SK_C_218",
     "europeana_90402_SK_A_744",
     "europeana_90402_SK_A_696",
-    "cleveland_143602"
+    "cleveland_143602",
+    "gap_Q106824326",
+    "seed_aic_869",
+    "aic_8252",
+    "commons_162861551",
+    "commons_121427468",
+    "commons_4757588",
+    "aic_183293",
+    "seed_aic_879"
    ],
    "aberta": false
   },
@@ -15908,15 +15908,7 @@
    "n": 11,
    "zona": "arco",
    "obras": [
-    "gap_Q106824326",
-    "seed_aic_869",
     "cleveland_137331",
-    "aic_8252",
-    "commons_162861551",
-    "commons_121427468",
-    "commons_4757588",
-    "aic_183293",
-    "seed_aic_879",
     "seed_met_439344",
     "cleveland_139815",
     "seed_aic_139907",
@@ -15925,14 +15917,7 @@
     "met_437518",
     "seed_aic_146272",
     "met_10769",
-    "aic_94127"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 12,
-   "zona": "arco",
-   "obras": [
+    "aic_94127",
     "commons_121427474",
     "aic_30701",
     "cleveland_140340",
@@ -15940,7 +15925,14 @@
     "cleveland_148960",
     "europeana_2021012__03A4658820DC69D6C4853FAB6F73CF69",
     "commons_49867008",
-    "cleveland_128371",
+    "cleveland_128371"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 12,
+   "zona": "arco",
+   "obras": [
     "cleveland_140341",
     "aic_28853",
     "aic_146701",
@@ -15950,14 +15942,7 @@
     "commons_12558077",
     "met_12801",
     "commons_141844439",
-    "cleveland_109242"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 13,
-   "zona": "arco",
-   "obras": [
+    "cleveland_109242",
     "met_11320",
     "europeana_90402_SK_A_2458",
     "cleveland_136270",
@@ -15965,7 +15950,14 @@
     "cleveland_173688",
     "cleveland_95262",
     "gap_54000147",
-    "gap_Q24066071",
+    "gap_Q24066071"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 13,
+   "zona": "arco",
+   "obras": [
     "met_16875",
     "commons_142140169",
     "commons_141674422",
@@ -15975,14 +15967,7 @@
     "cleveland_105480",
     "gap_Q28795896",
     "gap_Q28797210",
-    "aic_64724"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 14,
-   "zona": "arco",
-   "obras": [
+    "aic_64724",
     "seed_met_436974",
     "commons_19100567",
     "pin_Q43575756",
@@ -15990,7 +15975,14 @@
     "aic_25872",
     "europeana_2021012__0AC09932684167F8E512DC953B40610E",
     "gap_Q19860100",
-    "commons_3318287",
+    "commons_3318287"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 14,
+   "zona": "arco",
+   "obras": [
     "commons_47264761",
     "cleveland_150508",
     "wikidata_Q3877091",
@@ -16000,7 +15992,15 @@
     "commons_122463875",
     "cleveland_97189",
     "cleveland_125093",
-    "gap_Q20746144"
+    "gap_Q20746144",
+    "aic_45829",
+    "europeana_90402_SK_A_3249",
+    "cleveland_143234",
+    "seed_met_435907",
+    "seed_met_437545",
+    "cleveland_140344",
+    "seed_met_436830",
+    "europeana_90402_SK_A_479"
    ],
    "aberta": false
   },
@@ -16034,15 +16034,7 @@
    "zona": "arco",
    "obras": [
     "commons_165952890",
-    "aic_45829",
-    "europeana_90402_SK_A_3249",
-    "cleveland_143234",
-    "seed_met_435907",
-    "seed_met_437545",
     "commons_10560935",
-    "cleveland_140344",
-    "seed_met_436830",
-    "europeana_90402_SK_A_479",
     "seed_met_437323",
     "europeana_90402_SK_C_276",
     "europeana_90402_SK_C_275",
@@ -16050,7 +16042,15 @@
     "europeana_90402_SK_C_273",
     "europeana_90402_SK_C_97",
     "wikidata_Q1189907",
-    "seed_met_436652"
+    "seed_met_436652",
+    "europeana_90402_SK_C_562",
+    "seed_met_437549",
+    "europeana_90402_SK_A_4213",
+    "europeana_90402_SK_A_4214",
+    "europeana_90402_SK_A_745",
+    "europeana_90402_SK_C_1356",
+    "europeana_90402_SK_C_1357",
+    "seed_met_437479"
    ],
    "aberta": false
   },
@@ -16058,16 +16058,8 @@
    "n": 17,
    "zona": "arco",
    "obras": [
-    "europeana_90402_SK_C_562",
     "cleveland_169673",
     "europeana_90402_SK_C_277",
-    "seed_met_437549",
-    "europeana_90402_SK_A_4213",
-    "europeana_90402_SK_A_4214",
-    "europeana_90402_SK_A_745",
-    "europeana_90402_SK_C_1356",
-    "europeana_90402_SK_C_1357",
-    "seed_met_437479",
     "seed_met_437480",
     "seed_met_933354",
     "commons_164478607",
@@ -16075,14 +16067,7 @@
     "cleveland_157228",
     "europeana_90402_SK_C_283",
     "europeana_502__011023120307",
-    "seed_met_439844"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 18,
-   "zona": "arco",
-   "obras": [
+    "seed_met_439844",
     "seed_met_437481",
     "europeana_90402_SK_C_302",
     "aic_49661",
@@ -16090,7 +16075,14 @@
     "pin_Q59873488",
     "gap_Q59857228",
     "aic_87088",
-    "commons_164410712",
+    "commons_164410712"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 18,
+   "zona": "arco",
+   "obras": [
     "cleveland_168366",
     "europeana_90402_SK_C_166",
     "aic_893",
@@ -16100,7 +16092,15 @@
     "met_10771",
     "commons_21582784",
     "europeana_2021012__0CB55F4B7C0072A95FDE07203147F75A",
-    "seed_aic_890"
+    "seed_aic_890",
+    "gap_Q27954780",
+    "aic_894",
+    "cleveland_150010",
+    "cleveland_148215",
+    "pin_Q28806053",
+    "wikidata_Q19011937",
+    "cleveland_118116",
+    "europeana_90402_SK_A_4852"
    ],
    "aberta": false
   },
@@ -16108,15 +16108,7 @@
    "n": 19,
    "zona": "arco",
    "obras": [
-    "gap_Q27954780",
-    "aic_894",
-    "cleveland_150010",
     "seed_aic_891",
-    "cleveland_148215",
-    "pin_Q28806053",
-    "wikidata_Q19011937",
-    "cleveland_118116",
-    "europeana_90402_SK_A_4852",
     "aic_877",
     "met_10798",
     "seed_met_11232",
@@ -16125,7 +16117,15 @@
     "cleveland_128368",
     "cleveland_146071",
     "met_11543",
-    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32544"
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32544",
+    "cleveland_149422",
+    "commons_59129605",
+    "gap_Q28796929",
+    "commons_151325",
+    "met_12302",
+    "met_10180",
+    "europeana_90402_SK_A_4669",
+    "met_11976"
    ],
    "aberta": false
   },
@@ -16133,15 +16133,7 @@
    "n": 20,
    "zona": "arco",
    "obras": [
-    "cleveland_149422",
-    "commons_59129605",
-    "gap_Q28796929",
-    "commons_151325",
-    "met_12302",
-    "met_10180",
     "gap_Q20054679",
-    "europeana_90402_SK_A_4669",
-    "met_11976",
     "commons_151250",
     "gap_Q28809816",
     "gap_Q28797095",
@@ -16150,7 +16142,15 @@
     "commons_120420108",
     "commons_182156301",
     "commons_182156332",
-    "met_12122"
+    "met_12122",
+    "cleveland_122644",
+    "commons_157425221",
+    "met_10181",
+    "aic_876",
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32551",
+    "cleveland_124801",
+    "mpc_68444513",
+    "europeana_90402_SK_A_4736"
    ],
    "aberta": false
   },
@@ -16158,24 +16158,24 @@
    "n": 21,
    "zona": "arco",
    "obras": [
-    "cleveland_122644",
-    "commons_157425221",
-    "met_10181",
     "cleveland_110952",
     "wikidata_Q3877094",
-    "aic_876",
-    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32551",
     "cleveland_146872",
-    "cleveland_124801",
-    "mpc_68444513",
-    "europeana_90402_SK_A_4736",
     "gap_21998422",
     "cleveland_117715",
     "mpc_68444710",
     "met_12831",
     "europeana_2021012__0481D59DDD9284E637D92C66555DF3D9",
     "aic_874",
-    "cleveland_121343"
+    "cleveland_121343",
+    "cleveland_134072",
+    "met_11978",
+    "aic_109926",
+    "mpc_68444468",
+    "pin_Q129306474",
+    "commons_7086818",
+    "wikidata_Q19123690",
+    "commons_104576415"
    ],
    "aberta": false
   },
@@ -16183,15 +16183,7 @@
    "n": 22,
    "zona": "arco",
    "obras": [
-    "cleveland_134072",
     "aic_65170",
-    "met_11978",
-    "aic_109926",
-    "mpc_68444468",
-    "pin_Q129306474",
-    "commons_7086818",
-    "wikidata_Q19123690",
-    "commons_104576415",
     "cleveland_83462",
     "commons_3318220",
     "mnba_Q130543440",
@@ -16200,7 +16192,15 @@
     "commons_148337544",
     "commons_69962739",
     "commons_69962744",
-    "commons_43923964"
+    "commons_43923964",
+    "aic_64715",
+    "pin_Q129311870",
+    "gap_Q27951324",
+    "commons_4176322",
+    "commons_21583289",
+    "europeana_90402_SK_A_4843",
+    "gap_98900881",
+    "gap_Q141908397"
    ],
    "aberta": false
   },
@@ -16208,15 +16208,7 @@
    "n": 23,
    "zona": "arco",
    "obras": [
-    "aic_64715",
-    "pin_Q129311870",
-    "gap_Q27951324",
     "gap_Q27951314",
-    "commons_4176322",
-    "commons_21583289",
-    "europeana_90402_SK_A_4843",
-    "gap_98900881",
-    "gap_Q141908397",
     "commons_38104493",
     "cleveland_103789",
     "met_12856",
@@ -16225,14 +16217,7 @@
     "wikidata_Q18668417",
     "wikidata_Q47510174",
     "europeana_2021012__120F9FB577EABEA4F1F8003A0AA09C62",
-    "cleveland_98043"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 24,
-   "zona": "arco",
-   "obras": [
+    "cleveland_98043",
     "gap_Q27951310",
     "cleveland_117468",
     "gap_98900885",
@@ -16240,7 +16225,14 @@
     "seed_met_435810",
     "seed_met_438465",
     "europeana_90402_SK_A_755",
-    "europeana_90402_SK_C_88",
+    "europeana_90402_SK_C_88"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 24,
+   "zona": "arco",
+   "obras": [
     "cleveland_139816",
     "cleveland_122345",
     "seed_aic_4770",
@@ -16250,7 +16242,15 @@
     "cleveland_150021",
     "europeana_90402_SK_A_4688",
     "seed_met_439346",
-    "seed_met_438417"
+    "seed_met_438417",
+    "cleveland_148968",
+    "mnba_Q114975744",
+    "gap_21913026",
+    "gap_Q20422070",
+    "cleveland_136510",
+    "cleveland_139728",
+    "cleveland_143772",
+    "cleveland_95283"
    ],
    "aberta": false
   },
@@ -16259,14 +16259,6 @@
    "zona": "arco",
    "obras": [
     "seed_met_436653",
-    "cleveland_148968",
-    "mnba_Q114975744",
-    "gap_21913026",
-    "gap_Q20422070",
-    "cleveland_136510",
-    "cleveland_139728",
-    "cleveland_143772",
-    "cleveland_95283",
     "aic_129639",
     "met_10790",
     "seed_met_441364",
@@ -16275,14 +16267,7 @@
     "cleveland_95285",
     "aic_111623",
     "cleveland_117783",
-    "cleveland_150968"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 26,
-   "zona": "arco",
-   "obras": [
+    "cleveland_150968",
     "cleveland_173633",
     "seed_aic_65011",
     "met_11894",
@@ -16290,7 +16275,14 @@
     "gap_Q64374464",
     "commons_159010",
     "cleveland_109354",
-    "gap_Q138471202",
+    "gap_Q138471202"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 26,
+   "zona": "arco",
+   "obras": [
     "cleveland_97298",
     "wikidata_Q733458",
     "gap_Q28796685",
@@ -16300,14 +16292,7 @@
     "commons_168847754",
     "met_11853",
     "cleveland_150693",
-    "commons_3318242"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 27,
-   "zona": "arco",
-   "obras": [
+    "commons_3318242",
     "europeana_2021012__0DDD682DBC232DBE44A1939410ACA85D",
     "commons_186643240",
     "met_694642",
@@ -16315,7 +16300,14 @@
     "gap_Q27951309",
     "cleveland_146023",
     "met_12110",
-    "cleveland_108809",
+    "cleveland_108809"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 27,
+   "zona": "arco",
+   "obras": [
     "gap_Q67204090",
     "gap_29860540",
     "europeana_2021012__04A37D7EC9D44EB89A6CFBB3CFB7D345",
@@ -16325,14 +16317,7 @@
     "europeana_90402_SK_A_756",
     "cleveland_145124",
     "cleveland_135483",
-    "europeana_90402_SK_A_716"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 28,
-   "zona": "arco",
-   "obras": [
+    "europeana_90402_SK_A_716",
     "seed_met_437548",
     "wikidata_Q3877090",
     "europeana_90402_SK_A_760",
@@ -16340,7 +16325,14 @@
     "cleveland_152006",
     "gap_Q19900730",
     "met_10496",
-    "cleveland_144732",
+    "cleveland_144732"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 28,
+   "zona": "arco",
+   "obras": [
     "gap_Q20737401",
     "gap_29827457",
     "aic_28146",
@@ -16350,14 +16342,7 @@
     "commons_114688525",
     "met_10151",
     "gap_Q28808872",
-    "met_10381"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 29,
-   "zona": "arco",
-   "obras": [
+    "met_10381",
     "gap_Q28810433",
     "commons_119701424",
     "met_12028",
@@ -16365,7 +16350,14 @@
     "europeana_90402_SK_C_165",
     "met_438816",
     "europeana_90402_SK_A_3295",
-    "wikidata_Q4429116",
+    "wikidata_Q4429116"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 29,
+   "zona": "arco",
+   "obras": [
     "aic_72801",
     "met_12131",
     "europeana_2021012__040B297F03996725FC2F78F62AB2A54E",
@@ -16375,7 +16367,15 @@
     "gap_Q45411524",
     "gap_29860372",
     "wikidata_Q3832426",
-    "met_13061"
+    "met_13061",
+    "aic_145807",
+    "cleveland_127953",
+    "aic_14586",
+    "gap_Q28797407",
+    "europeana_90402_SK_A_4739",
+    "aic_8360",
+    "gap_Q28810680",
+    "cleveland_85861"
    ],
    "aberta": false
   },
@@ -16409,14 +16409,6 @@
    "zona": "arco",
    "obras": [
     "gap_Q45411880",
-    "aic_145807",
-    "cleveland_127953",
-    "aic_14586",
-    "gap_Q28797407",
-    "europeana_90402_SK_A_4739",
-    "aic_8360",
-    "gap_Q28810680",
-    "cleveland_85861",
     "wikidata_Q18599121",
     "europeana_2021012__0C21E02F98D70B0E7BF5CBC892544405",
     "met_10767",
@@ -16425,7 +16417,15 @@
     "commons_45571343",
     "cleveland_618083",
     "gap_Q28797804",
-    "europeana_90402_SK_C_447"
+    "europeana_90402_SK_C_447",
+    "gap_29829296",
+    "gap_Q20421046",
+    "europeana_90402_SK_C_205",
+    "europeana_90402_SK_A_975",
+    "europeana_90402_SK_C_206",
+    "cleveland_126769",
+    "seed_met_436064",
+    "europeana_90402_SK_A_80"
    ],
    "aberta": false
   },
@@ -16434,14 +16434,6 @@
    "zona": "arco",
    "obras": [
     "gap_Q24065422",
-    "gap_29829296",
-    "gap_Q20421046",
-    "europeana_90402_SK_C_205",
-    "europeana_90402_SK_A_975",
-    "europeana_90402_SK_C_206",
-    "cleveland_126769",
-    "seed_met_436064",
-    "europeana_90402_SK_A_80",
     "europeana_90402_SK_C_105",
     "europeana_90402_SK_C_250",
     "europeana_90402_SK_C_161",
@@ -16450,14 +16442,7 @@
     "europeana_90402_SK_C_146",
     "europeana_90402_SK_A_695",
     "europeana_90402_SK_C_122",
-    "commons_14732044"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 33,
-   "zona": "arco",
-   "obras": [
+    "commons_14732044",
     "europeana_90402_SK_C_279",
     "europeana_90402_SK_A_711",
     "gap_Q50696603",
@@ -16465,7 +16450,14 @@
     "cleveland_150012",
     "europeana_90402_SK_C_238",
     "europeana_90402_SK_C_164",
-    "aic_35262",
+    "aic_35262"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 33,
+   "zona": "arco",
+   "obras": [
     "europeana_90402_SK_A_1100",
     "aic_51541",
     "europeana_90402_SK_C_209",
@@ -16475,7 +16467,15 @@
     "europeana_90402_SK_C_197",
     "met_11332",
     "europeana_2021012__022EE4F197EA954FFD0EB03A0D251900",
-    "europeana_2021012__0A4D99DA46054C5F29A72BC244974BC3"
+    "europeana_2021012__0A4D99DA46054C5F29A72BC244974BC3",
+    "europeana_90402_SK_C_126",
+    "seed_met_436241",
+    "aic_884",
+    "met_10081",
+    "mnba_Q124157069",
+    "commons_56397201",
+    "aic_898",
+    "commons_99840045"
    ],
    "aberta": false
   },
@@ -16483,15 +16483,7 @@
    "n": 34,
    "zona": "arco",
    "obras": [
-    "europeana_90402_SK_C_126",
-    "seed_met_436241",
     "europeana_2021012__1245A11930998D10E1E03E04A69D6DC6",
-    "aic_884",
-    "met_10081",
-    "mnba_Q124157069",
-    "commons_56397201",
-    "aic_898",
-    "commons_99840045",
     "aic_883",
     "pin_Q132349349",
     "europeana_90402_SK_A_830",
@@ -16500,14 +16492,7 @@
     "aic_72398",
     "gap_Q28798000",
     "cleveland_135323",
-    "met_17897"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 35,
-   "zona": "arco",
-   "obras": [
+    "met_17897",
     "wikidata_Q18666325",
     "cleveland_173656",
     "seed_met_11051",
@@ -16515,7 +16500,14 @@
     "wikidata_Q3791331",
     "europeana_90402_SK_A_4682",
     "mnba_Q130744773",
-    "pin_Q44081175",
+    "pin_Q44081175"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 35,
+   "zona": "arco",
+   "obras": [
     "met_12769",
     "gap_Q18574433",
     "cleveland_124256",
@@ -16525,14 +16517,7 @@
     "gap_Q110562980",
     "commons_1177591",
     "europeana_90402_SK_A_4677",
-    "gap_Q28797610"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 36,
-   "zona": "arco",
-   "obras": [
+    "gap_Q28797610",
     "met_12772",
     "cleveland_103625",
     "cleveland_103837",
