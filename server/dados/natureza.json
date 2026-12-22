@@ -1,10 +1,11 @@
 {
- "versao": "natureza-2026-12-22",
+ "versao": "natureza-2026-12-22b",
  "ala": "natureza",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "natureza": 638,
+  "natureza": 636,
+  "perspectiva": 2,
   "familiar": 7,
   "natureza (arquivar)": 569,
   "lugares": 221,
@@ -561,7 +562,7 @@
   },
   {
    "id": "europeana_90402_SK_C_453",
-   "ala": "natureza",
+   "ala": "perspectiva",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -2820,7 +2821,7 @@
   },
   {
    "id": "gap_Q137485170",
-   "ala": "natureza",
+   "ala": "perspectiva",
    "extra": {
     "estado_hist": "Espanha",
     "momento_id": "espanha-do-sec-xix",
@@ -2828,6 +2829,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museo del Romanticismo"
+   },
+   "ficha": {
+    "title": "Egyptian Landscape"
    }
   },
   {
@@ -15694,7 +15698,7 @@
     "europeana_90402_SK_C_1606",
     "gap_21979916",
     "gap_Q11821612",
-    "europeana_90402_SK_C_453",
+    "europeana_90402_SK_C_133",
     "gap_Q20553796",
     "gap_22152265"
    ],
@@ -15717,7 +15721,7 @@
     "europeana_90402_SK_A_3115",
     "europeana_90402_SK_A_3162",
     "europeana_2021012__07DBE332DA478E38581BFAFE8F30D65A",
-    "gap_Q137485170",
+    "europeana_90402_SK_A_797",
     "gap_127612908",
     "pin_Q59872728",
     "mnba_Q124250962",
@@ -16435,7 +16439,7 @@
     "europeana_90402_SK_C_205",
     "europeana_90402_SK_A_975",
     "europeana_90402_SK_C_206",
-    "europeana_90402_SK_A_797",
+    "cleveland_126769",
     "seed_met_436064",
     "europeana_90402_SK_A_80",
     "europeana_90402_SK_C_105",
@@ -16456,7 +16460,7 @@
    "obras": [
     "europeana_90402_SK_C_279",
     "europeana_90402_SK_A_711",
-    "europeana_90402_SK_C_133",
+    "gap_Q50696603",
     "cleveland_150068",
     "cleveland_150012",
     "europeana_90402_SK_C_238",
@@ -16531,8 +16535,6 @@
    "obras": [
     "met_12772",
     "cleveland_103625",
-    "gap_Q50696603",
-    "cleveland_126769",
     "cleveland_103837",
     "commons_56397118",
     "commons_56397108",
