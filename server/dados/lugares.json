@@ -1,13 +1,13 @@
 {
- "versao": "lugares-2026-12-22",
+ "versao": "lugares-2026-12-22b",
  "ala": "lugares",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "lugares": 840,
+  "lugares": 1064,
   "femininas": 3,
-  "natureza": 35,
-  "lugares (só busca)": 18,
+  "natureza": 29,
+  "lugares (só busca)": 21,
   "lugares (arquivar)": 238,
   "sacro": 1,
   "povo": 6,
@@ -568,6 +568,62 @@
    "estado": "Uruguai",
    "ano_ini": 1828,
    "ano_fim": 1902
+  },
+  {
+   "id": "alemanha-pos-guerra",
+   "nome": "Alemanha do pós-guerra",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1946,
+   "ano_fim": 1955
+  },
+  {
+   "id": "argentina-da-geracao-de-80",
+   "nome": "Argentina da Geração de 80",
+   "estado": "Argentina",
+   "ano_ini": 1880,
+   "ano_fim": 1916
+  },
+  {
+   "id": "eslovaquia-sec-xx",
+   "nome": "Eslováquia, séc. XX",
+   "estado": "Eslováquia",
+   "ano_ini": 1900,
+   "ano_fim": 2000
+  },
+  {
+   "id": "letonia-sec-xix",
+   "nome": "Letônia, séc. XIX",
+   "estado": "Letônia",
+   "ano_ini": 1801,
+   "ano_fim": 1900
+  },
+  {
+   "id": "noruega-independente",
+   "nome": "Noruega independente",
+   "estado": "Noruega",
+   "ano_ini": 1905,
+   "ano_fim": 1945
+  },
+  {
+   "id": "organizacao-nacional-argentina",
+   "nome": "Organização Nacional argentina",
+   "estado": "Argentina",
+   "ano_ini": 1852,
+   "ano_fim": 1880
+  },
+  {
+   "id": "peru-sec-xix",
+   "nome": "Peru, séc. XIX",
+   "estado": "Peru",
+   "ano_ini": 1821,
+   "ano_fim": 1900
+  },
+  {
+   "id": "tchequia-sec-xix",
+   "nome": "Tchéquia, séc. XIX",
+   "estado": "Tchéquia",
+   "ano_ini": 1801,
+   "ano_fim": 1900
   }
  ],
  "obras": [
@@ -620,10 +676,10 @@
   {
    "id": "europeana_90402_SK_A_4073",
    "ala": "natureza",
-   "ficha": {
-    "date": "1650–1670"
-   },
    "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
@@ -983,13 +1039,10 @@
   {
    "id": "commons_7086818",
    "ala": "natureza",
-   "ficha": {
-    "title": "Italian landscape with cypresses"
-   },
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    }
@@ -3410,10 +3463,10 @@
   {
    "id": "gap_Q137485170",
    "ala": "natureza",
-   "ficha": {
-    "title": "Egypcian Landscape"
-   },
    "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-do-sec-xix",
+    "governante": "Afonso XII",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museo del Romanticismo"
@@ -3422,14 +3475,10 @@
   {
    "id": "europeana_2021012__120F9FB577EABEA4F1F8003A0AA09C62",
    "ala": "natureza",
-   "ficha": {
-    "artist": "Alvar Cawén",
-    "date": "1917"
-   },
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente",
+    "governante": "Independência",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
    }
@@ -3448,21 +3497,6 @@
     "governante": "James Monroe",
     "cred": "Alta",
     "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
-   "id": "gap_21998328",
-   "ala": "natureza",
-   "ficha": {
-    "title": "(Landscape with two small figures, Richmond, NSW)"
-   },
-   "extra": {
-    "estado_hist": "Austrália",
-    "momento_id": "australia-colonial",
-    "governante": "Coroa britânica — Vitória",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "National Gallery of Australia"
    }
   },
   {
@@ -3873,17 +3907,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu de Arte de Filadélfia"
-   }
-  },
-  {
-   "id": "seed_met_435906",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
    }
   },
   {
@@ -5251,6 +5274,9 @@
    "id": "cleveland_162090",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "William H. Taft",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
    }
@@ -6433,9 +6459,13 @@
    "id": "pin_Q59826630",
    "ala": "natureza",
    "ficha": {
-    "artist": "Frans Post"
+    "title": "Vilarejo",
+    "artist": "Atribuído a Frans Post"
    },
    "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Pinacoteca de São Paulo"
@@ -6826,8 +6856,9 @@
    "id": "europeana_90402_SK_A_4216",
    "ala": "natureza",
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
@@ -7112,10 +7143,6 @@
   {
    "id": "europeana_2021012__03A4658820DC69D6C4853FAB6F73CF69",
    "ala": "natureza",
-   "ficha": {
-    "artist": "Hans Gude",
-    "date": "1856"
-   },
    "extra": {
     "estado_hist": "Noruega",
     "momento_id": "noruega-na-uniao-sueca",
@@ -7294,15 +7321,6 @@
     "governante": "Leopoldo I",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36623",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Suécia",
-    "cred": "Alta",
-    "instituicao": "Nationalmuseum Sweden"
    }
   },
   {
@@ -7720,6 +7738,9 @@
    "id": "seed_met_437479",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
     "cred": "Média",
     "cred_motivo": "sem instituição registrada na ficha"
    }
@@ -7847,6 +7868,9 @@
    "id": "seed_met_437546",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
     "cred_motivo": "sem instituição registrada na ficha"
    }
@@ -7907,17 +7931,6 @@
     "governante": "Vítor Emanuel II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "cleveland_173657",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-vitoriana",
-    "governante": "Vitória",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
    }
   },
   {
@@ -8037,6 +8050,9 @@
    "id": "cleveland_140344",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Guilherme II de Orange",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
    }
@@ -8179,17 +8195,6 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "cleveland_83635",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
    }
   },
   {
@@ -10219,6 +10224,9 @@
    "id": "pin_Q116994834",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Pinacoteca de São Paulo"
@@ -10604,15 +10612,6 @@
    }
   },
   {
-   "id": "commons_147003803",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Dinamarca",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_1562",
    "ala": "lugares",
    "extra": {
@@ -10793,6 +10792,9 @@
    "id": "wikidata_Q18668417",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    }
@@ -11409,10 +11411,11 @@
    "id": "europeana_502__011023120307",
    "ala": "natureza",
    "ficha": {
-    "artist": "Nikolayus Silliseth",
-    "date": "1823–1823"
+    "date": "1823"
    },
    "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
     "cred": "Alta",
     "instituicao": "The Norwegian Museum of Cultural History"
    }
@@ -11947,6 +11950,9 @@
    "id": "seed_met_933354",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
     "cred": "Média",
     "cred_motivo": "sem instituição registrada na ficha"
    }
@@ -12153,6 +12159,8 @@
    "ala": "natureza",
    "extra": {
     "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    }
@@ -12538,6 +12546,9 @@
    "id": "cleveland_148215",
    "ala": "natureza",
    "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
    }
@@ -12723,13 +12734,10 @@
   {
    "id": "europeana_90402_SK_C_98",
    "ala": "natureza",
-   "ficha": {
-    "artist": "Nicolaes Pietersz. Berchem",
-    "date": "1655–1683"
-   },
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
@@ -12737,12 +12745,10 @@
   {
    "id": "europeana_90402_SK_C_97",
    "ala": "natureza",
-   "ficha": {
-    "artist": "Nicolaes Pietersz. Berchem"
-   },
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
@@ -13153,6 +13159,2806 @@
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
+  },
+  {
+   "id": "commons_3379195",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Bahamas",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "met_10150",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Andrew Johnson",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_10154",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_79770440",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_21363479",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_105399260",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Under the Tatras"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_69722251",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_98924335",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_100004751",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Tatra landscape"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Segunda República Polonesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_98924009",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_98924497",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Segunda República Polonesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_100005724",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The way to Morskie Oko over Zawrat"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_109240",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_20973211",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-eduardiana-e-sec-xx",
+    "governante": "Jorge V",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_159030",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_159001",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3875097",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_158976",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3793237",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q19928329",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Orchard in Spring, By"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_163435926",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_19674368",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Autumn on the Yamaska River"
+   },
+   "extra": {
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xix",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_98905",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "pin_Q19860109",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Floriano Peixoto",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "pin_Q19860064",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Campos Sales",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "commons_98421471",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "governante": "Vítor Emanuel II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_150031",
+   "ala": "lugares",
+   "ficha": {
+    "date": "depois de 1857"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_179521617",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Bei Velden am Wörthersee",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_74673037",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "pin_Q129315334",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "mnba_Q129332884",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Prudente de Morais",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "mnba_Q129340293",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "mnba_Q129341700",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "mnba_Q129410127",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "commons_153588",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1890–1895"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Alexandre III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_140331",
+   "ala": "lugares",
+   "ficha": {
+    "date": "c. 1903–1911"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q28775693",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Roman Landscape"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   }
+  },
+  {
+   "id": "seed_met_435684",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_aic_220730",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Asher B. Durand"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Millard Fillmore",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "met_10788",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Franklin Pierce",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_43247986",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_80070888",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Field and Mill at Osny"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Rhode Island School of Design"
+   }
+  },
+  {
+   "id": "gap_Q20422721",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The banks of the Viosne at Osny in grey weather, winter"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   }
+  },
+  {
+   "id": "gap_22264436",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The Tree and the River III (The Seine at Bois-le-Roi)"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   }
+  },
+  {
+   "id": "seed_met_439122",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_788905",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_94592239",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_21998328",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Landscape with Two Small Figures, Richmond, NSW"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Australia"
+   }
+  },
+  {
+   "id": "cleveland_140338",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_128363",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_3318154",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_3318310",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "William McKinley",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_3318424",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "William McKinley",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_3318260",
+   "ala": "lugares",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_435906",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Claude Lorrain"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "barroco-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q3793016",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3952498",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q18545708",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3696344",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3909928",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q19200679",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3794124",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3968022",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3905455",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3454959",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q18621166",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q20538954",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Valley of the Creuse (Gray Day)"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "wikidata_Q19199277",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_143140",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Millard Fillmore",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_2021012__02D8CE0BE828ED1E94E3A59B4B352727",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Albert Edelfelt",
+    "date": "1884"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "europeana_2021012__0201F18B9ADAC9A8270ADB29398346CB",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Albert Edelfelt",
+    "date": "1905"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "cleveland_119697",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_101471",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_48879595",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Rockbound Coast, Ogunquit"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_170508844",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Giewont"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36627",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Elias Martin"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia",
+    "governante": "Adolfo Frederico",
+    "cred": "Alta",
+    "instituicao": "Nationalmuseum Sweden"
+   }
+  },
+  {
+   "id": "mnba_Q124156992",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "mpc_61862181",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "México",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "commons_48278861",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_119653903",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "met_10061",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "inicio-da-republica-americana",
+    "governante": "James Monroe",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_10481",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Equador",
+    "momento_id": "equador-sec-xix",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_437935",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge IV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q30093035",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Sorsakoski"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Saastamoinen foundation"
+   }
+  },
+  {
+   "id": "europeana_2021012__0E47EB920C90A6EE27805F272B9B078A",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Imatra Falls in Snow",
+    "artist": "Akseli Gallen-Kallela",
+    "date": "1893"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "europeana_2021012__011DB2F4EFB820562526A48A57C898AE",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Akseli Gallen-Kallela",
+    "date": "1925"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Calvin Coolidge",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "commons_185543190",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Weltfern (Spitzbergen)"
+   },
+   "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-independente",
+    "governante": "Haakon VII",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_29696978",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholms Kunstmuseum"
+   }
+  },
+  {
+   "id": "met_12605",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_47669",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "cleveland_148365",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_2298",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "pin_Q59873503",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "seed_met_671456",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "cleveland_141168",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_27027",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Gustave Courbet"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_436023",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_3546",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Gustave Courbet"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "wikidata_Q72917459",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Le Castillo et le Goulet de Pasagès. Marée haute"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-do-sec-xix",
+    "governante": "Afonso XII",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q141908048",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Summer (Landscape near Karlsruhe)"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "North Carolina Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_111669",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Harry Thompson"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Segunda República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_22264285",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Autumn, Nordingrå"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-no-sec-xx",
+    "governante": "Gustavo V",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   }
+  },
+  {
+   "id": "gap_Q18601385",
+   "ala": "lugares",
+   "ficha": {
+    "title": "A Summer Evening by Kallsjön"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-no-sec-xx",
+    "governante": "Gustavo V",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas-Artes da Suécia"
+   }
+  },
+  {
+   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36623",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-no-sec-xx",
+    "governante": "Gustavo V",
+    "cred": "Alta",
+    "instituicao": "Nationalmuseum Sweden"
+   }
+  },
+  {
+   "id": "cleveland_173632",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_124082",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "pin_Q59873533",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Cena na floresta da Tijuca",
+    "artist": "Atribuído a Henri Nicolas Vinet"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "commons_98441002",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Segunda República Polonesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_132337905",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Swedish ships at Vinga near Göteborg"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "met_11518",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32542",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Carl Fredrik Hill"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Nationalmuseum Sweden"
+   }
+  },
+  {
+   "id": "pin_Q59873495",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Cascata dos Correias, Petrópolis",
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "gap_21998359",
+   "ala": "lugares",
+   "ficha": {
+    "title": "A Sassafras Gully, Gippsland",
+    "artist": "Isaac Whitehead"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Australia"
+   }
+  },
+  {
+   "id": "gap_Q116200252",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Study of the Elbe"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthalle Bremen"
+   }
+  },
+  {
+   "id": "gap_Q115687193",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Morning after Snow, High Park"
+   },
+   "extra": {
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xx",
+    "governante": "Coroa britânica — Jorge V",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria de Arte de Ontário"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_2810",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_343144",
+   "ala": "lugares",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "cleveland_173657",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_4208127",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Sudak, łodzie"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_83635",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_133296",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_140078",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_138430",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_124078",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_95275",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "gap_21879041",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Hungarian National Gallery"
+   }
+  },
+  {
+   "id": "seed_aic_81509",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Jean-Baptiste-Camille Corot"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "cleveland_104168",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q28796752",
+   "ala": "lugares",
+   "ficha": {
+    "title": "A Cliff in the Katskills"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   }
+  },
+  {
+   "id": "cleveland_173640",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_359246",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar I",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438159",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_439343",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Cristiano VIII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_23824462",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Anlaufthal",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "curated_met_met_435922",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge IV",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_4758",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Guilherme IV",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "seed_met_11310",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "James Buchanan",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "curated_met_met_11311",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_11314",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_Q28796781",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Patterdale landscape with cattle"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional da Austrália"
+   }
+  },
+  {
+   "id": "met_12842",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_12843",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_62393",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "seed_met_341195",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_23482979",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Lima’s countryside"
+   },
+   "extra": {
+    "estado_hist": "Peru",
+    "momento_id": "peru-sec-xix",
+    "governante": "Miguel de San Román",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "MALI"
+   }
+  },
+  {
+   "id": "seed_aic_109938",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph Mallord William Turner"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-risorgimento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "commons_1751866",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Vilnius Surroundings"
+   },
+   "extra": {
+    "estado_hist": "Lituânia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_17828298",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_459099",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q22055510",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The Gauja Valley"
+   },
+   "extra": {
+    "estado_hist": "Letônia",
+    "momento_id": "letonia-sec-xix",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Arte Letã"
+   }
+  },
+  {
+   "id": "gap_22152237",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Near Fernshaw",
+    "artist": "Louis Buvelot"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Australia"
+   }
+  },
+  {
+   "id": "gap_21998428",
+   "ala": "lugares",
+   "ficha": {
+    "title": "View near Heidelberg",
+    "artist": "Louis Buvelot"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Australia"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_8",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_1428",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1655–1660"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_91",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1680–1708"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "wikidata_Q72600750",
+   "ala": "lugares",
+   "ficha": {
+    "title": "La plage de Berck"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_21980031",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Waterfall in Småland"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   }
+  },
+  {
+   "id": "gap_Q19912609",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Approaching Storm: Beach near Newport"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "seed_met_11053",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "cleveland_144967",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Andrew Johnson",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "aic_152747",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q27951322",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Un rincón de Belgrano",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-da-geracao-de-80",
+    "governante": "José Figueroa Alcorta",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "commons_88518279",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "barroco-italiano",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_29860490",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xix",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Gallery of Ontario"
+   }
+  },
+  {
+   "id": "commons_80510300",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80510123",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80509340",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80508567",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80508470",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Pohľad na Vysoké Tatry"
+   },
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80511065",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Tatras Motif"
+   },
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_97702012",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_97702310",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_80511083",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Eslováquia",
+    "momento_id": "eslovaquia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_95284",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_140343",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "pin_Q59873492",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "pin_Q59873494",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Cascata dos Bulhões",
+    "artist": "Atribuído a Nicola Antonio Facchinetti"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "gap_21980021",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Spring in Halland. Three Paintings in a Frame Sculpted by the Artist"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   }
+  },
+  {
+   "id": "commons_186645749",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xix",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_29696573",
+   "ala": "lugares",
+   "ficha": {
+    "title": "A bornholmish paddock"
+   },
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholms Kunstmuseum"
+   }
+  },
+  {
+   "id": "commons_157478268",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "alemanha-pos-guerra",
+    "governante": "Terceiro Reich",
+    "cred": "Baixa",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   }
+  },
+  {
+   "id": "commons_45945650",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3795192",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q75661206",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Paysage de Te vaa"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Arte Moderna André Malraux"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_2290",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "commons_182156963",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Der letzte Einbaum (Frauenchiemsee)",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_147003803",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Suécia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q27950888",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Pampa"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-da-geracao-de-80",
+    "governante": "Julio A. Roca",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "aic_57996",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q27954588",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Caprocho (Olivos 13 Nov. 1858)",
+    "date": "1858"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "organizacao-nacional-argentina",
+    "governante": "Justo José de Urquiza",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "gap_Q28798197",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Giverny Farm",
+    "artist": "Theodore Wendel"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_759",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1650–1668"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4741",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "cleveland_171296",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Índia",
+    "momento_id": "india-britanica",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_125236",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_173316",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_33282598",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_2021012__06AD13A1A7995E0EBFFFA6EE47A7C548",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Wilho Sjöström",
+    "date": "1925"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "aic_47582",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "cleveland_173729",
+   "ala": "lugares",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Segunda República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_151519",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Segunda República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_193926",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Théodore Rousseau"
+   },
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_812212",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_Q17007560",
+   "ala": "lugares",
+   "ficha": {
+    "title": "In a corner on the Macintyre",
+    "artist": "Tom Roberts"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional da Austrália"
+   }
+  },
+  {
+   "id": "commons_122868559",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Field with Trees in Lombardy"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_83069462",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Oka river"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Dagestan Museum of Fine Arts"
+   }
+  },
+  {
+   "id": "gap_29696400",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Cristiano VIII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholms Kunstmuseum"
+   }
+  },
+  {
+   "id": "europeana_2021012__0D80CAC0D679E99226E67B70E08295DA",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Victor Westerholm",
+    "date": "1895"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_1166",
+   "ala": "lugares",
+   "ficha": {
+    "date": "c. 1870–1875"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "met_10207",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_141640",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xix",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "met_10209",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "James Buchanan",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_173181",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "met_11904",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q22915346",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Old Orchard at Newport"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   }
+  },
+  {
+   "id": "gap_Q28796683",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "gap_Q28796686",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Bermudas",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "seed_met_11137",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Canadá",
+    "momento_id": "canada-sec-xx",
+    "governante": "Coroa britânica — Eduardo VII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_1271803",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_1271812",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Landscape from the Tatras",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_144462",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Andrew Johnson",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_990_item_ZIFHMCLP3OY4KZSH4ZK7EO2GTHSZUCZI",
+   "ala": "lugares",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Carl Oesterley junior",
+    "date": "1863"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   }
+  },
+  {
+   "id": "europeana_990_item_SSBGRECLIB6KRKGCQKPCUDLXRWIP3IMR",
+   "ala": "lugares",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Carl Oesterley"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "barroco-e-iluminismo-germanicos",
+    "governante": "Francisco II",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   }
+  },
+  {
+   "id": "europeana_990_item_GXB5SDC2Y6BBEDWSKKNSTCWHOKU6QR5N",
+   "ala": "lugares",
+   "so_busca": true,
+   "ficha": {
+    "artist": "Carl Oesterley",
+    "date": "1861"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   }
+  },
+  {
+   "id": "met_441768",
+   "ala": "lugares",
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "estado_hist": "Itália"
+   }
+  },
+  {
+   "id": "seed_met_436575",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "El Greco"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "seculo-de-ouro-espanhol",
+    "governante": "Filipe III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438023",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
   }
  ],
  "salas": [
@@ -13460,6 +16266,31 @@
    "n": 13,
    "zona": "arco",
    "obras": [
+    "commons_119653903",
+    "seed_met_435684",
+    "seed_met_435906",
+    "commons_33282598",
+    "seed_met_438159",
+    "commons_122868559",
+    "commons_94592239",
+    "commons_98421471",
+    "commons_88518279",
+    "seed_aic_109938",
+    "mnba_Q129340293",
+    "commons_48278861",
+    "seed_met_341195",
+    "cleveland_140078",
+    "gap_Q28775693",
+    "aic_57996",
+    "seed_met_438023",
+    "met_441768"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 14,
+   "zona": "arco",
+   "obras": [
     "wikidata_Q3212521",
     "europeana_90402_SK_C_1409",
     "europeana_90402_SK_A_3230",
@@ -13482,7 +16313,7 @@
    "aberta": false
   },
   {
-   "n": 14,
+   "n": 15,
    "zona": "arco",
    "obras": [
     "wikidata_Q49985736",
@@ -13507,7 +16338,7 @@
    "aberta": false
   },
   {
-   "n": 15,
+   "n": 16,
    "zona": "arco",
    "obras": [
     "wikidata_Q14852381",
@@ -13532,7 +16363,7 @@
    "aberta": false
   },
   {
-   "n": 16,
+   "n": 17,
    "zona": "arco",
    "obras": [
     "wikidata_Q3632885",
@@ -13557,7 +16388,32 @@
    "aberta": false
   },
   {
-   "n": 17,
+   "n": 18,
+   "zona": "arco",
+   "obras": [
+    "europeana_90402_SK_A_2290",
+    "seed_met_343144",
+    "europeana_90402_SK_A_2810",
+    "cleveland_128363",
+    "europeana_90402_SK_A_8",
+    "cleveland_124078",
+    "cleveland_148365",
+    "seed_met_459099",
+    "cleveland_173729",
+    "cleveland_138430",
+    "seed_aic_111669",
+    "europeana_90402_SK_A_2298",
+    "cleveland_151519",
+    "europeana_90402_SK_A_759",
+    "europeana_90402_SK_A_1428",
+    "europeana_90402_SK_A_1166",
+    "cleveland_150031",
+    "europeana_90402_SK_A_4741"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 19,
    "zona": "arco",
    "obras": [
     "gap_Q113553844",
@@ -13582,7 +16438,7 @@
    "aberta": false
   },
   {
-   "n": 18,
+   "n": 20,
    "zona": "arco",
    "obras": [
     "wikidata_Q3212522",
@@ -13607,7 +16463,7 @@
    "aberta": false
   },
   {
-   "n": 19,
+   "n": 21,
    "zona": "arco",
    "obras": [
     "wikidata_Q3220784",
@@ -13632,7 +16488,7 @@
    "aberta": false
   },
   {
-   "n": 20,
+   "n": 22,
    "zona": "arco",
    "obras": [
     "wikidata_Q19820365",
@@ -13657,7 +16513,7 @@
    "aberta": false
   },
   {
-   "n": 21,
+   "n": 23,
    "zona": "harmonia",
    "obras": [
     "gap_Q28777912",
@@ -13682,7 +16538,7 @@
    "aberta": false
   },
   {
-   "n": 22,
+   "n": 24,
    "zona": "arco",
    "obras": [
     "wikidata_Q3232513",
@@ -13707,7 +16563,7 @@
    "aberta": false
   },
   {
-   "n": 23,
+   "n": 25,
    "zona": "arco",
    "obras": [
     "wikidata_Q66486301",
@@ -13732,7 +16588,7 @@
    "aberta": false
   },
   {
-   "n": 24,
+   "n": 26,
    "zona": "arco",
    "obras": [
     "wikidata_Q734082",
@@ -13757,7 +16613,7 @@
    "aberta": false
   },
   {
-   "n": 25,
+   "n": 27,
    "zona": "arco",
    "obras": [
     "wikidata_Q3952520",
@@ -13782,7 +16638,7 @@
    "aberta": false
   },
   {
-   "n": 26,
+   "n": 28,
    "zona": "arco",
    "obras": [
     "wikidata_Q3146246",
@@ -13807,7 +16663,7 @@
    "aberta": false
   },
   {
-   "n": 27,
+   "n": 29,
    "zona": "arco",
    "obras": [
     "gap_Q18177687",
@@ -13832,7 +16688,57 @@
    "aberta": false
   },
   {
-   "n": 28,
+   "n": 30,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q3793016",
+    "gap_22264436",
+    "seed_aic_81509",
+    "europeana_90402_SK_C_91",
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32542",
+    "wikidata_Q3454959",
+    "wikidata_Q72600750",
+    "commons_45945650",
+    "cleveland_140338",
+    "cleveland_95284",
+    "seed_met_436023",
+    "commons_159001",
+    "wikidata_Q3795192",
+    "cleveland_95275",
+    "cleveland_119697",
+    "cleveland_140343",
+    "seed_aic_3546",
+    "wikidata_Q3875097"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 31,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q19928329",
+    "gap_Q75661206",
+    "gap_21879041",
+    "met_12842",
+    "gap_Q20422721",
+    "mnba_Q124156992",
+    "wikidata_Q18621166",
+    "met_11518",
+    "gap_80070888",
+    "cleveland_104168",
+    "wikidata_Q3968022",
+    "seed_met_671456",
+    "cleveland_83635",
+    "seed_aic_27027",
+    "cleveland_124082",
+    "gap_Q28798197",
+    "commons_159030",
+    "commons_3318154"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 32,
    "zona": "arco",
    "obras": [
     "europeana_90402_SK_A_1510",
@@ -13857,7 +16763,7 @@
    "aberta": false
   },
   {
-   "n": 29,
+   "n": 33,
    "zona": "arco",
    "obras": [
     "gap_29696255",
@@ -13882,7 +16788,7 @@
    "aberta": false
   },
   {
-   "n": 30,
+   "n": 34,
    "zona": "arco",
    "obras": [
     "gap_Q28778017",
@@ -13907,7 +16813,7 @@
    "aberta": false
   },
   {
-   "n": 31,
+   "n": 35,
    "zona": "arco",
    "obras": [
     "gap_Q19681660",
@@ -13932,7 +16838,7 @@
    "aberta": false
   },
   {
-   "n": 32,
+   "n": 36,
    "zona": "arco",
    "obras": [
     "pin_Q140198232",
@@ -13957,7 +16863,7 @@
    "aberta": false
   },
   {
-   "n": 33,
+   "n": 37,
    "zona": "arco",
    "obras": [
     "gap_Q28794754",
@@ -13982,7 +16888,107 @@
    "aberta": false
   },
   {
-   "n": 34,
+   "n": 38,
+   "zona": "arco",
+   "obras": [
+    "curated_met_met_435922",
+    "commons_21363479",
+    "europeana_2021012__06AD13A1A7995E0EBFFFA6EE47A7C548",
+    "seed_met_437935",
+    "gap_29696400",
+    "seed_met_812212",
+    "commons_20973211",
+    "cleveland_140331",
+    "gap_29696573",
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36627",
+    "wikidata_Q3696344",
+    "wikidata_Q3793237",
+    "wikidata_Q18545708",
+    "commons_158976",
+    "met_10207",
+    "aic_47582",
+    "gap_29696978",
+    "seed_met_439343"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 39,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q3952498",
+    "gap_Q22055510",
+    "commons_132337905",
+    "wikidata_Q3909928",
+    "europeana_2021012__0E47EB920C90A6EE27805F272B9B078A",
+    "commons_1751866",
+    "commons_147003803",
+    "gap_21980021",
+    "europeana_2021012__02D8CE0BE828ED1E94E3A59B4B352727",
+    "gap_Q30093035",
+    "aic_4758",
+    "gap_Q18601385",
+    "cleveland_359246",
+    "gap_22264285",
+    "gap_21980031",
+    "europeana_2021012__0201F18B9ADAC9A8270ADB29398346CB",
+    "commons_185543190",
+    "europeana_2021012__0D80CAC0D679E99226E67B70E08295DA"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 40,
+   "zona": "arco",
+   "obras": [
+    "gap_Q20538954",
+    "commons_186645749",
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36623",
+    "commons_3318260",
+    "commons_163435926",
+    "commons_179521617",
+    "wikidata_Q3905455",
+    "commons_79770440",
+    "commons_23824462",
+    "seed_aic_193926",
+    "commons_157478268",
+    "gap_Q116200252",
+    "seed_met_439122",
+    "seed_met_788905",
+    "cleveland_141168",
+    "commons_43247986",
+    "commons_182156963",
+    "gap_Q141908048"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 41,
+   "zona": "arco",
+   "obras": [
+    "commons_1271812",
+    "wikidata_Q3794124",
+    "commons_1271803",
+    "commons_97702310",
+    "commons_97702012",
+    "wikidata_Q19200679",
+    "commons_170508844",
+    "commons_74673037",
+    "commons_4208127",
+    "wikidata_Q72917459",
+    "commons_98924009",
+    "commons_98441002",
+    "commons_153588",
+    "gap_83069462",
+    "commons_105399260",
+    "commons_17828298",
+    "commons_98924335",
+    "seed_met_436575"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 42,
    "zona": "harmonia",
    "obras": [
     "gap_126022925",
@@ -14007,7 +17013,7 @@
    "aberta": false
   },
   {
-   "n": 35,
+   "n": 43,
    "zona": "arco",
    "obras": [
     "gap_Q7745074",
@@ -14032,7 +17038,7 @@
    "aberta": false
   },
   {
-   "n": 36,
+   "n": 44,
    "zona": "arco",
    "obras": [
     "commons_10285513",
@@ -14057,7 +17063,7 @@
    "aberta": false
   },
   {
-   "n": 37,
+   "n": 45,
    "zona": "arco",
    "obras": [
     "gap_Q20812946",
@@ -14082,7 +17088,7 @@
    "aberta": false
   },
   {
-   "n": 38,
+   "n": 46,
    "zona": "arco",
    "obras": [
     "wikidata_Q19018954",
@@ -14107,7 +17113,7 @@
    "aberta": false
   },
   {
-   "n": 39,
+   "n": 47,
    "zona": "arco",
    "obras": [
     "gap_Q20683275",
@@ -14132,7 +17138,82 @@
    "aberta": false
   },
   {
-   "n": 40,
+   "n": 48,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q19199277",
+    "cleveland_125236",
+    "met_10154",
+    "met_10788",
+    "aic_62393",
+    "cleveland_171296",
+    "commons_100005724",
+    "met_10061",
+    "gap_Q19912609",
+    "seed_aic_220730",
+    "commons_69722251",
+    "cleveland_143140",
+    "commons_80510123",
+    "seed_met_11310",
+    "met_10150",
+    "met_10209",
+    "commons_80508567",
+    "commons_48879595"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 49,
+   "zona": "arco",
+   "obras": [
+    "curated_met_met_11311",
+    "cleveland_144462",
+    "commons_98924497",
+    "cleveland_133296",
+    "cleveland_173657",
+    "cleveland_173632",
+    "seed_met_11053",
+    "aic_47669",
+    "cleveland_173181",
+    "commons_80511065",
+    "cleveland_144967",
+    "commons_80508470",
+    "commons_100004751",
+    "cleveland_98905",
+    "seed_met_11314",
+    "met_12605",
+    "gap_Q22915346",
+    "cleveland_173640"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 50,
+   "zona": "arco",
+   "obras": [
+    "gap_Q28796752",
+    "commons_80509340",
+    "met_10481",
+    "aic_152747",
+    "gap_Q28796781",
+    "gap_Q27954588",
+    "cleveland_109240",
+    "met_12843",
+    "commons_3318310",
+    "europeana_2021012__011DB2F4EFB820562526A48A57C898AE",
+    "mpc_61862181",
+    "gap_Q28796683",
+    "cleveland_173316",
+    "cleveland_141640",
+    "commons_3318424",
+    "cleveland_101471",
+    "met_11904",
+    "commons_80511083"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 51,
    "zona": "arco",
    "obras": [
     "gap_22490506",
@@ -14157,7 +17238,7 @@
    "aberta": false
   },
   {
-   "n": 41,
+   "n": 52,
    "zona": "arco",
    "obras": [
     "gap_21998463",
@@ -14182,7 +17263,32 @@
    "aberta": false
   },
   {
-   "n": 42,
+   "n": 53,
+   "zona": "arco",
+   "obras": [
+    "gap_21998428",
+    "commons_80510300",
+    "pin_Q59873492",
+    "gap_23482979",
+    "commons_19674368",
+    "gap_21998328",
+    "pin_Q59873494",
+    "gap_22152237",
+    "gap_21998359",
+    "pin_Q59873503",
+    "gap_Q27951322",
+    "seed_met_11137",
+    "gap_Q27950888",
+    "gap_Q17007560",
+    "gap_Q115687193",
+    "gap_Q28796686",
+    "commons_3379195",
+    "gap_29860490"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 54,
    "zona": "arco",
    "obras": [
     "mpc_69165196",
@@ -14207,7 +17313,7 @@
    "aberta": false
   },
   {
-   "n": 43,
+   "n": 55,
    "zona": "arco",
    "obras": [
     "gap_21938818",
@@ -14232,7 +17338,7 @@
    "aberta": false
   },
   {
-   "n": 44,
+   "n": 56,
    "zona": "arco",
    "obras": [
     "mnba_Q124157444",
@@ -14257,7 +17363,7 @@
    "aberta": false
   },
   {
-   "n": 45,
+   "n": 57,
    "zona": "arco",
    "obras": [
     "pin_Q28799353",
@@ -14282,7 +17388,7 @@
    "aberta": false
   },
   {
-   "n": 46,
+   "n": 58,
    "zona": "arco",
    "obras": [
     "mpc_61862763",
@@ -14307,7 +17413,7 @@
    "aberta": false
   },
   {
-   "n": 47,
+   "n": 59,
    "zona": "arco",
    "obras": [
     "aic_76571",
@@ -14321,7 +17427,22 @@
     "cleveland_125234",
     "cleveland_117758",
     "mp_Q132222646",
-    "pin_Q77323237"
+    "pin_Q77323237",
+    "pin_Q59873495",
+    "pin_Q59873533",
+    "mnba_Q129341700",
+    "mnba_Q129410127",
+    "pin_Q129315334",
+    "pin_Q19860109"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 60,
+   "zona": "arco",
+   "obras": [
+    "mnba_Q129332884",
+    "pin_Q19860064"
    ],
    "aberta": true
   }
