@@ -41,6 +41,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 const fs   = require("fs");
+const crypto = require("crypto");
 const path = require("path");
 const { enviarParaR2, enviarBufferParaR2, r2Ativo } = require("./r2");
 
@@ -112,6 +113,12 @@ const CAMPOS_EXTRA = ["momento_id", "estado_hist", "governante", "cred", "cred_m
 const CAMPOS_GUARDADOS = ["ala_id", "status", "arquivo_motivo", "status_antes_arquivo", "so_busca",
                           ...CAMPOS_FICHA, ...CAMPOS_EXTRA, "image_url", "hd_url"];
 
+// A troca já feita só vale se for a mesma foto do pacote: uma obra pode receber outra depois.
+function mesmaImagem(feita, nova) {
+  if (!feita || feita.estado !== "ok") return false;
+  return ["arquivo", "exibir", "dim"].every(k => (feita[k] ?? null) === (nova[k] ?? null));
+}
+
 // O que acontece com cada obra (mesma lógica para simular e aplicar)
 function planejar(pac, atuais) {
   const plano = [], fora = [], ausentes = [];
@@ -135,7 +142,7 @@ function planejar(pac, atuais) {
       const atual = a[k];
       if (JSON.stringify(atual ?? null) !== JSON.stringify(v)) set[k] = v;
     }
-    if (o.imagem && !(a.imagem_nova && a.imagem_nova.estado === "ok"))
+    if (o.imagem && !mesmaImagem(a.imagem_nova, o.imagem))
       set.imagem_nova = { ...o.imagem, estado: "pendente" };
     plano.push({ id: o.id, set, atual: a });
   }
@@ -299,16 +306,20 @@ async function desfazer(pool, pac) {
 // ─── Imagens novas → R2 (uma por vez, em segundo plano) ───────────────────────
 const fila = { rodando: false, feitas: 0, erros: 0, ultima: null, inicio: 0, parar: false };
 
+// O nome no R2 leva a marca do conteúdo. Com nome fixo, a segunda troca da mesma obra
+// cairia sobre a primeira, que o navegador guarda por um ano.
+const marca = x => "_" + crypto.createHash("sha1").update(x).digest("hex").slice(0, 8);
+
 async function subirUmaImagem(pool, row) {
   const im = row.imagem_nova || {};
   let urlExibir, urlHd;
   if (im.arquivo) {
     const f = path.join(DADOS, "imagens", path.basename(im.arquivo));
     const buf = fs.readFileSync(f);
-    urlExibir = await enviarBufferParaR2(`obras/${row.id.replace(/[^a-zA-Z0-9_-]/g, "_")}_v2.jpg`, buf, "image/jpeg");
+    urlExibir = await enviarBufferParaR2(`obras/${row.id.replace(/[^a-zA-Z0-9_-]/g, "_")}${marca(buf)}.jpg`, buf, "image/jpeg");
     urlHd = urlExibir;
   } else {
-    urlExibir = await enviarParaR2(row.id, im.exibir, { sufixo: "_v2", timeout: 90000 });
+    urlExibir = await enviarParaR2(row.id, im.exibir, { sufixo: marca(im.exibir), timeout: 90000 });
     urlHd = im.hd || im.exibir;
   }
   if (!urlExibir) throw new Error("R2 inativo ou sem resposta");
