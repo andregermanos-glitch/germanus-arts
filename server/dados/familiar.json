@@ -1,22 +1,12 @@
 {
- "versao": "familiar-2026-12-22",
+ "versao": "familiar-2026-12-23b",
  "ala": "familiar",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "familiar (arquivar)": 111,
-  "familiar": 334,
-  "femininas": 6,
-  "povo": 43,
-  "retratos": 8,
-  "lugares": 1,
-  "familiar (só busca)": 6,
-  "historico": 4,
-  "esoterico": 1,
-  "objetos": 2,
-  "natureza": 3,
-  "arquitetura": 1,
-  "sacro": 3
+  "familiar (arquivar)": 112,
+  "familiar": 350,
+  "familiar (só busca)": 6
  },
  "momentos": [
   {
@@ -417,6 +407,27 @@
    "estado": "Uruguai",
    "ano_ini": 1903,
    "ano_fim": 1933
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
+  },
+  {
+   "id": "reino-da-bulgaria",
+   "nome": "Reino da Bulgária",
+   "estado": "Bulgária",
+   "ano_ini": 1908,
+   "ano_fim": 1946
+  },
+  {
+   "id": "america-colonial-britanica",
+   "nome": "América colonial britânica",
+   "estado": "EUA",
+   "ano_ini": 1607,
+   "ano_fim": 1775
   }
  ],
  "obras": [
@@ -439,36 +450,19 @@
    "id": "europeana_90402_SK_C_237",
    "ala": "familiar",
    "ficha": {
-    "date": "1800–1811"
+    "date": "1800–1811",
+    "medium": "",
+    "dimensions": "altura 56,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "periodo-frances-e-batavo",
     "governante": "República Batava",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "commons_88990061",
-   "ala": "femininas",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Napoleão Bonaparte",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "cleveland_132365",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -484,7 +478,14 @@
     "momento_id": "periodo-frances-e-batavo",
     "governante": "Luís Bonaparte",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Comprado com apoio do Ernst Nijkerk Fonds e do Rijksmuseum Fonds."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 66 cm"
    }
   },
   {
@@ -500,39 +501,20 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme I",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 25 cm"
    }
   },
   {
    "id": "seed_met_435807",
    "ala": "familiar",
    "arquivar": "duplicata: mesma pintura já em Pessoas do Povo, sala 11 (met_435807)"
-  },
-  {
-   "id": "seed_met_436722",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Carlos V",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_437233",
-   "ala": "povo",
-   "ficha": {
-    "date": "séc. XVII"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "seed_aic_117476",
@@ -594,15 +576,6 @@
    }
   },
   {
-   "id": "commons_115763471",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_20218080",
    "ala": "familiar",
    "ficha": {
@@ -617,34 +590,17 @@
    }
   },
   {
-   "id": "commons_115763581",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "aic_39496",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Bélgica",
-    "momento_id": "belgica-independente",
-    "governante": "Leopoldo II",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
    "id": "commons_97267407",
    "ala": "familiar",
    "extra": {
     "estado_hist": "Bélgica",
     "momento_id": "belgica-independente",
     "governante": "Leopoldo II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -672,34 +628,11 @@
    }
   },
   {
-   "id": "pin_Q19860131",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Prudente de Morais",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
-   }
-  },
-  {
-   "id": "pin_Q19860112",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Campos Sales",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
-   }
-  },
-  {
    "id": "gap_L619182-S1",
    "ala": "familiar",
    "ficha": {
-    "title": "Saudade"
+    "title": "Saudade",
+    "date": "1899"
    },
    "extra": {
     "estado_hist": "Brasil",
@@ -724,21 +657,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (pin_Q19860112; fica a de imagem maior)",
    "ficha": {
     "title": "The Inopportune"
-   }
-  },
-  {
-   "id": "gap_Q10603844",
-   "ala": "povo",
-   "ficha": {
-    "title": "Members of The November Group"
-   },
-   "extra": {
-    "estado_hist": "Finlândia",
-    "momento_id": "finlandia-independente",
-    "governante": "Independência",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Saastamoinen foundation"
    }
   },
   {
@@ -776,17 +694,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Centraal Museum"
-   }
-  },
-  {
-   "id": "aic_12658",
-   "ala": "femininas",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-georgiana",
-    "governante": "Jorge III",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -834,6 +741,11 @@
     "governante": "Guilherme II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_126064744.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "2500×1918"
    }
   },
   {
@@ -876,7 +788,8 @@
    "id": "europeana_90402_SK_A_4034",
    "ala": "familiar",
    "ficha": {
-    "date": "1720–1725"
+    "date": "1720–1725",
+    "dimensions": "altura 104,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -923,14 +836,16 @@
    "id": "seed_aic_75393",
    "ala": "familiar",
    "ficha": {
-    "artist": "Arthur Devis"
+    "artist": "Arthur Devis",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -949,21 +864,6 @@
    "id": "aic_14780",
    "ala": "familiar",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
-  },
-  {
-   "id": "gap_Q28794060",
-   "ala": "povo",
-   "ficha": {
-    "title": "In the Studio"
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Delfim Moreira",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
-   }
   },
   {
    "id": "pin_Q28794060",
@@ -1002,13 +902,19 @@
     "governante": "Terceira República",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "curated_met_met_438815.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "551×439"
    }
   },
   {
    "id": "gap_Q21527202",
    "ala": "familiar",
    "ficha": {
-    "title": "A Scene from the Turkish Harem"
+    "title": "A Scene from the Turkish Harem",
+    "dimensions": "130 × 193,5 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -1089,17 +995,6 @@
    }
   },
   {
-   "id": "seed_met_438009",
-   "ala": "femininas",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "seed_met_437159",
    "ala": "familiar",
    "arquivar": "duplicata: mesma pintura já em Artistas Femininas (met_437159)"
@@ -1135,8 +1030,11 @@
     "estado_hist": "Dinamarca",
     "momento_id": "dinamarca-sec-xx",
     "governante": "Frederico VIII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -1146,8 +1044,11 @@
     "estado_hist": "Dinamarca",
     "momento_id": "dinamarca-sec-xx",
     "governante": "Cristiano X",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -1169,7 +1070,11 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -1182,17 +1087,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "aic_80499",
-   "ala": "femininas",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "William McKinley",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+   },
+   "ficha": {
+    "date": "c. 1665"
    }
   },
   {
@@ -1201,21 +1098,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (aic_80499; fica a de imagem maior)",
    "ficha": {
     "artist": "Cecilia Beaux"
-   }
-  },
-  {
-   "id": "gap_Q28797408",
-   "ala": "povo",
-   "ficha": {
-    "title": "Impressionists' camp"
-   },
-   "extra": {
-    "estado_hist": "Austrália",
-    "momento_id": "australia-colonial",
-    "governante": "Coroa britânica — Vitória",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional da Austrália"
    }
   },
   {
@@ -1238,6 +1120,9 @@
     "governante": "Luís XIV",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1660"
    }
   },
   {
@@ -1250,14 +1135,16 @@
    "ala": "familiar",
    "ficha": {
     "title": "Mrs. John Nicholson (Hannah Duncan) and John Nicholson, Jr",
-    "artist": "Charles Willson Peale"
+    "artist": "Charles Willson Peale",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "inicio-da-republica-americana",
     "governante": "George Washington",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -1310,15 +1197,20 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Maurício de Nassau",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Trust"
+   },
+   "ficha": {
+    "museum": "National Trust, Reino Unido"
    }
   },
   {
    "id": "gap_Q17073398",
    "ala": "familiar",
    "ficha": {
-    "title": "Idle Woman"
+    "title": "Idle Woman",
+    "dimensions": "70 × 105 cm"
    },
    "extra": {
     "estado_hist": "Peru",
@@ -1372,8 +1264,13 @@
     "estado_hist": "Flandres",
     "momento_id": "barroco-flamengo",
     "governante": "Filipe IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of Fine Arts, Budapest"
+   },
+   "ficha": {
+    "museum": "Museu de Belas Artes de Budapeste",
+    "date": "c. 1650–1653"
    }
   },
   {
@@ -1415,8 +1312,12 @@
     "estado_hist": "Espanha",
     "momento_id": "seculo-de-ouro-espanhol",
     "governante": "Filipe III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Ireland"
+   },
+   "ficha": {
+    "museum": "National Gallery of Ireland"
    }
   },
   {
@@ -1439,28 +1340,22 @@
    }
   },
   {
-   "id": "europeana_90402_SK_A_2352",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_365",
    "ala": "familiar",
    "ficha": {
-    "date": "1634–1635"
+    "date": "1634–1635",
+    "medium": "",
+    "dimensions": "altura 136 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado J. Balguerie-van Rijswijk, Amsterdam."
+    }
    }
   },
   {
@@ -1480,8 +1375,12 @@
     "estado_hist": "EUA",
     "momento_id": "antes-da-guerra-civil-e-guerra-civil",
     "governante": "Abraham Lincoln",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -1496,19 +1395,12 @@
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Andrew Johnson",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_1157822",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
-    "governante": "James Buchanan",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Chrysler Museum of Art"
+   },
+   "ficha": {
+    "museum": "Chrysler Museum of Art"
    }
   },
   {
@@ -1538,21 +1430,6 @@
    }
   },
   {
-   "id": "gap_Q3660765",
-   "ala": "povo",
-   "ficha": {
-    "title": "At the Races in the Countryside ( Aux courses en province )"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Belas Artes de Boston"
-   }
-  },
-  {
    "id": "gap_Q6046671",
    "ala": "familiar",
    "ficha": {
@@ -1571,7 +1448,8 @@
    "id": "gap_Q28794073",
    "ala": "familiar",
    "ficha": {
-    "title": "Hair"
+    "title": "Hair",
+    "dimensions": "72,9 × 91,5 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -1598,21 +1476,6 @@
    }
   },
   {
-   "id": "gap_22170002",
-   "ala": "povo",
-   "ficha": {
-    "title": "The Railway"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "National Gallery of Art"
-   }
-  },
-  {
    "id": "gap_Q1212098",
    "ala": "familiar",
    "arquivar": "duplicata: mesma pintura nesta ala (gap_22170002; fica a de imagem maior)",
@@ -1621,51 +1484,11 @@
    }
   },
   {
-   "id": "gap_Q28777943",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Woman with a Fan"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional Húngara"
-   }
-  },
-  {
-   "id": "gap_Q50750304",
-   "ala": "povo",
-   "ficha": {
-    "title": "A l'Opéra [At the Opera]"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional da Austrália"
-   }
-  },
-  {
-   "id": "cleveland_135518",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
    "id": "gap_Q20190247",
    "ala": "familiar",
    "ficha": {
-    "title": "Child Wearing a Red Scarf"
+    "title": "Child Wearing a Red Scarf",
+    "dimensions": "29,2 × 17,5 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -1679,17 +1502,6 @@
   {
    "id": "cleveland_80329",
    "ala": "familiar",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "cleveland_130457",
-   "ala": "povo",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -1853,27 +1665,6 @@
    }
   },
   {
-   "id": "commons_7614205",
-   "ala": "femininas",
-   "extra": {
-    "estado_hist": "Suécia",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_7319384",
-   "ala": "femininas",
-   "ficha": {
-    "title": "Handarbetande flicka"
-   },
-   "extra": {
-    "estado_hist": "Suécia",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_88808325",
    "ala": "familiar",
    "extra": {
@@ -1887,28 +1678,6 @@
   {
    "id": "commons_88808221",
    "ala": "familiar",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge VI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_88808271",
-   "ala": "historico",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge VI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_88808348",
-   "ala": "historico",
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-eduardiana-e-sec-xx",
@@ -1941,7 +1710,8 @@
    "id": "gap_Q28797280",
    "ala": "familiar",
    "ficha": {
-    "title": "The Favourite Sultana"
+    "title": "The Favourite Sultana",
+    "dimensions": "50 × 74,5 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -1978,7 +1748,8 @@
    "id": "europeana_90402_SK_A_45",
    "ala": "familiar",
    "ficha": {
-    "date": "1662–1669"
+    "date": "1662–1669",
+    "dimensions": "altura 167 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -2045,17 +1816,6 @@
    }
   },
   {
-   "id": "commons_127397190",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "europeana_90402_SK_C_1478",
    "ala": "familiar",
    "extra": {
@@ -2063,7 +1823,14 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Segundo período sem estatuder",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo de colecionador particular ao Rijksmuseum."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 148 cm"
    }
   },
   {
@@ -2075,18 +1842,9 @@
     "governante": "Maurício de Nassau",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "seed_met_436616",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Maurício de Nassau",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "dimensions": "altura 140 cm"
    }
   },
   {
@@ -2104,6 +1862,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1678–1680"
    }
   },
   {
@@ -2113,8 +1874,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Alte Pinakothek"
+   },
+   "ficha": {
+    "museum": "Alte Pinakothek, Munique, Alemanha"
    }
   },
   {
@@ -2165,38 +1930,12 @@
    }
   },
   {
-   "id": "gap_Q28794233",
-   "ala": "povo",
-   "ficha": {
-    "title": "Girl with bird at the King Street bakery"
-   },
-   "extra": {
-    "estado_hist": "Austrália",
-    "momento_id": "australia-colonial",
-    "governante": "Coroa britânica — Vitória",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional da Austrália"
-   }
-  },
-  {
    "id": "gap_131369015",
    "ala": "familiar",
    "arquivar": "duplicata: mesma pintura nesta ala (gap_Q28802772; fica a de imagem maior)",
    "ficha": {
     "title": "Enjoying Coffee",
     "artist": "Autor desconhecido"
-   }
-  },
-  {
-   "id": "commons_139595078",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "era-biedermeier-e-confederacao",
-    "governante": "Confederação do Reno e Germânica",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
    }
   },
   {
@@ -2232,21 +1971,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437072",
-   "ala": "povo",
-   "ficha": {
-    "date": "séc. XVII"
    },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+   "ficha": {
+    "date": "c. 1660–1663"
    }
   },
   {
@@ -2286,7 +2013,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme I",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 31,5 cm"
    }
   },
   {
@@ -2320,6 +2054,9 @@
     "governante": "Guilherme V de Orange",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 249 cm"
    }
   },
   {
@@ -2331,27 +2068,33 @@
     "governante": "Andrew Jackson",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1833"
    }
   },
   {
    "id": "commons_153672",
    "ala": "familiar",
    "ficha": {
-    "title": "Le Souffleur à la lampe"
+    "title": "Le Souffleur à la lampe",
+    "museum": "Musée des Beaux-Arts de Dijon, França"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "grand-siecle",
     "governante": "Luís XIV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée des Beaux-Arts de Dijon"
    }
   },
   {
    "id": "europeana_90402_SK_A_163",
    "ala": "familiar",
    "ficha": {
-    "date": "1671–1676"
+    "date": "1671–1676",
+    "dimensions": "altura 12 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -2369,7 +2112,17 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Segundo período sem estatuder",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "inst_acc": "SK-C-242",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "artist": "Cópia de Gerard ter Borch",
+    "date": "depois de 1718",
+    "medium": "óleo sobre madeira",
+    "dimensions": "36 × 28,3 cm"
    }
   },
   {
@@ -2377,14 +2130,16 @@
    "ala": "familiar",
    "ficha": {
     "title": "Officer writing a letter, with a messenger",
-    "date": ""
+    "date": "",
+    "museum": "Museu Nacional de Varsóvia"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Museum in Warsaw"
    }
   },
   {
@@ -2454,6 +2209,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1658"
    }
   },
   {
@@ -2464,7 +2222,12 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1650–1651"
    }
   },
   {
@@ -2476,6 +2239,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1660–1662"
    }
   },
   {
@@ -2498,6 +2264,9 @@
     "governante": "Guilherme II de Orange",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 267 cm"
    }
   },
   {
@@ -2509,7 +2278,8 @@
    "id": "gap_Q28802793",
    "ala": "familiar",
    "ficha": {
-    "title": "The First Step"
+    "title": "The First Step",
+    "dimensions": "66 × 120 cm"
    },
    "extra": {
     "estado_hist": "Espanha",
@@ -2529,13 +2299,17 @@
     "governante": "Frederico Henrique",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 18,5 cm"
    }
   },
   {
    "id": "europeana_90402_SK_A_90",
    "ala": "familiar",
    "ficha": {
-    "date": "1630–1675"
+    "date": "1630–1675",
+    "dimensions": "altura 76 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -2572,40 +2346,24 @@
    }
   },
   {
-   "id": "seed_met_437633",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "republica-tardia-sec-xviii",
-    "governante": "Guilherme III de Orange",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "commons_23987092",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "seed_met_459090",
    "ala": "familiar",
    "ficha": {
-    "artist": "Goya"
+    "artist": "Goya",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    },
    "extra": {
     "estado_hist": "Espanha",
     "momento_id": "espanha-bourbonica",
     "governante": "Carlos III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "seed_met_459090.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1467×2500"
    }
   },
   {
@@ -2651,13 +2409,19 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Galeria Nacional Húngara"
+   },
+   "imagem": {
+    "arquivo": "gap_Q28797767.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1214×899"
    }
   },
   {
    "id": "gap_Q28796180",
    "ala": "familiar",
    "ficha": {
-    "title": "Small Table in Evening Dusk"
+    "title": "Small Table in Evening Dusk",
+    "dimensions": "100 × 81,1 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -2721,14 +2485,19 @@
    "id": "europeana_90402_SK_C_111",
    "ala": "familiar",
    "ficha": {
-    "date": "1620–1656"
+    "date": "1620–1656",
+    "medium": "",
+    "dimensions": "altura 68,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -2736,7 +2505,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "Women Embroidering",
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "dimensions": "44 × 62 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -2752,7 +2522,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "Enjoying Coffee",
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "dimensions": "112 × 101,5 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -2790,8 +2561,12 @@
     "estado_hist": "Flandres",
     "momento_id": "barroco-flamengo",
     "governante": "Filipe IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "KMSKA"
+   },
+   "ficha": {
+    "museum": "Museu Real de Belas Artes da Antuérpia, Bélgica"
    }
   },
   {
@@ -2801,8 +2576,12 @@
     "estado_hist": "Flandres",
     "momento_id": "barroco-flamengo",
     "governante": "Filipe IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Canada"
+   },
+   "ficha": {
+    "museum": "National Gallery of Canada"
    }
   },
   {
@@ -2838,17 +2617,9 @@
     "governante": "Maurício de Nassau",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "seed_aic_69287",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "ficha": {
+    "dimensions": "altura 83,5 cm"
    }
   },
   {
@@ -2860,6 +2631,11 @@
     "governante": "Luís XVI",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_436106.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1871×2500"
    }
   },
   {
@@ -2890,6 +2666,11 @@
     "governante": "Vitória",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_12552.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "2500×1930"
    }
   },
   {
@@ -2902,6 +2683,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "seed_met_760942.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1820×2500"
    }
   },
   {
@@ -2934,7 +2720,14 @@
     "momento_id": "belgica-independente",
     "governante": "Leopoldo I",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 62 cm"
    }
   },
   {
@@ -2945,7 +2738,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado F.E. Blaauw, 's-Graveland."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 83 cm"
    }
   },
   {
@@ -2956,7 +2756,14 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme V de Orange",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado Jonkheer J.S.H. van de Poll, Amsterdam."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 27,5 cm"
    }
   },
   {
@@ -2975,18 +2782,6 @@
    }
   },
   {
-   "id": "commons_1178023",
-   "ala": "historico",
-   "ficha": {
-    "title": "Blind Veit Stoss with daughter"
-   },
-   "extra": {
-    "estado_hist": "Polônia",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "europeana_90402_SK_C_140",
    "ala": "familiar",
    "extra": {
@@ -2994,7 +2789,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 38,5 cm"
    }
   },
   {
@@ -3004,8 +2806,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Mauritshuis"
+   },
+   "ficha": {
+    "museum": "Mauritshuis, Haia, Países Baixos"
    }
   },
   {
@@ -3015,22 +2821,31 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Fabre"
+   },
+   "ficha": {
+    "museum": "Musée Fabre, Montpellier, França"
    }
   },
   {
    "id": "europeana_90402_SK_C_231",
    "ala": "familiar",
    "ficha": {
-    "date": "1660–1679"
+    "date": "1660–1679",
+    "medium": "",
+    "dimensions": "altura 48,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -3042,6 +2857,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1670"
    }
   },
   {
@@ -3059,6 +2877,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1663–1664"
    }
   },
   {
@@ -3080,7 +2901,12 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1660"
    }
   },
   {
@@ -3101,7 +2927,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 110,5 cm"
    }
   },
   {
@@ -3112,7 +2945,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme III",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo do Stedelijk Museum Amsterdam ao Rijksmuseum."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 99 cm"
    }
   },
   {
@@ -3193,8 +3033,12 @@
     "estado_hist": "Espanha",
     "momento_id": "espanha-bourbonica",
     "governante": "Filipe V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo del Prado"
+   },
+   "ficha": {
+    "museum": "Museo del Prado, Madrid, Espanha"
    }
   },
   {
@@ -3206,17 +3050,6 @@
    }
   },
   {
-   "id": "curated_met_met_435887",
-   "ala": "objetos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Alta",
-    "instituicao": "Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "cleveland_150045",
    "ala": "familiar",
    "extra": {
@@ -3225,24 +3058,17 @@
     "governante": "Napoleão III",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437234",
-   "ala": "objetos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "ficha": {
+    "date": "c. 1860–1869"
    }
   },
   {
    "id": "gap_Q28796744",
    "ala": "familiar",
    "ficha": {
-    "title": "Women Drinking Coffee"
+    "title": "Women Drinking Coffee",
+    "dimensions": "37 × 59 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -3258,7 +3084,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "The Conversation",
-    "artist": "Jean-Baptiste van Mour"
+    "artist": "Jean-Baptiste van Mour",
+    "dimensions": "44 × 62 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -3277,18 +3104,11 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "met_12802",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
-    "governante": "James Buchanan",
-    "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -3311,18 +3131,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme III",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "cleveland_170235",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "barroco-e-iluminismo-germanicos",
-    "governante": "Carlos VI",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado de sr. e sra. Drucker-Fraser, Montreux."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 39 cm"
    }
   },
   {
@@ -3345,6 +3161,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 99,5 cm"
    }
   },
   {
@@ -3356,13 +3175,17 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1656–1657"
    }
   },
   {
    "id": "gap_L1372994",
    "ala": "familiar",
    "ficha": {
-    "title": "The Milkmaid"
+    "title": "The Milkmaid",
+    "date": "c. 1660"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -3409,6 +3232,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1662–1663"
    }
   },
   {
@@ -3420,6 +3246,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1662"
    }
   },
   {
@@ -3439,6 +3268,9 @@
     "governante": "William McKinley",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1900–1910"
    }
   },
   {
@@ -3450,6 +3282,11 @@
     "governante": "Ulysses S. Grant",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_10240.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "2066×2500"
    }
   },
   {
@@ -3461,6 +3298,9 @@
     "governante": "John Tyler",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1841–1842"
    }
   },
   {
@@ -3576,7 +3416,8 @@
    "id": "gap_Q28806076",
    "ala": "familiar",
    "ficha": {
-    "title": "The Christening"
+    "title": "The Christening",
+    "dimensions": "124 × 215 cm"
    },
    "extra": {
     "estado_hist": "Espanha",
@@ -3594,8 +3435,17 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "William H. Taft",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of Fine Arts, Boston"
+   },
+   "ficha": {
+    "museum": "Museum of Fine Arts, Boston"
+   },
+   "imagem": {
+    "arquivo": "commons_1885136.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1290×1569"
    }
   },
   {
@@ -3654,7 +3504,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Comprado com apoio da Vereniging Rembrandt."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 269 cm"
    }
   },
   {
@@ -3672,19 +3529,6 @@
    }
   },
   {
-   "id": "gap_Q110652347",
-   "ala": "arquitetura",
-   "ficha": {
-    "title": "The studio of the sculptor Rudolf Schadow"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Kunsthalle Bremen"
-   }
-  },
-  {
    "id": "aic_11613",
    "ala": "familiar",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
@@ -3695,59 +3539,6 @@
    "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
   },
   {
-   "id": "cleveland_84731",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "gap_Q27186620",
-   "ala": "sacro",
-   "ficha": {
-    "title": "Jubal og familie"
-   },
-   "extra": {
-    "estado_hist": "Dinamarca",
-    "momento_id": "dinamarca-no-fim-do-sec-xix",
-    "governante": "Cristiano IX",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Bornholm Art Museum"
-   }
-  },
-  {
-   "id": "gap_Q27186879",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Dinamarca",
-    "momento_id": "dinamarca-no-fim-do-sec-xix",
-    "governante": "Cristiano IX",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Bornholm Art Museum"
-   }
-  },
-  {
-   "id": "gap_29696048",
-   "ala": "historico",
-   "ficha": {
-    "title": "Leonora Christina in Blaataarn. The woman is cooking porridge"
-   },
-   "extra": {
-    "estado_hist": "Dinamarca",
-    "momento_id": "dinamarca-no-fim-do-sec-xix",
-    "governante": "Cristiano IX",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Bornholms Kunstmuseum"
-   }
-  },
-  {
    "id": "cleveland_127047",
    "ala": "familiar",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
@@ -3756,7 +3547,8 @@
    "id": "cleveland_135141",
    "ala": "familiar",
    "ficha": {
-    "artist": "Le Nain"
+    "artist": "Le Nain",
+    "date": "c. 1645–1655 ou depois"
    },
    "extra": {
     "estado_hist": "França",
@@ -3818,91 +3610,10 @@
    }
   },
   {
-   "id": "commons_115766101",
-   "ala": "povo",
-   "ficha": {
-    "title": "A Dutch interior with men at the table"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115768183",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115779160",
-   "ala": "povo",
-   "ficha": {
-    "date": "c. 1890–1900"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115777833",
-   "ala": "povo",
-   "ficha": {
-    "title": "Das Würfelspiel"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_45172875",
    "ala": "familiar",
    "ficha": {
     "title": "Ein Geograph in seiner Studierstube"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115769901",
-   "ala": "povo",
-   "ficha": {
-    "title": "Flämische Kneipe"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115776647",
-   "ala": "povo",
-   "ficha": {
-    "title": "Holländische Kaufherrenrunde in einem Interieur"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -3927,66 +3638,10 @@
    }
   },
   {
-   "id": "commons_115770216",
-   "ala": "povo",
-   "ficha": {
-    "title": "Raucher in altholländischer Stube"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115775931",
-   "ala": "povo",
-   "ficha": {
-    "title": "Vertragsverhandlungen in der Kanzlei des Notars"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_45175078",
-   "ala": "povo",
-   "ficha": {
-    "title": "Preparing the expedition"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_115769000",
    "ala": "familiar",
    "ficha": {
     "title": "Scholar in his study"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_115766825",
-   "ala": "povo",
-   "ficha": {
-    "title": "The pipe smoker"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -4014,14 +3669,16 @@
    "id": "commons_11918890",
    "ala": "familiar",
    "ficha": {
-    "date": "séc. XVII"
+    "date": "século XVII",
+    "museum": "Bayerische Staatsgemäldesammlungen, Munique"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bayerische Staatsgemäldesammlungen, Munique"
    }
   },
   {
@@ -4055,7 +3712,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme I",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 56,7 cm"
    }
   },
   {
@@ -4069,17 +3733,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "National Gallery of Victoria"
-   }
-  },
-  {
-   "id": "seed_met_436929",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
    }
   },
   {
@@ -4105,7 +3758,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 134 cm"
    }
   },
   {
@@ -4117,6 +3777,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1656"
    }
   },
   {
@@ -4145,6 +3808,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1655"
    }
   },
   {
@@ -4156,28 +3822,9 @@
     "governante": "Guilherme V de Orange",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "cleveland_124084",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "cleveland_125946",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+   },
+   "ficha": {
+    "dimensions": "altura 62 cm"
    }
   },
   {
@@ -4194,7 +3841,8 @@
    "id": "gap_Q23702876",
    "ala": "familiar",
    "ficha": {
-    "title": "Two Musician Girls"
+    "title": "Two Musician Girls",
+    "dimensions": "58 × 39 cm"
    },
    "extra": {
     "estado_hist": "Império Otomano",
@@ -4235,14 +3883,15 @@
    "id": "commons_122453305",
    "ala": "familiar",
    "ficha": {
-    "title": "Happy children"
+    "title": "Happy children",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -4263,8 +3912,12 @@
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "State Hermitage Museum"
+   },
+   "ficha": {
+    "museum": "Museu Hermitage, São Petersburgo"
    }
   },
   {
@@ -4283,7 +3936,8 @@
    "id": "gap_Q28798072",
    "ala": "familiar",
    "ficha": {
-    "title": "Confidencia"
+    "title": "Confidencia",
+    "dimensions": "35,5 × 50 cm"
    },
    "extra": {
     "estado_hist": "Uruguai",
@@ -4299,7 +3953,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "El Patio o Patio Unitario",
-    "date": ""
+    "date": "",
+    "dimensions": "70 × 100,5 cm"
    },
    "extra": {
     "estado_hist": "Uruguai",
@@ -4315,7 +3970,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "Jardín bajo la luna o Quietud en la quinta",
-    "date": ""
+    "date": "",
+    "dimensions": "33 × 50 cm"
    },
    "extra": {
     "estado_hist": "Uruguai",
@@ -4324,21 +3980,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
-   "id": "gap_21939637",
-   "ala": "povo",
-   "ficha": {
-    "title": "The Maker of Angels"
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Afonso Pena",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca do Estado de São Paulo"
    }
   },
   {
@@ -4380,6 +4021,9 @@
     "governante": "Maurício de Nassau",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1620–1629"
    }
   },
   {
@@ -4406,18 +4050,9 @@
     "governante": "John Adams",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437340",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "restauracao-e-monarquia-de-julho",
-    "governante": "Luís XVIII",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1800"
    }
   },
   {
@@ -4427,8 +4062,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Alte Nationalgalerie"
+   },
+   "ficha": {
+    "museum": "Alte Nationalgalerie, Berlim, Alemanha"
    }
   },
   {
@@ -4439,7 +4078,16 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
+   },
+   "imagem": {
+    "arquivo": "seed_met_459112.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1931×2500"
    }
   },
   {
@@ -4457,14 +4105,19 @@
    "id": "europeana_90402_SK_A_3097",
    "ala": "familiar",
    "ficha": {
-    "date": "1801–1802"
+    "date": "1801–1802",
+    "medium": "",
+    "dimensions": "altura 263,5 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
     "governante": "Napoleão Bonaparte",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Doação de sr. e sra. Drucker-Fraser, Montreux."
+    }
    }
   },
   {
@@ -4475,21 +4128,29 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1665–1675"
    }
   },
   {
    "id": "commons_92107131",
    "ala": "familiar",
    "ficha": {
-    "date": "c. 1656"
+    "date": "c. 1656",
+    "museum": "Royal Collection, Reino Unido"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Royal Collection Trust",
+    "inst_acc": "RCIN 405331"
    }
   },
   {
@@ -4519,22 +4180,32 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Mauritshuis",
+    "inst_acc": "835"
+   },
+   "ficha": {
+    "museum": "Mauritshuis, Haia, Países Baixos"
    }
   },
   {
    "id": "europeana_90402_SK_C_149",
    "ala": "familiar",
    "ficha": {
-    "date": "c. 1658–1660"
+    "date": "c. 1658–1660",
+    "medium": "",
+    "dimensions": "altura 52,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -4555,20 +4226,25 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1657–1658"
    }
   },
   {
    "id": "commons_169915527",
    "ala": "familiar",
    "ficha": {
-    "title": "A Woman Drinking with Two Men"
+    "title": "A Woman Drinking with Two Men",
+    "museum": "National Gallery, Londres"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery, London"
    }
   },
   {
@@ -4588,8 +4264,11 @@
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -4611,8 +4290,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of Fine Arts, Budapest"
+   },
+   "ficha": {
+    "museum": "Museu de Belas Artes de Budapeste"
    }
   },
   {
@@ -4622,8 +4305,13 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Royal Collection Trust",
+    "inst_acc": "RCIN 405951"
+   },
+   "ficha": {
+    "museum": "Royal Collection, Reino Unido"
    }
   },
   {
@@ -4661,21 +4349,32 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 60 cm"
    }
   },
   {
    "id": "commons_164598966",
    "ala": "familiar",
    "ficha": {
-    "date": ""
+    "date": "",
+    "artist": "Cópia ou imitação de Pieter de Hooch",
+    "museum": "Pembroke College, Reino Unido"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pembroke College",
+    "inst_acc": "PD114"
    }
   },
   {
@@ -4693,17 +4392,6 @@
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_157426262",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    }
@@ -4738,8 +4426,13 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Gemäldegalerie, Staatliche Museen zu Berlin",
+    "inst_acc": "1401B"
+   },
+   "ficha": {
+    "museum": "Gemäldegalerie Berlin"
    }
   },
   {
@@ -4758,7 +4451,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 70 cm"
    }
   },
   {
@@ -4785,17 +4485,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "commons_40529802",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "date": "c. 1663–1665"
    }
   },
   {
@@ -4805,22 +4497,31 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Staatliche Kunsthalle Karlsruhe",
+    "inst_acc": "2948"
+   },
+   "ficha": {
+    "museum": "Staatliche Kunsthalle Karlsruhe"
    }
   },
   {
    "id": "commons_164765309",
    "ala": "familiar",
    "ficha": {
-    "date": ""
+    "date": "",
+    "artist": "Cópia ou imitação de Pieter de Hooch",
+    "museum": "Stirling Smith Art Gallery and Museum, Stirling, Reino Unido"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Stirling Smith Art Gallery and Museum",
+    "inst_acc": "11043"
    }
   },
   {
@@ -4831,7 +4532,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 68 cm"
    }
   },
   {
@@ -4851,8 +4559,13 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Gemäldegalerie, Staatliche Museen zu Berlin",
+    "inst_acc": "820B"
+   },
+   "ficha": {
+    "museum": "Gemäldegalerie Berlin"
    }
   },
   {
@@ -4862,8 +4575,13 @@
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Detroit Institute of Arts",
+    "inst_acc": "89.39"
+   },
+   "ficha": {
+    "museum": "Detroit Institute of Arts, Detroit, EUA"
    }
   },
   {
@@ -4878,8 +4596,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthistorisches Museum"
+   },
+   "ficha": {
+    "museum": "Kunsthistorisches Museum"
    }
   },
   {
@@ -4980,8 +4702,13 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Royal Collection Trust",
+    "inst_acc": "RCIN 403028"
+   },
+   "ficha": {
+    "museum": "Royal Collection, Reino Unido"
    }
   },
   {
@@ -4993,6 +4720,9 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1657"
    }
   },
   {
@@ -5011,29 +4741,22 @@
    }
   },
   {
-   "id": "seed_met_437102",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_2416",
    "ala": "familiar",
    "ficha": {
-    "date": "1655–1657"
+    "date": "1655–1657",
+    "medium": "",
+    "dimensions": "altura 107 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado S. Rendorp, Amsterdam."
+    }
    }
   },
   {
@@ -5072,23 +4795,6 @@
    }
   },
   {
-   "id": "gap_Q96657526",
-   "ala": "povo",
-   "ficha": {
-    "title": "An Artist in His Studio",
-    "artist": "John Singer Sargent",
-    "date": "1904"
-   },
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Theodore Roosevelt",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Belas Artes de Boston"
-   }
-  },
-  {
    "id": "gap_Q20186691",
    "ala": "familiar",
    "ficha": {
@@ -5123,14 +4829,19 @@
    "id": "europeana_90402_SK_C_113",
    "ala": "familiar",
    "ficha": {
-    "date": "1650–1668"
+    "date": "1650–1668",
+    "medium": "",
+    "dimensions": "altura 30,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -5143,74 +4854,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "mnba_Q111028949",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Campos Sales",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
-   "id": "seed_met_437392",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Rembrandt"
    },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_437385",
-   "ala": "retratos",
    "ficha": {
-    "artist": "Rembrandt"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_459082",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Rembrandt"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_437397",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Rembrandt"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "date": "c. 1660–1663"
    }
   },
   {
@@ -5268,6 +4914,9 @@
     "governante": "Martin Van Buren",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1838"
    }
   },
   {
@@ -5293,6 +4942,11 @@
     "momento_id": "suica-sec-xix",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_17454656.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "1589×2000"
    }
   },
   {
@@ -5338,7 +4992,8 @@
     "momento_id": "russia-imperial",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   },
+   "arquivar": true
   },
   {
    "id": "met_14401",
@@ -5353,7 +5008,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 69,5 cm"
    }
   },
   {
@@ -5365,6 +5027,14 @@
     "governante": "Ulysses S. Grant",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1870"
+   },
+   "imagem": {
+    "arquivo": "met_20129.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "2081×2500"
    }
   },
   {
@@ -5391,7 +5061,11 @@
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -5411,25 +5085,11 @@
    }
   },
   {
-   "id": "gap_Q27954891",
-   "ala": "povo",
-   "ficha": {
-    "title": "La presentación"
-   },
-   "extra": {
-    "estado_hist": "Argentina",
-    "momento_id": "argentina-radical",
-    "governante": "Hipólito Yrigoyen",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_4850",
    "ala": "familiar",
    "ficha": {
-    "date": "c. 1627–1632"
+    "date": "c. 1627–1632",
+    "dimensions": "altura 121,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -5458,7 +5118,8 @@
    "id": "gap_Q18689388",
    "ala": "familiar",
    "ficha": {
-    "title": "Breaking Home Ties"
+    "title": "Breaking Home Ties",
+    "dimensions": "132,5 × 183,6 cm"
    },
    "extra": {
     "estado_hist": "EUA",
@@ -5473,14 +5134,19 @@
    "id": "europeana_90402_SK_C_1649",
    "ala": "familiar",
    "ficha": {
-    "date": "c. 1810–1818"
+    "date": "c. 1810–1818",
+    "medium": "",
+    "dimensions": "altura 198,8 cm"
    },
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo do banco ING Barings ao Rijksmuseum."
+    }
    }
   },
   {
@@ -5513,7 +5179,8 @@
    "ala": "familiar",
    "ficha": {
     "title": "A Sunday afternoon",
-    "artist": "Tom Roberts"
+    "artist": "Tom Roberts",
+    "dimensions": "41 × 30,8 cm"
    },
    "extra": {
     "estado_hist": "Austrália",
@@ -5578,7 +5245,8 @@
    "id": "europeana_90402_SK_A_203",
    "ala": "familiar",
    "ficha": {
-    "date": "c. 1631–1633"
+    "date": "c. 1631–1633",
+    "dimensions": "altura 56,7 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -5598,6 +5266,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1642–1644"
    }
   },
   {
@@ -5656,7 +5327,14 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Segundo período sem estatuder",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Doação da Vereniging Rembrandt."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 88 cm"
    }
   },
   {
@@ -5687,6 +5365,9 @@
     "governante": "Grover Cleveland",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1896"
    }
   },
   {
@@ -5778,8 +5459,11 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "William H. Taft",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -5901,7 +5585,8 @@
    "id": "cleveland_97137",
    "ala": "familiar",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "date": "século XIX"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -5923,7 +5608,8 @@
    "id": "europeana_90402_SK_A_842",
    "ala": "familiar",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "dimensions": "altura 124 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -6071,7 +5757,8 @@
    "id": "europeana_90402_SK_A_1537",
    "ala": "familiar",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "dimensions": "altura 108 cm"
    },
    "extra": {
     "estado_hist": "Flandres",
@@ -6110,20 +5797,6 @@
    }
   },
   {
-   "id": "europeana_90402_SK_A_390",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Jan Steen"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_1972",
    "ala": "familiar",
    "ficha": {
@@ -6133,21 +5806,6 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_3763",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Autor desconhecido",
-    "date": "1645–1675"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
@@ -6229,7 +5887,8 @@
    "ala": "familiar",
    "ficha": {
     "artist": "Jürgen Ovens",
-    "date": "1650–1678"
+    "date": "1650–1678",
+    "dimensions": "altura 113 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -6352,6 +6011,268 @@
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
+  },
+  {
+   "id": "europeana_1269_mnha10012",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Marie-Thérèse Glaesener-Hartmann",
+    "date": "1912",
+    "medium": "óleo sobre tela",
+    "dimensions": "110,7 × 84,3 cm (com moldura)",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "inst_acc": "mnha10012",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "estado_hist": "Luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha109801",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Carl Glotz",
+    "date": "c. 1836",
+    "medium": "óleo sobre tela",
+    "dimensions": "54,4 × 66,4 cm",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "inst_acc": "mnha109801",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "estado_hist": "Alemanha/Áustria"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11422",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Joseph Kutter",
+    "date": "1916",
+    "medium": "óleo sobre tela",
+    "dimensions": "42 × 35,2 cm",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "inst_acc": "mnha11422",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "estado_hist": "Luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11623",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Berthe Brincour",
+    "date": "c. 1915–1920",
+    "medium": "guache sobre papel",
+    "dimensions": "74 × 90 cm",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "inst_acc": "mnha11623",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "estado_hist": "Luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_15508_https___id_kulturpool_at_6bb79858_9de8_46c3_98b2_00412233c549_cho",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Alois Hänisch",
+    "medium": "óleo sobre tela",
+    "dimensions": "62,5 × 52 cm",
+    "museum": "Albertina, Viena, Áustria"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Albertina",
+    "inst_acc": "GE156",
+    "estado_hist": "Áustria"
+   },
+   "imagem": {
+    "arquivo": "europeana_15508_https___id_kulturpool_at_6bb79858_9de8_46c3_98b2_00412233c549_cho.jpg",
+    "fonte": "mesma foto do registro, sem a borda, a régua ou o cavalete",
+    "dim": "952×1163"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102713",
+   "ala": "familiar",
+   "ficha": {
+    "title": "Interior de uma casa antiga de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna",
+    "momento_id": "reino-da-bulgaria",
+    "estado_hist": "Bulgária"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102751",
+   "ala": "familiar",
+   "ficha": {
+    "title": "Interior de uma casa antiga de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna",
+    "momento_id": "reino-da-bulgaria",
+    "estado_hist": "Bulgária"
+   }
+  },
+  {
+   "id": "wikidata_Q13451237",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
+   },
+   "extra": {
+    "instituicao": "The Metropolitan Museum of Art",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "estado_hist": "França",
+    "governante": "Terceira República"
+   }
+  },
+  {
+   "id": "seed_met_11274",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1762"
+   },
+   "extra": {
+    "instituicao": "The Metropolitan Museum of Art",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "momento_id": "america-colonial-britanica",
+    "estado_hist": "EUA"
+   }
+  },
+  {
+   "id": "seed_aic_65847",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "date": "c. 1890–1899"
+   },
+   "extra": {
+    "instituicao": "Art Institute of Chicago",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "estado_hist": "Países Baixos",
+    "governante": "Guilhermina"
+   }
+  },
+  {
+   "id": "seed_met_437532",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1635"
+   },
+   "extra": {
+    "instituicao": "The Metropolitan Museum of Art",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "momento_id": "barroco-flamengo",
+    "estado_hist": "Flandres"
+   }
+  },
+  {
+   "id": "seed_met_435752",
+   "ala": "familiar",
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
+   },
+   "extra": {
+    "instituicao": "The Metropolitan Museum of Art",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "estado_hist": "França",
+    "governante": "Terceira República"
+   }
+  },
+  {
+   "id": "commons_8265470",
+   "ala": "familiar",
+   "ficha": {
+    "date": "c. 1760–1762"
+   },
+   "extra": {
+    "momento_id": "inglaterra-georgiana",
+    "estado_hist": "Inglaterra",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_436675",
+   "ala": "familiar",
+   "ficha": {
+    "date": "c. 1662–1665"
+   },
+   "extra": {
+    "momento_id": "seculo-de-ouro-holandes",
+    "estado_hist": "Países Baixos",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_437703",
+   "ala": "familiar",
+   "ficha": {
+    "date": "c. 1643"
+   },
+   "extra": {
+    "momento_id": "seculo-de-ouro-holandes",
+    "estado_hist": "Países Baixos",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_16554",
+   "ala": "familiar",
+   "extra": {
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "estado_hist": "França",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "seed_met_437071",
+   "ala": "familiar",
+   "extra": {
+    "momento_id": "seculo-de-ouro-holandes",
+    "estado_hist": "Países Baixos",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
   }
  ],
  "salas": [
@@ -6465,6 +6386,7 @@
     "europeana_90402_SK_A_4850",
     "commons_70742954",
     "europeana_90402_SK_A_365",
+    "seed_met_437532",
     "europeana_90402_SK_A_81",
     "europeana_90402_SK_A_873",
     "commons_11918890",
@@ -6475,8 +6397,7 @@
     "europeana_90402_SK_A_90",
     "gap_Q47500593",
     "europeana_90402_SK_A_2416",
-    "europeana_90402_SK_A_842",
-    "europeana_90402_SK_A_861"
+    "europeana_90402_SK_A_842"
    ],
    "aberta": false
   },
@@ -6484,12 +6405,12 @@
    "n": 6,
    "zona": "arco",
    "obras": [
+    "europeana_90402_SK_A_861",
     "europeana_90402_SK_A_2696",
     "europeana_90402_SK_A_1972",
     "europeana_90402_SK_A_163",
     "commons_129476051",
     "curated_met_met_436678",
-    "commons_familiar_aHR0cHM6Ly91cGxvYWQu",
     "europeana_90402_SK_A_4034",
     "commons_11875625",
     "europeana_90402_SK_A_4824",
@@ -6499,9 +6420,9 @@
     "commons_164566341",
     "europeana_90402_SK_A_324",
     "seed_aic_75393",
+    "seed_met_11274",
     "europeana_90402_SK_A_4127",
-    "cleveland_109245",
-    "europeana_90402_SK_C_1475"
+    "cleveland_109245"
    ],
    "aberta": false
   },
@@ -6509,6 +6430,7 @@
    "n": 7,
    "zona": "arco",
    "obras": [
+    "europeana_90402_SK_C_1475",
     "cleveland_543981",
     "europeana_90402_SK_A_1587",
     "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_31869",
@@ -6525,8 +6447,7 @@
     "met_11621",
     "met_11777",
     "commons_19641151",
-    "curated_met_met_438815",
-    "cleveland_148963"
+    "curated_met_met_438815"
    ],
    "aberta": false
   },
@@ -6534,9 +6455,11 @@
    "n": 8,
    "zona": "arco",
    "obras": [
+    "cleveland_148963",
     "aic_27987",
     "aic_497",
     "europeana_90402_SK_C_117",
+    "seed_met_437071",
     "commons_17430300",
     "commons_83917295",
     "europeana_90402_SK_C_116",
@@ -6548,10 +6471,8 @@
     "commons_36173169",
     "commons_22195929",
     "commons_8962978",
-    "commons_151320",
-    "wikidata_Q18683366",
-    "commons_153570",
-    "gap_Q28802793"
+    "seed_met_435752",
+    "commons_151320"
    ],
    "aberta": false
   },
@@ -6559,6 +6480,9 @@
    "n": 9,
    "zona": "arco",
    "obras": [
+    "wikidata_Q18683366",
+    "commons_153570",
+    "gap_Q28802793",
     "gap_Q20634705",
     "gap_Q50887823",
     "commons_122453305",
@@ -6570,13 +6494,10 @@
     "commons_20218080",
     "commons_159073",
     "wikidata_Q18017768",
+    "europeana_1269_mnha11623",
     "commons_91969142",
     "europeana_90402_SK_C_1191",
-    "commons_9459270",
-    "aic_21934",
-    "curated_met_met_437956",
-    "seed_met_436806",
-    "europeana_90402_SK_A_89"
+    "commons_9459270"
    ],
    "aberta": false
   },
@@ -6609,6 +6530,11 @@
    "n": 11,
    "zona": "arco",
    "obras": [
+    "aic_21934",
+    "curated_met_met_437956",
+    "seed_met_436806",
+    "seed_met_437703",
+    "europeana_90402_SK_A_89",
     "commons_10237851",
     "europeana_90402_SK_A_3127",
     "seed_met_436934",
@@ -6621,12 +6547,7 @@
     "commons_46277894",
     "commons_67360875",
     "cleveland_150045",
-    "commons_98225540",
-    "commons_17454656",
-    "cleveland_173167",
-    "aic_14647",
-    "met_10468",
-    "commons_126064744"
+    "commons_98225540"
    ],
    "aberta": false
   },
@@ -6634,24 +6555,24 @@
    "n": 12,
    "zona": "arco",
    "obras": [
+    "commons_17454656",
+    "cleveland_173167",
+    "aic_14647",
+    "met_10468",
+    "commons_126064744",
     "commons_12140140",
     "curated_met_met_435714",
     "seed_met_437073",
     "europeana_2021012__0EFCFEC64180C951DAF2D6649ECCE026",
     "commons_76554470",
+    "commons_8265470",
     "aic_133859",
     "commons_132957039",
     "europeana_90402_SK_A_690",
     "cleveland_166508",
     "europeana_90402_SK_C_179",
     "europeana_90402_SK_C_291",
-    "commons_2044891",
-    "seed_met_459086",
-    "commons_115610003",
-    "seed_aic_81512",
-    "cleveland_148967",
-    "gap_21908845",
-    "cleveland_173242"
+    "commons_2044891"
    ],
    "aberta": false
   },
@@ -6659,6 +6580,12 @@
    "n": 13,
    "zona": "arco",
    "obras": [
+    "seed_met_459086",
+    "commons_115610003",
+    "seed_aic_81512",
+    "cleveland_148967",
+    "gap_21908845",
+    "cleveland_173242",
     "met_11583",
     "commons_18368917",
     "commons_115770408",
@@ -6666,17 +6593,11 @@
     "commons_112532256",
     "pin_Q19860098",
     "commons_144774577",
+    "europeana_1269_mnha10012",
     "europeana_90402_SK_A_4822",
     "gap_21879257",
     "europeana_90402_SK_C_140",
-    "gap_Q21527202",
-    "seed_met_435717",
-    "commons_117915296",
-    "seed_met_435772",
-    "seed_met_437880",
-    "seed_met_437218",
-    "aic_561",
-    "aic_512"
+    "gap_Q21527202"
    ],
    "aberta": false
   },
@@ -6684,6 +6605,14 @@
    "n": 14,
    "zona": "arco",
    "obras": [
+    "seed_met_435717",
+    "commons_117915296",
+    "seed_met_435772",
+    "seed_met_436675",
+    "seed_met_437880",
+    "seed_met_437218",
+    "aic_561",
+    "aic_512",
     "commons_45172875",
     "seed_met_437088",
     "gap_Q28797280",
@@ -6693,15 +6622,7 @@
     "gap_Q11861277",
     "commons_1157817",
     "wikidata_Q3929306",
-    "cleveland_92951",
-    "europeana_90402_SK_A_3179",
-    "met_13183",
-    "commons_164598966",
-    "gap_Q28806076",
-    "commons_142081936",
-    "commons_153743",
-    "seed_met_459112",
-    "mnba_Q60324210"
+    "cleveland_92951"
    ],
    "aberta": false
   },
@@ -6709,6 +6630,14 @@
    "n": 15,
    "zona": "arco",
    "obras": [
+    "europeana_90402_SK_A_3179",
+    "met_13183",
+    "commons_164598966",
+    "gap_Q28806076",
+    "commons_142081936",
+    "commons_153743",
+    "seed_met_459112",
+    "mnba_Q60324210",
     "commons_150574585",
     "commons_8542815",
     "commons_186860551",
@@ -6718,15 +6647,7 @@
     "commons_51669414",
     "commons_27156693",
     "commons_34199432",
-    "europeana_2021012__0F102854CF29842F07B671B49F8D524C",
-    "commons_25299147",
-    "commons_115770126",
-    "commons_164765309",
-    "cleveland_80329",
-    "gap_Q28810677",
-    "commons_1885136",
-    "commons_147781304",
-    "pin_Q140198230"
+    "europeana_2021012__0F102854CF29842F07B671B49F8D524C"
    ],
    "aberta": false
   },
@@ -6759,6 +6680,15 @@
    "n": 17,
    "zona": "arco",
    "obras": [
+    "commons_25299147",
+    "commons_115770126",
+    "commons_164765309",
+    "cleveland_80329",
+    "seed_aic_65847",
+    "gap_Q28810677",
+    "commons_1885136",
+    "commons_147781304",
+    "pin_Q140198230",
     "commons_2824384",
     "seed_met_437747",
     "curated_met_met_437749",
@@ -6767,16 +6697,7 @@
     "seed_met_435718",
     "europeana_90402_SK_A_4039",
     "europeana_90402_SK_C_152",
-    "gap_Q969367",
-    "seed_aic_16539",
-    "commons_15416926",
-    "aic_49068",
-    "commons_174417007",
-    "cleveland_159309",
-    "commons_26458223",
-    "commons_15384476",
-    "cleveland_97137",
-    "europeana_90402_SK_C_576"
+    "gap_Q969367"
    ],
    "aberta": false
   },
@@ -6784,6 +6705,16 @@
    "n": 18,
    "zona": "arco",
    "obras": [
+    "seed_aic_16539",
+    "commons_15416926",
+    "aic_49068",
+    "commons_174417007",
+    "cleveland_159309",
+    "commons_26458223",
+    "europeana_1269_mnha109801",
+    "commons_15384476",
+    "cleveland_97137",
+    "europeana_90402_SK_C_576",
     "seed_met_437748",
     "met_10612",
     "gap_Q6046671",
@@ -6791,6 +6722,15 @@
     "commons_68482797",
     "commons_14688814",
     "aic_39954",
+    "aic_16554"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 19,
+   "zona": "arco",
+   "obras": [
+    "wikidata_Q13451237",
     "wikidata_Q125506467",
     "cleveland_150083",
     "gap_Q117311796",
@@ -6801,20 +6741,24 @@
     "gap_Q20392210",
     "europeana_90402_SK_A_3618",
     "aic_154235",
-    "gap_Q20442581"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 19,
-   "zona": "arco",
-   "obras": [
+    "gap_Q20442581",
     "gap_Q17073398",
     "cleveland_150721",
     "commons_39375485",
     "met_10066",
     "commons_53807202",
+    "europeana_15508_https___id_kulturpool_at_6bb79858_9de8_46c3_98b2_00412233c549_cho"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 20,
+   "zona": "arco",
+   "obras": [
+    "europeana_1269_mnha11422",
     "wikidata_Q30842984",
+    "europeana_208_libvar_PHOTO_102713",
+    "europeana_208_libvar_PHOTO_102751",
     "gap_Q28798077",
     "commons_153415926",
     "commons_88808325",
