@@ -1,13 +1,13 @@
 {
- "versao": "perspectiva-2026-12-22",
+ "versao": "perspectiva-2026-12-22b",
  "ala": "perspectiva",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
   "perspectiva (arquivar)": 115,
-  "perspectiva": 136,
+  "perspectiva": 160,
   "povo": 8,
-  "perspectiva (só busca)": 8,
+  "perspectiva (só busca)": 11,
   "lugares": 8,
   "retratos": 9,
   "historico": 2,
@@ -49,9 +49,9 @@
   {
    "id": "era-de-ouro-dinamarquesa",
    "nome": "Era de Ouro dinamarquesa",
-   "estado": "Dinamarca",
    "ano_ini": 1800,
-   "ano_fim": 1850
+   "ano_fim": 1850,
+   "estado": "Dinamarca"
   },
   {
    "id": "espanha-do-sec-xix",
@@ -63,9 +63,9 @@
   {
    "id": "finlandia-independente",
    "nome": "Finlândia independente",
-   "estado": "Finlândia",
    "ano_ini": 1917,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Finlândia"
   },
   {
    "id": "franca-do-iluminismo",
@@ -77,9 +77,9 @@
   {
    "id": "franca-entre-guerras",
    "nome": "França entre guerras",
-   "estado": "França",
    "ano_ini": 1914,
-   "ano_fim": 1950
+   "ano_fim": 1950,
+   "estado": "França"
   },
   {
    "id": "grand-siecle",
@@ -98,9 +98,9 @@
   {
    "id": "hungria-sec-xix",
    "nome": "Hungria, séc. XIX",
-   "estado": "Hungria",
    "ano_ini": 1801,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Hungria"
   },
   {
    "id": "hungria-sec-xx",
@@ -119,9 +119,9 @@
   {
    "id": "inglaterra-stuart",
    "nome": "Inglaterra Stuart",
-   "estado": "Inglaterra",
    "ano_ini": 1603,
-   "ano_fim": 1713
+   "ano_fim": 1713,
+   "estado": "Inglaterra"
   },
   {
    "id": "inicio-da-republica-americana",
@@ -147,16 +147,16 @@
   {
    "id": "letonia-sec-xx",
    "nome": "Letônia, séc. XX",
-   "estado": "Letônia",
    "ano_ini": 1901,
-   "ano_fim": 2000
+   "ano_fim": 2000,
+   "estado": "Letônia"
   },
   {
    "id": "polonia-sec-xx",
    "nome": "Polônia, séc. XX",
-   "estado": "Polônia",
    "ano_ini": 1900,
-   "ano_fim": 2000
+   "ano_fim": 2000,
+   "estado": "Polônia"
   },
   {
    "id": "primeira-republica",
@@ -175,9 +175,9 @@
   {
    "id": "reino-dos-paises-baixos-sec-xix",
    "nome": "Reino dos Países Baixos (séc. XIX)",
-   "estado": "Países Baixos",
    "ano_ini": 1814,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Países Baixos"
   },
   {
    "id": "renascimento-italiano",
@@ -210,9 +210,9 @@
   {
    "id": "revolucao-e-imperio",
    "nome": "Revolução e Império",
-   "estado": "França",
    "ano_ini": 1789,
-   "ano_fim": 1815
+   "ano_fim": 1815,
+   "estado": "França"
   },
   {
    "id": "russia-imperial",
@@ -245,9 +245,9 @@
   {
    "id": "tchequia-sec-xx",
    "nome": "Tchéquia, séc. XX",
-   "estado": "Tchéquia",
    "ano_ini": 1901,
-   "ano_fim": 2000
+   "ano_fim": 2000,
+   "estado": "Tchéquia"
   },
   {
    "id": "terceira-republica-e-belle-epoque",
@@ -3584,6 +3584,426 @@
    "de": [
     "cidades"
    ]
+  },
+  {
+   "id": "commons_143472132",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Girl with a Mandolin"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_181158554",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_143285128",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_143730369",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Dances at the Spring"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_143750280",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Chanson nègre I"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_143750273",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Chanson nègre II"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "gap_Q18687773",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Still Life before an Open Window, Place Ravignan"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Arte de Filadélfia"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_13278718",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_11230053",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_19977688",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "gap_Q28798204",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Man Standing at a Window"
+   },
+   "extra": {
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xx",
+    "governante": "Áustria-Hungria — Carlos I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional Húngara"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_106463474",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ],
+   "so_busca": true
+  },
+  {
+   "id": "commons_143472429",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Utěšitel"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ],
+   "so_busca": true
+  },
+  {
+   "id": "commons_143472047",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Žena v křesle s knihou"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ],
+   "so_busca": true
+  },
+  {
+   "id": "commons_136527767",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Stillleben"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_164171170",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_146112161",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "gap_29823839",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Real Academia de Bellas Artes de San Fernando"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_12787831",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Nature morte"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_98033965",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_25122278",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Playing cards and sifon"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_38556919",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_164172442",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "cleveland_164630",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_38418936",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_8569499",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_38487966",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Visioni simultanee"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
   }
  ],
  "salas": [
@@ -3700,15 +4120,15 @@
     "commons_152008004",
     "commons_191475058",
     "commons_79445856",
-    "commons_166485733",
+    "commons_38487966",
     "commons_51234197",
-    "commons_124797633",
+    "commons_143730369",
     "commons_191193730",
-    "commons_16082477",
+    "commons_124797633",
     "commons_37161154",
+    "commons_16082477",
     "commons_181529478",
-    "commons_14960438",
-    "commons_21909200"
+    "commons_191572864"
    ],
    "aberta": false
   },
@@ -3741,24 +4161,23 @@
    "n": 7,
    "zona": "arco",
    "obras": [
-    "commons_54661744",
-    "commons_191386532",
-    "commons_191572864",
-    "commons_79445565",
-    "commons_191798429",
-    "commons_146280625",
-    "commons_2755948",
-    "commons_147921",
-    "commons_51228526",
+    "commons_166485733",
+    "gap_29823839",
+    "commons_98033965",
+    "commons_19977688",
     "commons_12684305",
-    "commons_1511928",
-    "commons_79446127",
-    "commons_191795852",
-    "commons_23504003",
-    "commons_23504010",
-    "commons_40268882",
-    "commons_15690503",
-    "commons_120818146"
+    "commons_164172442",
+    "commons_21909786",
+    "commons_13278718",
+    "commons_12787831",
+    "commons_38556919",
+    "commons_146112161",
+    "commons_136527767",
+    "commons_11230053",
+    "commons_164171170",
+    "commons_25122278",
+    "gap_Q18687773",
+    "commons_21909200"
    ],
    "aberta": false
   },
@@ -3766,31 +4185,52 @@
    "n": 8,
    "zona": "arco",
    "obras": [
+    "commons_54661744",
+    "commons_14960438",
+    "commons_38418936",
+    "commons_143285128",
+    "commons_191386532",
+    "commons_143472132",
+    "commons_79445565",
+    "commons_146280625",
+    "commons_2755948",
+    "commons_191798429",
+    "commons_51228526",
+    "commons_8569499",
+    "commons_143750280",
+    "commons_1511928",
+    "commons_23504003",
+    "commons_79446127",
+    "commons_23504010",
+    "commons_181158554"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 9,
+   "zona": "arco",
+   "obras": [
+    "commons_40268882",
     "commons_106321179",
+    "commons_191795852",
+    "commons_15690503",
+    "commons_120818146",
+    "gap_Q28798204",
     "commons_155651115",
+    "cleveland_164630",
     "commons_22998012",
     "commons_14527839",
-    "commons_21909786",
+    "commons_143750273",
+    "commons_147921",
     "commons_18218184",
     "commons_79446128",
-    "commons_166281347",
+    "commons_3982399",
     "commons_4176355",
-    "commons_3982399"
+    "commons_166281347"
    ],
    "aberta": true
   }
  ],
  "aguardando_sala": [],
- "pendencias_outras_alas": [
-  {
-   "ala": "arquitetura",
-   "obra": "seed_met_437244",
-   "nota": "mesma pintura que curated_met_met_437244 (Ancient Rome), que fica em Perspectiva; ao curar Arquitetura, arquivar esta cópia ou trocar pela melhor"
-  },
-  {
-   "ala": "arquitetura",
-   "obra": "curated_met_aic_57051",
-   "nota": "mesma pintura que aic_57051 (The Fountains), que fica em Perspectiva; ao curar Arquitetura, arquivar esta cópia ou trocar pela melhor"
-  }
- ]
+ "pendencias_outras_alas": []
 }

@@ -1,0 +1,1032 @@
+{
+ "versao": "cidades-2026-12-22",
+ "ala": "cidades",
+ "politica": "fixa",
+ "gerado_em": "2026-12-22",
+ "resumo": {
+  "cidades": 35,
+  "cidades (arquivar)": 18,
+  "retratos": 1,
+  "perspectiva": 11,
+  "cidades (só busca)": 3,
+  "fase": 3
+ },
+ "momentos": [
+  {
+   "id": "argentina-radical",
+   "nome": "Argentina radical",
+   "estado": "Argentina",
+   "ano_ini": 1916,
+   "ano_fim": 1930
+  },
+  {
+   "id": "belgica-entre-guerras",
+   "nome": "Bélgica entre guerras",
+   "estado": "Bélgica",
+   "ano_ini": 1910,
+   "ano_fim": 1939
+  },
+  {
+   "id": "era-progressista-e-entreguerras",
+   "nome": "Era Progressista e entreguerras",
+   "estado": "EUA",
+   "ano_ini": 1900,
+   "ano_fim": 1941
+  },
+  {
+   "id": "franca-do-renascimento",
+   "nome": "França do Renascimento",
+   "estado": "França",
+   "ano_ini": 1450,
+   "ano_fim": 1588
+  },
+  {
+   "id": "franca-entre-guerras",
+   "nome": "França entre guerras",
+   "ano_ini": 1914,
+   "ano_fim": 1950,
+   "estado": "França"
+  },
+  {
+   "id": "hungria-sec-xx",
+   "nome": "Hungria, séc. XX",
+   "estado": "Hungria",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "imperio-alemao",
+   "nome": "Império alemão",
+   "ano_ini": 1871,
+   "ano_fim": 1917,
+   "estado": "Alemanha/Áustria"
+  },
+  {
+   "id": "letonia-sec-xx",
+   "nome": "Letônia, séc. XX",
+   "ano_ini": 1901,
+   "ano_fim": 2000,
+   "estado": "Letônia"
+  },
+  {
+   "id": "noruega-na-uniao-sueca",
+   "nome": "Noruega na união sueca",
+   "ano_ini": 1814,
+   "ano_fim": 1904,
+   "estado": "Noruega"
+  },
+  {
+   "id": "paises-baixos-no-sec-xx",
+   "nome": "Países Baixos no séc. XX",
+   "estado": "Países Baixos",
+   "ano_ini": 1901,
+   "ano_fim": 1950
+  },
+  {
+   "id": "republica-de-weimar-e-depois",
+   "nome": "República de Weimar e depois",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1918,
+   "ano_fim": 1945
+  },
+  {
+   "id": "russia-imperial",
+   "nome": "Rússia imperial",
+   "estado": "Rússia",
+   "ano_ini": 1700,
+   "ano_fim": 1916
+  },
+  {
+   "id": "russia-sovietica",
+   "nome": "Rússia soviética",
+   "ano_ini": 1917,
+   "ano_fim": 1991,
+   "estado": "Rússia"
+  },
+  {
+   "id": "suecia-do-sec-xix",
+   "nome": "Suécia do séc. XIX",
+   "estado": "Suécia",
+   "ano_ini": 1810,
+   "ano_fim": 1900
+  },
+  {
+   "id": "tchequia-sec-xx",
+   "nome": "Tchéquia, séc. XX",
+   "ano_ini": 1901,
+   "ano_fim": 2000,
+   "estado": "Tchéquia"
+  },
+  {
+   "id": "terceira-republica-e-belle-epoque",
+   "nome": "Terceira República e Belle Époque",
+   "estado": "França",
+   "ano_ini": 1870,
+   "ano_fim": 1913
+  }
+ ],
+ "obras": [
+  {
+   "id": "commons_5624681",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_99653",
+   "ala": "cidades",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
+  },
+  {
+   "id": "commons_8289209",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_8289462",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_8424017",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_435945",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-renascimento",
+    "governante": "Francisco I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_435952",
+   "ala": "cidades",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
+  },
+  {
+   "id": "commons_37795333",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthalle Bremen"
+   }
+  },
+  {
+   "id": "commons_99960666",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_21567327",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Kardinal und Nonne"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_96056613",
+   "ala": "cidades",
+   "arquivar": "não é a obra: página de jornal, revista ou livro",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_143472132",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Girl with a Mandolin"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q24063091",
+   "ala": "cidades",
+   "ficha": {
+    "title": "The Flame I"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   }
+  },
+  {
+   "id": "commons_8281463",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_164314",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar II",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/2005.4/2005.4_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/2005.4/2005.4_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×1803"
+   }
+  },
+  {
+   "id": "commons_181158554",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_51217828",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_181158554; fica a de imagem maior)",
+   "ficha": {
+    "title": "The City"
+   }
+  },
+  {
+   "id": "commons_143609848",
+   "ala": "cidades",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Quarta República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143285128",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_37269757",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Caoutchouc",
+    "date": "c. 1909"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143730369",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Dances at the Spring"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143750280",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Chanson nègre I"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143750273",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Chanson nègre II"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143730368",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Edtaonisl"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143730364",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Udnie (jeune fille américaine, danse)"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143796552",
+   "ala": "fase",
+   "ficha": {
+    "title": "Woman with a Dog"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143730409",
+   "ala": "fase",
+   "ficha": {
+    "title": "Seins"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143796553",
+   "ala": "cidades",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_143882763",
+   "ala": "fase",
+   "ficha": {
+    "title": "Au théâtre"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_126136243",
+   "ala": "cidades",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Bélgica",
+    "momento_id": "belgica-entre-guerras",
+    "governante": "Alberto I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_12791955",
+   "ala": "cidades",
+   "ficha": {
+    "artist": "Fritz Fuhrken"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_1417_https___archief_nl_id_foto_af58a6bc_d0b4_102d_bcf8_003048976d84",
+   "ala": "cidades",
+   "arquivar": "não é a obra: ficha de arquivo, sem imagem da obra",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_69698843",
+   "ala": "cidades",
+   "arquivar": "não é a obra: página de jornal, revista ou livro",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "gap_Q28808869",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Ladies at the Seaside"
+   },
+   "extra": {
+    "estado_hist": "Letônia",
+    "momento_id": "letonia-sec-xx",
+    "governante": "Letônia independente",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Arte Letã"
+   }
+  },
+  {
+   "id": "commons_158523108",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura já em Cores, sala 5 (wikidata_Q94652093)",
+   "ficha": {
+    "title": "Idylle",
+    "artist": "Francis Picabia",
+    "date": ""
+   }
+  },
+  {
+   "id": "met_488108",
+   "ala": "cidades",
+   "arquivar": "fora da regra de domínio público: Josef Presser morreu em 1967; entra em domínio público em 2038"
+  },
+  {
+   "id": "gap_Q18687773",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Still Life before an Open Window, Place Ravignan"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Arte de Filadélfia"
+   }
+  },
+  {
+   "id": "commons_13278718",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_19977793",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_13278718; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_11230053",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_19977688",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_13358110",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_19977688; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_13358128",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura já em Objetos, sala 5 (commons_19977851)"
+  },
+  {
+   "id": "commons_16832688",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Caacupé",
+    "artist": "Andrés Campos Cervera (Julián de la Herrería)"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-radical",
+    "governante": "Hipólito Yrigoyen",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_cidades_aHR0cHM6Ly91cGxvYWQu",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Untitled (First Abstract Watercolor)",
+    "artist": "Vasily Kandinsky",
+    "date": "1910"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q50701137",
+   "ala": "cidades",
+   "ficha": {
+    "title": "House under construction"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional da Austrália"
+   }
+  },
+  {
+   "id": "commons_75626359",
+   "ala": "cidades",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "gap_Q28798204",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Man Standing at a Window"
+   },
+   "extra": {
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xx",
+    "governante": "Áustria-Hungria — Carlos I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional Húngara"
+   }
+  },
+  {
+   "id": "seed_aic_65937",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 47 (aic_65937)",
+   "ficha": {
+    "artist": "Marsden Hartley"
+   }
+  },
+  {
+   "id": "curated_met_aic_65916",
+   "ala": "cidades",
+   "ficha": {
+    "artist": "Marsden Hartley"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/173ec65a-bc7e-067c-fed1-1677bf5f26a9/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/173ec65a-bc7e-067c-fed1-1677bf5f26a9/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1697"
+   }
+  },
+  {
+   "id": "seed_aic_65916",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (curated_met_aic_65916; fica a de imagem maior)"
+  },
+  {
+   "id": "seed_aic_65920",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/f534bce3-4746-cba6-6c46-c37a7c9199fb/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/f534bce3-4746-cba6-6c46-c37a7c9199fb/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "843×1014"
+   }
+  },
+  {
+   "id": "seed_aic_65925",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 33 (aic_65925)"
+  },
+  {
+   "id": "commons_108167234",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Winternacht (Erinnerung an Georg Trakl)"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_7105510",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_65821",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/254c654f-354a-0f4f-28b5-8eb01a02e95c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/254c654f-354a-0f4f-28b5-8eb01a02e95c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1739"
+   }
+  },
+  {
+   "id": "cleveland_143278",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3352×3400"
+   }
+  },
+  {
+   "id": "seed_aic_144467",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura já em Luz do Sol (aic_144467)"
+  },
+  {
+   "id": "curated_met_aic_109819",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_109819; fica a de imagem maior)"
+  },
+  {
+   "id": "aic_109819",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1686"
+   }
+  },
+  {
+   "id": "seed_aic_109819",
+   "ala": "cidades",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_109819; fica a de imagem maior)"
+  },
+  {
+   "id": "aic_8991",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1693"
+   }
+  },
+  {
+   "id": "aic_8980",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1328"
+   }
+  },
+  {
+   "id": "aic_8983",
+   "ala": "cidades",
+   "ficha": {
+    "date": "1911"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1238"
+   }
+  },
+  {
+   "id": "commons_143752777",
+   "ala": "cidades",
+   "ficha": {
+    "artist": "Francis Picabia"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_83345899",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_37619014",
+   "ala": "cidades",
+   "ficha": {
+    "artist": "Vasily Kandinsky"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q3693176",
+   "ala": "cidades",
+   "ficha": {
+    "title": "Points",
+    "artist": "Vasily Kandinsky"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-sovietica",
+    "governante": "Revolução e URSS",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Ohara Museum of Art"
+   }
+  },
+  {
+   "id": "commons_155912",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_85174252",
+   "ala": "cidades",
+   "ficha": {
+    "title": "New York City (B300)"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  },
+  {
+   "id": "commons_79446122",
+   "ala": "cidades",
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "fase"
+   ]
+  }
+ ],
+ "salas": [
+  {
+   "n": 1,
+   "zona": "abertura",
+   "obras": [
+    "curated_met_aic_65916",
+    "commons_143730368",
+    "commons_21567327",
+    "aic_8991",
+    "gap_Q50701137",
+    "gap_Q24063091",
+    "commons_143730364",
+    "commons_8281463",
+    "commons_37269757",
+    "commons_99960666",
+    "gap_Q28808869",
+    "commons_cidades_aHR0cHM6Ly91cGxvYWQu",
+    "cleveland_143278",
+    "aic_109819",
+    "commons_37619014",
+    "commons_8289209",
+    "commons_37795333",
+    "commons_85174252"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 2,
+   "zona": "arco",
+   "obras": [
+    "cleveland_164314",
+    "commons_8424017",
+    "aic_8980",
+    "commons_155912",
+    "commons_5624681",
+    "commons_108167234",
+    "commons_83345899",
+    "commons_12791955",
+    "commons_16832688",
+    "commons_8289462",
+    "commons_7105510",
+    "aic_8983",
+    "commons_143752777",
+    "commons_79446122",
+    "seed_aic_65920",
+    "gap_Q3693176",
+    "seed_aic_65821"
+   ],
+   "aberta": true
+  }
+ ],
+ "aguardando_sala": [],
+ "pendencias_outras_alas": []
+}
