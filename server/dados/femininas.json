@@ -1,16 +1,12 @@
 {
- "versao": "femininas-2026-12-22",
+ "versao": "femininas-2026-12-23",
  "ala": "femininas",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "femininas": 342,
+  "femininas": 344,
   "femininas (arquivar)": 70,
-  "femininas (só busca)": 76,
-  "historico": 2,
-  "lugares": 1,
-  "retratos": 1,
-  "povo": 1
+  "femininas (só busca)": 74
  },
  "momentos": [
   {
@@ -402,6 +398,9 @@
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP161657.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP161657.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "date": "c. 1787"
    }
   },
   {
@@ -421,9 +420,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320103.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP320103.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_436840.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2113×3000"
    }
   },
   {
@@ -438,8 +437,11 @@
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
     "governante": "Napoleão Bonaparte",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -458,14 +460,16 @@
    "id": "commons_175641456",
    "ala": "femininas",
    "ficha": {
-    "title": "Portrait of Fanny Pixérécourt"
+    "title": "Portrait of Fanny Pixérécourt",
+    "museum": "Musée des Beaux-Arts de Nancy, França"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
     "governante": "Carlos X",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée des Beaux-Arts de Nancy"
    }
   },
   {
@@ -489,8 +493,12 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Museum of Modern Art"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA"
    }
   },
   {
@@ -526,14 +534,15 @@
    "ala": "femininas",
    "ficha": {
     "title": "Dynamique des couleurs",
-    "artist": "Aleksandra Ekster"
+    "artist": "Aleksandra Ekster",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -551,14 +560,17 @@
    "id": "commons_182428902",
    "ala": "femininas",
    "ficha": {
-    "date": ""
+    "date": "",
+    "museum": "Smithsonian American Art Museum, Washington, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "William McKinley",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Smithsonian American Art Museum",
+    "inst_acc": "1951.14.7"
    }
   },
   {
@@ -621,12 +633,17 @@
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP169403.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP169403.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1776"
    }
   },
   {
@@ -640,9 +657,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-17370-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-17370-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_726543.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2523×3000"
    }
   },
   {
@@ -697,9 +714,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP169392.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP169392.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_436809.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2180"
    }
   },
   {
@@ -737,20 +754,26 @@
     "governante": "República de Weimar",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_63317002.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "965×762"
    }
   },
   {
    "id": "commons_17352701",
    "ala": "femininas",
    "ficha": {
-    "title": "Dünenlandschaft"
+    "title": "Dünenlandschaft",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "republica-de-weimar-e-depois",
     "governante": "República de Weimar",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -873,6 +896,9 @@
     "governante": "James Monroe",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1818"
    }
   },
   {
@@ -918,8 +944,11 @@
     "estado_hist": "Flandres",
     "momento_id": "barroco-flamengo",
     "governante": "Filipe IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -989,7 +1018,8 @@
    "id": "aic_20802",
    "ala": "femininas",
    "ficha": {
-    "artist": "Anne Mee"
+    "artist": "Anne Mee",
+    "date": "c. 1800–1810"
    },
    "extra": {
     "estado_hist": "Inglaterra",
@@ -1009,14 +1039,17 @@
    "id": "commons_91893706",
    "ala": "femininas",
    "ficha": {
-    "title": "A Vase of Flowers"
+    "title": "A Vase of Flowers",
+    "museum": "Fitzwilliam Museum, Cambridge, Reino Unido"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XVI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fitzwilliam Museum",
+    "inst_acc": "PD.46-1975"
    }
   },
   {
@@ -1045,14 +1078,16 @@
    "id": "commons_64077548",
    "ala": "femininas",
    "ficha": {
-    "date": ""
+    "date": "",
+    "museum": "Nationalmuseum, Estocolmo, Suécia"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XVI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum"
    }
   },
   {
@@ -1114,6 +1149,9 @@
     "governante": "Martin Van Buren",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1837"
    }
   },
   {
@@ -1122,8 +1160,12 @@
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Cattedrale di Pozzuoli"
+   },
+   "ficha": {
+    "museum": "Catedral de Pozzuoli, Itália"
    }
   },
   {
@@ -1141,9 +1183,12 @@
     "instituicao": "Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-20748-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-20748-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "curated_met_met_436453.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2281"
+   },
+   "ficha": {
+    "date": "década de 1620"
    }
   },
   {
@@ -1157,8 +1202,13 @@
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Gallerie degli Uffizi"
+   },
+   "ficha": {
+    "museum": "Galeria Uffizi, Florença, Itália",
+    "date": "c. 1620"
    }
   },
   {
@@ -1167,8 +1217,13 @@
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo di Capodimonte"
+   },
+   "ficha": {
+    "museum": "Museo di Capodimonte, Nápoles, Itália",
+    "date": "c. 1612–1613"
    }
   },
   {
@@ -1203,8 +1258,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00173"
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -1214,8 +1274,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00225"
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -1225,8 +1290,16 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00233",
+    "nota_procedencia": {
+     "pt": "Pintado em 1914 a partir de uma fotografia."
+    }
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -1236,8 +1309,16 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00160",
+    "nota_procedencia": {
+     "pt": "Pintado em 1914 a partir de uma fotografia de cerca de 1870."
+    }
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega",
+    "medium": "óleo sobre tela"
    }
   },
   {
@@ -1247,8 +1328,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00172"
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -1263,7 +1349,8 @@
    "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_39290",
    "ala": "femininas",
    "ficha": {
-    "title": "John Panzio Tockson (c. 1838–1886), Karl XV:s kammarlakej"
+    "title": "John Panzio Tockson (c. 1838–1886), Karl XV:s kammarlakej",
+    "dimensions": "74 × 61 cm"
    },
    "extra": {
     "estado_hist": "Suécia",
@@ -1271,6 +1358,11 @@
     "governante": "Carlos XV",
     "cred": "Alta",
     "instituicao": "Nationalmuseum Sweden"
+   },
+   "imagem": {
+    "arquivo": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_39290.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "732×888"
    }
   },
   {
@@ -1299,6 +1391,15 @@
     "governante": "Rússia — Alexandre III",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "51 × 39,5 cm",
+    "medium": "tela"
+   },
+   "imagem": {
+    "arquivo": "europeana_2021012__084BEDFC89BA594257FD27E526B65EB5.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "921×1170"
    }
   },
   {
@@ -1318,14 +1419,15 @@
    "ala": "femininas",
    "ficha": {
     "title": "Beduine",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -1490,8 +1592,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Marmottan Monet"
+   },
+   "ficha": {
+    "museum": "Musée Marmottan Monet, Paris"
    }
   },
   {
@@ -1558,14 +1664,16 @@
    "id": "commons_53315080",
    "ala": "femininas",
    "ficha": {
-    "title": "The Sisters"
+    "title": "The Sisters",
+    "museum": "National Gallery of Art, Washington, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Art"
    }
   },
   {
@@ -1590,8 +1698,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -1638,8 +1750,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Marmottan Monet"
+   },
+   "ficha": {
+    "museum": "Musée Marmottan Monet, Paris"
    }
   },
   {
@@ -1725,6 +1841,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409761.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1660×1824"
    }
   },
   {
@@ -1770,6 +1891,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409800.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1654×1968"
    }
   },
   {
@@ -1791,8 +1917,13 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Nacional de Bellas Artes",
+    "inst_acc": "7408"
+   },
+   "ficha": {
+    "museum": "Museo Nacional de Bellas Artes, Buenos Aires, Argentina"
    }
   },
   {
@@ -1926,6 +2057,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409713.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1484×1992"
    }
   },
   {
@@ -2013,6 +2149,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409775.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1986×1586"
    }
   },
   {
@@ -2037,6 +2178,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409813.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1583×1992"
    }
   },
   {
@@ -2051,6 +2197,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409819.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1982×1492"
    }
   },
   {
@@ -2171,6 +2322,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_88409899.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1599×1992"
    }
   },
   {
@@ -2297,28 +2453,32 @@
    "id": "wikidata_Q63928685",
    "ala": "femininas",
    "ficha": {
-    "title": "Autoportrait"
+    "title": "Autoportrait",
+    "museum": "Musée Marmottan Monet, Paris"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Marmottan Monet"
    }
   },
   {
    "id": "wikidata_Q63928689",
    "ala": "femininas",
    "ficha": {
-    "title": "Bergère couchée"
+    "title": "Bergère couchée",
+    "museum": "Musée Marmottan Monet, Paris"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Marmottan Monet"
    }
   },
   {
@@ -2368,8 +2528,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -2391,8 +2555,12 @@
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Art"
+   },
+   "ficha": {
+    "museum": "National Gallery of Art, Washington, EUA"
    }
   },
   {
@@ -2402,8 +2570,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -2417,9 +2589,12 @@
     "instituicao": "Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1927.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1927.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "curated_met_met_438009.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2443"
+   },
+   "ficha": {
+    "date": "c. 1870"
    }
   },
   {
@@ -2434,8 +2609,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Thyssen-Bornemisza"
+   },
+   "ficha": {
+    "museum": "Museo Nacional Thyssen-Bornemisza, Madrid, Espanha"
    }
   },
   {
@@ -2510,8 +2689,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Tel Aviv Museum of Art"
+   },
+   "ficha": {
+    "museum": "Tel Aviv Museum of Art, Israel"
    }
   },
   {
@@ -2557,19 +2740,28 @@
     "governante": "Terceira República",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1883"
+   },
+   "imagem": {
+    "arquivo": "met_437159.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2474"
    }
   },
   {
    "id": "commons_114223677",
    "ala": "femininas",
    "ficha": {
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -2640,6 +2832,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1917.279/1917.279_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "2812×3400"
+   },
+   "ficha": {
+    "date": "década de 1850"
    }
   },
   {
@@ -2662,14 +2857,16 @@
    "id": "commons_8466827",
    "ala": "femininas",
    "ficha": {
-    "artist": "Catarina Ykens"
+    "artist": "Catarina Ykens",
+    "museum": "coleção particular (mercado de arte)",
+    "date": "século XVII"
    },
    "extra": {
     "estado_hist": "Flandres",
     "momento_id": "barroco-flamengo",
-    "governante": "Filipe IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "governante": "",
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -2679,8 +2876,12 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Woodrow Wilson",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Toledo Museum of Art"
+   },
+   "ficha": {
+    "museum": "Toledo Museum of Art, Ohio, EUA"
    }
   },
   {
@@ -2707,22 +2908,30 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Theodore Roosevelt",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "High Museum of Art"
+   },
+   "ficha": {
+    "museum": "High Museum of Art, Atlanta, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "40,6 × 50,8 cm",
+    "date": "c. 1905"
    }
   },
   {
    "id": "wikidata_Q20859841",
    "ala": "femininas",
    "ficha": {
-    "title": "Les derniers jours d'enfance"
+    "title": "Les derniers jours d'enfance",
+    "museum": "Pennsylvania Academy of the Fine Arts, Filadélfia, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Chester A. Arthur",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pennsylvania Academy of the Fine Arts"
    }
   },
   {
@@ -2732,8 +2941,12 @@
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Grover Cleveland",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Georgia Museum of Art"
+   },
+   "ficha": {
+    "museum": "Georgia Museum of Art, Athens, EUA"
    }
   },
   {
@@ -2743,8 +2956,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00009"
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -2754,8 +2972,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Oslo Museum",
+    "inst_acc": "OB.00245"
+   },
+   "ficha": {
+    "museum": "Oslo Museum, Noruega"
    }
   },
   {
@@ -2771,19 +2994,25 @@
     "momento_id": "barroco-flamengo",
     "governante": "Alberto e Isabel",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-19451-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-19451-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_827660.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2131×3000"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1612"
    }
   },
   {
    "id": "gap_Q138587549",
    "ala": "femininas",
    "ficha": {
-    "title": "Collins Street, evening"
+    "title": "Collins Street, evening",
+    "dimensions": "35,4 × 40,6 cm"
    },
    "extra": {
     "estado_hist": "Austrália",
@@ -2798,7 +3027,8 @@
    "id": "gap_Q138589084",
    "ala": "femininas",
    "ficha": {
-    "title": "Sandringham Beach"
+    "title": "Sandringham Beach",
+    "dimensions": "55,8 × 50,9 cm"
    },
    "extra": {
     "estado_hist": "Austrália",
@@ -2840,34 +3070,42 @@
     "governante": "Rússia — Alexandre III",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "144 × 115 cm",
+    "medium": "tela"
    }
   },
   {
    "id": "commons_181046539",
    "ala": "femininas",
    "ficha": {
-    "title": "Villefranche-sur-Mer"
+    "title": "Villefranche-sur-Mer",
+    "museum": "Art Gallery of New South Wales, Sydney, Austrália"
    },
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-eduardiana-e-sec-xx",
     "governante": "Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Gallery of New South Wales"
    }
   },
   {
    "id": "commons_181046278",
    "ala": "femininas",
    "ficha": {
-    "title": "London Bridge"
+    "title": "London Bridge",
+    "museum": "Castlemaine Art Museum, Austrália"
    },
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-eduardiana-e-sec-xx",
     "governante": "Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Castlemaine Art Museum"
    }
   },
   {
@@ -2929,7 +3167,8 @@
    "id": "gap_Q1827236",
    "ala": "femininas",
    "ficha": {
-    "artist": "Elin Danielson-Gambogi"
+    "artist": "Elin Danielson-Gambogi",
+    "date": "1900"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -2981,9 +3220,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320090.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP320090.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_437899.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2103×3000"
    }
   },
   {
@@ -3000,28 +3239,30 @@
     "instituicao": "Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320086.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP320086.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "curated_met_met_437900.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2308×3000"
    }
   },
   {
    "id": "seed_met_438132",
    "ala": "femininas",
    "ficha": {
-    "artist": "Élisabeth Louise Vigée Le Brun"
+    "artist": "Élisabeth Louise Vigée Le Brun",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XVI",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-26883-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-26883-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_438132.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2429×3000"
    }
   },
   {
@@ -3128,7 +3369,8 @@
    "id": "gap_Q965839",
    "ala": "femininas",
    "ficha": {
-    "artist": "Élisabeth Louise Vigée Le Brun"
+    "artist": "Élisabeth Louise Vigée Le Brun",
+    "date": "1787"
    },
    "extra": {
     "estado_hist": "França",
@@ -3137,21 +3379,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Galeria Nacional de Arte"
-   }
-  },
-  {
-   "id": "gap_98043142",
-   "ala": "historico",
-   "ficha": {
-    "title": "Providence Guides Cabral"
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Campos Sales",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca do Estado de São Paulo"
    }
   },
   {
@@ -3215,6 +3442,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Brooklyn Museum"
+   },
+   "imagem": {
+    "arquivo": "gap_Q28797698.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "732×2650"
    }
   },
   {
@@ -3230,6 +3462,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Brooklyn Museum"
+   },
+   "imagem": {
+    "arquivo": "gap_Q28797699.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "793×2819"
    }
   },
   {
@@ -3245,6 +3482,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Brooklyn Museum"
+   },
+   "imagem": {
+    "arquivo": "gap_Q28797701.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "729×2663"
    }
   },
   {
@@ -3260,6 +3502,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Brooklyn Museum"
+   },
+   "imagem": {
+    "arquivo": "gap_Q28797700.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "765×2769"
    }
   },
   {
@@ -3269,8 +3516,15 @@
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-eduardiana-e-sec-xx",
     "governante": "Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Walker Art Gallery",
+    "inst_acc": "WAG 1520"
+   },
+   "ficha": {
+    "museum": "Walker Art Gallery, Liverpool, Reino Unido",
+    "medium": "óleo sobre tela",
+    "dimensions": "83,9 × 99,8 cm",
+    "date": "1912"
    }
   },
   {
@@ -3289,14 +3543,15 @@
    "id": "commons_38153045",
    "ala": "femininas",
    "ficha": {
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Finlândia",
     "momento_id": "grao-ducado-da-finlandia",
     "governante": "Rússia — Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -3363,6 +3618,9 @@
     "governante": "Áustria-Hungria — Carlos I",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1921"
    }
   },
   {
@@ -3435,12 +3693,17 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-29208-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-29208-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_438115.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2330×3000"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1877–1878"
    }
   },
   {
@@ -3530,9 +3793,17 @@
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
-    "governante": "William McKinley",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "governante": "Woodrow Wilson",
+    "cred": "Alta",
+    "instituicao": "Maryland State Art Collection",
+    "inst_acc": "MSA SC 1545-1108",
+    "nota_procedencia": {
+     "pt": "Cópia feita em 1914 a partir do retrato de Charles Willson Peale."
+    }
+   },
+   "ficha": {
+    "museum": "Coleção de Arte do Estado de Maryland, Annapolis, EUA",
+    "date": "1914"
    }
   },
   {
@@ -3559,13 +3830,17 @@
    "id": "commons_91903566",
    "ala": "femininas",
    "ficha": {
-    "title": "Portrait of Zaga Christ"
+    "title": "Portrait of Zaga Christ",
+    "museum": "Allen Memorial Art Museum, Oberlin College, Ohio, EUA",
+    "medium": "aquarela e guache sobre pergaminho",
+    "dimensions": "5,7 × 4,8 cm"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Allen Memorial Art Museum",
+    "inst_acc": "2021.21"
    }
   },
   {
@@ -3650,6 +3925,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas-Artes da Suécia"
+   },
+   "imagem": {
+    "arquivo": "gap_Q10717397.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1242×979"
    }
   },
   {
@@ -3730,28 +4010,30 @@
    "id": "commons_45208969",
    "ala": "femininas",
    "ficha": {
-    "title": "Untitled"
+    "title": "Untitled",
+    "museum": "coleção particular"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Theodore Roosevelt",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público"
    }
   },
   {
    "id": "commons_45208962",
    "ala": "femininas",
    "ficha": {
-    "title": "Untitled"
+    "title": "Untitled",
+    "museum": "coleção particular"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Theodore Roosevelt",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público"
    }
   },
   {
@@ -3763,6 +4045,10 @@
     "governante": "Rússia — Alexandre III",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "24 × 31,2 cm",
+    "medium": "óleo sobre tela"
    }
   },
   {
@@ -3774,6 +4060,10 @@
     "governante": "Independência",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "51,5 × 40,5 cm",
+    "medium": "óleo"
    }
   },
   {
@@ -3795,7 +4085,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme II",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 42,5 cm"
    }
   },
   {
@@ -3805,8 +4102,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Russell-Cotes Art Gallery and Museum",
+    "inst_acc": "BORGM 00374"
+   },
+   "ficha": {
+    "museum": "Russell-Cotes Art Gallery and Museum, Bournemouth, Reino Unido",
+    "medium": "óleo sobre tela",
+    "dimensions": "148 × 92 cm"
    }
   },
   {
@@ -3817,7 +4120,14 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme II",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 52,5 cm"
    }
   },
   {
@@ -3905,8 +4215,13 @@
     "estado_hist": "Austrália",
     "momento_id": "australia-colonial",
     "governante": "Coroa britânica — Vitória",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   },
+   "ficha": {
+    "museum": "National Gallery of Victoria, Melbourne, Austrália",
+    "date": "c. 1896"
    }
   },
   {
@@ -3916,8 +4231,12 @@
     "estado_hist": "Austrália",
     "momento_id": "australia-colonial",
     "governante": "Coroa britânica — Vitória",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Gallery of Ballarat"
+   },
+   "ficha": {
+    "museum": "Art Gallery of Ballarat, Austrália"
    }
   },
   {
@@ -3944,25 +4263,18 @@
    }
   },
   {
-   "id": "seed_met_337499",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Suíça",
-    "momento_id": "suica-sec-xix",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "commons_776800",
    "ala": "femininas",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Worcester Art Museum"
+   },
+   "ficha": {
+    "museum": "Worcester Art Museum, Massachusetts, EUA"
    }
   },
   {
@@ -3987,8 +4299,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Mauritshuis"
+   },
+   "ficha": {
+    "museum": "Mauritshuis, Haia, Países Baixos"
    }
   },
   {
@@ -4007,7 +4323,8 @@
    "id": "gap_Q18857549",
    "ala": "femininas",
    "ficha": {
-    "title": "The Last Drop (The Gay Cavalier)"
+    "title": "The Last Drop (The Gay Cavalier)",
+    "dimensions": "89,2 × 73,6 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -4025,8 +4342,16 @@
     "estado_hist": "Suécia",
     "momento_id": "suecia-do-sec-xix",
     "governante": "Óscar II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
+   },
+   "imagem": {
+    "arquivo": "commons_8743414.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1230×1506"
    }
   },
   {
@@ -4058,6 +4383,14 @@
     "governante": "Ulysses S. Grant",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "década de 1870"
+   },
+   "imagem": {
+    "arquivo": "met_851638.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1917×3000"
    }
   },
   {
@@ -4126,20 +4459,25 @@
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-26943-001.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-26943-001.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "date": "c. 1580"
    }
   },
   {
    "id": "seed_aic_256797",
    "ala": "femininas",
    "ficha": {
-    "artist": "Lilla Cabot Perry"
+    "artist": "Lilla Cabot Perry",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Grover Cleveland",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/6744270e-1f05-e07c-18a9-ea06f180a8fb/full/1686,/0/default.jpg",
@@ -4168,6 +4506,9 @@
     "governante": "Millard Fillmore",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1851–1852"
    }
   },
   {
@@ -4222,6 +4563,9 @@
     "exibir": "https://images.metmuseum.org/CRDImages/ad/original/APS6553.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ad/original/APS6553.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "date": "c. 1830"
    }
   },
   {
@@ -4250,6 +4594,9 @@
     "exibir": "https://images.metmuseum.org/CRDImages/ad/original/APS6568.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ad/original/APS6568.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "date": "c. 1830"
    }
   },
   {
@@ -4357,14 +4704,16 @@
    "id": "commons_100995639",
    "ala": "femininas",
    "ficha": {
-    "artist": "Mainie Jellett"
+    "artist": "Mainie Jellett",
+    "museum": "National Gallery of Ireland, Dublin"
    },
    "extra": {
     "estado_hist": "Irlanda",
     "momento_id": "irlanda-independente",
     "governante": "Coroa britânica — Eduardo VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Ireland"
    }
   },
   {
@@ -4387,6 +4736,9 @@
     "governante": "Martin Van Buren",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1840"
    }
   },
   {
@@ -4406,8 +4758,12 @@
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
     "governante": "Napoleão Bonaparte",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "State Hermitage Museum"
+   },
+   "ficha": {
+    "museum": "Museu Hermitage, São Petersburgo"
    }
   },
   {
@@ -4424,14 +4780,16 @@
    "id": "commons_75929327",
    "ala": "femininas",
    "ficha": {
-    "title": "Sem título"
+    "title": "Sem título",
+    "museum": "Museo Reina Sofía, Madrid, Espanha"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Nacional Centro de Arte Reina Sofía"
    }
   },
   {
@@ -4477,6 +4835,10 @@
     "governante": "Rússia — Alexandre II",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "60 × 49 cm",
+    "medium": "tela"
    }
   },
   {
@@ -4493,6 +4855,10 @@
     "arquivo": "europeana_2021012__0FAEB83A58E9CEC582B587B2FAA56457.jpg",
     "fonte": "recorte da mesma imagem, sem a margem",
     "dim": "1001×688"
+   },
+   "ficha": {
+    "dimensions": "45 × 63 cm",
+    "medium": "tela"
    }
   },
   {
@@ -4510,13 +4876,16 @@
   {
    "id": "europeana_2021012__0F3DF2B83E540311B9348F5A4D6C1F95",
    "ala": "femininas",
-   "so_busca": true,
    "extra": {
     "estado_hist": "Finlândia",
     "momento_id": "grao-ducado-da-finlandia",
     "governante": "Rússia — Alexandre III",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "21 × 30,5 cm",
+    "medium": "aquarela"
    }
   },
   {
@@ -4571,8 +4940,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Fabre"
+   },
+   "ficha": {
+    "museum": "Musée Fabre, Montpellier, França"
    }
   },
   {
@@ -4630,28 +5003,31 @@
    "id": "commons_18095915",
    "ala": "femininas",
    "ficha": {
-    "title": "Portrait of a Youth in an Embroidered Vest"
+    "title": "Portrait of a Youth in an Embroidered Vest",
+    "museum": "Cummer Museum, Jacksonville, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XVI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Cummer Museum of Art & Gardens"
    }
   },
   {
    "id": "commons_76270057",
    "ala": "femininas",
    "ficha": {
-    "title": "Still Life of Flowers in a Basket"
+    "title": "Still Life of Flowers in a Basket",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
     "governante": "Napoleão Bonaparte",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -4670,7 +5046,8 @@
    "id": "gap_Q18688169",
    "ala": "femininas",
    "ficha": {
-    "title": "A Woman and a Girl Driving"
+    "title": "A Woman and a Girl Driving",
+    "dimensions": "89,8 × 130,6 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -4705,8 +5082,13 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Detroit Institute of Arts",
+    "inst_acc": "1986.60"
+   },
+   "ficha": {
+    "museum": "Detroit Institute of Arts, EUA"
    }
   },
   {
@@ -4728,22 +5110,28 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris"
+   },
+   "ficha": {
+    "museum": "Petit Palais, Paris"
    }
   },
   {
    "id": "commons_6838433",
    "ala": "femininas",
    "ficha": {
-    "title": "On the Balcony"
+    "title": "On the Balcony",
+    "museum": "Philadelphia Museum of Art, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Philadelphia Museum of Art"
    }
   },
   {
@@ -4765,8 +5153,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Virginia Museum of Fine Arts"
+   },
+   "ficha": {
+    "museum": "Virginia Museum of Fine Arts, Richmond, EUA"
    }
   },
   {
@@ -4776,8 +5168,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of Fine Arts, Boston"
+   },
+   "ficha": {
+    "museum": "Museum of Fine Arts, Boston, EUA"
    }
   },
   {
@@ -4802,8 +5198,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -4825,14 +5225,17 @@
    "id": "commons_98939304",
    "ala": "femininas",
    "ficha": {
-    "title": "La musique (Music Party)"
+    "title": "La musique (Music Party)",
+    "museum": "Petit Palais, Paris"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+    "inst_acc": "PPP3737"
    }
   },
   {
@@ -4871,8 +5274,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Clark Art Institute"
+   },
+   "ficha": {
+    "museum": "Clark Art Institute, Williamstown, EUA"
    }
   },
   {
@@ -4915,8 +5322,13 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Philadelphia Museum of Art",
+    "inst_acc": "W1959-1-1"
+   },
+   "ficha": {
+    "museum": "Philadelphia Museum of Art, EUA"
    }
   },
   {
@@ -4926,8 +5338,13 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Art",
+    "inst_acc": "1963.10.7"
+   },
+   "ficha": {
+    "museum": "National Gallery of Art, Washington, EUA"
    }
   },
   {
@@ -4937,8 +5354,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Birmingham Museum of Art",
+    "nota_procedencia": {
+     "pt": "Estudo para o “Portrait of an Elderly Lady” da National Gallery of Art, em Washington."
+    }
+   },
+   "ficha": {
+    "museum": "Birmingham Museum of Art, Alabama, EUA"
    }
   },
   {
@@ -4953,8 +5376,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Emil Bührle Collection"
+   },
+   "ficha": {
+    "museum": "Coleção Emil Bührle, Zurique, Suíça"
    }
   },
   {
@@ -5012,8 +5439,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Crystal Bridges Museum of American Art"
+   },
+   "ficha": {
+    "museum": "Crystal Bridges Museum of American Art, Bentonville, EUA"
    }
   },
   {
@@ -5051,14 +5482,16 @@
    "id": "commons_160951745",
    "ala": "femininas",
    "ficha": {
-    "title": "Young Mother and Two Children"
+    "title": "Young Mother and Two Children",
+    "museum": "Casa Branca, Washington, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "White House Collection"
    }
   },
   {
@@ -5135,6 +5568,9 @@
     "governante": "Coroa britânica — Jorge II",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1752–1758"
    }
   },
   {
@@ -5146,6 +5582,9 @@
     "governante": "Coroa britânica — Jorge II",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1752–1758"
    }
   },
   {
@@ -5157,6 +5596,9 @@
     "governante": "Coroa britânica — Jorge II",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1752–1758"
    }
   },
   {
@@ -5168,6 +5610,9 @@
     "governante": "Coroa britânica — Jorge II",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1752–1758"
    }
   },
   {
@@ -5179,6 +5624,9 @@
     "governante": "Coroa britânica — Jorge II",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1752–1758"
    }
   },
   {
@@ -5190,7 +5638,9 @@
    "id": "europeana_2021012__03501f1f_f4d8_4c8a_9183_cc2c640f88c9",
    "ala": "femininas",
    "ficha": {
-    "date": "1920–1940"
+    "date": "1920–1940",
+    "dimensions": "55,5 × 46,3 cm",
+    "medium": "óleo"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -5207,8 +5657,13 @@
     "estado_hist": "Austrália",
     "momento_id": "australia-da-federacao",
     "governante": "Coroa britânica — Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of New Zealand Te Papa Tongarewa",
+    "inst_acc": "1962-0006-2"
+   },
+   "ficha": {
+    "museum": "Te Papa, Wellington, Nova Zelândia"
    }
   },
   {
@@ -5220,6 +5675,9 @@
     "governante": "Martin Van Buren",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1840"
    }
   },
   {
@@ -5231,6 +5689,9 @@
     "governante": "Andrew Jackson",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1835"
    }
   },
   {
@@ -5291,14 +5752,16 @@
    "ala": "femininas",
    "ficha": {
     "title": "Bridge, Sèvres",
-    "artist": "Aleksandra Ekster"
+    "artist": "Aleksandra Ekster",
+    "museum": "Museu Nacional de Arte da Ucrânia, Kiev"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Art Museum of Ukraine"
    }
   },
   {
@@ -5324,8 +5787,13 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Städel Museum",
+    "inst_acc": "2032"
+   },
+   "ficha": {
+    "museum": "Städel Museum, Frankfurt, Alemanha"
    }
   },
   {
@@ -5337,6 +5805,9 @@
     "governante": "Martin Van Buren",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1840"
    }
   },
   {
@@ -5508,7 +5979,8 @@
    "id": "gap_Q234370",
    "ala": "femininas",
    "ficha": {
-    "title": "Self-portrait in front of a green background with a blue iris"
+    "title": "Self-portrait in front of a green background with a blue iris",
+    "date": "c. 1905"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -5573,8 +6045,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Segundo período sem estatuder",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Ireland"
+   },
+   "ficha": {
+    "museum": "National Gallery of Ireland, Dublin"
    }
   },
   {
@@ -5623,21 +6099,6 @@
    }
   },
   {
-   "id": "gap_22264232",
-   "ala": "retratos",
-   "ficha": {
-    "title": "The Artist Eva Bonnier"
-   },
-   "extra": {
-    "estado_hist": "Suécia",
-    "momento_id": "suecia-do-sec-xix",
-    "governante": "Óscar II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Nationalmuseum Stockholm"
-   }
-  },
-  {
    "id": "seed_met_435704",
    "ala": "femininas",
    "extra": {
@@ -5645,12 +6106,17 @@
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP123961.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP123961.jpg",
     "fonte": "The Met (API, original)"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "c. 1856"
    }
   },
   {
@@ -5737,9 +6203,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-23550-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-23550-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_435702.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1446"
    }
   },
   {
@@ -5825,14 +6291,17 @@
    "id": "commons_95868127",
    "ala": "femininas",
    "ficha": {
-    "title": "Akt"
+    "title": "Akt",
+    "museum": "Museu de Arte da Estônia, Tallinn"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Museum of Estonia",
+    "inst_acc": "EKM j 6003 M 3025"
    }
   },
   {
@@ -6029,6 +6498,9 @@
     "governante": "William McKinley",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1898"
    }
   },
   {
@@ -6049,13 +6521,21 @@
   {
    "id": "europeana_2021012__02653AA71798407E0284F62565C16589",
    "ala": "femininas",
-   "so_busca": true,
    "extra": {
     "estado_hist": "Finlândia",
     "momento_id": "grao-ducado-da-finlandia",
     "governante": "Rússia — Nicolau II",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "93 × 68 cm",
+    "medium": "tela"
+   },
+   "imagem": {
+    "arquivo": "europeana_2021012__02653AA71798407E0284F62565C16589.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "728×999"
    }
   },
   {
@@ -6065,8 +6545,12 @@
     "estado_hist": "Suécia",
     "momento_id": "era-gustaviana",
     "governante": "Gustavo III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum"
+   },
+   "ficha": {
+    "museum": "Nationalmuseum, Estocolmo, Suécia"
    }
   },
   {
@@ -6104,6 +6588,10 @@
     "governante": "Rússia — Alexandre II",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "ficha": {
+    "dimensions": "96,5 × 130 cm",
+    "medium": "tela"
    }
   },
   {
@@ -6131,18 +6619,6 @@
    }
   },
   {
-   "id": "seed_aic_120171",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Chester A. Arthur",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
    "id": "cleveland_160125",
    "ala": "femininas",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
@@ -6153,31 +6629,22 @@
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
   },
   {
-   "id": "europeana_90402_SK_A_3119",
-   "ala": "historico",
-   "ficha": {
-    "title": "Portrait of Anne Fernely, Wife of Sir Thomas Gresham",
-    "artist": "Antonis Mor"
-   },
-   "extra": {
-    "estado_hist": "Flandres",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
    "id": "commons_155918",
    "ala": "femininas",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
    },
    "de": [
     "luz_sol"
-   ]
+   ],
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
+   }
   },
   {
    "id": "commons_104624410",
@@ -6186,12 +6653,16 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum Ludwig"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museum Ludwig, Colônia, Alemanha"
+   }
   },
   {
    "id": "commons_124855293",
@@ -6215,12 +6686,16 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum Ludwig"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museum Ludwig, Colônia, Alemanha"
+   }
   },
   {
    "id": "commons_124837737",
@@ -6229,29 +6704,41 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "State Russian Museum"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museu Russo, São Petersburgo"
+   }
   },
   {
    "id": "commons_118823549",
    "ala": "femininas",
    "ficha": {
-    "title": "Italian Town by the Sea"
+    "title": "Italian Town by the Sea",
+    "museum": "Minneapolis Institute of Art, EUA"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-sovietica",
     "governante": "Revolução e URSS",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Minneapolis Institute of Art",
+    "inst_acc": "2008.83"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "commons_118823549.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "585×780"
+   }
   },
   {
    "id": "commons_124855577",
@@ -6272,7 +6759,9 @@
    "ala": "femininas",
    "ficha": {
     "artist": "Maria Wiik",
-    "date": "1880–1889"
+    "date": "1880–1889",
+    "dimensions": "31 × 42 cm",
+    "medium": "tela"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -6309,12 +6798,16 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "State Tretyakov Gallery"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "ficha": {
+    "museum": "Galeria Tretyakov, Moscou"
+   }
   },
   {
    "id": "commons_19977514",
@@ -6323,12 +6816,16 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Nacional Centro de Arte Reina Sofía"
    },
    "de": [
     "perspectiva"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museo Reina Sofía, Madrid, Espanha"
+   }
   },
   {
    "id": "commons_104634719",
@@ -6354,12 +6851,17 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-sovietica",
     "governante": "Revolução e URSS",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Museum of Modern Art"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "date": "1922–1923"
+   }
   },
   {
    "id": "commons_92462679",
