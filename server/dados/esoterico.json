@@ -1,12 +1,12 @@
 {
- "versao": "esoterico-2026-12-22",
+ "versao": "esoterico-2026-12-22b",
  "ala": "esoterico",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "esoterico": 449,
+  "esoterico": 499,
   "sacro": 27,
-  "esoterico (arquivar)": 191,
+  "esoterico (arquivar)": 192,
   "lugares": 1,
   "esoterico (só busca)": 13,
   "retratos": 10,
@@ -67,9 +67,9 @@
   {
    "id": "belgica-independente",
    "nome": "Bélgica independente",
-   "estado": "Flandres",
    "ano_ini": 1831,
-   "ano_fim": 1913
+   "ano_fim": 1913,
+   "estado": "Flandres"
   },
   {
    "id": "brasil-imperio",
@@ -107,6 +107,13 @@
    "ano_fim": 1850
   },
   {
+   "id": "era-gustaviana",
+   "nome": "Era gustaviana",
+   "estado": "Suécia",
+   "ano_ini": 1772,
+   "ano_fim": 1809
+  },
+  {
    "id": "era-jacksoniana",
    "nome": "Era jacksoniana",
    "estado": "EUA",
@@ -116,9 +123,9 @@
   {
    "id": "era-progressista-e-entreguerras",
    "nome": "Era Progressista e entreguerras",
-   "estado": "EUA",
    "ano_ini": 1900,
-   "ano_fim": 1941
+   "ano_fim": 1941,
+   "estado": "EUA"
   },
   {
    "id": "espanha-bourbonica",
@@ -137,16 +144,16 @@
   {
    "id": "espanha-no-sec-xx",
    "nome": "Espanha no séc. XX",
-   "estado": "Espanha",
    "ano_ini": 1900,
-   "ano_fim": 1939
+   "ano_fim": 1939,
+   "estado": "Espanha"
   },
   {
    "id": "finlandia-independente",
    "nome": "Finlândia independente",
-   "estado": "Finlândia",
    "ano_ini": 1917,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Finlândia"
   },
   {
    "id": "flandres-borgonhesa-e-habsburgo",
@@ -165,9 +172,9 @@
   {
    "id": "franca-entre-guerras",
    "nome": "França entre guerras",
-   "estado": "França",
    "ano_ini": 1914,
-   "ano_fim": 1950
+   "ano_fim": 1950,
+   "estado": "França"
   },
   {
    "id": "grand-siecle",
@@ -179,9 +186,9 @@
   {
    "id": "grao-ducado-da-finlandia",
    "nome": "Grão-Ducado da Finlândia",
-   "estado": "Finlândia",
    "ano_ini": 1809,
-   "ano_fim": 1917
+   "ano_fim": 1917,
+   "estado": "Finlândia"
   },
   {
    "id": "grecia-otomana",
@@ -193,9 +200,9 @@
   {
    "id": "hungria-sec-xix",
    "nome": "Hungria, séc. XIX",
-   "estado": "Hungria",
    "ano_ini": 1801,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Hungria"
   },
   {
    "id": "hungria-sec-xx",
@@ -207,9 +214,9 @@
   {
    "id": "imperio-alemao",
    "nome": "Império alemão",
-   "estado": "Alemanha/Áustria",
    "ano_ini": 1871,
-   "ano_fim": 1917
+   "ano_fim": 1917,
+   "estado": "Alemanha/Áustria"
   },
   {
    "id": "inglaterra-georgiana",
@@ -221,9 +228,9 @@
   {
    "id": "inglaterra-vitoriana",
    "nome": "Inglaterra vitoriana",
-   "estado": "Inglaterra",
    "ano_ini": 1837,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Inglaterra"
   },
   {
    "id": "inicio-da-republica-americana",
@@ -245,6 +252,13 @@
    "estado": "Itália",
    "ano_ini": 1700,
    "ano_fim": 1799
+  },
+  {
+   "id": "italia-unificada",
+   "nome": "Itália unificada",
+   "ano_ini": 1871,
+   "ano_fim": 1945,
+   "estado": "Itália"
   },
   {
    "id": "letonia-sec-xix",
@@ -277,9 +291,9 @@
   {
    "id": "paises-baixos-no-sec-xx",
    "nome": "Países Baixos no séc. XX",
-   "estado": "Países Baixos",
    "ano_ini": 1901,
-   "ano_fim": 1950
+   "ano_fim": 1950,
+   "estado": "Países Baixos"
   },
   {
    "id": "periodo-frances-e-batavo",
@@ -319,9 +333,9 @@
   {
    "id": "reconstrucao-e-era-dourada",
    "nome": "Reconstrução e Era Dourada",
-   "estado": "EUA",
    "ano_ini": 1866,
-   "ano_fim": 1899
+   "ano_fim": 1899,
+   "estado": "EUA"
   },
   {
    "id": "renascimento-alemao",
@@ -340,9 +354,9 @@
   {
    "id": "republica-de-weimar-e-depois",
    "nome": "República de Weimar e depois",
-   "estado": "Alemanha/Áustria",
    "ano_ini": 1918,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Alemanha/Áustria"
   },
   {
    "id": "republica-tardia-sec-xviii",
@@ -389,16 +403,16 @@
   {
    "id": "segunda-republica-e-segundo-imperio",
    "nome": "Segunda República e Segundo Império",
-   "estado": "França",
    "ano_ini": 1848,
-   "ano_fim": 1869
+   "ano_fim": 1869,
+   "estado": "França"
   },
   {
    "id": "suecia-do-sec-xix",
    "nome": "Suécia do séc. XIX",
-   "estado": "Suécia",
    "ano_ini": 1810,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Suécia"
   },
   {
    "id": "suica-sec-xix",
@@ -410,9 +424,9 @@
   {
    "id": "terceira-republica-e-belle-epoque",
    "nome": "Terceira República e Belle Époque",
-   "estado": "França",
    "ano_ini": 1870,
-   "ano_fim": 1913
+   "ano_fim": 1913,
+   "estado": "França"
   },
   {
    "id": "vice-reino-do-peru",
@@ -8100,6 +8114,751 @@
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
+  },
+  {
+   "id": "commons_173793499",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Baccanale (Trionfo di Bacco)"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437944",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "met_437936",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_6523014",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Flandres",
+    "momento_id": "flandres-borgonhesa-e-habsburgo",
+    "governante": "Filipe II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_135661",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Flandres",
+    "momento_id": "barroco-flamengo",
+    "governante": "Alberto e Isabel",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_18979548",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Sappho"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437633",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_53502882",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_150052",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Segunda República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "commons_5323822",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Atalante et Hippomène"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "grand-siecle",
+    "governante": "Luís XIV",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_436037",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "renascimento-alemao",
+    "governante": "Carlos V",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_19538466",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Reciproco Amore",
+    "artist": "Agostino Carracci"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437826",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Ticiano"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_98439",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_22264045",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "era-gustaviana",
+    "governante": "Gustavo III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "seed_met_435829",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_298726",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "met_10785",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-jacksoniana",
+    "governante": "Andrew Jackson",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_80069355",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "La Nymphe surprise"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Nacional de Bellas Artes de Buenos Aires"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_139701651",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Maenad at the lake",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Bélgica",
+    "momento_id": "belgica-independente",
+    "governante": "Alberto I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_171501122",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "L'agguato"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_8559568",
+   "ala": "esoterico",
+   "ficha": {
+    "date": "1550"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q3227830",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "The Triumph of Venus"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas-Artes da Suécia"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "curated_met_met_435739",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q28803690",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "The birth of Venus"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Giorgio Vasari"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "cleveland_138464",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís XVIII",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_7478634",
+   "ala": "esoterico",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "França",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_22264513",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Nymph and Fauns"
+   },
+   "extra": {
+    "estado_hist": "Suécia",
+    "momento_id": "suecia-do-sec-xix",
+    "governante": "Óscar II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nationalmuseum Stockholm"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "seed_met_436918",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q110978895",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-bourbonica",
+    "governante": "Fernando VI",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Real Academia de Belas-Artes de São Fernando"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "curated_met_met_436042",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "renascimento-alemao",
+    "governante": "Carlos V",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "cleveland_145463",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "barroco-italiano",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_1696155",
+   "ala": "esoterico",
+   "ficha": {
+    "date": "c. 1525–1528"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q2360329",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Le Tre Grazie",
+    "artist": "Rafael",
+    "date": "1503"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Condé"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_23627470",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Sea idyll"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q28797105",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Venus and Satyr"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Budapeste"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q7920648",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Venus with a Mirror"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional de Arte"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "curated_met_met_437827",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Ticiano"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_1512023",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "The Toilet of Venus"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Segunda República Polonesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "pin_Q19860020",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Floriano Peixoto",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "wikidata_Q50736854",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-colonial",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_15418322",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Fortuna",
+    "artist": "Autor desconhecido",
+    "date": "1550"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-borgonheses-e-habsburgo",
+    "governante": "Carlos V",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "aic_181460",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "mnba_Q49848540",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "commons_4196329",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "mnba_Q56289289",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "mnba_Q50993744",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Pedro II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "met_12699",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "inicio-da-republica-americana",
+    "governante": "James Madison",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "gap_Q50887889",
+   "ala": "esoterico",
+   "ficha": {
+    "title": "Lucretia Romana",
+    "artist": "After Lucas Cranach the Elder"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "barroco-e-iluminismo-germanicos",
+    "governante": "Leopoldo I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Budapeste"
+   },
+   "de": [
+    "nudes"
+   ]
+  },
+  {
+   "id": "pin_Q99618893",
+   "ala": "esoterico",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_22007449",
+   "ala": "esoterico",
+   "arquivar": "duplicata: mesma pintura já em Esotérico (gap_Q28797422)"
   }
  ],
  "salas": [
@@ -8110,7 +8869,6 @@
     "gap_Q3541051",
     "gap_Q24063969",
     "gap_Q121704547",
-    "europeana_90402_SK_A_4699",
     "gap_Q18685053",
     "gap_Q28798198",
     "gap_Q5899057",
@@ -8121,6 +8879,7 @@
     "gap_Q28794146",
     "gap_22007115",
     "gap_24106306",
+    "mnba_Q56289289",
     "gap_Q15008032",
     "gap_38626444",
     "mnba_Q43399120",
@@ -8137,19 +8896,19 @@
     "gap_Q28808988",
     "europeana_90402_SK_C_1657",
     "gap_Q28802971",
-    "gap_Q28802969",
-    "gap_34895909",
-    "mnba_Q49848974",
-    "gap_94061641",
-    "gap_Q19825928",
-    "europeana_90402_SK_A_4827",
-    "gap_22174205",
-    "gap_Q28810410",
     "europeana_90402_SK_A_4840",
     "europeana_2021012__0006A6352E78A8D85FF07B03CB4DA503",
     "mnba_Q49843805",
     "europeana_90402_SK_A_313",
-    "gap_23627472"
+    "gap_Q3227830",
+    "gap_23627472",
+    "gap_Q19825928",
+    "gap_80069355",
+    "gap_94061641",
+    "mnba_Q49848974",
+    "gap_34895909",
+    "gap_22174205",
+    "europeana_90402_SK_A_4827"
    ],
    "aberta": false
   },
@@ -8159,7 +8918,6 @@
    "obras": [
     "gap_Q19968924",
     "gap_Q9291481",
-    "europeana_90402_SK_A_4685",
     "europeana_90402_SK_A_4874",
     "gap_Q28810384",
     "europeana_90402_SK_C_265",
@@ -8167,14 +8925,15 @@
     "gap_Q20552745",
     "gap_Q24063026",
     "gap_Q28797713",
-    "gap_Q18689488",
-    "gap_21938941",
-    "europeana_90402_SK_A_489",
-    "gap_23594550",
+    "europeana_90402_SK_A_748",
+    "gap_Q28797105",
+    "europeana_90402_SK_A_5027",
+    "gap_Q28803516",
     "gap_Q28810724",
-    "gap_Q131465496",
+    "gap_23594550",
     "met_435997",
-    "gap_Q28803516"
+    "gap_Q131465496",
+    "gap_21938941"
    ],
    "aberta": false
   },
@@ -8183,7 +8942,6 @@
    "zona": "abertura",
    "obras": [
     "gap_Q20809060",
-    "met_11977",
     "gap_Q19826775",
     "gap_22629514",
     "gap_Q18600136",
@@ -8193,13 +8951,14 @@
     "gap_Q28808986",
     "gap_Q18688230",
     "europeana_90402_SK_A_3473",
+    "gap_Q28802972",
     "europeana_2021012__086698FFD33DE796CE2758ED6CD50B29",
     "mnba_Q124157569",
-    "europeana_90402_SK_A_4668",
     "mpc_68903652",
     "gap_Q18688391",
     "europeana_90402_SK_A_3255",
-    "met_10499"
+    "met_10499",
+    "gap_Q28810410"
    ],
    "aberta": false
   },
@@ -8210,21 +8969,21 @@
     "aic_102098",
     "seed_met_437283",
     "seed_met_437284",
-    "gap_Q18688031",
+    "seed_met_436918",
+    "curated_met_met_436042",
+    "gap_24112495",
+    "commons_1696155",
+    "seed_met_436037",
     "aic_58702",
-    "gap_24106607",
     "mnba_Q129710686",
+    "commons_8559568",
+    "seed_met_437826",
     "gap_Q28803711",
     "gap_Q67204155",
     "gap_Q67204158",
+    "curated_met_met_437827",
     "aic_44816",
-    "aic_50314",
-    "cleveland_138360",
-    "aic_4089",
-    "aic_110782",
-    "commons_1353148",
-    "gap_Q67204181",
-    "aic_46314"
+    "commons_6523014"
    ],
    "aberta": false
   },
@@ -8232,24 +8991,24 @@
    "n": 6,
    "zona": "arco",
    "obras": [
+    "gap_Q18688031",
     "gap_Q28803717",
+    "gap_Q28803690",
+    "aic_50314",
+    "cleveland_138360",
+    "aic_4089",
+    "aic_110782",
+    "commons_1353148",
+    "gap_Q67204181",
+    "aic_46314",
     "gap_Q28797422",
     "cleveland_151807",
     "commons_92136627",
     "aic_105466",
     "aic_64996",
     "aic_59847",
-    "europeana_90402_SK_C_1759",
-    "cleveland_108555",
-    "gap_24106518",
-    "seed_met_437328",
-    "cleveland_150839",
-    "commons_51693056",
-    "cleveland_145452",
-    "commons_10246894",
-    "cleveland_154645",
-    "aic_59956",
-    "commons_164318615"
+    "cleveland_135661",
+    "europeana_90402_SK_A_4699"
    ],
    "aberta": false
   },
@@ -8257,24 +9016,24 @@
    "n": 7,
    "zona": "arco",
    "obras": [
-    "commons_30412583",
+    "europeana_90402_SK_C_1759",
+    "cleveland_145463",
+    "cleveland_108555",
+    "seed_met_437328",
+    "gap_24105531",
+    "cleveland_150839",
+    "commons_51693056",
+    "cleveland_145452",
+    "commons_10246894",
+    "cleveland_154645",
+    "aic_59956",
+    "commons_164318615",
     "gap_Q27950515",
     "commons_10829959",
     "mnba_Q124563459",
     "cleveland_97169",
     "cleveland_141594",
-    "aic_111645",
-    "aic_111647",
-    "gap_Q28797634",
-    "europeana_90402_SK_A_4823",
-    "europeana_90402_SK_A_4829",
-    "europeana_90402_SK_A_5027",
-    "commons_116903358",
-    "gap_24112495",
-    "aic_20155",
-    "aic_12876",
-    "europeana_90402_SK_A_466",
-    "europeana_90402_SK_A_467"
+    "aic_111645"
    ],
    "aberta": false
   },
@@ -8282,24 +9041,24 @@
    "n": 8,
    "zona": "arco",
    "obras": [
-    "aic_12883",
-    "aic_12875",
+    "commons_30412583",
+    "aic_111647",
+    "gap_Q28797634",
+    "europeana_90402_SK_A_4823",
+    "gap_Q18683146",
+    "europeana_90402_SK_A_4829",
+    "commons_116903358",
+    "seed_met_437633",
+    "aic_20155",
+    "aic_12876",
+    "europeana_90402_SK_C_268",
+    "europeana_90402_SK_A_466",
+    "europeana_90402_SK_A_467",
     "cleveland_147479",
     "met_435573",
     "europeana_90402_SK_A_4967",
-    "europeana_90402_SK_C_1577",
     "aic_194773",
-    "cleveland_125950",
-    "europeana_2021012__01BD4BB7AE9384691430066CDCC386FA",
-    "commons_180934378",
-    "cleveland_97141",
-    "met_10534",
-    "cleveland_149663",
-    "commons_19878901",
-    "mnba_Q116790418",
-    "gap_29823903",
-    "gap_24105531",
-    "seed_met_436580"
+    "cleveland_125950"
    ],
    "aberta": false
   },
@@ -8307,24 +9066,24 @@
    "n": 9,
    "zona": "arco",
    "obras": [
-    "aic_12879",
+    "aic_12883",
+    "aic_12875",
+    "gap_24107813",
+    "gap_Q110978895",
+    "europeana_2021012__01BD4BB7AE9384691430066CDCC386FA",
+    "commons_180934378",
+    "cleveland_97141",
+    "curated_met_met_435739",
+    "met_10534",
+    "cleveland_149663",
+    "commons_19878901",
+    "mnba_Q116790418",
+    "gap_Q18685782",
+    "gap_29823903",
+    "seed_met_436580",
     "aic_57148",
     "cleveland_139729",
-    "aic_87637",
-    "commons_81185176",
-    "cleveland_163042",
-    "cleveland_171078",
-    "cleveland_162195",
-    "cleveland_148364",
-    "cleveland_150071",
-    "aic_263515",
-    "aic_39070",
-    "aic_35149",
-    "cleveland_95250",
-    "cleveland_150023",
-    "cleveland_150024",
-    "cleveland_150044",
-    "aic_35155"
+    "aic_87637"
    ],
    "aberta": false
   },
@@ -8332,24 +9091,24 @@
    "n": 10,
    "zona": "arco",
    "obras": [
-    "aic_878",
-    "commons_18779457",
-    "aic_93782",
-    "gap_24107813",
-    "aic_39510",
-    "commons_146641288",
-    "seed_aic_160032",
-    "seed_aic_160031",
-    "aic_110507",
-    "aic_81566",
-    "met_13070",
-    "aic_74967",
-    "aic_192691",
-    "seed_met_436483",
-    "met_12037",
-    "seed_met_847023",
-    "commons_8348161",
-    "gap_23685543"
+    "aic_12879",
+    "commons_81185176",
+    "cleveland_163042",
+    "commons_7478634",
+    "cleveland_171078",
+    "cleveland_162195",
+    "cleveland_148364",
+    "cleveland_138464",
+    "cleveland_150071",
+    "aic_263515",
+    "aic_39070",
+    "met_10785",
+    "aic_35149",
+    "mnba_Q125923275",
+    "cleveland_95250",
+    "cleveland_150023",
+    "cleveland_150024",
+    "cleveland_150044"
    ],
    "aberta": false
   },
@@ -8357,24 +9116,24 @@
    "n": 11,
    "zona": "arco",
    "obras": [
-    "met_13060",
-    "gap_Q28798252",
-    "cleveland_109030",
-    "commons_15264074",
-    "commons_149428",
-    "seed_met_437380",
-    "europeana_2021012__0A082872113BE7046C53882FC6886F57",
+    "aic_35155",
+    "aic_878",
     "gap_24109771",
-    "gap_23627471",
-    "gap_181766320",
-    "gap_181766400",
-    "seed_met_437383",
-    "commons_101586426",
-    "aic_110760",
-    "gap_23978747",
-    "gap_24106275",
-    "gap_24110558",
-    "gap_Q2255224"
+    "commons_18779457",
+    "aic_93782",
+    "aic_39510",
+    "commons_146641288",
+    "seed_met_435829",
+    "commons_298726",
+    "gap_22264513",
+    "seed_aic_160032",
+    "seed_aic_160031",
+    "aic_110507",
+    "aic_81566",
+    "met_13070",
+    "aic_74967",
+    "aic_192691",
+    "seed_met_436483"
    ],
    "aberta": false
   },
@@ -8382,24 +9141,24 @@
    "n": 12,
    "zona": "arco",
    "obras": [
-    "gap_181924932",
-    "gap_24107996",
-    "aic_88619",
-    "gap_Q17328495",
-    "commons_184902164",
-    "commons_160081411",
-    "commons_5307576",
-    "europeana_90402_SK_C_1744",
-    "seed_met_435813",
-    "seed_met_437329",
-    "cleveland_150719",
-    "gap_24106723",
-    "seed_met_435908",
-    "mnba_Q131086200",
-    "commons_78169064",
-    "seed_met_437326",
-    "seed_met_437507",
-    "gap_Q18809469"
+    "met_13060",
+    "cleveland_98439",
+    "met_12037",
+    "seed_met_847023",
+    "gap_23627470",
+    "commons_8348161",
+    "gap_23685543",
+    "met_437936",
+    "gap_Q28798252",
+    "cleveland_109030",
+    "commons_15264074",
+    "commons_149428",
+    "seed_met_437380",
+    "commons_173793499",
+    "commons_139701651",
+    "europeana_2021012__0A082872113BE7046C53882FC6886F57",
+    "gap_181766320",
+    "gap_181766400"
    ],
    "aberta": false
   },
@@ -8407,12 +9166,57 @@
    "n": 13,
    "zona": "arco",
    "obras": [
+    "gap_23627471",
+    "gap_24106723",
+    "gap_181924932",
+    "commons_171501122",
+    "seed_met_437383",
+    "commons_101586426",
+    "commons_1512023",
+    "aic_110760",
+    "gap_24106275",
+    "gap_24110558",
+    "gap_Q2255224",
+    "aic_88619",
+    "gap_Q17328495",
+    "commons_184902164",
+    "gap_Q34041",
+    "commons_160081411",
+    "commons_5307576",
+    "europeana_90402_SK_C_1744"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 14,
+   "zona": "arco",
+   "obras": [
+    "gap_24107996",
+    "seed_met_435813",
+    "seed_met_437329",
+    "cleveland_150719",
+    "seed_met_435908",
+    "mnba_Q131086200",
+    "commons_78169064",
+    "seed_met_437326",
+    "seed_met_437507",
+    "gap_Q18809469",
     "cleveland_156420",
+    "gap_Q50887889",
     "aic_111620",
+    "commons_5323822",
     "europeana_90402_SK_C_267",
     "gap_Q18683147",
     "commons_170624829",
-    "aic_227534",
+    "aic_227534"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 15,
+   "zona": "arco",
+   "obras": [
+    "gap_Q130536907",
     "aic_227532",
     "commons_974440",
     "cleveland_162295",
@@ -8422,84 +9226,39 @@
     "commons_3674109",
     "commons_134581253",
     "commons_130948045",
-    "gap_Q130536907",
     "seed_met_437153",
-    "aic_20579"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 14,
-   "zona": "arco",
-   "obras": [
+    "aic_20579",
     "gap_29191484",
     "gap_21997258",
     "gap_Q20537891",
     "europeana_2021012__0B44B86245BC163E2028CBFA4AD52F6A",
     "mnba_Q19857846",
-    "commons_15493389",
-    "gap_Q28803676",
-    "gap_Q28803643",
-    "europeana_90402_SK_A_972",
-    "commons_85760686",
-    "cleveland_157217",
-    "gap_Q67204212",
-    "commons_7714877",
-    "seed_met_834308",
-    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32499",
-    "cleveland_110566",
-    "seed_met_437593",
-    "europeana_90402_SK_C_1550"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 15,
-   "zona": "harmonia",
-   "obras": [
-    "gap_Q16944352",
-    "gap_Q18683689",
-    "europeana_90402_SK_A_71",
-    "europeana_90402_SK_C_268",
-    "seed_met_437525",
-    "gap_181766513",
-    "europeana_90402_SK_C_400",
-    "gap_Q107557318",
-    "gap_24106793",
-    "gap_Q34041",
-    "gap_24112543",
-    "gap_Q20086643",
-    "met_17465",
-    "gap_22007120",
-    "gap_Q23008355",
-    "europeana_90402_SK_A_833",
-    "europeana_90402_SK_A_2395",
-    "gap_22264106"
+    "commons_15493389"
    ],
    "aberta": false
   },
   {
    "n": 16,
-   "zona": "arco",
+   "zona": "harmonia",
    "obras": [
-    "gap_Q28803660",
-    "gap_Q28803661",
-    "commons_32125456",
-    "commons_148932",
-    "cleveland_145473",
-    "gap_Q28802972",
-    "mnba_Q28797029",
-    "europeana_90402_SK_A_748",
-    "gap_Q28808987",
-    "europeana_90402_SK_A_4175",
-    "europeana_90402_SK_A_4178",
-    "gap_Q18683717",
-    "commons_145322226",
-    "commons_95302",
-    "gap_23980319",
-    "met_14474",
-    "aic_51130",
-    "cleveland_125949"
+    "gap_Q16944352",
+    "seed_met_437944",
+    "gap_Q18683689",
+    "europeana_90402_SK_A_71",
+    "europeana_90402_SK_A_833",
+    "europeana_90402_SK_A_2395",
+    "gap_Q18689488",
+    "gap_22007120",
+    "gap_24112543",
+    "gap_Q20086643",
+    "gap_24106793",
+    "gap_Q7920648",
+    "gap_Q107557318",
+    "mnba_Q49848540",
+    "gap_181766513",
+    "seed_met_437525",
+    "gap_22264106",
+    "europeana_90402_SK_C_400"
    ],
    "aberta": false
   },
@@ -8507,17 +9266,67 @@
    "n": 17,
    "zona": "arco",
    "obras": [
+    "commons_15418322",
+    "gap_Q28803676",
+    "gap_Q28803660",
+    "europeana_90402_SK_A_972",
+    "commons_85760686",
+    "commons_19538466",
+    "cleveland_157217",
+    "gap_Q67204212",
+    "gap_Q67204260",
+    "commons_7714877",
+    "seed_met_834308",
+    "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32499",
+    "cleveland_110566",
+    "seed_met_437593",
+    "europeana_90402_SK_C_1550",
+    "gap_21881184",
+    "commons_32125456",
+    "commons_148932"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 18,
+   "zona": "arco",
+   "obras": [
     "gap_Q28803666",
+    "gap_Q28803674",
+    "cleveland_145473",
+    "gap_Q28802969",
+    "mnba_Q28797029",
+    "gap_Q23008355",
+    "gap_Q28808987",
+    "europeana_90402_SK_A_4175",
+    "europeana_90402_SK_A_4178",
+    "gap_Q18683717",
+    "europeana_90402_SK_A_4685",
+    "commons_145322226",
+    "commons_95302",
+    "gap_23980319",
+    "aic_51130",
+    "cleveland_125949",
+    "met_764089",
+    "seed_met_437790"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 19,
+   "zona": "arco",
+   "obras": [
     "gap_24109727",
+    "gap_24112424",
     "europeana_90402_SK_A_4174",
     "europeana_90402_SK_A_4176",
-    "met_764089",
-    "seed_met_437790",
     "commons_82345171",
     "europeana_90402_SK_C_1542",
+    "met_189656",
     "aic_149778",
     "gap_Q140606091",
     "cleveland_143770",
+    "met_14474",
     "europeana_90402_SK_A_4978",
     "cleveland_163043",
     "cleveland_163044",
@@ -8529,7 +9338,7 @@
    "aberta": false
   },
   {
-   "n": 18,
+   "n": 20,
    "zona": "arco",
    "obras": [
     "gap_24107918",
@@ -8537,9 +9346,9 @@
     "europeana_90402_SK_A_4177",
     "cleveland_163041",
     "cleveland_163040",
+    "cleveland_150052",
     "commons_137777765",
     "commons_137777771",
-    "met_14475",
     "gap_Q28797077",
     "seed_aic_16557",
     "cleveland_145298",
@@ -8548,58 +9357,8 @@
     "gap_Q20854510",
     "aic_59798",
     "commons_15333977",
-    "gap_Q28794149",
-    "cleveland_109973"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 19,
-   "zona": "arco",
-   "obras": [
-    "gap_Q115713792",
-    "commons_137777772",
-    "commons_137777763",
-    "europeana_90402_SK_A_4744",
-    "cleveland_98215",
-    "europeana_90402_SK_A_4747",
-    "commons_38680669",
-    "commons_38680609",
-    "mnba_Q128597531",
-    "gap_Q28809144",
-    "cleveland_149770",
-    "aic_16488",
-    "met_14476",
-    "seed_aic_116101",
-    "seed_aic_44739",
-    "commons_191276944",
-    "seed_met_436180",
-    "europeana_2021012__0B1ED833A76DB4F63F046E588BAF2A0F"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 20,
-   "zona": "arco",
-   "obras": [
-    "commons_38680655",
-    "europeana_990_item_ASQWNAV3BADR53ZHKXUDK2AZO6HJKTUQ",
-    "seed_aic_110663",
-    "aic_97873",
-    "gap_Q28796791",
-    "aic_81501",
-    "commons_98809645",
-    "gap_Q18162195",
-    "cleveland_170742",
-    "cleveland_150119",
-    "gap_Q20421399",
-    "cleveland_170741",
-    "cleveland_165425",
-    "met_14477",
-    "gap_21938891",
-    "commons_402774",
-    "met_14478",
-    "cleveland_148971"
+    "pin_Q19860020",
+    "gap_Q28794149"
    ],
    "aberta": false
   },
@@ -8607,24 +9366,24 @@
    "n": 21,
    "zona": "arco",
    "obras": [
-    "met_11834",
-    "seed_met_438814",
-    "gap_Q14595398",
-    "cleveland_143221",
-    "met_14479",
-    "met_14480",
-    "seed_met_435826",
-    "aic_72320",
-    "mnba_Q101423132",
-    "cleveland_150077",
-    "mnba_Q21684370",
-    "mnba_Q42571365",
-    "mnba_Q50993843",
-    "cleveland_95265",
-    "gap_Q28796199",
-    "gap_Q28796960",
-    "met_10049",
-    "gap_Q28803788"
+    "gap_24106607",
+    "gap_24106518",
+    "commons_137777772",
+    "commons_137777763",
+    "wikidata_Q50736854",
+    "aic_181460",
+    "cleveland_109973",
+    "europeana_90402_SK_A_4744",
+    "cleveland_98215",
+    "europeana_90402_SK_A_4747",
+    "commons_38680669",
+    "commons_38680609",
+    "mnba_Q128597531",
+    "met_14475",
+    "gap_Q28809144",
+    "cleveland_149770",
+    "aic_16488",
+    "seed_aic_116101"
    ],
    "aberta": false
   },
@@ -8632,14 +9391,112 @@
    "n": 22,
    "zona": "arco",
    "obras": [
-    "met_14481",
-    "mnba_Q49844091",
+    "gap_Q115713792",
+    "commons_38680655",
+    "seed_aic_44739",
+    "met_12699",
+    "commons_191276944",
+    "seed_met_436180",
+    "europeana_2021012__0B1ED833A76DB4F63F046E588BAF2A0F",
+    "europeana_990_item_ASQWNAV3BADR53ZHKXUDK2AZO6HJKTUQ",
+    "aic_97873",
+    "gap_Q28796791",
+    "met_17465",
+    "commons_98809645",
+    "gap_Q18162195",
+    "cleveland_170742",
+    "cleveland_150119",
+    "gap_Q20421399",
+    "cleveland_170741",
+    "cleveland_165425"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 23,
+   "zona": "arco",
+   "obras": [
+    "seed_aic_110663",
+    "met_11834",
+    "aic_81501",
+    "cleveland_143221",
+    "gap_21938891",
+    "commons_402774",
+    "met_14476",
+    "met_14477",
+    "cleveland_148971",
+    "seed_met_435826",
+    "aic_72320",
+    "pin_Q43541724",
+    "commons_18979548",
+    "mnba_Q101423132",
+    "commons_4196329",
+    "cleveland_150077",
+    "mnba_Q21684370",
+    "mnba_Q50993744"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 24,
+   "zona": "arco",
+   "obras": [
+    "seed_met_438814",
+    "gap_Q14595398",
+    "met_14478",
+    "met_14479",
+    "mnba_Q42571365",
+    "mnba_Q50993843",
+    "cleveland_95265",
+    "met_11977",
+    "gap_Q28796199",
+    "gap_Q28796960",
+    "met_10049",
+    "gap_Q28803788",
     "commons_43349742",
-    "met_14482",
     "gap_Q22043968",
+    "met_436838",
     "cleveland_149106",
     "cleveland_149105",
-    "aic_53495",
+    "aic_53495"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 25,
+   "zona": "harmonia",
+   "obras": [
+    "gap_Q2360329",
+    "met_437384",
+    "europeana_90402_SK_C_1577",
+    "met_13067",
+    "europeana_90402_SK_A_4668",
+    "gap_Q20781741",
+    "europeana_2021012__091999013EF6E6D8DB71EDE368C61CBA",
+    "mnba_Q124157592",
+    "gap_Q28803661",
+    "gap_Q28803643",
+    "gap_Q28796899",
+    "gap_Q28801514",
+    "gap_22264045",
+    "met_11835",
+    "gap_Q24065877",
+    "met_436885",
+    "gap_Q693323",
+    "gap_23978747"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 26,
+   "zona": "arco",
+   "obras": [
+    "met_14480",
+    "met_14481",
+    "mnba_Q49844091",
+    "cleveland_149107",
+    "cleveland_149108",
+    "europeana_90402_SK_A_489",
     "gap_Q3964096",
     "met_436607",
     "seed_met_436423",
@@ -8649,46 +9506,18 @@
     "gap_22264381",
     "seed_met_337500",
     "seed_aic_272685",
-    "met_437384"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 23,
-   "zona": "harmonia",
-   "obras": [
-    "europeana_2021012__0A48459FA177256B62CC6FD2D340317E",
-    "gap_24112424",
-    "gap_Q28801514",
-    "europeana_2021012__091999013EF6E6D8DB71EDE368C61CBA",
-    "mnba_Q124157592",
-    "gap_Q28803674",
-    "gap_Q67204260",
-    "gap_Q28796899",
-    "gap_Q18683146",
-    "gap_21881184",
-    "met_436838",
-    "gap_Q18685782",
-    "mnba_Q125923275",
-    "pin_Q43541724",
-    "met_189656",
-    "gap_Q24065877",
-    "met_11835",
-    "met_436885"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 24,
-   "zona": "arco",
-   "obras": [
-    "cleveland_149107",
-    "cleveland_149108",
-    "met_13067",
     "aic_16551",
     "cleveland_155871",
+    "seed_met_782308"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 27,
+   "zona": "arco",
+   "obras": [
+    "met_14482",
     "cleveland_157434",
-    "seed_met_782308",
     "seed_met_435683",
     "cleveland_149665",
     "commons_43526035",
@@ -8696,31 +9525,32 @@
     "cleveland_154283",
     "commons_20111959",
     "seed_met_373860",
-    "gap_Q693323",
+    "gap_147172286",
     "met_11654",
     "seed_met_436869",
-    "aic_90062"
+    "aic_90062",
+    "europeana_2021012__0A48459FA177256B62CC6FD2D340317E",
+    "psyche_khnopff_caresses",
+    "cleveland_110180",
+    "gap_Q132635623",
+    "cleveland_124804"
    ],
    "aberta": false
   },
   {
-   "n": 25,
+   "n": 28,
    "zona": "arco",
    "obras": [
     "seed_aic_97884",
-    "gap_147172286",
-    "gap_Q20781741",
-    "psyche_khnopff_caresses",
-    "cleveland_110180",
-    "gap_Q132635623",
     "met_13065",
-    "cleveland_124804",
+    "commons_53502882",
     "cleveland_159551",
     "gap_Q142445012",
     "gap_Q28796954",
     "gap_Q28797756",
     "commons_2990715",
     "gap_Q21807895",
+    "pin_Q99618893",
     "commons_112093547",
     "commons_3720985",
     "gap_Q28791013"

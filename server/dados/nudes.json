@@ -1,24 +1,25 @@
 {
- "versao": "nudes-2026-12-22",
+ "versao": "nudes-2026-12-22b",
  "ala": "nudes",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "nudes (arquivar)": 82,
-  "nudes": 180,
-  "povo": 14,
-  "esoterico": 13,
+  "nudes (arquivar)": 87,
+  "esoterico": 49,
+  "povo": 20,
+  "nudes": 142,
   "retratos": 11,
   "nudes (só busca)": 9,
   "objetos": 1,
-  "cidades": 3,
+  "historico": 3,
   "sacro": 13,
+  "esoterico (arquivar)": 1,
   "natureza": 3,
   "lugares": 1,
-  "historico": 2,
   "luz_sol": 1,
   "femininas": 2,
-  "familiar": 1
+  "familiar": 1,
+  "povo (arquivar)": 1
  },
  "momentos": [
   {
@@ -73,9 +74,9 @@
   {
    "id": "belgica-independente",
    "nome": "Bélgica independente",
-   "estado": "Flandres",
    "ano_ini": 1831,
-   "ano_fim": 1913
+   "ano_fim": 1913,
+   "estado": "Flandres"
   },
   {
    "id": "brasil-imperio",
@@ -108,9 +109,9 @@
   {
    "id": "era-progressista-e-entreguerras",
    "nome": "Era Progressista e entreguerras",
-   "estado": "EUA",
    "ano_ini": 1900,
-   "ano_fim": 1941
+   "ano_fim": 1941,
+   "estado": "EUA"
   },
   {
    "id": "era-vargas-e-depois",
@@ -129,16 +130,16 @@
   {
    "id": "espanha-no-sec-xx",
    "nome": "Espanha no séc. XX",
-   "estado": "Espanha",
    "ano_ini": 1900,
-   "ano_fim": 1939
+   "ano_fim": 1939,
+   "estado": "Espanha"
   },
   {
    "id": "finlandia-independente",
    "nome": "Finlândia independente",
-   "estado": "Finlândia",
    "ano_ini": 1917,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Finlândia"
   },
   {
    "id": "flandres-borgonhesa-e-habsburgo",
@@ -164,9 +165,9 @@
   {
    "id": "franca-entre-guerras",
    "nome": "França entre guerras",
-   "estado": "França",
    "ano_ini": 1914,
-   "ano_fim": 1950
+   "ano_fim": 1950,
+   "estado": "França"
   },
   {
    "id": "grand-siecle",
@@ -178,23 +179,23 @@
   {
    "id": "grao-ducado-da-finlandia",
    "nome": "Grão-Ducado da Finlândia",
-   "estado": "Finlândia",
    "ano_ini": 1809,
-   "ano_fim": 1917
+   "ano_fim": 1917,
+   "estado": "Finlândia"
   },
   {
    "id": "imperio-alemao",
    "nome": "Império alemão",
-   "estado": "Alemanha/Áustria",
    "ano_ini": 1871,
-   "ano_fim": 1917
+   "ano_fim": 1917,
+   "estado": "Alemanha/Áustria"
   },
   {
    "id": "inglaterra-eduardiana-e-sec-xx",
    "nome": "Inglaterra eduardiana e séc. XX",
-   "estado": "Inglaterra",
    "ano_ini": 1901,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Inglaterra"
   },
   {
    "id": "inglaterra-stuart",
@@ -206,9 +207,9 @@
   {
    "id": "inglaterra-vitoriana",
    "nome": "Inglaterra vitoriana",
-   "estado": "Inglaterra",
    "ano_ini": 1837,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Inglaterra"
   },
   {
    "id": "inicio-da-republica-americana",
@@ -234,9 +235,9 @@
   {
    "id": "italia-unificada",
    "nome": "Itália unificada",
-   "estado": "Itália",
    "ano_ini": 1871,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Itália"
   },
   {
    "id": "letonia-sec-xix",
@@ -248,9 +249,9 @@
   {
    "id": "noruega-independente",
    "nome": "Noruega independente",
-   "estado": "Noruega",
    "ano_ini": 1905,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Noruega"
   },
   {
    "id": "organizacao-nacional-argentina",
@@ -304,16 +305,16 @@
   {
    "id": "reconstrucao-e-era-dourada",
    "nome": "Reconstrução e Era Dourada",
-   "estado": "EUA",
    "ano_ini": 1866,
-   "ano_fim": 1899
+   "ano_fim": 1899,
+   "estado": "EUA"
   },
   {
    "id": "reino-dos-paises-baixos-sec-xix",
    "nome": "Reino dos Países Baixos (séc. XIX)",
-   "estado": "Países Baixos",
    "ano_ini": 1814,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Países Baixos"
   },
   {
    "id": "renascimento-alemao",
@@ -332,9 +333,9 @@
   {
    "id": "republica-de-weimar-e-depois",
    "nome": "República de Weimar e depois",
-   "estado": "Alemanha/Áustria",
    "ano_ini": 1918,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Alemanha/Áustria"
   },
   {
    "id": "republica-tardia-sec-xviii",
@@ -388,23 +389,23 @@
   {
    "id": "segunda-republica-e-segundo-imperio",
    "nome": "Segunda República e Segundo Império",
-   "estado": "França",
    "ano_ini": 1848,
-   "ano_fim": 1869
+   "ano_fim": 1869,
+   "estado": "França"
   },
   {
    "id": "suecia-do-sec-xix",
    "nome": "Suécia do séc. XIX",
-   "estado": "Suécia",
    "ano_ini": 1810,
-   "ano_fim": 1900
+   "ano_fim": 1900,
+   "estado": "Suécia"
   },
   {
    "id": "suecia-no-sec-xx",
    "nome": "Suécia no séc. XX",
-   "estado": "Suécia",
    "ano_ini": 1901,
-   "ano_fim": 1945
+   "ano_fim": 1945,
+   "estado": "Suécia"
   },
   {
    "id": "suica-sec-xix",
@@ -416,16 +417,16 @@
   {
    "id": "tchequia-sec-xx",
    "nome": "Tchéquia, séc. XX",
-   "estado": "Tchéquia",
    "ano_ini": 1901,
-   "ano_fim": 2000
+   "ano_fim": 2000,
+   "estado": "Tchéquia"
   },
   {
    "id": "terceira-republica-e-belle-epoque",
    "nome": "Terceira República e Belle Époque",
-   "estado": "França",
    "ano_ini": 1870,
-   "ano_fim": 1913
+   "ano_fim": 1913,
+   "estado": "França"
   },
   {
    "id": "uruguai-batllista",
@@ -454,7 +455,7 @@
   },
   {
    "id": "cleveland_98439",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
@@ -465,7 +466,7 @@
   },
   {
    "id": "gap_22264045",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Suécia",
     "momento_id": "era-gustaviana",
@@ -568,7 +569,7 @@
   },
   {
    "id": "seed_met_435829",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -585,7 +586,7 @@
   },
   {
    "id": "commons_298726",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -627,7 +628,7 @@
   },
   {
    "id": "pin_Q19860020",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Brasil",
     "momento_id": "primeira-republica",
@@ -807,7 +808,7 @@
   },
   {
    "id": "wikidata_Q50736854",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Austrália",
     "momento_id": "australia-colonial",
@@ -838,7 +839,7 @@
   },
   {
    "id": "met_10785",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-jacksoniana",
@@ -987,13 +988,7 @@
    "ficha": {
     "date": ""
    },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Rodrigues Alves",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   "arquivar": "duplicata: mesma pintura nesta ala (pin_Q140187867; fica a de fonte do museu)"
   },
   {
    "id": "pin_Q140187867",
@@ -1017,7 +1012,7 @@
   },
   {
    "id": "commons_15418322",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Fortuna",
     "artist": "Autor desconhecido",
@@ -1107,7 +1102,7 @@
   },
   {
    "id": "gap_80069355",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "La Nymphe surprise"
    },
@@ -1178,7 +1173,7 @@
   },
   {
    "id": "seed_met_436952",
-   "ala": "cidades",
+   "ala": "historico",
    "ficha": {
     "artist": "Édouard Manet"
    },
@@ -1188,7 +1183,10 @@
     "governante": "Napoleão III",
     "cred": "Média",
     "cred_motivo": "sem instituição registrada na ficha"
-   }
+   },
+   "de": [
+    "cidades"
+   ]
   },
   {
    "id": "seed_met_436964",
@@ -1373,7 +1371,7 @@
   },
   {
    "id": "commons_139701651",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Maenad at the lake",
     "date": ""
@@ -1522,7 +1520,7 @@
   },
   {
    "id": "commons_171501122",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "L'agguato"
    },
@@ -1566,7 +1564,7 @@
   },
   {
    "id": "aic_181460",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
@@ -1587,7 +1585,7 @@
   },
   {
    "id": "commons_8559568",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "date": "1550"
    },
@@ -1634,7 +1632,7 @@
   },
   {
    "id": "gap_Q3227830",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "The Triumph of Venus"
    },
@@ -1649,7 +1647,7 @@
   },
   {
    "id": "curated_met_met_435739",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
@@ -1863,7 +1861,7 @@
   },
   {
    "id": "commons_4196329",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -1879,7 +1877,7 @@
   },
   {
    "id": "gap_Q28803690",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "The birth of Venus"
    },
@@ -1893,7 +1891,7 @@
   },
   {
    "id": "pin_Q99618893",
-   "ala": "cidades",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
@@ -1901,17 +1899,15 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Pinacoteca de São Paulo"
-   }
+   },
+   "de": [
+    "cidades"
+   ]
   },
   {
    "id": "commons_22007449",
    "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   "arquivar": "duplicata: mesma pintura já em Esotérico (gap_Q28797422)"
   },
   {
    "id": "seed_met_436014",
@@ -2006,14 +2002,7 @@
    "ficha": {
     "title": "Baño de Ninfas (Las ninfas de Diana regresando de la pesca)"
    },
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Filipe II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museo Nacional de Bellas Artes de Buenos Aires"
-   }
+   "arquivar": "duplicata: mesma pintura já em Esotérico (gap_Q27950515)"
   },
   {
    "id": "commons_3489979",
@@ -2182,7 +2171,7 @@
   },
   {
    "id": "gap_Q50887889",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Lucretia Romana",
     "artist": "After Lucas Cranach the Elder"
@@ -2220,7 +2209,7 @@
   },
   {
    "id": "cleveland_138464",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
@@ -2357,7 +2346,7 @@
   },
   {
    "id": "commons_7478634",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "date": ""
    },
@@ -2638,7 +2627,7 @@
   },
   {
    "id": "gap_22264513",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Nymph and Fauns"
    },
@@ -2723,7 +2712,7 @@
   },
   {
    "id": "seed_met_436918",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "renascimento-italiano",
@@ -2764,7 +2753,7 @@
   },
   {
    "id": "gap_Q110978895",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Espanha",
     "momento_id": "espanha-bourbonica",
@@ -2793,7 +2782,7 @@
   },
   {
    "id": "curated_met_met_436042",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "renascimento-alemao",
@@ -2983,7 +2972,7 @@
   },
   {
    "id": "cleveland_145463",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "barroco-italiano",
@@ -3087,7 +3076,7 @@
   },
   {
    "id": "commons_1696155",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "date": "c. 1525–1528"
    },
@@ -3265,14 +3254,7 @@
   {
    "id": "wikidata_Q19883440",
    "ala": "nudes",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museum of Modern Art"
-   }
+   "arquivar": "fora da ala de nu: a pessoa retratada era ou aparenta ser menor de idade"
   },
   {
    "id": "commons_1991994",
@@ -3306,7 +3288,7 @@
   },
   {
    "id": "mnba_Q49848540",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Brasil",
     "momento_id": "brasil-imperio",
@@ -3318,7 +3300,7 @@
   },
   {
    "id": "gap_Q27950903",
-   "ala": "cidades",
+   "ala": "nudes",
    "ficha": {
     "title": "El beso",
     "date": ""
@@ -3330,7 +3312,10 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
-   }
+   },
+   "de": [
+    "cidades"
+   ]
   },
   {
    "id": "cleveland_135661",
@@ -3542,7 +3527,7 @@
   },
   {
    "id": "gap_Q2360329",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Le Tre Grazie",
     "artist": "Rafael",
@@ -3649,7 +3634,7 @@
   },
   {
    "id": "mnba_Q56289289",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Brasil",
     "momento_id": "brasil-imperio",
@@ -3666,7 +3651,7 @@
   },
   {
    "id": "mnba_Q50993744",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "Brasil",
     "momento_id": "brasil-imperio",
@@ -3691,7 +3676,7 @@
   },
   {
    "id": "gap_23627470",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Sea idyll"
    },
@@ -3717,7 +3702,7 @@
   },
   {
    "id": "gap_Q28797105",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Venus and Satyr"
    },
@@ -3848,7 +3833,7 @@
   },
   {
    "id": "met_12699",
-   "ala": "nudes",
+   "ala": "esoterico",
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "inicio-da-republica-americana",
@@ -3859,7 +3844,7 @@
   },
   {
    "id": "gap_Q7920648",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "Venus with a Mirror"
    },
@@ -3915,7 +3900,7 @@
   },
   {
    "id": "curated_met_met_437827",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "artist": "Ticiano"
    },
@@ -4113,7 +4098,7 @@
   },
   {
    "id": "commons_1512023",
-   "ala": "nudes",
+   "ala": "esoterico",
    "ficha": {
     "title": "The Toilet of Venus"
    },
@@ -4165,6 +4150,120 @@
    "ficha": {
     "artist": "Autor desconhecido"
    }
+  },
+  {
+   "id": "aic_39496",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "Bélgica",
+    "momento_id": "belgica-independente",
+    "governante": "Leopoldo II",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "gap_Q3660765",
+   "ala": "povo",
+   "ficha": {
+    "title": "At the Races in the Countryside ( Aux courses en province )"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "gap_22170002",
+   "ala": "povo",
+   "ficha": {
+    "title": "The Railway"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Art"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "gap_Q50750304",
+   "ala": "povo",
+   "ficha": {
+    "title": "A l'Opéra [At the Opera]"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional da Austrália"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "cleveland_135518",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "cleveland_130457",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "pin_Q19860047",
+   "ala": "povo",
+   "de": [
+    "povo"
+   ],
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 1 (gap_L619182-S1)"
+  },
+  {
+   "id": "seed_aic_72183",
+   "ala": "nudes",
+   "arquivar": "duplicata: mesma pintura já em Objetos, sala 18 (aic_72183)"
+  },
+  {
+   "id": "seed_aic_35259",
+   "ala": "nudes",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco"
   }
  ],
  "salas": [
@@ -4172,24 +4271,24 @@
    "n": 1,
    "zona": "abertura",
    "obras": [
-    "wikidata_Q19883440",
-    "gap_80069355",
-    "gap_Q3043474",
-    "mnba_Q56289289",
-    "gap_Q27954538",
-    "gap_Q28797271",
-    "gap_Q28797105",
-    "met_12699",
-    "gap_Q27954682",
-    "gap_22264513",
-    "gap_Q110978895",
-    "mnba_Q49844131",
-    "mnba_Q139672472",
+    "wikidata_Q737062",
     "gap_Q2270938",
     "wikidata_Q60488927",
     "gap_21998433",
-    "gap_Q3227830",
-    "gap_Q28803690"
+    "gap_Q132133824",
+    "mnba_Q49844131",
+    "gap_Q3043474",
+    "gap_Q28797271",
+    "europeana_90402_SK_C_153",
+    "mnba_Q132134745",
+    "mnba_Q139672472",
+    "gap_Q28797079",
+    "gap_22264486",
+    "mnba_Q49844168",
+    "gap_Q20777347",
+    "gap_29696283",
+    "gap_127785043",
+    "mnba_Q102997283"
    ],
    "aberta": false
   },
@@ -4200,21 +4299,21 @@
     "gap_Q8703020",
     "wikidata_Q47296805",
     "pin_Q140187867",
-    "gap_Q7920648",
-    "mnba_Q130543810",
     "mnba_Q112051350",
     "mnba_Q19860117",
-    "europeana_90402_SK_C_153",
-    "met_10785",
-    "mnba_Q49848540",
-    "gap_Q28797047",
-    "gap_22264045",
-    "gap_29696283",
-    "gap_22264486",
-    "gap_127785043",
-    "mnba_Q132134745",
+    "mnba_Q130543810",
+    "gap_Q27950903",
+    "cleveland_95282",
+    "aic_28860",
+    "met_13062",
     "gap_Q19861762",
-    "pin_Q28796959"
+    "gap_Q28797047",
+    "cleveland_118604",
+    "mnba_Q49851537",
+    "cleveland_150075",
+    "pin_Q28796959",
+    "gap_Q28797247",
+    "cleveland_117873"
    ],
    "aberta": false
   },
@@ -4222,24 +4321,24 @@
    "n": 3,
    "zona": "arco",
    "obras": [
-    "gap_Q2360329",
-    "seed_met_436918",
-    "curated_met_met_436042",
-    "commons_8559568",
-    "commons_15418322",
-    "curated_met_met_437827",
-    "cleveland_145463",
-    "gap_Q50887889",
     "commons_11936383",
-    "curated_met_met_435739",
-    "commons_7478634",
-    "cleveland_138464",
-    "seed_met_435829",
-    "commons_298726",
-    "commons_4196329",
-    "mnba_Q50993744",
-    "cleveland_98439",
-    "commons_18463455"
+    "commons_6605687",
+    "commons_109512541",
+    "commons_84165568",
+    "pin_Q131376071",
+    "commons_112589032",
+    "seed_met_438661",
+    "commons_129494795",
+    "wikidata_Q3713947",
+    "wikidata_Q4528214",
+    "commons_97222569",
+    "gap_Q27954682",
+    "commons_59147179",
+    "commons_18463455",
+    "commons_25784704",
+    "commons_62455323",
+    "pin_Q141248971",
+    "commons_35841800"
    ],
    "aberta": false
   },
@@ -4247,81 +4346,11 @@
    "n": 4,
    "zona": "arco",
    "obras": [
-    "commons_171501122",
-    "commons_1696155",
-    "commons_969650",
-    "gap_79746024",
-    "commons_41467451",
-    "commons_124232659",
-    "commons_99834703",
-    "commons_84164856",
-    "commons_24291374",
-    "cleveland_95282",
-    "cleveland_117873",
-    "commons_149495",
-    "seed_met_436004",
-    "wikidata_Q3879260",
-    "gap_Q28797017",
-    "wikidata_Q2912117",
-    "commons_137820358",
-    "cleveland_149410"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 5,
-   "zona": "arco",
-   "obras": [
-    "commons_155193632",
-    "cleveland_95287",
-    "wikidata_Q20181740",
-    "curated_met_met_459100",
-    "wikidata_Q50736854",
-    "cleveland_118159",
-    "aic_45240",
-    "mnba_Q102997283",
-    "commons_76769009",
-    "commons_19788849",
-    "commons_139701651",
-    "commons_181099234",
-    "commons_14506045",
-    "commons_157597222",
-    "commons_66821421",
-    "commons_18468197",
-    "commons_67369134",
-    "commons_7120802"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 6,
-   "zona": "arco",
-   "obras": [
-    "gap_Q28797079",
-    "commons_7121186",
-    "aic_117700",
-    "commons_1512023",
-    "commons_93234242",
-    "commons_113300740",
-    "commons_112587851",
-    "commons_17368548",
-    "commons_159250694",
-    "commons_35841800",
     "curated_met_met_436708",
-    "cleveland_118604",
     "commons_26163084",
-    "cleveland_150075",
-    "wikidata_Q737062",
     "seed_met_436002",
     "aic_100351",
-    "wikidata_Q3206709"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 7,
-   "zona": "arco",
-   "obras": [
+    "wikidata_Q3206709",
     "gap_23695212",
     "gap_Q27954797",
     "aic_15705",
@@ -4329,78 +4358,98 @@
     "seed_aic_121629",
     "commons_5567998",
     "commons_139662795",
-    "gap_Q27954683",
     "commons_3786181",
     "pin_Q129263109",
     "commons_139667317",
-    "gap_Q28797247",
-    "pin_Q123945593",
     "commons_8643809",
     "commons_155754",
-    "commons_6605687",
-    "commons_109512541",
-    "commons_84165568"
+    "commons_969650"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 5,
+   "zona": "harmonia",
+   "obras": [
+    "gap_Q2501284",
+    "aic_110798",
+    "mnba_Q49851556",
+    "gap_Q18689328",
+    "pin_Q28796962",
+    "gap_Q27951003",
+    "gap_Q27954538",
+    "gap_Q27954683",
+    "gap_Q72737347",
+    "pin_Q123945593",
+    "gap_Q19886879",
+    "aic_39560",
+    "aic_29395",
+    "gap_Q28797017",
+    "mnba_Q110707536",
+    "gap_24007660",
+    "europeana_2021012__0050A514ED4E4BEFCE686CD8C64B3356",
+    "aic_45240"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 6,
+   "zona": "arco",
+   "obras": [
+    "commons_41467451",
+    "commons_124232659",
+    "commons_99834703",
+    "commons_84164856",
+    "commons_24291374",
+    "commons_149495",
+    "seed_met_436004",
+    "wikidata_Q3879260",
+    "wikidata_Q2912117",
+    "commons_137820358",
+    "cleveland_149410",
+    "commons_155193632",
+    "cleveland_95287",
+    "wikidata_Q20181740",
+    "curated_met_met_459100",
+    "commons_76769009",
+    "commons_19788849",
+    "commons_181099234"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 7,
+   "zona": "arco",
+   "obras": [
+    "cleveland_118159",
+    "commons_14506045",
+    "commons_157597222",
+    "commons_66821421",
+    "commons_18468197",
+    "commons_67369134",
+    "commons_7120802",
+    "commons_7121186",
+    "aic_117700",
+    "commons_93234242",
+    "commons_113300740",
+    "commons_112587851",
+    "commons_17368548",
+    "commons_159250694",
+    "wikidata_Q2538580",
+    "wikidata_Q19883545",
+    "commons_180259013",
+    "commons_181098816"
    ],
    "aberta": false
   },
   {
    "n": 8,
-   "zona": "harmonia",
-   "obras": [
-    "gap_Q2501284",
-    "aic_110798",
-    "gap_Q20777347",
-    "mnba_Q49844168",
-    "mnba_Q49851556",
-    "gap_Q18689328",
-    "pin_Q28796962",
-    "gap_Q27951003",
-    "gap_Q132133824",
-    "met_13062",
-    "aic_39560",
-    "aic_29395",
-    "gap_23627470",
-    "aic_181460",
-    "gap_Q19886879",
-    "pin_Q19860020",
-    "mnba_Q110707536",
-    "europeana_2021012__0050A514ED4E4BEFCE686CD8C64B3356"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 9,
    "zona": "arco",
    "obras": [
-    "pin_Q131376071",
-    "commons_112589032",
-    "seed_met_438661",
-    "commons_129494795",
-    "wikidata_Q3713947",
-    "aic_28860",
-    "wikidata_Q4528214",
-    "commons_97222569",
-    "mnba_Q49851537",
-    "gap_Q72737347",
-    "commons_59147179",
-    "commons_13514106",
-    "commons_25784704",
-    "commons_62455323",
-    "pin_Q141248971",
-    "wikidata_Q2538580",
-    "commons_181098816",
-    "commons_180259013"
-   ],
-   "aberta": false
-  },
-  {
-   "n": 10,
-   "zona": "arco",
-   "obras": [
-    "wikidata_Q19883545",
     "commons_181010837",
     "commons_99958465",
     "wikidata_Q111239890",
+    "commons_181114124",
     "commons_8770914",
     "commons_11514574",
     "commons_7120930",
@@ -4410,11 +4459,9 @@
     "commons_79445850",
     "commons_nudes_aHR0cHM6Ly91cGxvYWQu",
     "commons_8285961",
-    "gap_24007660",
     "commons_166281345",
     "commons_158011131",
-    "commons_157604206",
-    "commons_181114124"
+    "commons_157604206"
    ],
    "aberta": true
   }
