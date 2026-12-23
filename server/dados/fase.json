@@ -1,21 +1,12 @@
 {
- "versao": "fase-2026-12-22b",
+ "versao": "fase-2026-12-23",
  "ala": "fase",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
   "fase (arquivar)": 23,
-  "fase": 47,
-  "perspectiva (só busca)": 3,
-  "natureza": 1,
-  "fase (só busca)": 4,
-  "esoterico": 4,
-  "perspectiva": 13,
-  "objetos": 1,
-  "retratos": 2,
-  "familiar": 2,
-  "cidades": 2,
-  "lugares": 1
+  "fase": 49,
+  "fase (só busca)": 4
  },
  "momentos": [
   {
@@ -199,6 +190,13 @@
    "estado": "França",
    "ano_ini": 1870,
    "ano_fim": 1913
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
   }
  ],
  "obras": [
@@ -219,63 +217,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Alte Nationalgalerie"
-   }
-  },
-  {
-   "id": "commons_106463474",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   },
-   "so_busca": true
-  },
-  {
-   "id": "commons_143472429",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Utěšitel"
-   },
-   "extra": {
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   },
-   "so_busca": true
-  },
-  {
-   "id": "commons_143472047",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Žena v křesle s knihou"
-   },
-   "extra": {
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   },
-   "so_busca": true
-  },
-  {
-   "id": "europeana_2021012__050DB7A578F42A453B91C1CD316997F4",
-   "ala": "natureza",
-   "ficha": {
-    "artist": "Magnus Enckell",
-    "date": "1890–1925"
-   },
-   "extra": {
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II",
-    "cred": "Alta",
-    "instituicao": "Finnish National Gallery"
    }
   },
   {
@@ -347,21 +288,6 @@
    }
   },
   {
-   "id": "psyche_goya_saturno",
-   "ala": "esoterico",
-   "ficha": {
-    "date": "1819–1823"
-   },
-   "extra": {
-    "estado_hist": "Espanha",
-    "momento_id": "espanha-do-sec-xix",
-    "governante": "Fernando VII",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museo del Prado"
-   }
-  },
-  {
    "id": "seed_aic_16316",
    "ala": "fase",
    "arquivar": "duplicata: mesma pintura já em Sacro, sala 36 (aic_16316)"
@@ -404,18 +330,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museum of Modern Art"
-   }
-  },
-  {
-   "id": "seed_met_335007",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-georgiana",
-    "governante": "Jorge III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
    }
   },
   {
@@ -511,118 +425,9 @@
    }
   },
   {
-   "id": "commons_136527767",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Stillleben"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_164171170",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_146112161",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "gap_29823839",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Real Academia de Bellas Artes de San Fernando"
-   }
-  },
-  {
    "id": "commons_29823839",
    "ala": "fase",
    "arquivar": "duplicata: mesma pintura nesta ala (gap_29823839; fica a de imagem maior)"
-  },
-  {
-   "id": "commons_12787831",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Nature morte"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_98033965",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_25122278",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Playing cards and sifon"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_38556919",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_164172442",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "gap_Q28808915",
@@ -655,28 +460,6 @@
    }
   },
   {
-   "id": "cleveland_164630",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "cleveland_171157",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "alemanha-pos-guerra",
-    "governante": "Terceiro Reich",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
    "id": "psyche_vrubel_demon_sentado",
    "ala": "fase",
    "extra": {
@@ -692,41 +475,6 @@
    "id": "seed_met_339671",
    "ala": "fase",
    "arquivar": "não é pintura: desenho"
-  },
-  {
-   "id": "seed_met_437379",
-   "ala": "objetos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_437377",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "psyche_redon_ciclope",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Kröller-Müller Museum"
-   }
   },
   {
    "id": "commons_47055859",
@@ -771,31 +519,6 @@
    "id": "curated_met_met_437526",
    "ala": "fase",
    "arquivar": "duplicata: mesma pintura já em Luz do Sol (seed_met_437526)"
-  },
-  {
-   "id": "seed_met_437532",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "barroco-flamengo",
-    "governante": "Filipe IV",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "commons_85174252",
-   "ala": "cidades",
-   "ficha": {
-    "title": "New York City (B300)"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "paises-baixos-no-sec-xx",
-    "governante": "Guilhermina",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "wikidata_Q19883963",
@@ -859,17 +582,6 @@
    }
   },
   {
-   "id": "commons_38418936",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_16267807",
    "ala": "fase",
    "arquivar": "duplicata: mesma pintura nesta ala (commons_38418936; fica a de imagem maior)"
@@ -880,17 +592,6 @@
    "arquivar": "cópia ou detalhe: detalhe de Dynamism of a Cyclist"
   },
   {
-   "id": "commons_8569499",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_182637766",
    "ala": "fase",
    "arquivar": "duplicata: mesma pintura nesta ala (commons_8569499; fica a de fonte do museu)",
@@ -899,34 +600,9 @@
    }
   },
   {
-   "id": "commons_38487966",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Visioni simultanee"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_22469273",
    "ala": "fase",
    "arquivar": "não é pintura: desenho"
-  },
-  {
-   "id": "commons_79446122",
-   "ala": "cidades",
-   "extra": {
-    "estado_hist": "Rússia",
-    "momento_id": "russia-imperial",
-    "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "commons_128719422",
@@ -952,41 +628,6 @@
    "id": "seed_met_383459",
    "ala": "fase",
    "arquivar": "não é pintura: gravura"
-  },
-  {
-   "id": "seed_met_771718",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-georgiana",
-    "governante": "Guilherme IV",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_11273",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "america-colonial-britanica",
-    "governante": "Coroa britânica — Jorge III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_11274",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "america-colonial-britanica",
-    "governante": "Coroa britânica — Jorge III",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "cleveland_170764",
@@ -1418,6 +1059,53 @@
    "de": [
     "esoterico"
    ]
+  },
+  {
+   "id": "europeana_1269_mnha11087",
+   "ala": "fase",
+   "ficha": {
+    "title": "Homme nu se mouvant dans l’espace",
+    "artist": "Berthe Brincour",
+    "date": "c. 1900–1947",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "medium": "óleo sobre tela",
+    "dimensions": "200 × 114 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "1947-008/100-a",
+    "nota_procedencia": {
+     "pt": "Legado."
+    }
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11228",
+   "ala": "fase",
+   "ficha": {
+    "title": "Homme nu se mouvant dans l’espace",
+    "artist": "Berthe Brincour",
+    "date": "c. 1900–1947",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "medium": "óleo sobre tela",
+    "dimensions": "66 × 76 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "1947-008/100-b",
+    "nota_procedencia": {
+     "pt": "Legado de 1947."
+    }
+   },
+   "de": [
+    "perspectiva"
+   ]
   }
  ],
  "salas": [
@@ -1485,7 +1173,9 @@
     "commons_143730409",
     "commons_19183176",
     "commons_19610644",
-    "met_488035"
+    "met_488035",
+    "europeana_1269_mnha11087",
+    "europeana_1269_mnha11228"
    ],
    "aberta": true
   }
