@@ -1,26 +1,12 @@
 {
- "versao": "nudes-2026-12-22b",
+ "versao": "nudes-2026-12-23",
  "ala": "nudes",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
   "nudes (arquivar)": 87,
-  "esoterico": 48,
-  "povo": 20,
-  "nudes": 142,
-  "retratos": 11,
-  "nudes (só busca)": 9,
-  "objetos": 1,
-  "historico": 3,
-  "sacro": 13,
-  "esoterico (arquivar)": 1,
-  "natureza": 3,
-  "lugares": 1,
-  "luz_sol": 1,
-  "femininas": 2,
-  "familiar": 1,
-  "povo (arquivar)": 1,
-  "fase": 1
+  "nudes": 143,
+  "nudes (só busca)": 9
  },
  "momentos": [
   {
@@ -435,6 +421,13 @@
    "estado": "Uruguai",
    "ano_ini": 1903,
    "ano_fim": 1933
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
   }
  ],
  "obras": [
@@ -452,70 +445,6 @@
    "arquivar": "não é pintura: desenho",
    "ficha": {
     "date": "1890–1891"
-   }
-  },
-  {
-   "id": "cleveland_98439",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Benjamin Harrison",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "gap_22264045",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Suécia",
-    "momento_id": "era-gustaviana",
-    "governante": "Gustavo III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Nationalmuseum Stockholm"
-   }
-  },
-  {
-   "id": "seed_aic_895",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme I",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
-   "id": "mpc_68953580",
-   "ala": "povo",
-   "ficha": {
-    "date": ""
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "era-vargas-e-depois",
-    "governante": "Getúlio Vargas",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
-  },
-  {
-   "id": "commons_19538466",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Reciproco Amore",
-    "artist": "Agostino Carracci"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
    }
   },
   {
@@ -557,44 +486,9 @@
    }
   },
   {
-   "id": "seed_met_435830",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_435829",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "curated_met_met_435831",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (commons_298726; fica a de imagem maior)"
-  },
-  {
-   "id": "commons_298726",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "seed_met_435831",
@@ -625,18 +519,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museo Nacional de Bellas Artes de Buenos Aires"
-   }
-  },
-  {
-   "id": "pin_Q19860020",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Floriano Peixoto",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
    }
   },
   {
@@ -685,8 +567,12 @@
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
     "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Barnes Foundation"
+   },
+   "ficha": {
+    "museum": "Barnes Foundation, Filadélfia, EUA"
    }
   },
   {
@@ -709,8 +595,11 @@
     "estado_hist": "Suécia",
     "momento_id": "suecia-no-sec-xx",
     "governante": "Óscar II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -804,18 +693,14 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "wikidata_Q50736854",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Austrália",
-    "momento_id": "australia-colonial",
-    "governante": "Coroa britânica — Vitória",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 28,5 cm"
    }
   },
   {
@@ -839,29 +724,6 @@
    }
   },
   {
-   "id": "met_10785",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "era-jacksoniana",
-    "governante": "Andrew Jackson",
-    "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437439",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "seed_met_437432",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura já em Retratos, sala 96 (wikidata_Q1321055)"
@@ -876,12 +738,13 @@
    "ala": "nudes",
    "ficha": {
     "title": "Academy",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Argentina",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -894,17 +757,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
-   "id": "commons_6523014",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Filipe II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
    }
   },
   {
@@ -933,21 +785,31 @@
    "id": "commons_nudes_aHR0cHM6Ly91cGxvYWQu",
    "ala": "nudes",
    "ficha": {
-    "title": "Russian Venus"
+    "title": "Seated Woman",
+    "artist": "Henri Matisse",
+    "date": "1908",
+    "museum": "Museu Hermitage, São Petersburgo",
+    "medium": "óleo sobre tela",
+    "dimensions": "80,5 × 52 cm"
    },
    "extra": {
-    "estado_hist": "Rússia",
-    "momento_id": "russia-sovietica",
-    "governante": "Revolução e URSS",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "State Hermitage Museum",
+    "inst_acc": "9039",
+    "nota_procedencia": {
+     "pt": "Da coleção de Ivan Morozov, nacionalizada em 1918."
+    }
    }
   },
   {
    "id": "gap_Q18689328",
    "ala": "nudes",
    "ficha": {
-    "title": "Reclining nude"
+    "title": "Reclining nude",
+    "dimensions": "61,5 × 116 cm"
    },
    "extra": {
     "estado_hist": "Peru",
@@ -956,20 +818,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Lima Art Museum"
-   }
-  },
-  {
-   "id": "commons_18979548",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Sappho"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
    }
   },
   {
@@ -1012,33 +860,20 @@
    }
   },
   {
-   "id": "commons_15418322",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Fortuna",
-    "artist": "Autor desconhecido",
-    "date": "1550"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "paises-baixos-borgonheses-e-habsburgo",
-    "governante": "Carlos V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_41467451",
    "ala": "nudes",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "museum": "Museu do Louvre, Paris",
+    "date": "c. 1594"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "grand-siecle",
     "governante": "Henrique IV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée du Louvre"
    }
   },
   {
@@ -1061,31 +896,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_436121",
-   "ala": "objetos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_aic_84076",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -1102,21 +918,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (gap_80069355; fica a de imagem maior)"
   },
   {
-   "id": "gap_80069355",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "La Nymphe surprise"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museo Nacional de Bellas Artes de Buenos Aires"
-   }
-  },
-  {
    "id": "gap_21881162",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (gap_80069355; fica a de imagem maior)",
@@ -1131,34 +932,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_438002",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Édouard Manet"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_436958",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
@@ -1168,51 +947,26 @@
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_436952",
-   "ala": "historico",
-   "ficha": {
-    "artist": "Édouard Manet"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
    },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "seed_met_436964",
-   "ala": "retratos",
    "ficha": {
-    "artist": "Édouard Manet"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
    "id": "commons_24291374",
    "ala": "nudes",
    "ficha": {
-    "title": "Vollmondnacht"
+    "title": "Vollmondnacht",
+    "museum": "coleção particular (mercado de arte)",
+    "date": "c. 1900"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -1252,8 +1006,18 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00056"
+   },
+   "ficha": {
+    "museum": "Museu Munch, Oslo, Noruega"
+   },
+   "imagem": {
+    "arquivo": "commons_99958465.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1208×973"
    }
   },
   {
@@ -1306,8 +1070,12 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Belvedere"
+   },
+   "ficha": {
+    "museum": "Belvedere, Viena, Áustria"
    }
   },
   {
@@ -1319,21 +1087,6 @@
    "id": "commons_158796",
    "ala": "nudes",
    "arquivar": "não é pintura: desenho"
-  },
-  {
-   "id": "seed_met_436576",
-   "ala": "sacro",
-   "ficha": {
-    "artist": "El Greco"
-   },
-   "extra": {
-    "estado_hist": "Espanha",
-    "momento_id": "seculo-de-ouro-espanhol",
-    "governante": "Filipe III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "met_13062",
@@ -1360,29 +1113,17 @@
    "id": "commons_166281345",
    "ala": "nudes",
    "ficha": {
-    "title": "Ležící akt"
+    "title": "Ležící akt",
+    "museum": "Galeria Nacional de Praga"
    },
    "extra": {
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_139701651",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Maenad at the lake",
-    "date": ""
-   },
-   "extra": {
-    "estado_hist": "Bélgica",
-    "momento_id": "belgica-independente",
-    "governante": "Alberto I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 12158"
    }
   },
   {
@@ -1392,8 +1133,11 @@
     "estado_hist": "Bélgica",
     "momento_id": "belgica-independente",
     "governante": "Leopoldo II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -1401,27 +1145,32 @@
    "ala": "nudes",
    "ficha": {
     "title": "Woman with a parrot",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Bélgica",
     "momento_id": "belgica-independente",
     "governante": "Alberto I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
    "id": "commons_159250694",
    "ala": "nudes",
    "ficha": {
-    "title": "L'adieu"
+    "title": "L'adieu",
+    "museum": "coleção particular",
+    "medium": "pastel sobre cartão",
+    "dimensions": "86 × 26 cm",
+    "date": ""
    },
    "extra": {
     "estado_hist": "Bélgica",
     "governante": "Leopoldo III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público"
    }
   },
   {
@@ -1429,7 +1178,9 @@
    "ala": "nudes",
    "ficha": {
     "artist": "Magnus Enckell",
-    "date": "1909"
+    "date": "1909",
+    "medium": "pastel sobre papel",
+    "dimensions": "61 × 47,8 cm"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -1444,7 +1195,7 @@
    "ala": "nudes",
    "ficha": {
     "title": "Akte an der Sonne, Moritzburg",
-    "date": ""
+    "date": "1910"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -1452,6 +1203,11 @@
     "governante": "Guilherme II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_7120802.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1138×975"
    }
   },
   {
@@ -1459,39 +1215,42 @@
    "ala": "nudes",
    "ficha": {
     "title": "Spielende nackte Menschen unter Bäumen",
-    "date": ""
+    "date": "1910",
+    "museum": "Pinakothek der Moderne, Munique, Alemanha"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_190214614",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinakothek der Moderne"
+   },
+   "imagem": {
+    "arquivo": "commons_7120930.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1174×1024"
    }
   },
   {
    "id": "commons_7121186",
    "ala": "nudes",
    "ficha": {
-    "date": ""
+    "date": "1912",
+    "museum": "Staatsgalerie Stuttgart, Alemanha"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Staatsgalerie Stuttgart"
+   },
+   "imagem": {
+    "arquivo": "commons_7121186.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1182×850"
    }
   },
   {
@@ -1501,36 +1260,11 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "republica-de-weimar-e-depois",
     "governante": "República de Weimar",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_173793499",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Baccanale (Trionfo di Bacco)"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_171501122",
-   "ala": "esoterico",
    "ficha": {
-    "title": "L'agguato"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -1553,62 +1287,21 @@
    "arquivar": "não é pintura: gravura"
   },
   {
-   "id": "seed_met_336046",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "restauracao-e-monarquia-de-julho",
-    "governante": "Luís Filipe I",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "aic_181460",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Suíça",
-    "momento_id": "suica-sec-xix",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
    "id": "commons_180259013",
    "ala": "nudes",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_8559568",
-   "ala": "esoterico",
-   "ficha": {
-    "date": "1550"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_aic_44742",
-   "ala": "povo",
-   "ficha": {
-    "artist": "François Boucher"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kröller-Müller Museum"
+   },
+   "ficha": {
+    "museum": "Kröller-Müller Museum, Otterlo, Países Baixos",
+    "medium": "óleo sobre tela",
+    "dimensions": "120 × 170 cm",
+    "date": "1909–1911"
    }
   },
   {
@@ -1620,69 +1313,9 @@
    }
   },
   {
-   "id": "seed_met_435745",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "gap_Q3227830",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "The Triumph of Venus"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas-Artes da Suécia"
-   }
-  },
-  {
-   "id": "curated_met_met_435739",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Alta",
-    "instituicao": "Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "seed_met_435739",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (curated_met_met_435739; fica a de imagem maior)"
-  },
-  {
-   "id": "seed_met_435744",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_435746",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XV",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "gap_Q8703020",
@@ -1708,25 +1341,19 @@
    "id": "commons_969650",
    "ala": "nudes",
    "ficha": {
-    "title": "Dama ao toalete"
+    "title": "Dama ao toalete",
+    "artist": "Escola de Fontainebleau",
+    "date": "c. 1550–1570",
+    "medium": "óleo sobre madeira",
+    "museum": "Worcester Art Museum, Massachusetts, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-do-renascimento",
     "governante": "Henrique II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_437944",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Worcester Art Museum"
    }
   },
   {
@@ -1752,14 +1379,15 @@
    "id": "commons_129494795",
    "ala": "nudes",
    "ficha": {
-    "title": "Artist's model and cat"
+    "title": "Artist's model and cat",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Alexandre II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -1775,6 +1403,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_66821421.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "776×722"
    }
   },
   {
@@ -1784,8 +1417,12 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "William H. Taft",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Terra Foundation for American Art"
+   },
+   "ficha": {
+    "museum": "Terra Foundation for American Art, Chicago, EUA"
    }
   },
   {
@@ -1809,17 +1446,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (met_437936; fica a de imagem maior)"
   },
   {
-   "id": "met_437936",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-vitoriana",
-    "governante": "Vitória",
-    "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "gap_23695212",
    "ala": "nudes",
    "ficha": {
@@ -1835,20 +1461,6 @@
    }
   },
   {
-   "id": "commons_166989716",
-   "ala": "sacro",
-   "ficha": {
-    "title": "The Creation"
-   },
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_66317147",
    "ala": "nudes",
    "so_busca": true,
@@ -1861,78 +1473,9 @@
    }
   },
   {
-   "id": "commons_4196329",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "seed_met_459191",
    "ala": "nudes",
    "arquivar": "não é pintura: desenho"
-  },
-  {
-   "id": "gap_Q28803690",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "The birth of Venus"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Giorgio Vasari"
-   }
-  },
-  {
-   "id": "pin_Q99618893",
-   "ala": "fase",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "commons_22007449",
-   "ala": "esoterico",
-   "arquivar": "duplicata: mesma pintura já em Esotérico (gap_Q28797422)"
-  },
-  {
-   "id": "seed_met_436014",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_436005",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "seed_met_436004",
@@ -1944,6 +1487,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "seed_met_436004.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "506×616"
    }
   },
   {
@@ -1956,31 +1504,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "gap_153344556",
-   "ala": "sacro",
-   "ficha": {
-    "title": "Eve"
    },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "renascimento-alemao",
-    "governante": "Carlos V",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museum of Fine Arts"
-   }
-  },
-  {
-   "id": "commons_1170310",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "renascimento-alemao",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   "imagem": {
+    "arquivo": "seed_met_436002.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "573×378"
    }
   },
   {
@@ -2006,17 +1534,6 @@
    "arquivar": "duplicata: mesma pintura já em Esotérico (gap_Q27950515)"
   },
   {
-   "id": "commons_3489979",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Maurício de Nassau",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "seed_met_438661",
    "ala": "nudes",
    "extra": {
@@ -2026,6 +1543,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "seed_met_438661.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "451×614"
    }
   },
   {
@@ -2035,8 +1557,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Barnes Foundation"
+   },
+   "ficha": {
+    "museum": "Barnes Foundation, Filadélfia, EUA"
    }
   },
   {
@@ -2046,8 +1572,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Museum of Modern Art"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA"
    }
   },
   {
@@ -2089,6 +1619,9 @@
     "governante": "Napoleão III",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
+   },
+   "ficha": {
+    "date": "década de 1860"
    }
   },
   {
@@ -2121,17 +1654,6 @@
    "arquivar": "fora da regra de domínio público: Henry Déziré morreu em 1965; entra em domínio público em 2036"
   },
   {
-   "id": "cleveland_150052",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Segunda República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
    "id": "commons_12472418",
    "ala": "nudes",
    "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura",
@@ -2149,12 +1671,13 @@
    "ala": "nudes",
    "ficha": {
     "title": "A seated female nude in a landscape",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Países Baixos",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -2162,28 +1685,13 @@
    "ala": "nudes",
    "ficha": {
     "title": "Model nude",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Países Baixos",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "gap_Q50887889",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Lucretia Romana",
-    "artist": "After Lucas Cranach the Elder"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "barroco-e-iluminismo-germanicos",
-    "governante": "Leopoldo I",
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Belas Artes de Budapeste"
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -2193,8 +1701,11 @@
     "estado_hist": "Espanha",
     "momento_id": "espanha-no-sec-xx",
     "governante": "Segunda República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -2209,45 +1720,9 @@
    }
   },
   {
-   "id": "cleveland_138464",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "restauracao-e-monarquia-de-julho",
-    "governante": "Luís XVIII",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
    "id": "commons_3217861",
    "ala": "nudes",
    "arquivar": "fora da ala de nu: a pessoa retratada era ou aparenta ser menor de idade"
-  },
-  {
-   "id": "seed_met_671066",
-   "ala": "arquitetura",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-risorgimento",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "commons_3948631",
-   "ala": "sacro",
-   "ficha": {
-    "title": "Lot and His Daughters"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Maurício de Nassau",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "gap_Q72737347",
@@ -2266,18 +1741,6 @@
    }
   },
   {
-   "id": "seed_met_436704",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "restauracao-e-monarquia-de-julho",
-    "governante": "Luís Filipe I",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "curated_met_met_436708",
    "ala": "nudes",
    "extra": {
@@ -2286,23 +1749,20 @@
     "governante": "Carlos X",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1824–1834"
+   },
+   "imagem": {
+    "arquivo": "curated_met_met_436708.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "584×442"
    }
   },
   {
    "id": "seed_met_436708",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (curated_met_met_436708; fica a de imagem maior)"
-  },
-  {
-   "id": "seed_met_438434",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "seed_aic_20686",
@@ -2319,8 +1779,12 @@
     "estado_hist": "França",
     "momento_id": "grand-siecle",
     "governante": "Luís XIV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Norton Simon Museum"
+   },
+   "ficha": {
+    "museum": "Norton Simon Museum, Pasadena, EUA"
    }
   },
   {
@@ -2341,20 +1805,13 @@
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
     "governante": "Luís Filipe I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_7478634",
-   "ala": "esoterico",
-   "ficha": {
-    "date": ""
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris"
    },
-   "extra": {
-    "estado_hist": "França",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   "ficha": {
+    "museum": "Petit Palais, Paris",
+    "date": "1843"
    }
   },
   {
@@ -2364,19 +1821,11 @@
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_103119249",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
    }
   },
   {
@@ -2389,18 +1838,6 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_436484",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
    }
   },
   {
@@ -2422,8 +1859,12 @@
     "estado_hist": "Espanha",
     "momento_id": "espanha-no-sec-xx",
     "governante": "Afonso XIII",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo Sorolla"
+   },
+   "ficha": {
+    "museum": "Museo Sorolla, Madrid, Espanha"
    }
   },
   {
@@ -2469,14 +1910,16 @@
    "id": "seed_aic_121629",
    "ala": "nudes",
    "ficha": {
-    "artist": "John Singer Sargent"
+    "artist": "John Singer Sargent",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Benjamin Harrison",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -2496,6 +1939,11 @@
     "governante": "Porfirio Díaz",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_158011131.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1384×1773"
    }
   },
   {
@@ -2549,49 +1997,11 @@
    }
   },
   {
-   "id": "seed_aic_93394",
-   "ala": "historico",
-   "ficha": {
-    "artist": "Joseph Louis Hippolyte Bellangé"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "restauracao-e-monarquia-de-julho",
-    "governante": "Carlos X",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_436236",
-   "ala": "historico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-iluminismo",
-    "governante": "Luís XVI",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "commons_17368548",
    "ala": "nudes",
    "extra": {
     "estado_hist": "Eslovênia",
     "governante": "Leopoldo I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_52522180",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Portrait of a Lady",
-    "date": ""
-   },
-   "extra": {
-    "estado_hist": "Filipinas",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    }
@@ -2616,32 +2026,6 @@
    }
   },
   {
-   "id": "seed_met_436866",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "gap_22264513",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Nymph and Fauns"
-   },
-   "extra": {
-    "estado_hist": "Suécia",
-    "momento_id": "suecia-do-sec-xix",
-    "governante": "Óscar II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Nationalmuseum Stockholm"
-   }
-  },
-  {
    "id": "gap_29696283",
    "ala": "nudes",
    "extra": {
@@ -2651,17 +2035,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Bornholms Kunstmuseum"
-   }
-  },
-  {
-   "id": "commons_53502882",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
    }
   },
   {
@@ -2698,41 +2071,6 @@
    }
   },
   {
-   "id": "commons_5252710",
-   "ala": "povo",
-   "ficha": {
-    "title": "Thirsty Warrior"
-   },
-   "extra": {
-    "estado_hist": "Rússia",
-    "momento_id": "russia-imperial",
-    "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_436918",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "commons_63805939",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Napoleão Bonaparte",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_40799022",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (commons_137820358; fica a de imagem maior)",
@@ -2750,47 +2088,15 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
-   "id": "gap_Q110978895",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Espanha",
-    "momento_id": "espanha-bourbonica",
-    "governante": "Fernando VI",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Real Academia de Belas-Artes de São Fernando"
+   },
+   "ficha": {
+    "artist": "Raphaël Collin"
    }
   },
   {
    "id": "gap_82163436",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (gap_Q110978895; fica a de imagem maior)"
-  },
-  {
-   "id": "seed_met_436037",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "renascimento-alemao",
-    "governante": "Carlos V",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "curated_met_met_436042",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "renascimento-alemao",
-    "governante": "Carlos V",
-    "cred": "Alta",
-    "instituicao": "Metropolitan Museum of Art"
-   }
   },
   {
    "id": "seed_met_436042",
@@ -2806,6 +2112,11 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_5567998.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "411×505"
    }
   },
   {
@@ -2814,19 +2125,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (europeana_2021012__0050A514ED4E4BEFCE686CD8C64B3356; fica a de fonte do museu)",
    "ficha": {
     "title": "Nude"
-   }
-  },
-  {
-   "id": "gap_Q67204618",
-   "ala": "sacro",
-   "ficha": {
-    "title": "Eva in Paradise"
-   },
-   "extra": {
-    "estado_hist": "Espanha",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Frida Kahlo"
    }
   },
   {
@@ -2843,14 +2141,15 @@
    "id": "commons_181010837",
    "ala": "nudes",
    "ficha": {
-    "title": "Sem título"
+    "title": "Abend in der Düne",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -2862,34 +2161,51 @@
     "governante": "Guilherme II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_157597222.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "988×993"
    }
   },
   {
    "id": "commons_181098816",
    "ala": "nudes",
    "ficha": {
-    "title": "Inder und Frauenakt"
+    "title": "Inder und Frauenakt",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "imagem": {
+    "arquivo": "commons_181098816.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1218×1055"
    }
   },
   {
    "id": "commons_181114124",
    "ala": "nudes",
    "ficha": {
-    "title": "Liegender Akt"
+    "title": "Liegender Akt",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "imagem": {
+    "arquivo": "commons_181114124.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1261×1098"
    }
   },
   {
@@ -2913,6 +2229,11 @@
     "governante": "Guilherme II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "imagem": {
+    "arquivo": "commons_181099234.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1204×1074"
    }
   },
   {
@@ -2953,30 +2274,6 @@
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
     "governante": "Luís Filipe I",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "commons_5323822",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Atalante et Hippomène"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "grand-siecle",
-    "governante": "Luís XIV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "cleveland_145463",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
    }
@@ -3050,7 +2347,7 @@
    "id": "commons_11514574",
    "ala": "nudes",
    "ficha": {
-    "date": ""
+    "date": "c. 1914"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -3065,27 +2362,16 @@
    "ala": "nudes",
    "ficha": {
     "title": "Liebespaar",
-    "date": ""
+    "date": "",
+    "museum": "Museum der bildenden Künste, Leipzig, Alemanha"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "republica-de-weimar-e-depois",
     "governante": "República de Weimar",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_1696155",
-   "ala": "esoterico",
-   "ficha": {
-    "date": "c. 1525–1528"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum der bildenden Künste Leipzig"
    }
   },
   {
@@ -3109,7 +2395,8 @@
    "id": "gap_Q28797017",
    "ala": "nudes",
    "ficha": {
-    "title": "Bathers"
+    "title": "Bathers",
+    "dimensions": "20 × 22,1 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -3164,20 +2451,6 @@
    }
   },
   {
-   "id": "commons_157621148",
-   "ala": "luz_sol",
-   "ficha": {
-    "title": "Kvinder på stranden i Falsterbo"
-   },
-   "extra": {
-    "estado_hist": "Dinamarca",
-    "momento_id": "dinamarca-sec-xx",
-    "governante": "Cristiano X",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "gap_Q28797047",
    "ala": "nudes",
    "ficha": {
@@ -3199,8 +2472,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Ny Carlsberg Glyptotek"
+   },
+   "ficha": {
+    "museum": "Ny Carlsberg Glyptotek, Copenhague, Dinamarca"
    }
   },
   {
@@ -3235,6 +2512,11 @@
     "governante": "Terceira República",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "curated_met_met_459100.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2401×3000"
    }
   },
   {
@@ -3274,32 +2556,6 @@
    }
   },
   {
-   "id": "commons_192632616",
-   "ala": "femininas",
-   "ficha": {
-    "date": "c. 1793–1799"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "mnba_Q49848540",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "brasil-imperio",
-    "governante": "Pedro II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
    "id": "gap_Q27950903",
    "ala": "nudes",
    "ficha": {
@@ -3316,29 +2572,11 @@
    },
    "de": [
     "cidades"
-   ]
-  },
-  {
-   "id": "cleveland_135661",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "barroco-flamengo",
-    "governante": "Alberto e Isabel",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437530",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Filipe II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+   ],
+   "imagem": {
+    "arquivo": "gap_Q27950903.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "879×875"
    }
   },
   {
@@ -3347,17 +2585,6 @@
    "arquivar": "duplicata: mesma pintura já em Esotérico, sala 6 (aic_59956)",
    "ficha": {
     "artist": "Peter Paul Rubens"
-   }
-  },
-  {
-   "id": "curated_met_met_437536",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "barroco-flamengo",
-    "governante": "Alberto e Isabel",
-    "cred": "Alta",
-    "instituicao": "Metropolitan Museum of Art"
    }
   },
   {
@@ -3389,8 +2616,12 @@
     "estado_hist": "França",
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XV",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Art"
+   },
+   "ficha": {
+    "museum": "National Gallery of Art, Washington, EUA"
    }
   },
   {
@@ -3408,7 +2639,8 @@
    "id": "gap_Q2501284",
    "ala": "nudes",
    "ficha": {
-    "title": "Les Grandes Baigneuses"
+    "title": "Les Grandes Baigneuses",
+    "dimensions": "117,9 × 170,9 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -3426,8 +2658,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pushkin State Museum of Fine Arts"
+   },
+   "ficha": {
+    "museum": "Museu Pushkin, Moscou"
    }
   },
   {
@@ -3460,15 +2696,20 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Orsay"
+   },
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris"
    }
   },
   {
    "id": "gap_Q28797079",
    "ala": "nudes",
    "ficha": {
-    "title": "Woman by Spring"
+    "title": "Woman by Spring",
+    "dimensions": "92,5 × 73,7 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -3486,29 +2727,17 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_38128148",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "paises-baixos-austriacos",
-    "governante": "José II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_18841826",
-   "ala": "sacro",
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "barroco-italiano",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
+   },
+   "imagem": {
+    "arquivo": "wikidata_Q20181740.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1254×1558"
    }
   },
   {
@@ -3524,22 +2753,6 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
-   "id": "gap_Q2360329",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Le Tre Grazie",
-    "artist": "Rafael",
-    "date": "1503"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Condé"
    }
   },
   {
@@ -3562,14 +2775,16 @@
    "id": "commons_137820358",
    "ala": "nudes",
    "ficha": {
-    "title": "Floréal"
+    "title": "Floréal",
+    "museum": "Museu da Universidade de Artes de Tóquio"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The University Art Museum, Tokyo University of the Arts"
    }
   },
   {
@@ -3634,60 +2849,27 @@
    }
   },
   {
-   "id": "mnba_Q56289289",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "brasil-imperio",
-    "governante": "Pedro II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas Artes"
-   }
-  },
-  {
    "id": "mnba_Q42571689",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura nesta ala (mnba_Q56289289; fica a de imagem maior)"
-  },
-  {
-   "id": "mnba_Q50993744",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "brasil-imperio",
-    "governante": "Pedro II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Nacional de Belas Artes"
-   }
   },
   {
    "id": "commons_99834703",
    "ala": "nudes",
    "ficha": {
     "title": "La ragazza nuda",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Itália",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "gap_23627470",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Sea idyll"
-   },
-   "extra": {
-    "estado_hist": "Austrália",
-    "momento_id": "australia-colonial",
-    "governante": "Coroa britânica — Vitória",
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "National Gallery of Victoria"
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "imagem": {
+    "arquivo": "commons_99834703.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1054×765"
    }
   },
   {
@@ -3697,22 +2879,16 @@
     "estado_hist": "Finlândia",
     "momento_id": "finlandia-independente",
     "governante": "Lauri Relander",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "gap_Q28797105",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Venus and Satyr"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Belas Artes de Budapeste"
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
+   },
+   "imagem": {
+    "arquivo": "commons_93234242.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1104×600"
    }
   },
   {
@@ -3754,41 +2930,31 @@
    }
   },
   {
-   "id": "commons_94586377",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-stuart",
-    "governante": "Carlos II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "wikidata_Q111239890",
    "ala": "nudes",
    "extra": {
     "estado_hist": "Japão",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The National Museum of Modern Art, Tokyo",
+    "nota_procedencia": {
+     "pt": "Doação de Masaharu Yagi. Classificada como Importante Propriedade Cultural do Japão."
+    }
+   },
+   "ficha": {
+    "museum": "Museu Nacional de Arte Moderna, Tóquio",
+    "medium": "óleo sobre tela",
+    "dimensions": "162 × 97 cm"
+   },
+   "imagem": {
+    "arquivo": "wikidata_Q111239890.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1208×2019"
    }
   },
   {
    "id": "commons_138648909",
    "ala": "nudes",
    "arquivar": "fora da ala de nu: a pessoa retratada era ou aparenta ser menor de idade"
-  },
-  {
-   "id": "seed_met_436030",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "seed_aic_44063",
@@ -3830,86 +2996,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Brooklyn Museum"
-   }
-  },
-  {
-   "id": "met_12699",
-   "ala": "esoterico",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "inicio-da-republica-americana",
-    "governante": "James Madison",
-    "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "gap_Q7920648",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "Venus with a Mirror"
    },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional de Arte"
-   }
-  },
-  {
-   "id": "seed_met_437823",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Ticiano"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437824",
-   "ala": "sacro",
-   "ficha": {
-    "artist": "Ticiano"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_437826",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "Ticiano"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "curated_met_met_437827",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "Ticiano"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Alta",
-    "instituicao": "Metropolitan Museum of Art"
+   "imagem": {
+    "arquivo": "gap_Q28797271.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1226×927"
    }
   },
   {
@@ -3923,22 +3014,6 @@
    "arquivar": "duplicata: mesma pintura nesta ala (gap_Q7920648; fica a de imagem maior)",
    "ficha": {
     "title": "Venus with a Mirror"
-   }
-  },
-  {
-   "id": "gap_32880042",
-   "ala": "povo",
-   "ficha": {
-    "title": "Oriental woman - Amazone",
-    "artist": "Autor desconhecido"
-   },
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "barroco-e-iluminismo-germanicos",
-    "governante": "Leopoldo I",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Ptuj Ormož Regional Museum"
    }
   },
   {
@@ -4001,21 +3076,6 @@
    "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
   },
   {
-   "id": "europeana_2021012__0FAEB83A58E9CEC582B587B2FAA56457",
-   "ala": "femininas",
-   "ficha": {
-    "artist": "Maria Wiik",
-    "date": "1908–1911"
-   },
-   "extra": {
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II",
-    "cred": "Alta",
-    "instituicao": "Finnish National Gallery"
-   }
-  },
-  {
    "id": "aic_39560",
    "ala": "nudes",
    "extra": {
@@ -4035,32 +3095,11 @@
    }
   },
   {
-   "id": "seed_met_435754",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_435752",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "gap_Q19886879",
    "ala": "nudes",
    "ficha": {
-    "title": "Nude with Apple"
+    "title": "Nude with Apple",
+    "dimensions": "103,2 × 146,1 cm"
    },
    "extra": {
     "estado_hist": "EUA",
@@ -4075,7 +3114,8 @@
    "id": "gap_Q20777347",
    "ala": "nudes",
    "ficha": {
-    "title": "A Modern Magdalen"
+    "title": "A Modern Magdalen",
+    "dimensions": "48,3 × 39,4 cm"
    },
    "extra": {
     "estado_hist": "EUA",
@@ -4095,20 +3135,11 @@
     "governante": "Fernando III",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_1512023",
-   "ala": "esoterico",
-   "ficha": {
-    "title": "The Toilet of Venus"
    },
-   "extra": {
-    "estado_hist": "Polônia",
-    "momento_id": "polonia-sec-xx",
-    "governante": "Segunda República Polonesa",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   "imagem": {
+    "arquivo": "commons_124232659.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1062×1519"
    }
   },
   {
@@ -4153,110 +3184,6 @@
    }
   },
   {
-   "id": "aic_39496",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Bélgica",
-    "momento_id": "belgica-independente",
-    "governante": "Leopoldo II",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "gap_Q3660765",
-   "ala": "povo",
-   "ficha": {
-    "title": "At the Races in the Countryside ( Aux courses en province )"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Belas Artes de Boston"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "gap_22170002",
-   "ala": "povo",
-   "ficha": {
-    "title": "The Railway"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "National Gallery of Art"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "gap_Q50750304",
-   "ala": "povo",
-   "ficha": {
-    "title": "A l'Opéra [At the Opera]"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional da Austrália"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "cleveland_135518",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "cleveland_130457",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
-   },
-   "de": [
-    "cidades"
-   ]
-  },
-  {
-   "id": "pin_Q19860047",
-   "ala": "povo",
-   "de": [
-    "povo"
-   ],
-   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 1 (gap_L619182-S1)"
-  },
-  {
    "id": "seed_aic_72183",
    "ala": "nudes",
    "arquivar": "duplicata: mesma pintura já em Objetos, sala 18 (aic_72183)"
@@ -4265,6 +3192,26 @@
    "id": "seed_aic_35259",
    "ala": "nudes",
    "arquivar": "cópia ou detalhe: reprodução em preto e branco"
+  },
+  {
+   "id": "europeana_1269_mnha11974",
+   "ala": "nudes",
+   "ficha": {
+    "artist": "Berthe Brincour",
+    "date": "c. 1900–1947",
+    "dimensions": "200 × 114 cm",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "1947-008/091",
+    "nota_procedencia": {
+     "pt": "Legado de 1947."
+    }
+   }
   }
  ],
  "salas": [
@@ -4462,7 +3409,8 @@
     "commons_8285961",
     "commons_166281345",
     "commons_158011131",
-    "commons_157604206"
+    "commons_157604206",
+    "europeana_1269_mnha11974"
    ],
    "aberta": true
   }
