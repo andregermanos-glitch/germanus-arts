@@ -1,25 +1,79 @@
+GERMANUS.Art — CRITÉRIOS DAS 18 ALAS
+Definidos por André Germano na curadoria de dezembro de 2026.
+O texto que o classificador usa está em server/agente_alas.js; mude os dois juntos.
 
-// ═══════════════════════════════════════════════════════════════════════════
-// GERMANUS.Art — CRITÉRIOS FIXOS DAS 18 ALAS (definidos com André Germano)
-// ═══════════════════════════════════════════════════════════════════════════
-// retratos:      Bustos e configuração clássica de retrato — pessoa real ou não
-// pessoas_reais: Pessoa identificável, corpo todo ou em ação, inclui história
-// cidades:       Cenas urbanas — vida na rua e na cidade
-// perspectiva:   Lugares NÃO identificáveis onde a perspectiva é a linguagem
-// objetos:       Todos os objetos — INCLUI natureza morta/natura morta
-// lugares:       Lugares RECONHECÍVEIS — o usuário sabe onde é ao primeiro olhar
-// natureza:      Natureza desconhecida — SEM natureza morta, SEM lugares famosos
-// familiar:      Cotidiano doméstico — SEM pessoa em contexto específico/atividade
-// nudes:         Nu feminino clássico — a mulher como tema universal da arte
-// esoterico:     Conhecimento oculto — alquimia, Rosa-Cruz, Varo, budismo esotérico
-// sacro:         Barroco mundial — fé, santos, anjos, arte sacra de toda tradição
-// arquitetura:   Prédio, ponte, construção como DESTAQUE — não cidade conhecida
-// povo:          Gente em contexto/atividade específica — a vida social cotidiana
-// luz_sol:       Luz do sol em qualquer sujeito — céu, pessoas, paisagem, chão
-// cores:         Cor como LINGUAGEM — Fauvismo + Impressionismo + Pop Art
-// emocao:        Abstracionismo — cor/forma EMERGINDO como realidade emocional
-// fase (Psyché): Sonho como tema + ilusão de ótica — artistas do século XX
-// femininas:     A artista mulher — Frida Kahlo, Tarsila do Amaral protagonistas
-// ───────────────────────────────────────────────────────────────────────────
-// REGRA GERAL: apenas pinturas — sem gravuras, fotos ou desenhos antigos
-// ═══════════════════════════════════════════════════════════════════════════
+Retratos (retratos)
+  Retrato de UMA pessoa, real ou anônima, em que ela é o assunto: busto, meio corpo ou corpo inteiro. Inclui artista, escritor, estudioso, celebridade, bispo e cardeal, e a miniatura.
+
+Pessoas Conhecidas (pessoas_reais)
+  SÓ REALEZA: rei, rainha, príncipe e família real identificados. Celebridade ou notável que não é da realeza vai para retratos.
+
+História (historico)
+  Momento histórico (batalha, revolução, tratado, acontecimento); retrato feito por causa do cargo (presidente, governante eleito, general, almirante, papa, governador); objeto ou navio que carrega uma história. Mito, lenda e cena literária vão para esoterico.
+
+Perspectiva (perspectiva)
+  A profundidade, ou a quebra dela, é a linguagem: interior de igreja mesmo com nome (Saenredam, De Witte), arquitetura e ruína imaginárias, rua ou interior anônimo em profundidade, e o CUBISMO, que é a perspectiva quebrada.
+
+Objetos (objetos)
+  Objetos: natureza-morta, flores em vaso, vanitas, mesa, instrumento, caça morta.
+
+Lugares Conhecidos (lugares)
+  LUGAR REAL IDENTIFICADO. Basta o título ou a ficha dar o nome (Moret, Étretat, Dordrecht, Santos); não precisa ser famoso nem reconhecível pela imagem.
+
+Natureza (natureza)
+  Natureza sem lugar identificado: mar, rio, campo, mata, montanha, neve, jardim, e também os bichos. SEM natureza-morta e SEM lugar com nome.
+
+Ambiente Familiar (familiar)
+  A casa e a família: família que posa junta, mãe e filho, interior de casa com ou sem gente, afazeres, leitura, carta, música e mesa em casa.
+
+Nu Feminino (nudes)
+  Nu feminino ADULTO em que o corpo é o assunto: banho, repouso, ateliê, modelo, corpo moderno. SEM mito, SEM cena bíblica e NUNCA criança.
+
+Esotérico (esoterico)
+  Mito, alegoria, lenda, cena literária, magia e simbolismo místico, mesmo quando há nu (Vênus, ninfas, Dânae).
+
+Sacro (sacro)
+  Fé: santos, anjos, Cristo, Virgem, ícones, e toda cena da Bíblia, inclusive Judite, Salomé, Susana e Davi.
+
+Arquitetura (arquitetura)
+  A construção é o assunto e traz um grande tema: templo, castelo, palácio, moinho, ponte, fábrica, estação. Se o que pesa é o lugar com nome e a sua história, vai para lugares.
+
+Pessoas do Povo (povo)
+  Gente comum em atividade ou contexto: trabalho, mercado, taverna, festa, dança, jogo, viagem, tipo popular.
+
+Luz do Sol (luz_sol)
+  A luz do sol comanda o quadro, em qualquer assunto: céu, gente, paisagem, chão.
+
+Cores (cores)
+  A cor é a própria linguagem: fauvismo, pós-impressionismo, pontilhismo, e o expressionismo em que a cor manda (Munch costuma cair aqui).
+
+Emoção (cidades)
+  EMOÇÃO: abstração, cor e forma como realidade emocional (Kandinsky, Mondrian, Rothko). Cubismo não entra aqui.
+
+Psiquê (fase)
+  PSIQUÊ: sonho, visão, pesadelo e loucura como tema, de qualquer século; surrealismo, metafísica e ilusão de ótica. Cubismo não entra aqui.
+
+Artistas Femininas (femininas)
+  A artista mulher: toda obra pintada por mulher vem para cá (Cassatt, Morisot, Vigée Le Brun, Artemisia, Tarsila).
+
+REGRAS DE DESEMPATE (a obra vai para a ala cujo olhar DOMINA, não para a única possível):
+- femininas: REGRA QUE VENCE TODAS AS OUTRAS — se a autora é mulher (pela ficha ou pelo seu conhecimento do nome),
+  a 1ª opção é SEMPRE femininas; a ala do tema vai como 2ª opção. Na dúvida sobre o gênero de quem pintou, não aplique.
+- retratos × pessoas_reais × historico: realeza → pessoas_reais. Retratado por causa do cargo público ou militar, sem ser da realeza → historico. Todos os outros → retratos, mesmo famosos e de corpo inteiro.
+- retratos × familiar: uma pessoa só → retratos; família, casal com filhos ou irmãos que posam juntos → familiar.
+- retratos × povo: pessoa individual em pose → retratos; tipo popular ("camponesa", "vendedor", "caipira") → povo.
+- lugares × natureza: o título ou a ficha dá o nome de um lugar real → lugares, ainda que a imagem seja só mato ou mar. Sem nome → natureza. Não adivinhe o lugar pela imagem.
+- lugares × luz_sol: vista comum de um lugar → lugares; se a luz comanda (a Catedral de Rouen de Monet) → luz_sol.
+- lugares × perspectiva: interior de igreja com nome → perspectiva; vista de fora → lugares.
+- arquitetura × lugares: a construção como grande tema → arquitetura; o lugar que carrega história → lugares.
+- objetos × natureza: natureza-morta é SEMPRE objetos; bicho vivo → natureza; caça morta → objetos.
+- nudes × esoterico × sacro: nu de mito ou alegoria → esoterico; nu de cena bíblica → sacro; só o corpo → nudes. Criança nua nunca vai para nudes.
+- sacro × esoterico: cena da Bíblia → sacro; a leitura simbolista dela (Salomé de Moreau) → esoterico.
+- esoterico × fase: magia, bruxa e mito → esoterico; sonho, visão e pesadelo → fase.
+- familiar × povo: dentro de casa → familiar; taverna, mercado, rua, oficina e campo → povo.
+- luz_sol × cores: se a LUZ comanda a cena → luz_sol; se a COR é a própria linguagem → cores.
+- cores × retratos × nudes: retrato colorido continua em retratos e nu colorido em nudes, a não ser que a cor tome o lugar da pessoa.
+- cubismo → perspectiva, sempre. cidades (Emoção) é só para abstração; figurativo expressivo não entra aí.
+
+REGRA GERAL
+O acervo é só de pintura: sem gravura, fotografia nem desenho.

@@ -145,6 +145,15 @@ function ano(valor) {
   return m ? parseInt(m[1], 10) : null;
 }
 
+// Medidas: cada ficha do Wikidata usa uma unidade (cm, mm, polegada). As consultas pedem
+// o valor já convertido para METROS (psn:, valor normalizado) e aqui ele vira centímetros.
+// Sem unidade que dê para converter, o campo fica vazio: melhor faltar que errar.
+function medidaCm(altura, largura) {
+  const cm = v => Math.round(Number(v) * 1000) / 10;
+  const a = cm(altura), l = cm(largura);
+  return altura && largura && a > 0 && l > 0 ? `${a} × ${l} cm` : "";
+}
+
 // ─── Wikidata ────────────────────────────────────────────────────────────────
 function montarConsulta(f) {
   const valores = f.qids.map(q => "wd:" + q).join(" ");
@@ -160,8 +169,8 @@ SELECT ?obra ?obraLabel ?autor ?autorLabel ?morte ?data ?img ?inv ?tecnicaLabel 
   OPTIONAL { ?obra wdt:P571 ?data }
   OPTIONAL { ?obra wdt:P217 ?inv }
   OPTIONAL { ?obra wdt:P186 ?tecnica }
-  OPTIONAL { ?obra wdt:P2048 ?alt }
-  OPTIONAL { ?obra wdt:P2049 ?larg }
+  OPTIONAL { ?obra p:P2048 ?hAlt . ?hAlt a wikibase:BestRank ; psn:P2048/wikibase:quantityAmount ?alt }
+  OPTIONAL { ?obra p:P2049 ?hLarg . ?hLarg a wikibase:BestRank ; psn:P2049/wikibase:quantityAmount ?larg }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,pt-br,en". }
 }`;
 }
@@ -323,7 +332,7 @@ async function importarWikidata(pool, chave, f, minimo) {
       autor: autores.map(a => a.nome).filter(Boolean).join(", "),
       morte: autores.map(a => a.morte).filter(Boolean).sort().pop() || null,
       anoObra: ano(o.data), tecnica: [...o.tecnicas].join(", "),
-      dims: o.alt && o.larg ? `${Math.round(+o.alt * 10) / 10} × ${Math.round(+o.larg * 10) / 10} cm` : "",
+      dims: medidaCm(o.alt, o.larg),
       inv: o.inv, arquivo, tela: melhor.tela, pagina: melhor.pagina, largura: melhor.largura, altura: melhor.altura,
       licenca: melhor.licenca, licenca_url: melhor.licenca_url, foto: melhor.foto, creditoCommons: melhor.credito,
       categorias: melhor.categorias, triagem: semaforo(o),
@@ -509,8 +518,8 @@ SELECT ?arq ?obra ?obraLabel ?autor ?autorLabel ?morte ?data ?inv ?tecnicaLabel 
   OPTIONAL { ?obra wdt:P571 ?data }
   OPTIONAL { ?obra wdt:P217 ?inv }
   OPTIONAL { ?obra wdt:P186 ?tecnica }
-  OPTIONAL { ?obra wdt:P2048 ?alt }
-  OPTIONAL { ?obra wdt:P2049 ?larg }
+  OPTIONAL { ?obra p:P2048 ?hAlt . ?hAlt a wikibase:BestRank ; psn:P2048/wikibase:quantityAmount ?alt }
+  OPTIONAL { ?obra p:P2049 ?hLarg . ?hLarg a wikibase:BestRank ; psn:P2049/wikibase:quantityAmount ?larg }
   OPTIONAL { ?obra wdt:P195 ?col }
   SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,pt-br,en,fr,es,it,de,nl". }
 }`;
@@ -620,7 +629,7 @@ async function importarGap(pool, chave, f, minimo, colecao) {
         titulo: limpar(md.ObjectName?.value) || tituloWd || tituloDoArquivo(arquivo, autor),
         autor, morte: autores.map(a => a.morte).filter(Boolean).sort().pop() || null,
         anoObra: ano(o.data), tecnica: [...o.tecnicas].join(", "),
-        dims: o.alt && o.larg ? `${Math.round(+o.alt * 10) / 10} × ${Math.round(+o.larg * 10) / 10} cm` : "",
+        dims: medidaCm(o.alt, o.larg),
         inv: o.inv, museu: [...o.colecoes][0] || escolhida.museu,
         triagem: semaforoDe(autores, ano(o.data)) };
     } else {
@@ -1176,4 +1185,4 @@ acompanhar();
 </script></body></html>`;
 }
 
-module.exports = { montarCuradoria2, semaforo, semaforoDe, lerArtista, arquivoDe, montarConsulta };
+module.exports = { montarCuradoria2, semaforo, semaforoDe, lerArtista, arquivoDe, montarConsulta, medidaCm };

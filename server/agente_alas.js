@@ -55,41 +55,47 @@ const ALAS = {
 };
 const IDS = Object.keys(ALAS);
 
+// Regras decididas pelo André na curadoria das 18 alas (dez/2026). O resumo está em CRITERIOS_ALAS.txt.
 const CRITERIOS = {
-  retratos:      "Bustos e configuração clássica de retrato — pessoa real ou não.",
-  pessoas_reais: "Pessoa identificável (célebre), de corpo inteiro ou em ação.",
-  historico:     "Momento histórico — batalha, revolução, evento que mudou o mundo; inclui retrato de quem é conhecido pelo cargo (governante eleito, general, papa). Mito, lenda e cena literária vão para Esotérico.",
-  perspectiva:   "Lugar NÃO identificável em que a perspectiva/profundidade é a linguagem.",
-  objetos:       "Objetos — INCLUI natureza-morta, flores em vaso, vanitas.",
-  lugares:       "Lugar RECONHECÍVEL — o público sabe onde é ao primeiro olhar (Veneza, Paris, marco famoso).",
-  natureza:      "Natureza desconhecida — paisagem, mar, floresta. SEM natureza-morta, SEM lugar famoso.",
-  familiar:      "Cotidiano doméstico, interior de casa — sem pessoa em atividade específica.",
-  nudes:         "Nu feminino clássico — a mulher como tema universal.",
-  esoterico:     "Mito, alegoria e simbolismo místico — o mito como imagem da realidade: mitologia, lenda, cena literária de sentido alegórico, alquimia, Rosa-Cruz, Remedios Varo.",
-  sacro:         "Fé — santos, anjos, Cristo, Madona, arte sacra de qualquer tradição.",
-  arquitetura:   "Prédio, ponte ou construção como DESTAQUE — não a vista de cidade conhecida.",
-  povo:          "Gente do povo em atividade/contexto específico — trabalho, mercado, festa.",
-  luz_sol:       "Luz do sol como protagonista, em qualquer sujeito — céu, gente, paisagem, chão.",
-  cores:         "Cor como LINGUAGEM — fauvismo, pós-impressionismo, pontilhismo, pop art.",
-  cidades:       "EMOÇÃO — abstração: cor e forma emergindo como realidade emocional (Kandinsky, Rothko).",
-  fase:          "PSIQUÊ — sonho como tema e ilusão de ótica; surrealismo e metafísica do século XX.",
-  femininas:     "A artista mulher — toda obra pintada por mulher vem para cá (Frida, Tarsila, Cassatt, Morisot, Vigée Le Brun).",
+  retratos:      "Retrato de UMA pessoa, real ou anônima, em que ela é o assunto: busto, meio corpo ou corpo inteiro. Inclui artista, escritor, estudioso, celebridade, bispo e cardeal, e a miniatura.",
+  pessoas_reais: "SÓ REALEZA: rei, rainha, príncipe e família real identificados. Celebridade ou notável que não é da realeza vai para retratos.",
+  historico:     "Momento histórico (batalha, revolução, tratado, acontecimento); retrato feito por causa do cargo (presidente, governante eleito, general, almirante, papa, governador); objeto ou navio que carrega uma história. Mito, lenda e cena literária vão para esoterico.",
+  perspectiva:   "A profundidade, ou a quebra dela, é a linguagem: interior de igreja mesmo com nome (Saenredam, De Witte), arquitetura e ruína imaginárias, rua ou interior anônimo em profundidade, e o CUBISMO, que é a perspectiva quebrada.",
+  objetos:       "Objetos: natureza-morta, flores em vaso, vanitas, mesa, instrumento, caça morta.",
+  lugares:       "LUGAR REAL IDENTIFICADO. Basta o título ou a ficha dar o nome (Moret, Étretat, Dordrecht, Santos); não precisa ser famoso nem reconhecível pela imagem.",
+  natureza:      "Natureza sem lugar identificado: mar, rio, campo, mata, montanha, neve, jardim, e também os bichos. SEM natureza-morta e SEM lugar com nome.",
+  familiar:      "A casa e a família: família que posa junta, mãe e filho, interior de casa com ou sem gente, afazeres, leitura, carta, música e mesa em casa.",
+  nudes:         "Nu feminino ADULTO em que o corpo é o assunto: banho, repouso, ateliê, modelo, corpo moderno. SEM mito, SEM cena bíblica e NUNCA criança.",
+  esoterico:     "Mito, alegoria, lenda, cena literária, magia e simbolismo místico, mesmo quando há nu (Vênus, ninfas, Dânae).",
+  sacro:         "Fé: santos, anjos, Cristo, Virgem, ícones, e toda cena da Bíblia, inclusive Judite, Salomé, Susana e Davi.",
+  arquitetura:   "A construção é o assunto e traz um grande tema: templo, castelo, palácio, moinho, ponte, fábrica, estação. Se o que pesa é o lugar com nome e a sua história, vai para lugares.",
+  povo:          "Gente comum em atividade ou contexto: trabalho, mercado, taverna, festa, dança, jogo, viagem, tipo popular.",
+  luz_sol:       "A luz do sol comanda o quadro, em qualquer assunto: céu, gente, paisagem, chão.",
+  cores:         "A cor é a própria linguagem: fauvismo, pós-impressionismo, pontilhismo, e o expressionismo em que a cor manda (Munch costuma cair aqui).",
+  cidades:       "EMOÇÃO: abstração, cor e forma como realidade emocional (Kandinsky, Mondrian, Rothko). Cubismo não entra aqui.",
+  fase:          "PSIQUÊ: sonho, visão, pesadelo e loucura como tema, de qualquer século; surrealismo, metafísica e ilusão de ótica. Cubismo não entra aqui.",
+  femininas:     "A artista mulher: toda obra pintada por mulher vem para cá (Cassatt, Morisot, Vigée Le Brun, Artemisia, Tarsila).",
 };
 
 const DESEMPATE = `
 REGRAS DE DESEMPATE (a obra vai para a ala cujo olhar DOMINA, não para a única possível):
-- retratos × pessoas_reais: busto/meio-corpo em pose de retrato → retratos; pessoa célebre de corpo inteiro ou agindo → pessoas_reais.
-- lugares × natureza × perspectiva × arquitetura: dá para dizer ONDE é? → lugares. Paisagem sem lugar identificável → natureza. Rua/interior anônimo cuja força é a profundidade → perspectiva. Um edifício ou ponte é o assunto → arquitetura.
-- objetos × natureza: natureza-morta é SEMPRE objetos.
-- familiar × povo: interior doméstico tranquilo → familiar; gente trabalhando, vendendo, festejando → povo.
-- luz_sol × cores: se a LUZ comanda a cena → luz_sol, mesmo com cor intensa; se a COR é a própria linguagem (Fauves, Gauguin, Van Gogh tardio, pop) → cores.
-- cidades (Emoção) é para abstração; figurativo expressivo não entra aí.
-- fase (Psiquê) é para sonho/surrealismo/ilusão ótica do século XX.
-- sacro vence retratos quando a figura é santo, anjo ou cena bíblica.
-- nudes: nu feminino como tema; nu dentro de cena bíblica ou mitológica de batalha fica na ala da cena.
 - femininas: REGRA QUE VENCE TODAS AS OUTRAS — se a autora é mulher (pela ficha ou pelo seu conhecimento do nome),
   a 1ª opção é SEMPRE femininas; a ala do tema vai como 2ª opção. Na dúvida sobre o gênero de quem pintou, não aplique.
-- Pintura de gênero holandesa: interior → familiar; taverna/mercado → povo.`;
+- retratos × pessoas_reais × historico: realeza → pessoas_reais. Retratado por causa do cargo público ou militar, sem ser da realeza → historico. Todos os outros → retratos, mesmo famosos e de corpo inteiro.
+- retratos × familiar: uma pessoa só → retratos; família, casal com filhos ou irmãos que posam juntos → familiar.
+- retratos × povo: pessoa individual em pose → retratos; tipo popular ("camponesa", "vendedor", "caipira") → povo.
+- lugares × natureza: o título ou a ficha dá o nome de um lugar real → lugares, ainda que a imagem seja só mato ou mar. Sem nome → natureza. Não adivinhe o lugar pela imagem.
+- lugares × luz_sol: vista comum de um lugar → lugares; se a luz comanda (a Catedral de Rouen de Monet) → luz_sol.
+- lugares × perspectiva: interior de igreja com nome → perspectiva; vista de fora → lugares.
+- arquitetura × lugares: a construção como grande tema → arquitetura; o lugar que carrega história → lugares.
+- objetos × natureza: natureza-morta é SEMPRE objetos; bicho vivo → natureza; caça morta → objetos.
+- nudes × esoterico × sacro: nu de mito ou alegoria → esoterico; nu de cena bíblica → sacro; só o corpo → nudes. Criança nua nunca vai para nudes.
+- sacro × esoterico: cena da Bíblia → sacro; a leitura simbolista dela (Salomé de Moreau) → esoterico.
+- esoterico × fase: magia, bruxa e mito → esoterico; sonho, visão e pesadelo → fase.
+- familiar × povo: dentro de casa → familiar; taverna, mercado, rua, oficina e campo → povo.
+- luz_sol × cores: se a LUZ comanda a cena → luz_sol; se a COR é a própria linguagem → cores.
+- cores × retratos × nudes: retrato colorido continua em retratos e nu colorido em nudes, a não ser que a cor tome o lugar da pessoa.
+- cubismo → perspectiva, sempre. cidades (Emoção) é só para abstração; figurativo expressivo não entra aí.`;
 
 // ─── Estado ──────────────────────────────────────────────────────────────────
 let job = { rodando:false, origem:null, alvo:0, feitas:0, erros:0, sem_imagem:0,
