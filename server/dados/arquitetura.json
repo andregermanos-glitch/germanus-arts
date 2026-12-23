@@ -1,19 +1,12 @@
 {
- "versao": "arquitetura-2026-12-22",
+ "versao": "arquitetura-2026-12-23",
  "ala": "arquitetura",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "arquitetura": 90,
-  "lugares": 9,
+  "arquitetura": 124,
   "arquitetura (só busca)": 5,
-  "arquitetura (arquivar)": 63,
-  "perspectiva": 1,
-  "retratos": 3,
-  "lugares (só busca)": 1,
-  "natureza": 4,
-  "sacro": 1,
-  "sacro (só busca)": 1
+  "arquitetura (arquivar)": 63
  },
  "momentos": [
   {
@@ -274,6 +267,20 @@
    "estado": "França",
    "ano_ini": 1870,
    "ano_fim": 1913
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
+  },
+  {
+   "id": "reino-da-bulgaria",
+   "nome": "Reino da Bulgária",
+   "estado": "Bulgária",
+   "ano_ini": 1908,
+   "ano_fim": 1946
   }
  ],
  "obras": [
@@ -282,14 +289,15 @@
    "ala": "arquitetura",
    "ficha": {
     "title": "Ansicht einer Wasserburg",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "era-biedermeier-e-confederacao",
     "governante": "Confederação do Reno e Germânica",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -316,6 +324,14 @@
     "governante": "Rutherford B. Hayes",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1880"
+   },
+   "imagem": {
+    "arquivo": "met_11975.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1086"
    }
   },
   {
@@ -333,58 +349,9 @@
     "hd": "https://www.artic.edu/iiif/2/f2cf5f64-7c25-7d20-42a2-bd371ee9f68b/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (IIIF)",
     "dim": "1686×1989"
-   }
-  },
-  {
-   "id": "commons_158994",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "wikidata_Q3558973",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "mpc_76165067",
-   "ala": "lugares",
-   "ficha": {
-    "title": "Antiga Santa Casa, Rua da Gloria, 1858"
    },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Epitácio Pessoa",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
-  },
-  {
-   "id": "mpc_76164931",
-   "ala": "lugares",
    "ficha": {
-    "title": "Paço Episcopal de São Paulo, 1822"
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Epitácio Pessoa",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+    "dimensions": "64,7 × 54,6 cm"
    }
   },
   {
@@ -402,6 +369,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1980.246/1980.246_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3400×1188"
+   },
+   "ficha": {
+    "dimensions": "19,9 × 54,3 cm"
    }
   },
   {
@@ -467,36 +437,9 @@
    }
   },
   {
-   "id": "mpc_61863126",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Delfim Moreira",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
-  },
-  {
    "id": "mp_Q132227573",
    "ala": "arquitetura",
    "arquivar": "duplicata: mesma pintura nesta ala (mpc_61863126; fica a de imagem maior)"
-  },
-  {
-   "id": "mpc_68444360",
-   "ala": "lugares",
-   "ficha": {
-    "date": ""
-   },
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Campos Sales",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
   },
   {
    "id": "mp_Q132239063",
@@ -529,32 +472,6 @@
    }
   },
   {
-   "id": "seed_met_782303",
-   "ala": "perspectiva",
-   "ficha": {
-    "artist": "Canaletto"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_438100",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Canaletto"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "seed_met_459183",
    "ala": "arquitetura",
    "arquivar": "não é pintura: desenho",
@@ -582,7 +499,8 @@
    "ala": "arquitetura",
    "ficha": {
     "title": "Maison romaine (vue)",
-    "artist": "Charles Percier"
+    "artist": "Charles Percier",
+    "medium": "pena e aquarela sobre papel"
    },
    "extra": {
     "estado_hist": "França",
@@ -593,24 +511,11 @@
    }
   },
   {
-   "id": "seed_aic_68931",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Charles Spencer Humphreys"
-   },
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Ulysses S. Grant",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "gap_89035731",
    "ala": "arquitetura",
    "ficha": {
-    "title": "The red houses"
+    "title": "The red houses",
+    "date": "c. 1840"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -690,22 +595,6 @@
    }
   },
   {
-   "id": "commons_128228967",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Autor desconhecido",
-    "date": "séc. XVII"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   },
-   "so_busca": true
-  },
-  {
    "id": "commons_897050",
    "ala": "arquitetura",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
@@ -732,7 +621,8 @@
    "id": "met_12968",
    "ala": "arquitetura",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "date": "c. 1825"
    },
    "extra": {
     "estado_hist": "EUA",
@@ -740,6 +630,11 @@
     "governante": "John Quincy Adams",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_12968.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1991"
    }
   },
   {
@@ -791,13 +686,19 @@
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Ulysses S. Grant",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "2000.599"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ad/original/DP231611.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ad/original/DP231611.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_16890.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1932"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "aquarela e grafite sobre papel",
+    "dimensions": "12,4 × 19,2 cm"
    }
   },
   {
@@ -814,20 +715,6 @@
    }
   },
   {
-   "id": "seed_aic_61136",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Frederick R. Spencer"
-   },
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
-    "governante": "Franklin Pierce",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "europeana_1417_https___archief_nl_id_foto_af5b6fb4_d0b4_102d_bcf8_003048976d84",
    "ala": "arquitetura",
    "arquivar": "não é a obra: fotografia ou ficha de arquivo",
@@ -836,38 +723,11 @@
    }
   },
   {
-   "id": "commons_147867",
-   "ala": "lugares",
-   "ficha": {
-    "title": "The Grote Kerk (St. Bavo), Haarlem"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_437164",
-   "ala": "retratos",
-   "ficha": {
-    "date": "shortly depois de 1553"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "gap_24106827",
    "ala": "arquitetura",
    "ficha": {
-    "title": "Puttoes with Scroll and Writing"
+    "title": "Puttoes with Scroll and Writing",
+    "date": "1563–1565"
    },
    "extra": {
     "estado_hist": "Itália",
@@ -959,21 +819,6 @@
    }
   },
   {
-   "id": "europeana_2021012__11BDBF22A2F685C7B176AB973668844F",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Werner Holmberg",
-    "date": "1856"
-   },
-   "extra": {
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Alexandre II",
-    "cred": "Alta",
-    "instituicao": "Finnish National Gallery"
-   }
-  },
-  {
    "id": "pin_Q59873497",
    "ala": "arquitetura",
    "ficha": {
@@ -987,6 +832,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Pinacoteca de São Paulo"
+   },
+   "imagem": {
+    "arquivo": "pin_Q59873497.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1218×917"
    }
   },
   {
@@ -998,35 +848,6 @@
    "id": "seed_met_359320",
    "ala": "arquitetura",
    "arquivar": "não é pintura: gravura ou litografia"
-  },
-  {
-   "id": "gap_Q24064347",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Italian Landscape with Horsemen by a Spring"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Centraal Museum"
-   }
-  },
-  {
-   "id": "commons_151994",
-   "ala": "sacro",
-   "ficha": {
-    "title": "Saint Luke Drawing the Virgin"
-   },
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Carlos V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "gap_Q24063829",
@@ -1044,21 +865,6 @@
    }
   },
   {
-   "id": "gap_Q136086715",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Landscape with ruin"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Luís XVI",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Baltimore Museum of Art"
-   }
-  },
-  {
    "id": "cleveland_152532",
    "ala": "arquitetura",
    "extra": {
@@ -1073,13 +879,17 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1985.35/1985.35_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3400×2979"
+   },
+   "ficha": {
+    "dimensions": "35,8 × 40,8 cm"
    }
   },
   {
    "id": "gap_Q28802779",
    "ala": "arquitetura",
    "ficha": {
-    "title": "Seville Catedral on the Side of the Steps"
+    "title": "Seville Catedral on the Side of the Steps",
+    "dimensions": "100 × 72 cm"
    },
    "extra": {
     "estado_hist": "Espanha",
@@ -1111,7 +921,8 @@
    "id": "cleveland_121358",
    "ala": "arquitetura",
    "ficha": {
-    "date": "antes de 1899"
+    "date": "antes de 1899",
+    "dimensions": "61,5 × 51 cm"
    },
    "extra": {
     "estado_hist": "EUA",
@@ -1147,6 +958,11 @@
     "governante": "Rutherford B. Hayes",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_12149.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2230×3000"
    }
   },
   {
@@ -1189,6 +1005,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1927.171/1927.171_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3400×2525"
+   },
+   "ficha": {
+    "dimensions": "76 × 101,6 cm"
    }
   },
   {
@@ -1241,21 +1060,6 @@
    "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
   },
   {
-   "id": "commons_87417905",
-   "ala": "sacro",
-   "ficha": {
-    "title": "The Martyrdom of Saint Luke"
-   },
-   "extra": {
-    "estado_hist": "Flandres",
-    "momento_id": "flandres-borgonhesa-e-habsburgo",
-    "governante": "Carlos V",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   },
-   "so_busca": true
-  },
-  {
    "id": "commons_145742117",
    "ala": "arquitetura",
    "arquivar": "não é pintura: gravura ou litografia"
@@ -1267,8 +1071,14 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Franklin D. Roosevelt",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "42.169"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "76,2 × 91,4 cm"
    }
   },
   {
@@ -1304,6 +1114,10 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1942.2.2/1942.2.2_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "1054×3400"
+   },
+   "ficha": {
+    "dimensions": "264 × 85 cm",
+    "date": "década de 1790"
    }
   },
   {
@@ -1326,6 +1140,10 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1944.466.2.b/1944.466.2.b_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "2099×3400"
+   },
+   "ficha": {
+    "dimensions": "274 × 63 cm",
+    "date": "década de 1790"
    }
   },
   {
@@ -1368,21 +1186,6 @@
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
   },
   {
-   "id": "gap_Q4211284",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Landscape with a Stone Bridge"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
    "id": "gap_Q3224802",
    "ala": "arquitetura",
    "extra": {
@@ -1418,17 +1221,6 @@
    }
   },
   {
-   "id": "commons_10076414",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Benjamin Harrison",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "met_11936",
    "ala": "arquitetura",
    "extra": {
@@ -1437,6 +1229,9 @@
     "governante": "Benjamin Harrison",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1892"
    }
   },
   {
@@ -1485,6 +1280,14 @@
     "governante": "James Buchanan",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1859–60"
+   },
+   "imagem": {
+    "arquivo": "met_12534.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2162"
    }
   },
   {
@@ -1496,6 +1299,11 @@
     "governante": "Abraham Lincoln",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_11623.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2193"
    }
   },
   {
@@ -1528,7 +1336,8 @@
    "id": "cleveland_150420",
    "ala": "arquitetura",
    "ficha": {
-    "artist": "Autor desconhecido"
+    "artist": "Autor desconhecido",
+    "date": "século I"
    },
    "extra": {
     "estado_hist": "Itália",
@@ -1570,7 +1379,8 @@
    "id": "europeana_990_item_B6KKSCCRV6N4R64YQU43XUQ4X6FYACBN",
    "ala": "arquitetura",
    "ficha": {
-    "artist": "Carl Oesterley"
+    "artist": "Carl Oesterley",
+    "dimensions": "altura 32,7 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -1590,7 +1400,8 @@
    "ala": "arquitetura",
    "ficha": {
     "artist": "Carl Oesterley",
-    "date": ""
+    "date": "",
+    "dimensions": "altura 26,9 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -1639,6 +1450,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "2648×3400"
+   },
+   "ficha": {
+    "dimensions": "127 × 97,8 cm"
    }
   },
   {
@@ -1653,7 +1467,12 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "met_10482.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1826"
+   }
   },
   {
    "id": "seed_met_671066",
@@ -1662,17 +1481,17 @@
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-vitoriana",
     "governante": "Vitória",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "2014.643.4"
    },
    "de": [
     "lugares"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/dp/original/DP860365.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/dp/original/DP860365.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_671066.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2241×3000"
    }
   },
   {
@@ -1687,7 +1506,11 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "55,5 × 91 cm"
+   }
   },
   {
    "id": "gap_21913161",
@@ -1702,7 +1525,12 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "gap_21913161.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1227×1493"
+   }
   },
   {
    "id": "gap_Q50736564",
@@ -1723,14 +1551,21 @@
    "id": "commons_130644587",
    "ala": "arquitetura",
    "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "cred": "Alta",
+    "instituicao": "Victoria and Albert Museum",
+    "inst_acc": "502-1883",
+    "governante": "George III"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "Victoria and Albert Museum, Londres, Reino Unido",
+    "date": "1802",
+    "medium": "aquarela"
+   }
   },
   {
    "id": "commons_36136378",
@@ -1754,11 +1589,18 @@
     "momento_id": "barroco-e-iluminismo-germanicos",
     "governante": "Leopoldo I",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "altura 49 cm",
+    "medium": ""
+   }
   },
   {
    "id": "commons_17384473",
@@ -1767,12 +1609,15 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "era-biedermeier-e-confederacao",
     "governante": "Confederação do Reno e Germânica",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
+   }
   },
   {
    "id": "seed_met_439122",
@@ -1781,17 +1626,20 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "era-biedermeier-e-confederacao",
     "governante": "Confederação do Reno e Germânica",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "2007.192"
    },
    "de": [
     "lugares"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-34306-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-34306-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_439122.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2332×3000"
+   },
+   "ficha": {
+    "date": "c. 1828"
    }
   },
   {
@@ -1812,6 +1660,9 @@
     "hd": "https://www.artic.edu/iiif/2/bbeaec43-6e1b-5c12-b0ea-9706784506be/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (IIIF)",
     "dim": "1686×1374"
+   },
+   "ficha": {
+    "dimensions": "29,7 × 36,3 cm"
    }
   },
   {
@@ -1842,7 +1693,10 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "141 × 81 cm"
+   }
   },
   {
    "id": "europeana_2021012__0D88588359A052229980C91A3631DB4D",
@@ -1856,7 +1710,11 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "medium": "tela",
+    "dimensions": "54,5 × 65,5 cm"
+   }
   },
   {
    "id": "aic_16659",
@@ -1885,17 +1743,17 @@
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "1988.221"
    },
    "de": [
     "lugares"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-17243-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-17243-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_435626.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2428"
    }
   },
   {
@@ -1905,16 +1763,22 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "32.100.6"
    },
    "de": [
     "natureza"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP145923.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP145923.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_436556.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2687×3000"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre madeira",
+    "dimensions": "36,5 × 33 cm"
    }
   },
   {
@@ -1925,11 +1789,18 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilhermina",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado J. B. A. M. Westerwoudt, Haarlem."
+    }
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "altura 45,1 cm",
+    "medium": ""
+   }
   },
   {
    "id": "commons_149872871",
@@ -1961,7 +1832,10 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "101 × 131 cm"
+   }
   },
   {
    "id": "aic_55692",
@@ -2008,12 +1882,19 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Städel Museum",
+    "inst_acc": "1385"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "Städel Museum, Frankfurt, Alemanha",
+    "title": "Houses by the Bank of the River Zaan",
+    "medium": "óleo sobre tela",
+    "dimensions": "47,7 × 73,7 cm"
+   }
   },
   {
    "id": "cleveland_115405",
@@ -2033,6 +1914,10 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3400×2733"
+   },
+   "ficha": {
+    "artist": "Paul Cézanne",
+    "dimensions": "65,6 × 81,5 cm"
    }
   },
   {
@@ -2052,6 +1937,10 @@
     "arquivo": "europeana_2021012__079CD75D8A255013F42779BC38C887C2.jpg",
     "fonte": "recorte da mesma imagem, sem a moldura",
     "dim": "975×822"
+   },
+   "ficha": {
+    "medium": "tela",
+    "dimensions": "54,5 × 65,5 cm"
    }
   },
   {
@@ -2072,6 +1961,9 @@
     "hd": "https://www.artic.edu/iiif/2/f38d16d0-7fa8-d6db-7922-3d0d057604c1/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (IIIF)",
     "dim": "1686×1303"
+   },
+   "ficha": {
+    "dimensions": "51,5 × 65 cm"
    }
   },
   {
@@ -2081,12 +1973,18 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "64.287"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "49,5 × 65,4 cm"
+   }
   },
   {
    "id": "wikidata_Q26836142",
@@ -2095,12 +1993,16 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "há duas versões, a do Kimbell Art Museum e um estudo; falta saber qual é esta"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "date": "c. 1876–1877",
+    "medium": "óleo sobre tela"
+   }
   },
   {
    "id": "wikidata_Q3795192",
@@ -2109,12 +2011,19 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Musée d'Orsay",
+    "inst_acc": "RF 1955 20"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "Musée d’Orsay, Paris, França",
+    "date": "c. 1879",
+    "medium": "óleo sobre tela",
+    "dimensions": "58,4 × 72,4 cm"
+   }
   },
   {
    "id": "gap_Q28778017",
@@ -2138,17 +2047,20 @@
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge IV",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "97.41.3"
    },
    "de": [
     "lugares"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP169650.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP169650.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_437935.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1968"
+   },
+   "ficha": {
+    "date": "c. 1828"
    }
   },
   {
@@ -2158,12 +2070,16 @@
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
     "governante": "Luís XVI",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
    "de": [
     "natureza"
-   ]
+   ],
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)",
+    "date": ""
+   }
   },
   {
    "id": "wikidata_Q16652256",
@@ -2172,12 +2088,17 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Ny Carlsberg Glyptotek"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "museum": "Ny Carlsberg Glyptotek, Copenhague, Dinamarca",
+    "medium": "óleo sobre tela",
+    "dimensions": "45 × 64,5 cm"
+   }
   },
   {
    "id": "wikidata_Q18668417",
@@ -2186,16 +2107,23 @@
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "há outra versão no Stedelijk; esta segue a assinatura e a proporção, a conferir em registro do museu",
+    "instituicao": "Dallas Museum of Art"
    },
    "de": [
     "natureza"
    ],
    "imagem": {
     "arquivo": "wikidata_Q18668417.jpg",
-    "fonte": "recorte da mesma imagem, sem a moldura",
-    "dim": "1184×1278"
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1180×1239"
+   },
+   "ficha": {
+    "museum": "Dallas Museum of Art, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "100,3 × 95,3 cm",
+    "date": "c. 1917"
    }
   },
   {
@@ -2211,7 +2139,12 @@
    },
    "de": [
     "natureza"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "pin_Q59857221.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1227×823"
+   }
   },
   {
    "id": "pin_Q59873488",
@@ -2232,14 +2165,18 @@
    "id": "wikidata_Q49985736",
    "ala": "arquitetura",
    "ficha": {
-    "title": "Gare Saint-Lazare"
+    "title": "Gare Saint-Lazare",
+    "museum": "Musée d’Orsay, Paris, França",
+    "medium": "óleo sobre tela",
+    "dimensions": "75 × 105 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Musée d'Orsay",
+    "inst_acc": "RF 2775"
    },
    "de": [
     "lugares"
@@ -2263,6 +2200,9 @@
     "hd": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (IIIF)",
     "dim": "1686×1265"
+   },
+   "ficha": {
+    "dimensions": "60,3 × 80,2 cm"
    }
   },
   {
@@ -2277,7 +2217,11 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "medium": "tela",
+    "dimensions": "59,5 × 73,5 cm"
+   }
   },
   {
    "id": "europeana_2021012__05FE2EA58F0DC02D8395A09F6AD3DEB0",
@@ -2291,7 +2235,11 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "medium": "tela",
+    "dimensions": "59,5 × 74 cm"
+   }
   },
   {
    "id": "commons_56397850",
@@ -2310,6 +2258,9 @@
     "arquivo": "commons_56397850.jpg",
     "fonte": "recorte da mesma imagem, sem a moldura",
     "dim": "2000×1612"
+   },
+   "ficha": {
+    "date": "entre 1899 e 1909"
    }
   },
   {
@@ -2339,21 +2290,29 @@
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "82,5 × 110 cm"
+   }
   },
   {
    "id": "commons_158969",
    "ala": "arquitetura",
    "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme I",
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
    },
    "de": [
     "lugares"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "commons_158969.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1218×1008"
+   }
   },
   {
    "id": "cleveland_150084",
@@ -2373,6 +2332,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1980.289/1980.289_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3400×2325"
+   },
+   "ficha": {
+    "dimensions": "38,2 × 56 cm"
    }
   },
   {
@@ -2393,6 +2355,567 @@
     "hd": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (IIIF)",
     "dim": "1686×1071"
+   },
+   "ficha": {
+    "dimensions": "47,2 × 73,5 cm"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11771",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1924",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11771",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11015",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1940",
+    "medium": "aquarela sobre papel",
+    "dimensions": "36,3 × 24,9 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11015",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10237",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1936",
+    "medium": "aquarela sobre papel",
+    "dimensions": "22,7 × 30,8 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10237",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10821",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1933",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10821",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10687",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1937",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10687",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11258",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1933",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11258",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11540",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1917",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11540",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11551",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "até 1941",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11551",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10359",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1932",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10359",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11061",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1927",
+    "medium": "aquarela sobre papel",
+    "dimensions": "28,5 × 21 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11061",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10346",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1925",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10346",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11888",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1930",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11888",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11948",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "década de 1930",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11948",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11626",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1923",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11626",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10151",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1931",
+    "medium": "aquarela sobre papel",
+    "dimensions": "25,8 × 20,1 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10151",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10398",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1919",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10398",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11114",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1940",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11114",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11991",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Sosthène Weis",
+    "date": "1919",
+    "medium": "aquarela sobre papel"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11991",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11423",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Paul de Pidoll de Quintenbach",
+    "date": "1931",
+    "medium": "óleo sobre madeira",
+    "dimensions": "65 × 54 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11423",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11038",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Emile Berchem",
+    "date": "c. 1865–1918"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11038",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11678",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Jean-Pierre Beckius",
+    "date": "1945",
+    "medium": "óleo sobre tela",
+    "dimensions": "76,7 × 90,8 cm"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11678",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11231",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "André Thyes",
+    "date": "1918"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11231",
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10457",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Autor desconhecido",
+    "date": "c. 1713"
+   },
+   "extra": {
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10457",
+    "estado_hist": "Luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11230",
+   "ala": "arquitetura",
+   "ficha": {
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "cred": "Média",
+    "cred_motivo": "assinatura parece “Beckius”, a conferir em registro do museu",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11230"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102403",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casa velha de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102860",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Varna, a torre romana",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102398",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casa velha de Varna na rua Severna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102394",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casa velha de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102519",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casas velhas no bairro do porto de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102531",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Portões velhos de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102522",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casa velha de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102480",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Casa velha de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102400",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Varna, a torre romana",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102396",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Varna, rua Knyazheska",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
    }
   }
  ],
@@ -2519,6 +3042,54 @@
     "commons_6819434",
     "cleveland_108999",
     "seed_met_488045"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 6,
+   "zona": "arco",
+   "obras": [
+    "europeana_208_libvar_PHOTO_102403",
+    "europeana_208_libvar_PHOTO_102394",
+    "europeana_208_libvar_PHOTO_102398",
+    "europeana_208_libvar_PHOTO_102519",
+    "europeana_208_libvar_PHOTO_102480",
+    "europeana_208_libvar_PHOTO_102522",
+    "europeana_208_libvar_PHOTO_102396",
+    "europeana_208_libvar_PHOTO_102531",
+    "europeana_208_libvar_PHOTO_102860",
+    "europeana_208_libvar_PHOTO_102400",
+    "europeana_1269_mnha11038",
+    "europeana_1269_mnha10687",
+    "europeana_1269_mnha11771",
+    "europeana_1269_mnha11258",
+    "europeana_1269_mnha11540",
+    "europeana_1269_mnha10346",
+    "europeana_1269_mnha10398",
+    "europeana_1269_mnha10457"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 7,
+   "zona": "arco",
+   "obras": [
+    "europeana_1269_mnha11231",
+    "europeana_1269_mnha11991",
+    "europeana_1269_mnha11626",
+    "europeana_1269_mnha10821",
+    "europeana_1269_mnha11888",
+    "europeana_1269_mnha11948",
+    "europeana_1269_mnha11551",
+    "europeana_1269_mnha10151",
+    "europeana_1269_mnha10359",
+    "europeana_1269_mnha11114",
+    "europeana_1269_mnha11061",
+    "europeana_1269_mnha10237",
+    "europeana_1269_mnha11015",
+    "europeana_1269_mnha11423",
+    "europeana_1269_mnha11230",
+    "europeana_1269_mnha11678"
    ],
    "aberta": true
   }
