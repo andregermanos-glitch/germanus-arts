@@ -1,18 +1,19 @@
 {
- "versao": "objetos-2026-12-22b",
+ "versao": "objetos-2026-12-23",
  "ala": "objetos",
  "politica": "fixa",
- "gerado_em": "2026-12-22T19:31:12.287606+00:00",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "objetos": 462,
-  "objetos (arquivar)": 218,
+  "objetos": 468,
+  "objetos (arquivar)": 223,
   "natureza": 10,
-  "retratos": 1,
   "objetos (só busca)": 8,
   "femininas": 13,
   "familiar": 3,
   "sacro": 1,
-  "povo": 3
+  "povo": 3,
+  "retratos": 1,
+  "perspectiva": 1
  },
  "momentos": [
   {
@@ -1004,7 +1005,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Pinacoteca de São Paulo"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (pin_Q59857008; fica a de imagem melhor)"
   },
   {
    "id": "mi_Q124355308",
@@ -1653,7 +1655,8 @@
     "governante": "Áustria-Hungria — Francisco José I",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura na ala Perspectiva (commons_152008004; o cubismo fica lá)"
   },
   {
    "id": "seed_met_13877",
@@ -2186,7 +2189,8 @@
     "governante": "Filipe IV",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_406116; fica a de imagem melhor)"
   },
   {
    "id": "commons_82798670",
@@ -4475,7 +4479,8 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_13358042; fica a de imagem melhor)"
   },
   {
    "id": "commons_13358042",
@@ -5289,7 +5294,8 @@
    "id": "gap_132391768",
    "ala": "objetos",
    "ficha": {
-    "title": "Dishes with Oysters, Fruit, and Wine"
+    "title": "Dishes with Oysters, Fruit, and Wine",
+    "medium": "tinta a óleo, painel"
    },
    "extra": {
     "estado_hist": "Flandres",
@@ -5313,7 +5319,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Galeria Nacional de Arte"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (gap_132391768; fica a de imagem melhor)"
   },
   {
    "id": "commons_109118977",
@@ -5368,8 +5375,23 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Hermitage",
+    "inst_acc": "ГЭ-6514"
+   },
+   "ficha": {
+    "title": "Still Life with a Curtain",
+    "date": "c. 1895",
+    "museum": "Museu Hermitage, São Petersburgo",
+    "medium": "óleo sobre tela",
+    "dimensions": "55 × 74,5 cm"
+   },
+   "imagem": {
+    "exibir": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/C%C3%A9zanne%2C_Paul_-_Still_Life_with_a_Curtain.jpg/1920px-C%C3%A9zanne%2C_Paul_-_Still_Life_with_a_Curtain.jpg",
+    "hd": "https://upload.wikimedia.org/wikipedia/commons/8/8b/C%C3%A9zanne%2C_Paul_-_Still_Life_with_a_Curtain.jpg",
+    "fonte": "Wikimedia Commons, Cézanne, Paul - Still Life with a Curtain.jpg",
+    "dim": "3180×2336"
    }
   },
   {
@@ -7875,6 +7897,63 @@
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
+  },
+  {
+   "id": "commons_152008004",
+   "ala": "perspectiva",
+   "de": [
+    "perspectiva"
+   ],
+   "imagem": {
+    "exibir": "https://pub-a6215a3b086e40d9813e9afea1bef915.r2.dev/obras/commons_59024490.jpg",
+    "hd": "https://pub-a6215a3b086e40d9813e9afea1bef915.r2.dev/obras/commons_59024490.jpg",
+    "fonte": "mesma pintura, foto maior do registro commons_59024490",
+    "dim": "1280×1781"
+   }
+  },
+  {
+   "id": "seed_met_435904",
+   "ala": "objetos"
+  },
+  {
+   "id": "aic_111059",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_437378",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_437382",
+   "ala": "objetos"
+  },
+  {
+   "id": "curated_met_met_435887",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_437379",
+   "ala": "objetos"
+  },
+  {
+   "id": "europeana_90402_SK_A_800",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_436121",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_437234",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_aic_104082",
+   "ala": "objetos"
+  },
+  {
+   "id": "seed_met_10997",
+   "ala": "objetos"
   }
  ],
  "salas": [
@@ -7893,7 +7972,7 @@
     "gap_104298788",
     "europeana_90402_SK_C_611",
     "gap_23605000",
-    "gap_Q20176984",
+    "seed_met_435904",
     "met_677910",
     "europeana_90402_SK_C_301",
     "gap_Q28798193",
@@ -8247,7 +8326,7 @@
     "seed_met_335601",
     "europeana_90402_SK_A_737",
     "seed_met_436636",
-    "commons_82798254",
+    "aic_111059",
     "commons_21997563",
     "commons_99930967"
    ],
@@ -8416,7 +8495,7 @@
     "pin_Q19860094",
     "commons_37883621",
     "pin_Q28799345",
-    "pin_Q124355386",
+    "mnba_Q124355317",
     "cleveland_108010",
     "seed_met_436175",
     "gap_Q28801450",
@@ -8445,7 +8524,7 @@
     "commons_149431",
     "commons_13358042",
     "commons_164178281",
-    "met_11939",
+    "seed_met_437382",
     "commons_95853231",
     "wikidata_Q26220197",
     "commons_46406408",
@@ -8463,7 +8542,7 @@
     "aic_65930",
     "cleveland_128393",
     "wikidata_Q26220191",
-    "commons_47587550",
+    "seed_met_437378",
     "europeana_2021012__0B2C5A64194A2DE00A76AE9F147EF097",
     "commons_objetos_aHR0cHM6Ly91cGxvYWQu",
     "commons_49388922",
@@ -8482,7 +8561,7 @@
    "n": 25,
    "zona": "arco",
    "obras": [
-    "commons_59024490",
+    "mnba_Q98925430",
     "commons_127239612",
     "cleveland_120286",
     "aic_110982",
@@ -8511,14 +8590,20 @@
     "aic_182381",
     "commons_5770203",
     "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32560",
-    "mnba_Q124355317",
     "pin_Q124620710",
     "mi_Q124355471",
     "pin_Q124620698",
     "seed_met_436533",
     "aic_156596",
-    "mnba_Q98925430",
-    "seed_met_436637"
+    "seed_met_436637",
+    "met_11939",
+    "curated_met_met_435887",
+    "seed_met_437379",
+    "europeana_90402_SK_A_800",
+    "seed_met_436121",
+    "seed_met_437234",
+    "seed_aic_104082",
+    "seed_met_10997"
    ],
    "aberta": true
   }
