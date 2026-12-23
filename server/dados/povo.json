@@ -4,8 +4,8 @@
  "politica": "fixa",
  "gerado_em": "2026-12-21",
  "resumo": {
-  "povo (arquivar)": 333,
-  "povo": 933,
+  "povo (arquivar)": 334,
+  "povo": 932,
   "familiar": 38,
   "natureza": 48,
   "esoterico": 33,
@@ -2281,14 +2281,7 @@
   {
    "id": "pin_Q19860047",
    "ala": "povo",
-   "extra": {
-    "estado_hist": "Brasil",
-    "momento_id": "primeira-republica",
-    "governante": "Campos Sales",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Pinacoteca de São Paulo"
-   }
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar (gap_L619182-S1)"
   },
   {
    "id": "gap_Q19860116",
@@ -18571,7 +18564,6 @@
     "gap_21997047",
     "europeana_90402_SK_C_612",
     "gap_Q50881297",
-    "pin_Q19860047",
     "seed_met_436622",
     "gap_Q24066114",
     "mpc_61862916",

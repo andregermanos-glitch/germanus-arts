@@ -7,9 +7,8 @@
   "familiar (arquivar)": 111,
   "familiar": 334,
   "femininas": 6,
-  "povo": 37,
+  "povo": 43,
   "retratos": 8,
-  "cidades": 6,
   "lugares": 1,
   "familiar (só busca)": 6,
   "historico": 4,
@@ -628,7 +627,7 @@
   },
   {
    "id": "aic_39496",
-   "ala": "cidades",
+   "ala": "povo",
    "extra": {
     "estado_hist": "Bélgica",
     "momento_id": "belgica-independente",
@@ -1540,7 +1539,7 @@
   },
   {
    "id": "gap_Q3660765",
-   "ala": "cidades",
+   "ala": "povo",
    "ficha": {
     "title": "At the Races in the Countryside ( Aux courses en province )"
    },
@@ -1600,7 +1599,7 @@
   },
   {
    "id": "gap_22170002",
-   "ala": "cidades",
+   "ala": "povo",
    "ficha": {
     "title": "The Railway"
    },
@@ -1638,7 +1637,7 @@
   },
   {
    "id": "gap_Q50750304",
-   "ala": "cidades",
+   "ala": "povo",
    "ficha": {
     "title": "A l'Opéra [At the Opera]"
    },
@@ -1653,7 +1652,7 @@
   },
   {
    "id": "cleveland_135518",
-   "ala": "cidades",
+   "ala": "povo",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -1690,7 +1689,7 @@
   },
   {
    "id": "cleveland_130457",
-   "ala": "cidades",
+   "ala": "povo",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
