@@ -13,13 +13,14 @@
   "retratos": 22,
   "familiar": 5,
   "cores (só busca)": 22,
-  "cidades": 4,
+  "cidades": 2,
   "esoterico": 4,
   "natureza": 17,
   "objetos": 2,
   "historico": 1,
   "cores (aguardando sala)": 3,
-  "lugares": 3
+  "lugares": 3,
+  "perspectiva": 2
  },
  "momentos": [
   {
@@ -2132,7 +2133,7 @@
   },
   {
    "id": "commons_4176355",
-   "ala": "cidades",
+   "ala": "perspectiva",
    "extra": {
     "cred": "Baixa",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
@@ -2362,7 +2363,7 @@
   },
   {
    "id": "commons_191795852",
-   "ala": "cidades",
+   "ala": "perspectiva",
    "extra": {
     "cred": "Baixa",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",

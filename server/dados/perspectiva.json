@@ -1,0 +1,3796 @@
+{
+ "versao": "perspectiva-2026-12-22",
+ "ala": "perspectiva",
+ "politica": "fixa",
+ "gerado_em": "2026-12-22",
+ "resumo": {
+  "perspectiva (arquivar)": 115,
+  "perspectiva": 136,
+  "povo": 8,
+  "perspectiva (só busca)": 8,
+  "lugares": 8,
+  "retratos": 9,
+  "historico": 2,
+  "natureza": 4,
+  "familiar": 4,
+  "sacro": 1,
+  "esoterico": 1,
+  "objetos": 1
+ },
+ "momentos": [
+  {
+   "id": "barroco-e-iluminismo-germanicos",
+   "nome": "Barroco e Iluminismo germânicos",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1601,
+   "ano_fim": 1805
+  },
+  {
+   "id": "barroco-italiano",
+   "nome": "Barroco italiano",
+   "estado": "Itália",
+   "ano_ini": 1600,
+   "ano_fim": 1699
+  },
+  {
+   "id": "dinamarca-sec-xx",
+   "nome": "Dinamarca, séc. XX",
+   "estado": "Dinamarca",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "era-biedermeier-e-confederacao",
+   "nome": "Era Biedermeier e Confederação",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1806,
+   "ano_fim": 1870
+  },
+  {
+   "id": "era-de-ouro-dinamarquesa",
+   "nome": "Era de Ouro dinamarquesa",
+   "estado": "Dinamarca",
+   "ano_ini": 1800,
+   "ano_fim": 1850
+  },
+  {
+   "id": "espanha-do-sec-xix",
+   "nome": "Espanha do séc. XIX",
+   "estado": "Espanha",
+   "ano_ini": 1808,
+   "ano_fim": 1899
+  },
+  {
+   "id": "finlandia-independente",
+   "nome": "Finlândia independente",
+   "estado": "Finlândia",
+   "ano_ini": 1917,
+   "ano_fim": 1945
+  },
+  {
+   "id": "franca-do-iluminismo",
+   "nome": "França do Iluminismo",
+   "estado": "França",
+   "ano_ini": 1715,
+   "ano_fim": 1788
+  },
+  {
+   "id": "franca-entre-guerras",
+   "nome": "França entre guerras",
+   "estado": "França",
+   "ano_ini": 1914,
+   "ano_fim": 1950
+  },
+  {
+   "id": "grand-siecle",
+   "nome": "Grand Siècle",
+   "estado": "França",
+   "ano_ini": 1589,
+   "ano_fim": 1714
+  },
+  {
+   "id": "grao-ducado-da-finlandia",
+   "nome": "Grão-Ducado da Finlândia",
+   "estado": "Finlândia",
+   "ano_ini": 1809,
+   "ano_fim": 1917
+  },
+  {
+   "id": "hungria-sec-xix",
+   "nome": "Hungria, séc. XIX",
+   "estado": "Hungria",
+   "ano_ini": 1801,
+   "ano_fim": 1900
+  },
+  {
+   "id": "hungria-sec-xx",
+   "nome": "Hungria, séc. XX",
+   "estado": "Hungria",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "inglaterra-georgiana",
+   "nome": "Inglaterra georgiana",
+   "estado": "Inglaterra",
+   "ano_ini": 1714,
+   "ano_fim": 1836
+  },
+  {
+   "id": "inglaterra-stuart",
+   "nome": "Inglaterra Stuart",
+   "estado": "Inglaterra",
+   "ano_ini": 1603,
+   "ano_fim": 1713
+  },
+  {
+   "id": "inicio-da-republica-americana",
+   "nome": "Início da república americana",
+   "estado": "EUA",
+   "ano_ini": 1776,
+   "ano_fim": 1828
+  },
+  {
+   "id": "italia-do-settecento",
+   "nome": "Itália do Settecento",
+   "estado": "Itália",
+   "ano_ini": 1700,
+   "ano_fim": 1799
+  },
+  {
+   "id": "italia-unificada",
+   "nome": "Itália unificada",
+   "estado": "Itália",
+   "ano_ini": 1871,
+   "ano_fim": 1945
+  },
+  {
+   "id": "letonia-sec-xx",
+   "nome": "Letônia, séc. XX",
+   "estado": "Letônia",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "polonia-sec-xx",
+   "nome": "Polônia, séc. XX",
+   "estado": "Polônia",
+   "ano_ini": 1900,
+   "ano_fim": 2000
+  },
+  {
+   "id": "primeira-republica",
+   "nome": "Primeira República",
+   "estado": "Brasil",
+   "ano_ini": 1889,
+   "ano_fim": 1929
+  },
+  {
+   "id": "reconstrucao-e-era-dourada",
+   "nome": "Reconstrução e Era Dourada",
+   "estado": "EUA",
+   "ano_ini": 1866,
+   "ano_fim": 1899
+  },
+  {
+   "id": "reino-dos-paises-baixos-sec-xix",
+   "nome": "Reino dos Países Baixos (séc. XIX)",
+   "estado": "Países Baixos",
+   "ano_ini": 1814,
+   "ano_fim": 1900
+  },
+  {
+   "id": "renascimento-italiano",
+   "nome": "Renascimento italiano",
+   "estado": "Itália",
+   "ano_ini": 1400,
+   "ano_fim": 1599
+  },
+  {
+   "id": "republica-de-weimar-e-depois",
+   "nome": "República de Weimar e depois",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1918,
+   "ano_fim": 1945
+  },
+  {
+   "id": "republica-tardia-sec-xviii",
+   "nome": "República tardia (séc. XVIII)",
+   "estado": "Países Baixos",
+   "ano_ini": 1672,
+   "ano_fim": 1794
+  },
+  {
+   "id": "restauracao-e-monarquia-de-julho",
+   "nome": "Restauração e Monarquia de Julho",
+   "estado": "França",
+   "ano_ini": 1816,
+   "ano_fim": 1847
+  },
+  {
+   "id": "revolucao-e-imperio",
+   "nome": "Revolução e Império",
+   "estado": "França",
+   "ano_ini": 1789,
+   "ano_fim": 1815
+  },
+  {
+   "id": "russia-imperial",
+   "nome": "Rússia imperial",
+   "estado": "Rússia",
+   "ano_ini": 1700,
+   "ano_fim": 1916
+  },
+  {
+   "id": "seculo-de-ouro-holandes",
+   "nome": "Século de Ouro holandês",
+   "estado": "Países Baixos",
+   "ano_ini": 1588,
+   "ano_fim": 1672
+  },
+  {
+   "id": "segunda-republica-e-segundo-imperio",
+   "nome": "Segunda República e Segundo Império",
+   "estado": "França",
+   "ano_ini": 1848,
+   "ano_fim": 1869
+  },
+  {
+   "id": "suica-sec-xx",
+   "nome": "Suíça, séc. XX",
+   "estado": "Suíça",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "tchequia-sec-xx",
+   "nome": "Tchéquia, séc. XX",
+   "estado": "Tchéquia",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "terceira-republica-e-belle-epoque",
+   "nome": "Terceira República e Belle Époque",
+   "estado": "França",
+   "ano_ini": 1870,
+   "ano_fim": 1913
+  }
+ ],
+ "obras": [
+  {
+   "id": "seed_met_399230",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "seed_aic_64996",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Esotérico, sala 6 (aic_64996)",
+   "ficha": {
+    "artist": "Abraham Janssens"
+   }
+  },
+  {
+   "id": "seed_met_780292",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Frederico VI",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-15576-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-15576-001.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "seed_met_440726",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP232136.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP232136.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "commons_155592",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "pin_Q59857239",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Paisagem urbana",
+    "artist": "Atribuído a Adolphe Martial Potémont"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "commons_41257997",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho",
+   "ficha": {
+    "title": "1914-15, Portrait de Florent Schmitt (Le Pianiste), pastel, 36 x 27 cm"
+   }
+  },
+  {
+   "id": "commons_181529478",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Paysage"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_146280625",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Paysage cubiste"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_66224704",
+   "ala": "povo",
+   "ficha": {
+    "title": "Le boniment",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "França",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_2630274",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_881",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura",
+   "ficha": {
+    "artist": "Alexandre Gabriel Decamps"
+   }
+  },
+  {
+   "id": "seed_met_436116",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "wikidata_Q3451370",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3492138",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_10790111",
+   "ala": "retratos",
+   "ficha": {
+    "title": "Portrait de Marie Vassilieff"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_155651115",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Dáma s cigaretou"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "pin_Q129340681",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Artur Bernardes",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "seed_aic_35280",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura",
+   "ficha": {
+    "artist": "Attributed to Dirck van der Lisse"
+   }
+  },
+  {
+   "id": "seed_aic_84096",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Objetos, sala 7 (aic_84096)",
+   "ficha": {
+    "artist": "Attributed to Pieter Boel"
+   }
+  },
+  {
+   "id": "seed_aic_20887",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Attributed to Pieter Dubordieu"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_23281719",
+   "ala": "perspectiva",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "title": "Landscape in the style of Ni Zan, (1301-1374)"
+   }
+  },
+  {
+   "id": "seed_met_441969",
+   "ala": "historico",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Napoleão Bonaparte",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438546",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Napoleão Bonaparte",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_864",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "1622–1624"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Maurício de Nassau",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_2021012__0A6E14B8A66789ED8F6172D849AC6500",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Adolf von Becker",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "europeana_2021012__04356419EF0FF145FE2249D0F03AC0F7",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Interior from the Hallonblads' Home, Hympölä Manor",
+    "artist": "Adolf von Becker",
+    "date": "1888"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "gap_Q125101557",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 12 (pin_Q125101557)",
+   "ficha": {
+    "title": "Street in Italy"
+   }
+  },
+  {
+   "id": "commons_6747645",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Double"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_106463906",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_12558398",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_152008004",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_168994585",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_4176355; fica a de imagem maior)",
+   "ficha": {
+    "title": "Coastal Cannons Fighting the Navy"
+   }
+  },
+  {
+   "id": "commons_106323040",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_106321179",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_191386532",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_2755948",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_106464441",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_4176417; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_4176417",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_124797633",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Village"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_189094951",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_438101",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438102",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_49464015",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: joia"
+  },
+  {
+   "id": "aic_144969",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/38bb6be4-223e-af7a-7e18-f9ad0c388d3c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/38bb6be4-223e-af7a-7e18-f9ad0c388d3c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1810"
+   }
+  },
+  {
+   "id": "gap_Q137485170",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-do-sec-xix",
+    "governante": "Afonso XII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo del Romanticismo"
+   }
+  },
+  {
+   "id": "commons_194185057",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea"
+  },
+  {
+   "id": "gap_127767136",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Telephone poles in winter fog"
+   },
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-sec-xx",
+    "governante": "Cristiano X",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholms Kunstmuseum"
+   }
+  },
+  {
+   "id": "seed_met_364807",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "commons_106212424",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: Diego Rivera morreu em 1957; entra em domínio público em 2028",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_31955511",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_40709403",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia"
+  },
+  {
+   "id": "commons_40709400",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia"
+  },
+  {
+   "id": "commons_40709402",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia"
+  },
+  {
+   "id": "seed_met_435670",
+   "ala": "povo",
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_24674",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "seed_aic_24674",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_24674; fica a de imagem maior)",
+   "ficha": {
+    "artist": "Cornelis de Man"
+   }
+  },
+  {
+   "id": "seed_aic_53495",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Esotérico, sala 24 (aic_53495)",
+   "ficha": {
+    "artist": "Cornelis Saftleven"
+   }
+  },
+  {
+   "id": "commons_98654826",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "aic_9",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1957"
+   }
+  },
+  {
+   "id": "commons_128669914",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "europeana_2021012__0DD823AD0036BA89677F9D73071F244B",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Dirck van Delen",
+    "date": "1642"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "commons_3606613",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "commons_180239074",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "commons_1797943",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: escultura",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_1797886",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: escultura",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_1801420",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: escultura",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "seed_met_436615",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_368449",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_207551",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: placa de mármore com incrustações"
+  },
+  {
+   "id": "europeana_90402_SK_A_989",
+   "ala": "natureza",
+   "ficha": {
+    "date": "1630–1675"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_898840",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "seed_met_405601",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "seed_met_385661",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "seed_met_360353",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura",
+   "ficha": {
+    "date": "séc. XVI"
+   }
+  },
+  {
+   "id": "europeana_2048429_item_XWCIBGZQ4FPLLSPPSZ6AFTA7LFK7TG2R",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia"
+  },
+  {
+   "id": "europeana_2021012__0A99C29D59273EA0ED20DF5F024C132B",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Albert Edelfelt"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "aic_81535",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q20425542",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "The Ship's Deck"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   }
+  },
+  {
+   "id": "commons_perspectiva_aHR0cHM6Ly91cGxvYWQu",
+   "ala": "natureza",
+   "ficha": {
+    "title": "The Rooks Have Returned",
+    "artist": "Alexei Savrasov",
+    "date": "1871"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Alexandre II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_117",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "1640–1664"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "cleveland_145450",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1971.1/1971.1_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1971.1/1971.1_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2938×3400"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_270",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "1660–1680"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_474",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_438490",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP145954.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP145954.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "aic_43211",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/0905c8a0-b2f1-b534-fa37-0f1aa016bec5/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/0905c8a0-b2f1-b534-fa37-0f1aa016bec5/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×2119"
+   }
+  },
+  {
+   "id": "seed_aic_43211",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_43211; fica a de imagem maior)",
+   "ficha": {
+    "artist": "Emanuel de Witte"
+   }
+  },
+  {
+   "id": "commons_191475058",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_191193730",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_166281335",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_191193730; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_191798429",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_166281347",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Ženská hlava"
+   },
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_2021012__07EA0E21982141F4FA74203620E812FF",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente",
+    "governante": "Lauri Relander",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "seed_aic_65847",
+   "ala": "familiar",
+   "ficha": {
+    "artist": "Evert Pieters"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "commons_81596877",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_81596894",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "seed_aic_5288",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Follower of Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/edf097b5-d326-afec-6bbd-2915e145364c/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/edf097b5-d326-afec-6bbd-2915e145364c/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1381"
+   }
+  },
+  {
+   "id": "seed_aic_5292",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Follower of Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/39a6fc6e-acc4-304e-534f-2134a1b69244/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/39a6fc6e-acc4-304e-534f-2134a1b69244/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1402"
+   }
+  },
+  {
+   "id": "met_13121",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_13124",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_219254",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/5f12c6bb-509b-c04c-60ab-78d6ab081f9f/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/5f12c6bb-509b-c04c-60ab-78d6ab081f9f/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1318"
+   }
+  },
+  {
+   "id": "seed_aic_219254",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_219254; fica a de imagem maior)",
+   "ficha": {
+    "artist": "Franz Ludwig Catel"
+   }
+  },
+  {
+   "id": "aic_28143",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura",
+   "ficha": {
+    "date": "Probably depois de 1760"
+   }
+  },
+  {
+   "id": "commons_23504003",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Kubistische Komposition"
+   },
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xx",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_23504357",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura",
+   "ficha": {
+    "title": "Kubistische Komposition I 1913"
+   }
+  },
+  {
+   "id": "commons_23504359",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura",
+   "ficha": {
+    "title": "Kubistische Komposition II 1913"
+   }
+  },
+  {
+   "id": "commons_23504010",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Schicksal"
+   },
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xx",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_40268882",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Das Liebespaar"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437071",
+   "ala": "familiar",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_108180",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: George G. Adomeit morreu em 1967; entra em domínio público em 2038"
+  },
+  {
+   "id": "commons_15690503",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Composition",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_459083",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_459084",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_512",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 13 (aic_512)",
+   "ficha": {
+    "artist": "Gerard ter Borch the Younger"
+   }
+  },
+  {
+   "id": "seed_aic_15714",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Gerard van Soest"
+   },
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-stuart",
+    "governante": "Commonwealth (Cromwell)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_820733",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_aic_243872",
+   "ala": "povo",
+   "ficha": {
+    "artist": "Gerrit van Honthorst"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Maurício de Nassau",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_458971",
+   "ala": "sacro",
+   "ficha": {
+    "artist": "Giovanni di Paolo"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_22998012",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Stadt"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_186597415",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186593128",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597413",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186591976",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597423",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597414",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597407",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597406",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597428",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597432",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_186597427",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "seed_aic_154121",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Objetos, sala 8 (aic_154121)",
+   "ficha": {
+    "artist": "Gustave Caillebotte"
+   }
+  },
+  {
+   "id": "curated_aic_aic_20684",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 22 (aic_20684)"
+  },
+  {
+   "id": "seed_aic_20684",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 22 (aic_20684)",
+   "ficha": {
+    "artist": "Gustave Caillebotte"
+   }
+  },
+  {
+   "id": "seed_aic_20579",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Esotérico, sala 15 (aic_20579)",
+   "ficha": {
+    "artist": "Gustave Moreau"
+   }
+  },
+  {
+   "id": "europeana_2021012__043CC41A9F29C4427B63137552F65513",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Constantin Hansen",
+    "date": "1838"
+   },
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Frederico VI",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "commons_23302711",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_1971",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "1640–1660"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_343581",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: gravura"
+  },
+  {
+   "id": "seed_met_437703",
+   "ala": "familiar",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_437750",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
+  },
+  {
+   "id": "seed_aic_88619",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Esotérico, sala 13 (aic_88619)",
+   "ficha": {
+    "artist": "Hendrick van Steenwijck the Younger"
+   }
+  },
+  {
+   "id": "seed_met_437915",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Hendrick Cornelisz. van Vliet"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP146460.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP146460.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "gap_Q20421016",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "The Interior of St Janskerk at Gouda",
+    "artist": "Hendrick Cornelisz. van Vliet"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   }
+  },
+  {
+   "id": "commons_75549179",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_2348226",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Ploumanach, La Falaise"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_54661744",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_57051",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_57051; fica a de imagem maior)",
+   "ficha": {
+    "artist": "Hubert Robert"
+   }
+  },
+  {
+   "id": "cleveland_148862",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1976.97.2/1976.97.2_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1976.97.2/1976.97.2_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2804×3400"
+   }
+  },
+  {
+   "id": "wikidata_Q65165244",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Washington Luís",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_3982399",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Nu no cabide"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Washington Luís",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_5859313",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Washington Luís",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_18385969",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (wikidata_Q65165244; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_18218184",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Washington Luís",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_16398",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Pessoas do Povo, sala 11 (aic_16398)",
+   "ficha": {
+    "artist": "Jacob Ochtervelt"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_720",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "1650–1689"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_aic_60755",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Jacob van Ruisdael"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_Q18683151",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Perspective of gardens"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "grand-siecle",
+    "governante": "Luís XIV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de História da França"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_89",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_aic_561",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 13 (aic_561)",
+   "ficha": {
+    "artist": "Jan Steen"
+   }
+  },
+  {
+   "id": "seed_met_436648",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_436647",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_26628371",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "commons_120818146",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Kompozycja",
+    "artist": "Jerzy Hulewicz"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Segunda República Polonesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_31348987",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: escultura",
+   "ficha": {
+    "artist": "Jindřich Nosek",
+    "date": ""
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_100",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_437878",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 16 (met_437878)"
+  },
+  {
+   "id": "seed_met_437879",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_437881",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 11 (curated_met_met_437881)"
+  },
+  {
+   "id": "cleveland_150353",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1981.13/1981.13_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1981.13/1981.13_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2732"
+   }
+  },
+  {
+   "id": "commons_58974334",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_191572864; fica a de imagem maior)"
+  },
+  {
+   "id": "commons_191572864",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_21909786",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_12684305",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_166485733",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_21909200",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_2021012__0d675d38_662f_48e3_88a9_9a929398d60b",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Ole Kandelin",
+    "date": "1943"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente",
+    "governante": "P. E. Svinhufvud",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "gap_Q28808919",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "The Port (The Dock)"
+   },
+   "extra": {
+    "estado_hist": "Letônia",
+    "momento_id": "letonia-sec-xx",
+    "governante": "Letônia independente",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Arte Letã"
+   }
+  },
+  {
+   "id": "commons_169395747",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Wiejskie podwórko"
+   },
+   "extra": {
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xix",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_150373390",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: caricatura impressa"
+  },
+  {
+   "id": "commons_14527839",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "The Knife Grinder or Principle of Glittering"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_51234197",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Morning in the Village after Snowstorm"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_51228526",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_14960438",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Nicolau II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_23796311",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia de sala, legenda ou vitrine de exposição",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_178691283",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "gap_Q22669610",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "View of the Interior of a Building"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   }
+  },
+  {
+   "id": "seed_met_335058",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_367590",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_436784",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP146448.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP146448.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "commons_10189712",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: Max Weber morreu em 1961; entra em domínio público em 2032"
+  },
+  {
+   "id": "commons_43911387",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "seed_met_438740",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_436933",
+   "ala": "retratos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_aic_5848",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Sacro, sala 60 (aic_5848)",
+   "ficha": {
+    "artist": "Nicolas Poussin"
+   }
+  },
+  {
+   "id": "commons_11877316",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia"
+  },
+  {
+   "id": "commons_1729506",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: cerâmica",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_169191701",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: Pablo Picasso morreu em 1973; entra em domínio público em 2044"
+  },
+  {
+   "id": "seed_met_437891",
+   "ala": "esoterico",
+   "ficha": {
+    "artist": "Paolo Veronese"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_149086",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1886–1890"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q20553880",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "commons_149044",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 26 (gap_21996761)"
+  },
+  {
+   "id": "europeana_90402_SK_A_3834",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme V de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "commons_15424403",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: cerâmica"
+  },
+  {
+   "id": "commons_15426166",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: cerâmica"
+  },
+  {
+   "id": "commons_15437297",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: cerâmica"
+  },
+  {
+   "id": "commons_5534789",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "commons_43913467",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "commons_37161154",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4286",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "gap_Q19633369",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "The Staircase of the London Residence of the Painter"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   }
+  },
+  {
+   "id": "seed_aic_21682",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Objetos, sala 12 (aic_21682)",
+   "ficha": {
+    "artist": "Pieter Claesz"
+   }
+  },
+  {
+   "id": "seed_met_435904",
+   "ala": "objetos",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_16347",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Pessoas do Povo, sala 11 (aic_16347)",
+   "ficha": {
+    "artist": "Pieter Codde"
+   }
+  },
+  {
+   "id": "seed_met_436675",
+   "ala": "familiar",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_436677",
+   "ala": "povo",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_436678",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 6 (curated_met_met_436678)"
+  },
+  {
+   "id": "seed_aic_16349",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura",
+   "ficha": {
+    "artist": "Pieter de Neyn"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_217",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Guilherme II de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_928532",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-44269-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-44269-001.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_851",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "gap_Q20177229",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Cathedral of Saint John at 's-Hertogenbosch",
+    "artist": "Pieter Jansz. Saenredam"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional de Arte"
+   }
+  },
+  {
+   "id": "gap_Q20810026",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Interior of Saint Bavo, Haarlem",
+    "artist": "Pieter Jansz. Saenredam"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Arte de Filadélfia"
+   }
+  },
+  {
+   "id": "gap_Q28493271",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Interior of the \"Nieuwe Kerk\" at Haarlem",
+    "artist": "Pieter Jansz. Saenredam"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Budapeste"
+   }
+  },
+  {
+   "id": "gap_Q24065839",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "St Antoniuskapel in the St Janskerk, Utrecht",
+    "artist": "Pieter Jansz. Saenredam"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   }
+  },
+  {
+   "id": "commons_11877367",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia"
+  },
+  {
+   "id": "commons_11877076",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia"
+  },
+  {
+   "id": "gap_Q28802778",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Townscape",
+    "artist": "Sándor Galimberti"
+   },
+   "extra": {
+    "estado_hist": "Hungria",
+    "momento_id": "hungria-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional Húngara"
+   }
+  },
+  {
+   "id": "commons_19729264",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_19729267",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_32557332",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "met_10178",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_74729805",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "commons_26651509",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "seed_aic_111295",
+   "ala": "historico",
+   "ficha": {
+    "artist": "Samuel Jones"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "inicio-da-republica-americana",
+    "governante": "James Monroe",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "commons_4402657",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: fotografia",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_79270093",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "gap_24105967",
+   "ala": "perspectiva",
+   "arquivar": "não é pintura: mapa",
+   "ficha": {
+    "title": "Polar lands imagined on top of Siberia"
+   }
+  },
+  {
+   "id": "commons_96260353",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_2270419",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea"
+  },
+  {
+   "id": "commons_43912012",
+   "ala": "perspectiva",
+   "arquivar": "não é a obra: página de jornal, revista ou livro"
+  },
+  {
+   "id": "wikidata_Q136368908",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q136485404",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_25054998",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: Thomas Hart Benton morreu em 1975; entra em domínio público em 2046",
+   "ficha": {
+    "date": "c. 1915–1920"
+   }
+  },
+  {
+   "id": "commons_147921",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Sem título"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_16082477",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Portrait"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_79445565",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_79445856",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_53764623",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_79446128",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_79446127",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_63399801",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_63400168",
+   "ala": "perspectiva",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "republica-de-weimar-e-depois",
+    "governante": "República de Weimar",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q20777947",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Flight and Pursuit"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "cleveland_150888",
+   "ala": "perspectiva",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "date": "séc. XIX"
+   }
+  },
+  {
+   "id": "commons_15505724",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_68540745",
+   "ala": "perspectiva",
+   "arquivar": "fora da regra de domínio público: obra contemporânea",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_1511928",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Cubist Still Life"
+   },
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xx",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_990_item_M6DWO3TZUQNTX2LFDQ54BZXANBW3GMJN",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Carl Oesterley"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "barroco-e-iluminismo-germanicos",
+    "governante": "Francisco II",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   },
+   "imagem": {
+    "arquivo": "europeana_990_item_M6DWO3TZUQNTX2LFDQ54BZXANBW3GMJN.jpg",
+    "fonte": "recorte da mesma imagem, sem a escala de cores",
+    "dim": "1541×2000"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4992",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Dirck van Delen"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_4661",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Bartholomeus Johannes van Hove"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme II",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_662",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Johannes Jelgerhuis"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme I",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_C_388",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Isaac de Moucheron",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Segundo período sem estatuder",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_740",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Aegidius Sadeler",
+    "date": "c. 1607–1615"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "barroco-e-iluminismo-germanicos",
+    "governante": "Rodolfo II",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_858",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Pieter Jansz. Saenredam"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_455",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Hendrick Cornelisz. van Vliet"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_480",
+   "ala": "povo",
+   "ficha": {
+    "artist": "Philips Wouwerman",
+    "date": "1650–1668"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "cleveland_168352",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/2010.18/2010.18_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/2010.18/2010.18_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2643×3400"
+   }
+  },
+  {
+   "id": "commons_16411708",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Autor desconhecido",
+    "date": "1750"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_A_1642",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "republica-tardia-sec-xviii",
+    "governante": "Guilherme III de Orange",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_17753166",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Capriccio",
+    "artist": "Seguidor de Antonio Stom"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_29824255",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Real Academia de Bellas Artes de San Fernando"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "aic_16376",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/5070bb97-208f-6aa5-777b-e58d8e0c8802/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/5070bb97-208f-6aa5-777b-e58d8e0c8802/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1009"
+   }
+  },
+  {
+   "id": "curated_met_met_437244",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1418.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1418.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "seed_met_437244",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (curated_met_met_437244; fica a de imagem maior)",
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_Q28796135",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Picture Gallery with Views of Modern Rome",
+    "artist": "Giovanni Paolo Panini"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "cleveland_159270",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Frederico VII",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1995.66/1995.66_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1995.66/1995.66_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3057×3400"
+   }
+  },
+  {
+   "id": "cleveland_148860",
+   "ala": "perspectiva",
+   "arquivar": "cópia ou detalhe: montagem com duas pinturas que têm fichas próprias nesta ala",
+   "ficha": {
+    "date": "c. 1769"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "cleveland_148861",
+   "ala": "perspectiva",
+   "ficha": {
+    "date": "c. 1769"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1976.97.1/1976.97.1_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2764×3400"
+   }
+  },
+  {
+   "id": "curated_met_aic_57051",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (aic_57051; fica a de imagem maior)",
+   "ficha": {
+    "artist": "Hubert Robert"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "aic_57051",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/62fd0e14-d7fe-0d01-ab00-1eed84b4f294/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/62fd0e14-d7fe-0d01-ab00-1eed84b4f294/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1938"
+   }
+  },
+  {
+   "id": "aic_57050",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/83092988-7180-21d1-b8a3-cf39ddf39a68/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/83092988-7180-21d1-b8a3-cf39ddf39a68/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1937"
+   }
+  },
+  {
+   "id": "aic_57049",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/3b8084b4-5fb4-700a-bc0a-16e6fa4698b8/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/3b8084b4-5fb4-700a-bc0a-16e6fa4698b8/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1943"
+   }
+  },
+  {
+   "id": "aic_57048",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/00fdacbb-872a-1091-3272-39967374ec07/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/00fdacbb-872a-1091-3272-39967374ec07/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1948"
+   }
+  },
+  {
+   "id": "curated_met_met_437468",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Alta",
+    "instituicao": "Metropolitan Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP264449.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP264449.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "gap_Q19609457",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Washerwomen in the Ruins of the Colosseum"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_A_1011",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme II",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "met_12266",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "pin_Q20668905",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_Q20668905",
+   "ala": "perspectiva",
+   "arquivar": "duplicata: mesma pintura nesta ala (pin_Q20668905; fica a de imagem maior)",
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_Q22669604",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Exterior View of Buildings"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_Q28808966",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Landscape with Ruins"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-do-sec-xix",
+    "governante": "Isabel II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_Q28810710",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Loggia of the Ruins"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "barroco-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musei di Strada Nuova"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "seed_aic_30368",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Style of Hubert Robert"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/9d104816-e515-03d6-c4b1-174c1c80166f/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/9d104816-e515-03d6-c4b1-174c1c80166f/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "843×1010"
+   }
+  },
+  {
+   "id": "commons_165842280",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "barroco-italiano",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_A_3158",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Johannes Bosboom"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_4176355",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Áustria-Hungria — Francisco José I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  },
+  {
+   "id": "commons_191795852",
+   "ala": "perspectiva",
+   "extra": {
+    "estado_hist": "Tchéquia",
+    "momento_id": "tchequia-sec-xx",
+    "governante": "Tchecoslováquia — Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "cidades"
+   ]
+  }
+ ],
+ "salas": [
+  {
+   "n": 1,
+   "zona": "abertura",
+   "obras": [
+    "gap_Q28808919",
+    "commons_6747645",
+    "gap_Q20421016",
+    "europeana_90402_SK_A_864",
+    "europeana_90402_SK_A_1642",
+    "europeana_90402_SK_A_4992",
+    "gap_Q22669604",
+    "pin_Q20668905",
+    "gap_Q28808966",
+    "gap_Q19609457",
+    "europeana_90402_SK_C_89",
+    "commons_106323040",
+    "europeana_90402_SK_A_4286",
+    "gap_Q22669610",
+    "met_12266",
+    "europeana_2021012__0A6E14B8A66789ED8F6172D849AC6500",
+    "gap_Q28802778",
+    "gap_29824255"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 2,
+   "zona": "abertura",
+   "obras": [
+    "gap_Q20553880",
+    "commons_4176417",
+    "europeana_90402_SK_C_388",
+    "europeana_90402_SK_A_1011",
+    "gap_Q137485170",
+    "gap_127767136",
+    "gap_Q20425542",
+    "commons_189094951",
+    "cleveland_150353",
+    "europeana_2021012__0DD823AD0036BA89677F9D73071F244B",
+    "europeana_90402_SK_C_270",
+    "europeana_90402_SK_A_455",
+    "cleveland_159270",
+    "europeana_90402_SK_C_100",
+    "gap_Q18683151",
+    "gap_Q24065839",
+    "aic_57050",
+    "europeana_2021012__0d675d38_662f_48e3_88a9_9a929398d60b"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 3,
+   "zona": "arco",
+   "obras": [
+    "gap_Q20810026",
+    "seed_met_928532",
+    "seed_met_438490",
+    "seed_met_437915",
+    "aic_24674",
+    "aic_43211",
+    "cleveland_168352",
+    "europeana_90402_SK_A_4661",
+    "wikidata_Q136485404",
+    "commons_165842280",
+    "europeana_90402_SK_A_720",
+    "cleveland_148861",
+    "gap_Q28810710",
+    "seed_aic_5288",
+    "seed_aic_5292",
+    "cleveland_148862",
+    "commons_17753166",
+    "commons_16411708"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 4,
+   "zona": "arco",
+   "obras": [
+    "europeana_90402_SK_A_858",
+    "europeana_90402_SK_C_217",
+    "cleveland_145450",
+    "curated_met_met_437244",
+    "curated_met_met_437468",
+    "aic_57049",
+    "aic_16376",
+    "aic_219254",
+    "europeana_90402_SK_A_117",
+    "europeana_90402_SK_A_3834",
+    "europeana_90402_SK_A_662",
+    "seed_met_780292",
+    "seed_met_440726",
+    "met_13124",
+    "wikidata_Q136368908",
+    "seed_met_436784",
+    "europeana_990_item_M6DWO3TZUQNTX2LFDQ54BZXANBW3GMJN",
+    "commons_169395747"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 5,
+   "zona": "arco",
+   "obras": [
+    "gap_Q28493271",
+    "seed_aic_30368",
+    "wikidata_Q3492138",
+    "pin_Q129340681",
+    "commons_2348226",
+    "commons_75549179",
+    "commons_152008004",
+    "commons_191475058",
+    "commons_79445856",
+    "commons_166485733",
+    "commons_51234197",
+    "commons_124797633",
+    "commons_191193730",
+    "commons_16082477",
+    "commons_37161154",
+    "commons_181529478",
+    "commons_14960438",
+    "commons_21909200"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 6,
+   "zona": "harmonia",
+   "obras": [
+    "gap_Q19633369",
+    "europeana_90402_SK_A_474",
+    "europeana_90402_SK_A_3158",
+    "europeana_90402_SK_A_740",
+    "europeana_90402_SK_A_1971",
+    "aic_9",
+    "europeana_90402_SK_A_851",
+    "aic_57048",
+    "aic_57051",
+    "gap_Q28796135",
+    "gap_Q20177229",
+    "pin_Q59857239",
+    "gap_Q20777947",
+    "europeana_2021012__04356419EF0FF145FE2249D0F03AC0F7",
+    "commons_12558398",
+    "europeana_2021012__043CC41A9F29C4427B63137552F65513",
+    "met_13121",
+    "aic_144969"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 7,
+   "zona": "arco",
+   "obras": [
+    "commons_54661744",
+    "commons_191386532",
+    "commons_191572864",
+    "commons_79445565",
+    "commons_191798429",
+    "commons_146280625",
+    "commons_2755948",
+    "commons_147921",
+    "commons_51228526",
+    "commons_12684305",
+    "commons_1511928",
+    "commons_79446127",
+    "commons_191795852",
+    "commons_23504003",
+    "commons_23504010",
+    "commons_40268882",
+    "commons_15690503",
+    "commons_120818146"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 8,
+   "zona": "arco",
+   "obras": [
+    "commons_106321179",
+    "commons_155651115",
+    "commons_22998012",
+    "commons_14527839",
+    "commons_21909786",
+    "commons_18218184",
+    "commons_79446128",
+    "commons_166281347",
+    "commons_4176355",
+    "commons_3982399"
+   ],
+   "aberta": true
+  }
+ ],
+ "aguardando_sala": [],
+ "pendencias_outras_alas": [
+  {
+   "ala": "arquitetura",
+   "obra": "seed_met_437244",
+   "nota": "mesma pintura que curated_met_met_437244 (Ancient Rome), que fica em Perspectiva; ao curar Arquitetura, arquivar esta cópia ou trocar pela melhor"
+  },
+  {
+   "ala": "arquitetura",
+   "obra": "curated_met_aic_57051",
+   "nota": "mesma pintura que aic_57051 (The Fountains), que fica em Perspectiva; ao curar Arquitetura, arquivar esta cópia ou trocar pela melhor"
+  }
+ ]
+}
