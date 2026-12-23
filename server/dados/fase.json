@@ -1,5 +1,5 @@
 {
- "versao": "fase-2026-12-23",
+ "versao": "fase-2026-12-23b",
  "ala": "fase",
  "politica": "fixa",
  "gerado_em": "2026-12-23",
@@ -214,9 +214,14 @@
    "extra": {
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Alte Nationalgalerie"
+    "cred": "Alta",
+    "instituicao": "Alte Nationalgalerie",
+    "inst_acc": "NG 2/80"
+   },
+   "ficha": {
+    "museum": "Alte Nationalgalerie, Berlim, Alemanha",
+    "medium": "óleo sobre madeira",
+    "dimensions": "80 × 150 cm"
    }
   },
   {
@@ -229,7 +234,7 @@
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "título, data e autoria sem registro de museu, a conferir"
    }
   },
   {
@@ -241,6 +246,9 @@
     "governante": "Vítor Emanuel III",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "date": "1930–1931"
    }
   },
   {
@@ -277,14 +285,17 @@
    "id": "commons_143359357",
    "ala": "fase",
    "ficha": {
-    "date": ""
+    "date": "c. 1924–1926",
+    "museum": "coleção particular (mercado de arte)",
+    "medium": "guache e óleo sobre cartão",
+    "dimensions": "104,6 × 75 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -309,7 +320,8 @@
    "id": "gap_Q3549784",
    "ala": "fase",
    "ficha": {
-    "title": "Carnival Evening"
+    "title": "Carnival Evening",
+    "dimensions": "117,4 × 89,6 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -327,9 +339,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museum of Modern Art"
+    "cred": "Alta",
+    "instituicao": "Museum of Modern Art",
+    "inst_acc": "646.1939"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "129,5 × 200,7 cm"
    }
   },
   {
@@ -339,9 +356,14 @@
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Detroit Institute of Arts"
+    "cred": "Alta",
+    "instituicao": "Detroit Institute of Arts",
+    "inst_acc": "55.5.A"
+   },
+   "ficha": {
+    "museum": "Detroit Institute of Arts, Detroit, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "101,7 × 127,1 cm"
    }
   },
   {
@@ -356,8 +378,13 @@
     "estado_hist": "Brasil",
     "momento_id": "primeira-republica",
     "governante": "Washington Luís",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular em São Paulo, citada em dissertação da Unesp"
+   },
+   "ficha": {
+    "museum": "coleção particular",
+    "medium": "óleo sobre tela",
+    "dimensions": "67 × 56,5 cm"
    }
   },
   {
@@ -369,6 +396,9 @@
     "governante": "Getúlio Vargas",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Eternidade"
    }
   },
   {
@@ -390,8 +420,17 @@
     "estado_hist": "Brasil",
     "momento_id": "era-vargas-e-depois",
     "governante": "Getúlio Vargas",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "MASP",
+    "nota_procedencia": {
+     "pt": "Comodato MASP Banco Central."
+    }
+   },
+   "ficha": {
+    "museum": "MASP – Museu de Arte de São Paulo",
+    "title": "Desejo de Amor",
+    "medium": "óleo sobre tela",
+    "dimensions": "54,5 × 47,5 cm"
    }
   },
   {
@@ -413,7 +452,8 @@
     "estado_hist": "EUA",
     "governante": "Franklin D. Roosevelt",
     "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "42.159"
    }
   },
   {
@@ -469,6 +509,10 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Galeria Tretyakov"
+   },
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "116,5 × 213,8 cm"
    }
   },
   {
@@ -494,8 +538,13 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "republica-de-weimar-e-depois",
     "governante": "República de Weimar",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "dono confirmado em banco de imagens; falta o registro do próprio museu",
+    "instituicao": "Sammlung Scharf-Gerstenberg"
+   },
+   "ficha": {
+    "museum": "Sammlung Scharf-Gerstenberg, Berlim, Alemanha",
+    "medium": "decalque a óleo e aquarela sobre papel, em cartão"
    }
   },
   {
@@ -524,14 +573,18 @@
    "id": "wikidata_Q19883963",
    "ala": "fase",
    "ficha": {
-    "artist": "Yves Tanguy"
+    "artist": "Yves Tanguy",
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "92,1 × 73 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Museum of Modern Art",
+    "inst_acc": "78.1936"
    }
   },
   {
@@ -539,7 +592,8 @@
    "ala": "fase",
    "ficha": {
     "title": "Fish Magic",
-    "artist": "Paul Klee"
+    "artist": "Paul Klee",
+    "dimensions": "77,3 × 98,5 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -555,7 +609,8 @@
    "ala": "fase",
    "ficha": {
     "title": "Glance of a Landscape",
-    "artist": "Paul Klee"
+    "artist": "Paul Klee",
+    "dimensions": "30,2 × 46,1 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -571,7 +626,9 @@
    "ala": "fase",
    "ficha": {
     "artist": "Hugo Simberg",
-    "date": "1895"
+    "date": "1895",
+    "medium": "papel",
+    "dimensions": "24 × 31,7 cm"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -641,14 +698,15 @@
    "id": "commons_143796552",
    "ala": "fase",
    "ficha": {
-    "title": "Woman with a Dog"
+    "title": "Woman with a Dog",
+    "date": "c. 1925–1927"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "título conferido em resenha de exposição; falta saber quem é o dono"
    },
    "de": [
     "cidades"
@@ -658,14 +716,18 @@
    "id": "commons_143730409",
    "ala": "fase",
    "ficha": {
-    "title": "Seins"
+    "title": "Seins",
+    "museum": "coleção particular",
+    "date": "c. 1924–1927",
+    "medium": "óleo sobre cartão",
+    "dimensions": "99 × 75,5 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "coleção particular, dado de repositório sem registro de catálogo"
    },
    "de": [
     "cidades"
@@ -696,11 +758,17 @@
     "momento_id": "antes-da-guerra-civil-e-guerra-civil",
     "governante": "Abraham Lincoln",
     "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "21.132.1"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "met_13067.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1013×1794"
+   }
   },
   {
    "id": "europeana_90402_SK_A_4744",
@@ -714,21 +782,27 @@
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "europeana_90402_SK_A_4744.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "963×2025"
+   }
   },
   {
    "id": "commons_112093547",
    "ala": "fase",
    "ficha": {
     "title": "Toteninsel",
-    "date": ""
+    "date": "",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
    "de": [
     "esoterico"
@@ -750,18 +824,24 @@
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "gap_Q28791013.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1249×553"
+   }
   },
   {
    "id": "gap_Q3964096",
    "ala": "fase",
    "ficha": {
-    "title": "The Knight's Dream"
+    "title": "The Knight's Dream",
+    "date": "c. 1650"
    },
    "extra": {
     "estado_hist": "Espanha",
     "momento_id": "seculo-de-ouro-espanhol",
-    "governante": "Carlos II",
+    "governante": "Filipe IV",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Real Academia de Belas-Artes de São Fernando"
@@ -778,11 +858,20 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1988.91"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "53,3 × 38 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_154283.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "2130×3000"
+   }
   },
   {
    "id": "commons_1518447",
@@ -790,12 +879,19 @@
    "extra": {
     "estado_hist": "Dinamarca",
     "momento_id": "era-de-ouro-dinamarquesa",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "dono confirmado na Europeana; falta o registro do próprio museu",
+    "instituicao": "Sorø Kunstmuseum",
+    "inst_acc": "VKS-00-0050"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "museum": "Sorø Kunstmuseum, Dinamarca",
+    "medium": "óleo sobre tela",
+    "dimensions": "35,3 × 41,7 cm"
+   }
   },
   {
    "id": "cleveland_110180",
@@ -805,17 +901,29 @@
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Grover Cleveland",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1928.8"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "70,5 × 90 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_110180.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×2369"
+   }
   },
   {
    "id": "gap_Q28796954",
    "ala": "fase",
    "ficha": {
-    "title": "Bell-Tower Keeper"
+    "title": "Bell-Tower Keeper",
+    "date": "1905–c. 1910",
+    "medium": "óleo sobre tela",
+    "dimensions": "143,4 × 62 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -833,18 +941,27 @@
    "id": "seed_aic_97884",
    "ala": "fase",
    "ficha": {
-    "artist": "Elihu Vedder"
+    "artist": "Elihu Vedder",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "40 × 52,4 cm"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Grover Cleveland",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1982.776"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "seed_aic_97884.jpg",
+    "fonte": "foto maior do Art Institute of Chicago",
+    "dim": "1597×1201"
+   }
   },
   {
    "id": "pin_Q99618893",
@@ -887,11 +1004,15 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "há também uma versão a óleo, de 1907; falta saber quem é o dono desta"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "title": "Spleen et idéal",
+    "medium": "aquarela"
+   }
   },
   {
    "id": "cleveland_139729",
@@ -901,18 +1022,29 @@
     "momento_id": "franca-do-iluminismo",
     "governante": "Luís XV",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1963.502"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "97,6 × 130 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_139729.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×2251"
+   }
   },
   {
    "id": "europeana_2021012__091999013EF6E6D8DB71EDE368C61CBA",
    "ala": "fase",
    "ficha": {
     "artist": "Hugo Simberg",
-    "date": "1895"
+    "date": "1895",
+    "medium": "papel",
+    "dimensions": "17,8 × 16,3 cm"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -932,11 +1064,20 @@
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1979.57"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "111 × 82 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_149665.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "2204×3000"
+   }
   },
   {
    "id": "met_13065",
@@ -946,28 +1087,39 @@
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "William McKinley",
     "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "1976.106.1"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "date": "c. 1899"
+   }
   },
   {
    "id": "cleveland_150071",
    "ala": "fase",
    "ficha": {
-    "date": "depois de 1819"
+    "date": "depois de 1819",
+    "dimensions": "24,2 × 29,3 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
     "governante": "Luís XVIII",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1980.277"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "cleveland_150071.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×2435"
+   }
   },
   {
    "id": "seed_met_435683",
@@ -975,13 +1127,16 @@
    "extra": {
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "26.90"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
+   }
   },
   {
    "id": "cleveland_155871",
@@ -991,28 +1146,44 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1991.173"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "39,3 × 65,4 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_155871.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×1797"
+   }
   },
   {
    "id": "cleveland_159551",
    "ala": "fase",
    "ficha": {
-    "date": "antes de 1904"
+    "date": "antes de 1904",
+    "dimensions": "12,4 × 19,6 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1996.300"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "cleveland_159551.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×1876"
+   }
   },
   {
    "id": "cleveland_124804",
@@ -1022,11 +1193,20 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1946.283"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "33,6 × 41 cm"
+   },
+   "imagem": {
+    "arquivo": "cleveland_124804.jpg",
+    "fonte": "foto maior do Cleveland Museum of Art",
+    "dim": "3000×2443"
+   }
   },
   {
    "id": "gap_Q132635623",
@@ -1054,11 +1234,17 @@
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Grover Cleveland",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1947.55"
    },
    "de": [
     "esoterico"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "aic_90062.jpg",
+    "fonte": "foto maior do Art Institute of Chicago",
+    "dim": "1686×889"
+   }
   },
   {
    "id": "europeana_1269_mnha11087",
