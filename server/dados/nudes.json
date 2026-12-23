@@ -1,11 +1,11 @@
 {
- "versao": "nudes-2026-12-23",
+ "versao": "nudes-2026-12-23b",
  "ala": "nudes",
  "politica": "fixa",
  "gerado_em": "2026-12-23",
  "resumo": {
   "nudes (arquivar)": 87,
-  "nudes": 143,
+  "nudes": 142,
   "nudes (só busca)": 9
  },
  "momentos": [
@@ -3192,26 +3192,6 @@
    "id": "seed_aic_35259",
    "ala": "nudes",
    "arquivar": "cópia ou detalhe: reprodução em preto e branco"
-  },
-  {
-   "id": "europeana_1269_mnha11974",
-   "ala": "nudes",
-   "ficha": {
-    "artist": "Berthe Brincour",
-    "date": "c. 1900–1947",
-    "dimensions": "200 × 114 cm",
-    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
-   },
-   "extra": {
-    "estado_hist": "Luxemburgo",
-    "momento_id": "grao-ducado-do-luxemburgo",
-    "cred": "Alta",
-    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
-    "inst_acc": "1947-008/091",
-    "nota_procedencia": {
-     "pt": "Legado de 1947."
-    }
-   }
   }
  ],
  "salas": [
@@ -3409,8 +3389,7 @@
     "commons_8285961",
     "commons_166281345",
     "commons_158011131",
-    "commons_157604206",
-    "europeana_1269_mnha11974"
+    "commons_157604206"
    ],
    "aberta": true
   }
