@@ -1,11 +1,11 @@
 {
- "versao": "fase-2026-12-22",
+ "versao": "fase-2026-12-22b",
  "ala": "fase",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
   "fase (arquivar)": 23,
-  "fase": 23,
+  "fase": 47,
   "perspectiva (só busca)": 3,
   "natureza": 1,
   "fase (só busca)": 4,
@@ -33,11 +33,32 @@
    "ano_fim": 1775
   },
   {
+   "id": "antes-da-guerra-civil-e-guerra-civil",
+   "nome": "Antes da Guerra Civil e Guerra Civil",
+   "ano_ini": 1850,
+   "ano_fim": 1865,
+   "estado": "EUA"
+  },
+  {
    "id": "barroco-flamengo",
    "nome": "Barroco flamengo",
    "estado": "Flandres",
    "ano_ini": 1598,
    "ano_fim": 1700
+  },
+  {
+   "id": "era-de-ouro-dinamarquesa",
+   "nome": "Era de Ouro dinamarquesa",
+   "ano_ini": 1800,
+   "ano_fim": 1850,
+   "estado": "Dinamarca"
+  },
+  {
+   "id": "era-progressista-e-entreguerras",
+   "nome": "Era Progressista e entreguerras",
+   "estado": "EUA",
+   "ano_ini": 1900,
+   "ano_fim": 1941
   },
   {
    "id": "era-vargas-e-depois",
@@ -54,6 +75,13 @@
    "ano_fim": 1899
   },
   {
+   "id": "franca-do-iluminismo",
+   "nome": "França do Iluminismo",
+   "estado": "França",
+   "ano_ini": 1715,
+   "ano_fim": 1788
+  },
+  {
    "id": "franca-entre-guerras",
    "nome": "França entre guerras",
    "ano_ini": 1914,
@@ -66,6 +94,13 @@
    "estado": "Finlândia",
    "ano_ini": 1809,
    "ano_fim": 1917
+  },
+  {
+   "id": "imperio-alemao",
+   "nome": "Império alemão",
+   "ano_ini": 1871,
+   "ano_fim": 1917,
+   "estado": "Alemanha/Áustria"
   },
   {
    "id": "inglaterra-georgiana",
@@ -110,6 +145,13 @@
    "ano_fim": 1929
   },
   {
+   "id": "reconstrucao-e-era-dourada",
+   "nome": "Reconstrução e Era Dourada",
+   "estado": "EUA",
+   "ano_ini": 1866,
+   "ano_fim": 1899
+  },
+  {
    "id": "republica-de-weimar-e-depois",
    "nome": "República de Weimar e depois",
    "estado": "Alemanha/Áustria",
@@ -117,11 +159,25 @@
    "ano_fim": 1945
   },
   {
+   "id": "restauracao-e-monarquia-de-julho",
+   "nome": "Restauração e Monarquia de Julho",
+   "estado": "França",
+   "ano_ini": 1816,
+   "ano_fim": 1847
+  },
+  {
    "id": "russia-imperial",
    "nome": "Rússia imperial",
    "estado": "Rússia",
    "ano_ini": 1700,
    "ano_fim": 1916
+  },
+  {
+   "id": "seculo-de-ouro-espanhol",
+   "nome": "Século de Ouro espanhol",
+   "estado": "Espanha",
+   "ano_ini": 1550,
+   "ano_fim": 1700
   },
   {
    "id": "suica-sec-xix",
@@ -990,6 +1046,378 @@
    "de": [
     "cidades"
    ]
+  },
+  {
+   "id": "met_13067",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_A_4744",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "commons_112093547",
+   "ala": "fase",
+   "ficha": {
+    "title": "Toteninsel",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "gap_Q28791013",
+   "ala": "fase",
+   "ficha": {
+    "title": "Freshness of the Wounded"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Woodrow Wilson",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "gap_Q3964096",
+   "ala": "fase",
+   "ficha": {
+    "title": "The Knight's Dream"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "seculo-de-ouro-espanhol",
+    "governante": "Carlos II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Real Academia de Belas-Artes de São Fernando"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_154283",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "commons_1518447",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_110180",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "gap_Q28796954",
+   "ala": "fase",
+   "ficha": {
+    "title": "Bell-Tower Keeper"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Ohara Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "seed_aic_97884",
+   "ala": "fase",
+   "ficha": {
+    "artist": "Elihu Vedder"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "pin_Q99618893",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "gap_Q28794146",
+   "ala": "fase",
+   "ficha": {
+    "title": "Soul in Bondage"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "commons_2990715",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_139729",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-do-iluminismo",
+    "governante": "Luís XV",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "europeana_2021012__091999013EF6E6D8DB71EDE368C61CBA",
+   "ala": "fase",
+   "ficha": {
+    "artist": "Hugo Simberg",
+    "date": "1895"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_149665",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "met_13065",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "William McKinley",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_150071",
+   "ala": "fase",
+   "ficha": {
+    "date": "depois de 1819"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís XVIII",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "seed_met_435683",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_155871",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_159551",
+   "ala": "fase",
+   "ficha": {
+    "date": "antes de 1904"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "cleveland_124804",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "gap_Q132635623",
+   "ala": "fase",
+   "ficha": {
+    "title": "A World"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museum of Fine Arts"
+   },
+   "de": [
+    "esoterico"
+   ]
+  },
+  {
+   "id": "aic_90062",
+   "ala": "fase",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "esoterico"
+   ]
   }
  ],
  "salas": [
@@ -1004,17 +1432,17 @@
     "wikidata_Q19883963",
     "gap_Q28808915",
     "commons_143359357",
-    "met_488035",
-    "commons_143882763",
-    "commons_19611104",
     "psyche_vrubel_demon_sentado",
-    "commons_4765378",
-    "gap_Q22041005",
-    "europeana_2021012__0EF2D2FBE1E2875C0C1A93BD22B8BCD1",
-    "psyche_fuseli_nightmare",
+    "commons_19611104",
+    "commons_143882763",
+    "gap_Q28794146",
     "gap_Q20816550",
+    "gap_Q22041005",
+    "gap_Q3964096",
+    "psyche_fuseli_nightmare",
+    "gap_Q132635623",
     "commons_29334461",
-    "commons_19183176"
+    "commons_2990715"
    ],
    "aberta": false
   },
@@ -1022,11 +1450,42 @@
    "n": 2,
    "zona": "arco",
    "obras": [
+    "commons_4765378",
+    "cleveland_139729",
+    "commons_1518447",
+    "cleveland_150071",
+    "met_13067",
+    "cleveland_155871",
+    "seed_met_435683",
+    "cleveland_149665",
+    "seed_aic_97884",
+    "cleveland_154283",
+    "europeana_2021012__0EF2D2FBE1E2875C0C1A93BD22B8BCD1",
+    "europeana_2021012__091999013EF6E6D8DB71EDE368C61CBA",
+    "aic_90062",
+    "cleveland_110180",
+    "cleveland_124804",
+    "cleveland_159551",
+    "gap_Q28796954",
+    "commons_112093547"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 3,
+   "zona": "arco",
+   "obras": [
+    "met_13065",
+    "pin_Q99618893",
+    "europeana_90402_SK_A_4744",
+    "gap_Q28791013",
     "commons_47055859",
     "commons_47056230",
     "commons_143796552",
     "commons_143730409",
-    "commons_19610644"
+    "commons_19183176",
+    "commons_19610644",
+    "met_488035"
    ],
    "aberta": true
   }

@@ -5,7 +5,7 @@
  "gerado_em": "2026-12-22",
  "resumo": {
   "nudes (arquivar)": 87,
-  "esoterico": 49,
+  "esoterico": 48,
   "povo": 20,
   "nudes": 142,
   "retratos": 11,
@@ -19,7 +19,8 @@
   "luz_sol": 1,
   "femininas": 2,
   "familiar": 1,
-  "povo (arquivar)": 1
+  "povo (arquivar)": 1,
+  "fase": 1
  },
  "momentos": [
   {
@@ -1891,7 +1892,7 @@
   },
   {
    "id": "pin_Q99618893",
-   "ala": "esoterico",
+   "ala": "fase",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
