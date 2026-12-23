@@ -1,0 +1,2528 @@
+{
+ "versao": "arquitetura-2026-12-22",
+ "ala": "arquitetura",
+ "politica": "fixa",
+ "gerado_em": "2026-12-22",
+ "resumo": {
+  "arquitetura": 90,
+  "lugares": 9,
+  "arquitetura (só busca)": 5,
+  "arquitetura (arquivar)": 63,
+  "perspectiva": 1,
+  "retratos": 3,
+  "lugares (só busca)": 1,
+  "natureza": 4,
+  "sacro": 1,
+  "sacro (só busca)": 1
+ },
+ "momentos": [
+  {
+   "id": "antes-da-guerra-civil-e-guerra-civil",
+   "nome": "Antes da Guerra Civil e Guerra Civil",
+   "estado": "EUA",
+   "ano_ini": 1850,
+   "ano_fim": 1865
+  },
+  {
+   "id": "argentina-radical",
+   "nome": "Argentina radical",
+   "estado": "Argentina",
+   "ano_ini": 1916,
+   "ano_fim": 1930
+  },
+  {
+   "id": "barroco-e-iluminismo-germanicos",
+   "nome": "Barroco e Iluminismo germânicos",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1601,
+   "ano_fim": 1805
+  },
+  {
+   "id": "brasil-imperio",
+   "nome": "Brasil Império",
+   "estado": "Brasil",
+   "ano_ini": 1822,
+   "ano_fim": 1888
+  },
+  {
+   "id": "egito-sec-xix",
+   "nome": "Egito, séc. XIX",
+   "estado": "Egito",
+   "ano_ini": 1801,
+   "ano_fim": 1914
+  },
+  {
+   "id": "era-biedermeier-e-confederacao",
+   "nome": "Era Biedermeier e Confederação",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1806,
+   "ano_fim": 1870
+  },
+  {
+   "id": "era-de-ouro-dinamarquesa",
+   "nome": "Era de Ouro dinamarquesa",
+   "estado": "Dinamarca",
+   "ano_ini": 1800,
+   "ano_fim": 1850
+  },
+  {
+   "id": "era-progressista-e-entreguerras",
+   "nome": "Era Progressista e entreguerras",
+   "estado": "EUA",
+   "ano_ini": 1900,
+   "ano_fim": 1941
+  },
+  {
+   "id": "espanha-do-sec-xix",
+   "nome": "Espanha do séc. XIX",
+   "estado": "Espanha",
+   "ano_ini": 1808,
+   "ano_fim": 1899
+  },
+  {
+   "id": "espanha-no-sec-xx",
+   "nome": "Espanha no séc. XX",
+   "estado": "Espanha",
+   "ano_ini": 1900,
+   "ano_fim": 1939
+  },
+  {
+   "id": "finlandia-independente",
+   "nome": "Finlândia independente",
+   "estado": "Finlândia",
+   "ano_ini": 1917,
+   "ano_fim": 1945
+  },
+  {
+   "id": "finlandia-sueca",
+   "nome": "Finlândia sueca",
+   "estado": "Finlândia",
+   "ano_ini": 1700,
+   "ano_fim": 1808
+  },
+  {
+   "id": "flandres-borgonhesa-e-habsburgo",
+   "nome": "Flandres borgonhesa e Habsburgo",
+   "estado": "Flandres",
+   "ano_ini": 1430,
+   "ano_fim": 1597
+  },
+  {
+   "id": "franca-entre-guerras",
+   "nome": "França entre guerras",
+   "estado": "França",
+   "ano_ini": 1914,
+   "ano_fim": 1950
+  },
+  {
+   "id": "grao-ducado-da-finlandia",
+   "nome": "Grão-Ducado da Finlândia",
+   "estado": "Finlândia",
+   "ano_ini": 1809,
+   "ano_fim": 1917
+  },
+  {
+   "id": "grecia-sec-xix",
+   "nome": "Grécia, séc. XIX",
+   "estado": "Grécia",
+   "ano_ini": 1830,
+   "ano_fim": 1900
+  },
+  {
+   "id": "imperio-alemao",
+   "nome": "Império alemão",
+   "estado": "Alemanha/Áustria",
+   "ano_ini": 1871,
+   "ano_fim": 1917
+  },
+  {
+   "id": "imperio-otomano-sec-xix",
+   "nome": "Império Otomano, séc. XIX",
+   "estado": "Império Otomano",
+   "ano_ini": 1801,
+   "ano_fim": 1900
+  },
+  {
+   "id": "imperio-otomano-sec-xx",
+   "nome": "Império Otomano, séc. XX",
+   "estado": "Império Otomano",
+   "ano_ini": 1901,
+   "ano_fim": 2000
+  },
+  {
+   "id": "india-britanica",
+   "nome": "Índia britânica",
+   "estado": "Índia",
+   "ano_ini": 1757,
+   "ano_fim": 1947
+  },
+  {
+   "id": "inglaterra-georgiana",
+   "nome": "Inglaterra georgiana",
+   "estado": "Inglaterra",
+   "ano_ini": 1714,
+   "ano_fim": 1836
+  },
+  {
+   "id": "inglaterra-vitoriana",
+   "nome": "Inglaterra vitoriana",
+   "estado": "Inglaterra",
+   "ano_ini": 1837,
+   "ano_fim": 1900
+  },
+  {
+   "id": "inicio-da-republica-americana",
+   "nome": "Início da república americana",
+   "estado": "EUA",
+   "ano_ini": 1776,
+   "ano_fim": 1828
+  },
+  {
+   "id": "ira-qajar",
+   "nome": "Irã qajar",
+   "estado": "Irã",
+   "ano_ini": 1789,
+   "ano_fim": 1925
+  },
+  {
+   "id": "italia-do-settecento",
+   "nome": "Itália do Settecento",
+   "estado": "Itália",
+   "ano_ini": 1700,
+   "ano_fim": 1799
+  },
+  {
+   "id": "italia-unificada",
+   "nome": "Itália unificada",
+   "estado": "Itália",
+   "ano_ini": 1871,
+   "ano_fim": 1945
+  },
+  {
+   "id": "paises-baixos-no-sec-xx",
+   "nome": "Países Baixos no séc. XX",
+   "estado": "Países Baixos",
+   "ano_ini": 1901,
+   "ano_fim": 1950
+  },
+  {
+   "id": "peru-sec-xx",
+   "nome": "Peru, séc. XX",
+   "estado": "Peru",
+   "ano_ini": 1901,
+   "ano_fim": 1950
+  },
+  {
+   "id": "primeira-republica",
+   "nome": "Primeira República",
+   "estado": "Brasil",
+   "ano_ini": 1889,
+   "ano_fim": 1929
+  },
+  {
+   "id": "reconstrucao-e-era-dourada",
+   "nome": "Reconstrução e Era Dourada",
+   "estado": "EUA",
+   "ano_ini": 1866,
+   "ano_fim": 1899
+  },
+  {
+   "id": "reino-dos-paises-baixos-sec-xix",
+   "nome": "Reino dos Países Baixos (séc. XIX)",
+   "estado": "Países Baixos",
+   "ano_ini": 1814,
+   "ano_fim": 1900
+  },
+  {
+   "id": "renascimento-italiano",
+   "nome": "Renascimento italiano",
+   "estado": "Itália",
+   "ano_ini": 1400,
+   "ano_fim": 1599
+  },
+  {
+   "id": "restauracao-e-monarquia-de-julho",
+   "nome": "Restauração e Monarquia de Julho",
+   "estado": "França",
+   "ano_ini": 1816,
+   "ano_fim": 1847
+  },
+  {
+   "id": "revolucao-e-imperio",
+   "nome": "Revolução e Império",
+   "estado": "França",
+   "ano_ini": 1789,
+   "ano_fim": 1815
+  },
+  {
+   "id": "seculo-de-ouro-holandes",
+   "nome": "Século de Ouro holandês",
+   "estado": "Países Baixos",
+   "ano_ini": 1588,
+   "ano_fim": 1672
+  },
+  {
+   "id": "segunda-republica-e-segundo-imperio",
+   "nome": "Segunda República e Segundo Império",
+   "estado": "França",
+   "ano_ini": 1848,
+   "ano_fim": 1869
+  },
+  {
+   "id": "terceira-republica-e-belle-epoque",
+   "nome": "Terceira República e Belle Époque",
+   "estado": "França",
+   "ano_ini": 1870,
+   "ano_fim": 1913
+  }
+ ],
+ "obras": [
+  {
+   "id": "commons_18700502",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Ansicht einer Wasserburg",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "mpc_68444043",
+   "ala": "arquitetura",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Epitácio Pessoa",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "met_11975",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_111736",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/f2cf5f64-7c25-7d20-42a2-bd371ee9f68b/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/f2cf5f64-7c25-7d20-42a2-bd371ee9f68b/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1989"
+   }
+  },
+  {
+   "id": "commons_158994",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3558973",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "mpc_76165067",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Antiga Santa Casa, Rua da Gloria, 1858"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Epitácio Pessoa",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "mpc_76164931",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Paço Episcopal de São Paulo, 1822"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Epitácio Pessoa",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "cleveland_150032",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1980.246/1980.246_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1980.246/1980.246_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×1188"
+   }
+  },
+  {
+   "id": "pin_Q129314329",
+   "ala": "arquitetura",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Deodoro da Fonseca",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "commons_73611248",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "title": "(1917) Palacio Arzobispal de Alcalá de Henares, escalera de Covarrubias, puerta"
+   }
+  },
+  {
+   "id": "commons_73609552",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "title": "(1917) Universidad de Alcalá, fachada del Colegio de San Ildefonso"
+   }
+  },
+  {
+   "id": "commons_73611251",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "title": "(1917) Palacio Arzobispal de Alcalá de Henares, escalera de Covarrubias, sección"
+   }
+  },
+  {
+   "id": "commons_73611249",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "title": "(1917) Palacio Arzobispal de Alcalá de Henares, paneles de pilastras"
+   }
+  },
+  {
+   "id": "commons_120295310",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "mnba_Q131000289",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Prudente de Morais",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "mpc_61863126",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Delfim Moreira",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "mp_Q132227573",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_61863126; fica a de imagem maior)"
+  },
+  {
+   "id": "mpc_68444360",
+   "ala": "lugares",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Campos Sales",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   }
+  },
+  {
+   "id": "mp_Q132239063",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_68444360; fica a de imagem maior)"
+  },
+  {
+   "id": "europeana_2021012__0A12FA660210730A6B4E8C326C6CF718",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "artist": "August Boman",
+    "date": ""
+   }
+  },
+  {
+   "id": "seed_met_459274",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho",
+   "ficha": {
+    "artist": "Canaletto"
+   }
+  },
+  {
+   "id": "seed_met_335287",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia",
+   "ficha": {
+    "artist": "Canaletto"
+   }
+  },
+  {
+   "id": "seed_met_782303",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_438100",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_459183",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho",
+   "ficha": {
+    "artist": "Canaletto"
+   }
+  },
+  {
+   "id": "gap_Q18602612",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The Cemetery Gate (The Churchyard)"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthalle Bremen"
+   }
+  },
+  {
+   "id": "commons_1924840",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Maison romaine (vue)",
+    "artist": "Charles Percier"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Primeira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_aic_68931",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Charles Spencer Humphreys"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "gap_89035731",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The red houses"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthalle Bremen"
+   }
+  },
+  {
+   "id": "commons_119960401",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_121343145",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_119787912",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_121397187",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_120342886",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_120429853",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "gap_Q140198252",
+   "ala": "arquitetura",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Venceslau Brás",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "pin_Q140198252",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (gap_Q140198252; fica a de imagem maior)"
+  },
+  {
+   "id": "pin_Q140198236",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Venceslau Brás",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "gap_Q140198236",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (pin_Q140198236; fica a de imagem maior)",
+   "ficha": {
+    "title": "Santos"
+   }
+  },
+  {
+   "id": "commons_128228967",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Autor desconhecido",
+    "date": "séc. XVII"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "so_busca": true
+  },
+  {
+   "id": "commons_897050",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido",
+    "date": "Xuande period (1425–1435)"
+   }
+  },
+  {
+   "id": "met_12911",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Chester A. Arthur",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_12968",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "inicio-da-republica-americana",
+    "governante": "John Quincy Adams",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_11553",
+   "ala": "arquitetura",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
+  },
+  {
+   "id": "gap_Q106991610",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Napoleão Bonaparte",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Cantor Arts Center at Stanford University"
+   }
+  },
+  {
+   "id": "gap_Q27950863",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Capilla de Ischilín"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-radical",
+    "governante": "Hipólito Yrigoyen",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "commons_120404802",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_93628326",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_16890",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ad/original/DP231611.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ad/original/DP231611.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "seed_met_16891",
+   "ala": "arquitetura",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Ulysses S. Grant",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_aic_61136",
+   "ala": "retratos",
+   "ficha": {
+    "artist": "Frederick R. Spencer"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Franklin Pierce",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "europeana_1417_https___archief_nl_id_foto_af5b6fb4_d0b4_102d_bcf8_003048976d84",
+   "ala": "arquitetura",
+   "arquivar": "não é a obra: fotografia ou ficha de arquivo",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_147867",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The Grote Kerk (St. Bavo), Haarlem"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437164",
+   "ala": "retratos",
+   "ficha": {
+    "date": "shortly depois de 1553"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_24106827",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Puttoes with Scroll and Writing"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "renascimento-italiano",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Palazzo Vecchio Museum"
+   }
+  },
+  {
+   "id": "seed_met_337725",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "seed_met_360267",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "seed_met_459659",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "commons_90413424",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_5999957",
+   "ala": "arquitetura",
+   "arquivar": "cópia ou detalhe: reprodução pequena demais (222 pixels)"
+  },
+  {
+   "id": "gap_Q19858556",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The Seine and the Railroad Bridge at Argenteuil"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   }
+  },
+  {
+   "id": "commons_38522616",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "seed_met_395495",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_394931",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "gap_Q28796184",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The Railroad Bridge at Briare"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Philbrook Museum of Art"
+   }
+  },
+  {
+   "id": "met_11851",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_2021012__11BDBF22A2F685C7B176AB973668844F",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Werner Holmberg",
+    "date": "1856"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "pin_Q59873497",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Caserna",
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Regência",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "seed_met_459383",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_359320",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "gap_Q24064347",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Italian Landscape with Horsemen by a Spring"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   }
+  },
+  {
+   "id": "commons_151994",
+   "ala": "sacro",
+   "ficha": {
+    "title": "Saint Luke Drawing the Virgin"
+   },
+   "extra": {
+    "estado_hist": "Flandres",
+    "momento_id": "flandres-borgonhesa-e-habsburgo",
+    "governante": "Carlos V",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q24063829",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "View of the choir and tower of Utrecht Cathedral"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   }
+  },
+  {
+   "id": "gap_Q136086715",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape with ruin"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Baltimore Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_152532",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Napoleão Bonaparte",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1985.35/1985.35_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1985.35/1985.35_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2979"
+   }
+  },
+  {
+   "id": "gap_Q28802779",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Seville Catedral on the Side of the Steps"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-do-sec-xix",
+    "governante": "Isabel II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   }
+  },
+  {
+   "id": "commons_112455250",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "gap_Q20412554",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   }
+  },
+  {
+   "id": "cleveland_121358",
+   "ala": "arquitetura",
+   "ficha": {
+    "date": "antes de 1899"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "William McKinley",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1942.122/1942.122_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1942.122/1942.122_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "1536×1830"
+   }
+  },
+  {
+   "id": "met_12137",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_12149",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_181766574",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The Fountains Bridge"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundación Banco Santander"
+   }
+  },
+  {
+   "id": "commons_120293184",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_142281909",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "cleveland_108999",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1927.171/1927.171_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1927.171/1927.171_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2525"
+   }
+  },
+  {
+   "id": "met_13184",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q110652347",
+   "ala": "arquitetura",
+   "ficha": {
+    "date": "c. 1828–29"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunsthalle Bremen"
+   }
+  },
+  {
+   "id": "europeana_1417_https___archief_nl_id_foto_af51c478_d0b4_102d_bcf8_003048976d84",
+   "ala": "arquitetura",
+   "arquivar": "não é a obra: fotografia ou ficha de arquivo",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "commons_46744140",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "commons_46745958",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "commons_140647410",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "commons_87417905",
+   "ala": "sacro",
+   "ficha": {
+    "title": "The Martyrdom of Saint Luke"
+   },
+   "extra": {
+    "estado_hist": "Flandres",
+    "momento_id": "flandres-borgonhesa-e-habsburgo",
+    "governante": "Carlos V",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "so_busca": true
+  },
+  {
+   "id": "commons_145742117",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: gravura ou litografia"
+  },
+  {
+   "id": "seed_met_488045",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Franklin D. Roosevelt",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "met_488126",
+   "ala": "arquitetura",
+   "arquivar": "fora da regra de domínio público: O. Louis Guglielmi morreu em 1956; entra em domínio público em 1/1/2027"
+  },
+  {
+   "id": "mpc_76168097",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício",
+   "ficha": {
+    "title": "Sem Título/Legenda"
+   }
+  },
+  {
+   "id": "commons_17927292",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho, planta ou projeto de edifício"
+  },
+  {
+   "id": "cleveland_121875",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1942.2.2/1942.2.2_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1942.2.2/1942.2.2_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "1054×3400"
+   }
+  },
+  {
+   "id": "cleveland_121860",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (cleveland_121875; fica a de fonte do museu)"
+  },
+  {
+   "id": "cleveland_123957",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1944.466.2.b/1944.466.2.b_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1944.466.2.b/1944.466.2.b_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2099×3400"
+   }
+  },
+  {
+   "id": "cleveland_121871",
+   "ala": "arquitetura",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_121864",
+   "ala": "arquitetura",
+   "so_busca": true,
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "cleveland_121865",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (cleveland_121864; fica a de imagem maior)"
+  },
+  {
+   "id": "cleveland_123955",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura nesta ala (cleveland_123957; fica a de fonte do museu)"
+  },
+  {
+   "id": "commons_149196",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
+  },
+  {
+   "id": "gap_Q4211284",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape with a Stone Bridge"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "gap_Q3224802",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional de Arte"
+   }
+  },
+  {
+   "id": "europeana_1417_https___archief_nl_id_foto_af587804_d0b4_102d_bcf8_003048976d84",
+   "ala": "arquitetura",
+   "arquivar": "não é a obra: fotografia ou ficha de arquivo",
+   "ficha": {
+    "date": ""
+   }
+  },
+  {
+   "id": "gap_21895184",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "The antiquarian’s shop, Cusco"
+   },
+   "extra": {
+    "estado_hist": "Peru",
+    "momento_id": "peru-sec-xx",
+    "governante": "Miguel de San Román",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "MALI"
+   }
+  },
+  {
+   "id": "commons_10076414",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "met_11936",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_10499",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura já em Esotérico, sala 4 (met_10499)"
+  },
+  {
+   "id": "gap_23694131",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "title": "Six-Panel Painted Screen (Uji Bridge)",
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "met_12643",
+   "ala": "arquitetura",
+   "arquivar": "cópia ou detalhe: reprodução em preto e branco, não a imagem da pintura"
+  },
+  {
+   "id": "gap_Q26220238",
+   "ala": "arquitetura",
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 55 (wikidata_Q26220238)",
+   "ficha": {
+    "title": "Le Moulin de la Galette"
+   }
+  },
+  {
+   "id": "seed_met_351998",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "seed_met_338399",
+   "ala": "arquitetura",
+   "arquivar": "não é pintura: desenho"
+  },
+  {
+   "id": "met_12534",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "James Buchanan",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_11623",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "Abraham Lincoln",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "met_488107",
+   "ala": "arquitetura",
+   "arquivar": "fora da regra de domínio público: obra do séc. XX, de autor sem data de morte verificada"
+  },
+  {
+   "id": "aic_50983",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)"
+  },
+  {
+   "id": "cleveland_173676",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "cleveland_173718",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "cleveland_150420",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1981.20/1981.20_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1981.20/1981.20_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2879"
+   }
+  },
+  {
+   "id": "cleveland_149133",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "cleveland_149131",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "cleveland_146140",
+   "ala": "arquitetura",
+   "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   }
+  },
+  {
+   "id": "europeana_990_item_B6KKSCCRV6N4R64YQU43XUQ4X6FYACBN",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Carl Oesterley"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   },
+   "imagem": {
+    "arquivo": "europeana_990_item_B6KKSCCRV6N4R64YQU43XUQ4X6FYACBN.jpg",
+    "fonte": "recorte da mesma imagem, sem a escala de cores",
+    "dim": "1595×2000"
+   }
+  },
+  {
+   "id": "europeana_990_item_PHDZ6EPH3MOGA3AVMWYQTVP7V66PYG2X",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Carl Oesterley",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Art Collection of the University Göttingen"
+   },
+   "imagem": {
+    "arquivo": "europeana_990_item_PHDZ6EPH3MOGA3AVMWYQTVP7V66PYG2X.jpg",
+    "fonte": "recorte da mesma imagem, sem a escala de cores",
+    "dim": "2000×1542"
+   }
+  },
+  {
+   "id": "gap_Q19904602",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Giovanni Paolo Panini"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional de Arte"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "cleveland_147938",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "2648×3400"
+   }
+  },
+  {
+   "id": "met_10482",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Grécia",
+    "momento_id": "grecia-sec-xix",
+    "governante": "Jorge I",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "seed_met_671066",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/dp/original/DP860365.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/dp/original/DP860365.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "commons_20105652",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Irã",
+    "momento_id": "ira-qajar",
+    "governante": "Naser al-Din Shah",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_21913161",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Índia",
+    "momento_id": "india-britanica",
+    "governante": "Coroa britânica — Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Brooklyn Museum"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_Q50736564",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Egito",
+    "momento_id": "egito-sec-xix",
+    "governante": "Dinastia de Muhammad Ali",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional da Austrália"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_130644587",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_36136378",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "era-de-ouro-dinamarquesa",
+    "governante": "Frederico VI",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_C_143",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "barroco-e-iluminismo-germanicos",
+    "governante": "Leopoldo I",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_17384473",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "seed_met_439122",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-34306-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-34306-001.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "aic_110752",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/bbeaec43-6e1b-5c12-b0ea-9706784506be/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/bbeaec43-6e1b-5c12-b0ea-9706784506be/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1374"
+   }
+  },
+  {
+   "id": "gap_Q27950842",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-radical",
+    "governante": "Hipólito Yrigoyen",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_Q28796901",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Humberto I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "europeana_2021012__0D88588359A052229980C91A3631DB4D",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-independente",
+    "governante": "Lauri Relander",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "aic_16659",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/13c116df-e5a6-9e6c-0896-507529224415/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/13c116df-e5a6-9e6c-0896-507529224415/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1426"
+   }
+  },
+  {
+   "id": "seed_met_435626",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-17243-001.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-17243-001.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "seed_met_436556",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "de": [
+    "natureza"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP145923.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP145923.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "europeana_90402_SK_A_2383",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilhermina",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_149872871",
+   "ala": "arquitetura",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_Q28809148",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Império Otomano",
+    "momento_id": "imperio-otomano-sec-xix",
+    "governante": "Abdulmejid I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Pera"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "aic_55692",
+   "ala": "arquitetura",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "inicio-da-republica-americana",
+    "governante": "John Adams",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/e10efc2c-b1a4-92c2-6180-813866c58c38/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1060"
+   }
+  },
+  {
+   "id": "gap_Q18178197",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "restauracao-e-monarquia-de-julho",
+    "governante": "Luís Filipe I",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Arte de Filadélfia"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "wikidata_Q50775663",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "cleveland_115405",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1936.19/1936.19_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2733"
+   }
+  },
+  {
+   "id": "europeana_2021012__079CD75D8A255013F42779BC38C887C2",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "arquivo": "europeana_2021012__079CD75D8A255013F42779BC38C887C2.jpg",
+    "fonte": "recorte da mesma imagem, sem a moldura",
+    "dim": "975×822"
+   }
+  },
+  {
+   "id": "aic_33212",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/f38d16d0-7fa8-d6db-7922-3d0d057604c1/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/f38d16d0-7fa8-d6db-7922-3d0d057604c1/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1303"
+   }
+  },
+  {
+   "id": "wikidata_Q6382435",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "wikidata_Q26836142",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "wikidata_Q3795192",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_Q28778017",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Philbrook Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "seed_met_437935",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge IV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP169650.jpg",
+    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP169650.jpg",
+    "fonte": "The Met (API, original)"
+   }
+  },
+  {
+   "id": "commons_121427474",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "natureza"
+   ]
+  },
+  {
+   "id": "wikidata_Q16652256",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "wikidata_Q18668417",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "paises-baixos-no-sec-xx",
+    "governante": "Guilhermina",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "natureza"
+   ],
+   "imagem": {
+    "arquivo": "wikidata_Q18668417.jpg",
+    "fonte": "recorte da mesma imagem, sem a moldura",
+    "dim": "1184×1278"
+   }
+  },
+  {
+   "id": "pin_Q59857221",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Regência",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "natureza"
+   ]
+  },
+  {
+   "id": "pin_Q59873488",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "brasil-imperio",
+    "governante": "Regência",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   },
+   "de": [
+    "natureza"
+   ]
+  },
+  {
+   "id": "wikidata_Q49985736",
+   "ala": "arquitetura",
+   "ficha": {
+    "title": "Gare Saint-Lazare"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "aic_16571",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/0f1cc0e0-e42e-be16-3f71-2022da38cb93/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1265"
+   }
+  },
+  {
+   "id": "europeana_2021012__036019140BA84266EF4C188F5CC6E19F",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-sueca",
+    "governante": "Adolfo Frederico",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "europeana_2021012__05FE2EA58F0DC02D8395A09F6AD3DEB0",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "finlandia-sueca",
+    "governante": "Adolfo Frederico",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_56397850",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "arquivo": "commons_56397850.jpg",
+    "fonte": "recorte da mesma imagem, sem a moldura",
+    "dim": "2000×1612"
+   }
+  },
+  {
+   "id": "commons_6819434",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Theodore Roosevelt",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "gap_Q28809157",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Império Otomano",
+    "momento_id": "imperio-otomano-sec-xx",
+    "governante": "Mehmed V",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Pera"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "commons_158969",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme I",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "lugares"
+   ]
+  },
+  {
+   "id": "cleveland_150084",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://openaccess-cdn.clevelandart.org/1980.289/1980.289_print.jpg",
+    "hd": "https://openaccess-cdn.clevelandart.org/1980.289/1980.289_print.jpg",
+    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
+    "dim": "3400×2325"
+   }
+  },
+  {
+   "id": "aic_110541",
+   "ala": "arquitetura",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "de": [
+    "lugares"
+   ],
+   "imagem": {
+    "exibir": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/1686,/0/default.jpg",
+    "hd": "https://www.artic.edu/iiif/2/4eb368b5-3b66-ae2c-bd4a-2643015e05fc/full/1686,/0/default.jpg",
+    "fonte": "Art Institute of Chicago (IIIF)",
+    "dim": "1686×1071"
+   }
+  }
+ ],
+ "salas": [
+  {
+   "n": 1,
+   "zona": "abertura",
+   "obras": [
+    "gap_Q3224802",
+    "gap_89035731",
+    "gap_Q18602612",
+    "gap_Q28809148",
+    "europeana_2021012__036019140BA84266EF4C188F5CC6E19F",
+    "seed_met_436556",
+    "aic_55692",
+    "wikidata_Q3795192",
+    "gap_Q19904602",
+    "aic_111736",
+    "commons_36136378",
+    "gap_Q28802779",
+    "gap_Q106991610",
+    "gap_Q24063829",
+    "cleveland_152532",
+    "gap_Q28796184",
+    "gap_181766574",
+    "met_10482"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 2,
+   "zona": "arco",
+   "obras": [
+    "cleveland_147938",
+    "commons_1924840",
+    "seed_met_671066",
+    "cleveland_150420",
+    "seed_met_16890",
+    "commons_18700502",
+    "seed_met_435626",
+    "aic_16659",
+    "europeana_2021012__0D88588359A052229980C91A3631DB4D",
+    "europeana_90402_SK_C_143",
+    "commons_130644587",
+    "seed_met_439122",
+    "aic_110752",
+    "commons_17384473",
+    "gap_Q28796901",
+    "gap_24106827",
+    "cleveland_123957",
+    "cleveland_121875"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 3,
+   "zona": "arco",
+   "obras": [
+    "gap_21913161",
+    "gap_Q50736564",
+    "gap_Q27950842",
+    "gap_Q27950863",
+    "gap_Q20412554",
+    "met_12968",
+    "gap_Q110652347",
+    "gap_Q18178197",
+    "pin_Q59873488",
+    "pin_Q59857221",
+    "pin_Q59873497",
+    "met_11623",
+    "europeana_990_item_PHDZ6EPH3MOGA3AVMWYQTVP7V66PYG2X",
+    "europeana_990_item_B6KKSCCRV6N4R64YQU43XUQ4X6FYACBN",
+    "commons_149872871",
+    "wikidata_Q50775663",
+    "met_12149",
+    "met_12137"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 4,
+   "zona": "arco",
+   "obras": [
+    "met_12911",
+    "commons_20105652",
+    "cleveland_115405",
+    "europeana_90402_SK_A_2383",
+    "mnba_Q131000289",
+    "pin_Q140198236",
+    "gap_21895184",
+    "mpc_68444043",
+    "europeana_2021012__079CD75D8A255013F42779BC38C887C2",
+    "commons_121427474",
+    "seed_met_437935",
+    "wikidata_Q26836142",
+    "wikidata_Q6382435",
+    "wikidata_Q16652256",
+    "aic_33212",
+    "met_11975",
+    "gap_Q19858556",
+    "met_11936"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 5,
+   "zona": "arco",
+   "obras": [
+    "commons_158969",
+    "met_13184",
+    "gap_Q28778017",
+    "cleveland_121358",
+    "gap_Q28809157",
+    "met_11851",
+    "wikidata_Q18668417",
+    "europeana_2021012__05FE2EA58F0DC02D8395A09F6AD3DEB0",
+    "met_12534",
+    "cleveland_150032",
+    "aic_110541",
+    "wikidata_Q49985736",
+    "aic_16571",
+    "cleveland_150084",
+    "commons_56397850",
+    "commons_6819434",
+    "cleveland_108999",
+    "seed_met_488045"
+   ],
+   "aberta": true
+  }
+ ],
+ "aguardando_sala": [],
+ "pendencias_outras_alas": []
+}

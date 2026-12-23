@@ -1,20 +1,21 @@
 {
- "versao": "natureza-2026-12-22c",
+ "versao": "natureza-2026-12-22d",
  "ala": "natureza",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "natureza": 628,
+  "natureza": 666,
   "historico": 10,
-  "familiar": 7,
+  "povo": 4,
   "natureza (arquivar)": 569,
-  "lugares": 221,
+  "lugares": 218,
   "esoterico": 8,
   "femininas": 14,
   "natureza (só busca)": 32,
+  "familiar": 4,
+  "arquitetura": 8,
   "perspectiva": 1,
   "retratos": 4,
-  "povo": 1,
   "sacro": 1,
   "luz_sol": 1,
   "objetos": 2,
@@ -2770,7 +2771,7 @@
   },
   {
    "id": "seed_met_439122",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "era-biedermeier-e-confederacao",
@@ -5007,7 +5008,7 @@
   },
   {
    "id": "seed_met_437935",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
@@ -6390,7 +6391,7 @@
   },
   {
    "id": "pin_Q59857221",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Paisagem com casa e roda d'água",
     "artist": "Autor desconhecido"
@@ -6477,7 +6478,7 @@
   },
   {
    "id": "pin_Q59873488",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Casa e cavalos",
     "artist": "Autor desconhecido"
@@ -7468,7 +7469,7 @@
   },
   {
    "id": "seed_met_436556",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -7886,7 +7887,7 @@
   },
   {
    "id": "commons_121427474",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "revolucao-e-imperio",
@@ -11077,7 +11078,7 @@
   },
   {
    "id": "wikidata_Q3795192",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -11559,7 +11560,7 @@
   },
   {
    "id": "wikidata_Q18668417",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
@@ -15654,6 +15655,563 @@
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
    }
+  },
+  {
+   "id": "europeana_90402_SK_A_989",
+   "ala": "natureza",
+   "ficha": {
+    "date": "1630–1675"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "seed_met_436441",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "europeana_2021012__050DB7A578F42A453B91C1CD316997F4",
+   "ala": "natureza",
+   "ficha": {
+    "artist": "Magnus Enckell",
+    "date": "1890–1925"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Nicolau II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "gap_Q24064347",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Italian Landscape with Horsemen by a Spring"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Centraal Museum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_199676",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Polônia",
+    "momento_id": "polonia-sec-xix",
+    "governante": "Rússia — Reino da Polônia",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q28777011",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Plum Trees in Blossom"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galeria Nacional Húngara"
+   }
+  },
+  {
+   "id": "gap_Q28797820",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Ducks"
+   },
+   "extra": {
+    "estado_hist": "Letônia",
+    "momento_id": "letonia-sec-xix",
+    "governante": "Rússia — Nicolau II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Arte Letã"
+   }
+  },
+  {
+   "id": "commons_5503807",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Hermitage Museum"
+   }
+  },
+  {
+   "id": "commons_5971382",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "met_10178",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Rutherford B. Hayes",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q10326430",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Marinha"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_14628959",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Winter Landscape"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "Calvin Coolidge",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q19926059",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_438822",
+   "ala": "natureza",
+   "ficha": {
+    "artist": "Henri Rousseau"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "commons_175913327",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Autumn Landscape"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_122340",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "aic_16560",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q27186879",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholm Art Museum"
+   }
+  },
+  {
+   "id": "aic_64818",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q136086715",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape with ruin"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "revolucao-e-imperio",
+    "governante": "Luís XVI",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Baltimore Museum of Art"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "seed_aic_4760",
+   "ala": "natureza"
+  },
+  {
+   "id": "europeana_90402_SK_A_4842",
+   "ala": "natureza",
+   "ficha": {
+    "artist": "Pieter Lodewijk Francisco Kluyver",
+    "date": "1840–1900"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "commons_perspectiva_aHR0cHM6Ly91cGxvYWQu",
+   "ala": "natureza",
+   "ficha": {
+    "title": "The Rooks Have Returned",
+    "artist": "Alexei Savrasov",
+    "date": "1871"
+   },
+   "extra": {
+    "estado_hist": "Rússia",
+    "momento_id": "russia-imperial",
+    "governante": "Alexandre II",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q20422062",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Jorge IV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery of Victoria"
+   }
+  },
+  {
+   "id": "seed_met_437102",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_56397189",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Cattle and Sheep Resting",
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-vitoriana",
+    "governante": "Vitória",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_156852964",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xx",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "aic_96559",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "commons_10076414",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Benjamin Harrison",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "met_12802",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "antes-da-guerra-civil-e-guerra-civil",
+    "governante": "James Buchanan",
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_163151300",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "México",
+    "momento_id": "mexico-sec-xix",
+    "governante": "Porfirio Díaz",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_435751",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q4211284",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Landscape with a Stone Bridge"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Rijksmuseum"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "seed_met_436014",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q28777012",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Haystacks"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Ohara Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q7973309",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q27951318",
+   "ala": "natureza",
+   "ficha": {
+    "title": "El arado"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-da-geracao-de-80",
+    "governante": "Julio A. Roca",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "commons_122487111",
+   "ala": "natureza",
+   "ficha": {
+    "title": "The River"
+   },
+   "extra": {
+    "estado_hist": "Austrália",
+    "momento_id": "australia-da-federacao",
+    "governante": "Coroa britânica — Jorge V",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_436005",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "gap_Q27950849",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Caballos"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-da-geracao-de-80",
+    "governante": "Manuel Quintana",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
+  },
+  {
+   "id": "seed_met_436484",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "aic_81535",
+   "ala": "natureza",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q27950821",
+   "ala": "natureza",
+   "ficha": {
+    "title": "Fin de invierno"
+   },
+   "extra": {
+    "estado_hist": "Argentina",
+    "momento_id": "argentina-radical",
+    "governante": "Hipólito Yrigoyen",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Nacional de Belas Artes"
+   }
   }
  ],
  "salas": [
@@ -15888,7 +16446,7 @@
    "obras": [
     "cleveland_147464",
     "europeana_90402_SK_C_108",
-    "seed_met_436556",
+    "gap_Q4211284",
     "seed_met_436832",
     "europeana_90402_SK_A_4073",
     "gap_Q24065419",
@@ -15914,14 +16472,14 @@
     "cleveland_137331",
     "seed_met_439344",
     "cleveland_139815",
-    "seed_aic_139907",
+    "aic_16560",
     "cleveland_150047",
     "aic_4887",
     "met_437518",
     "seed_aic_146272",
     "met_10769",
     "aic_94127",
-    "commons_121427474",
+    "commons_10076414",
     "aic_30701",
     "cleveland_140340",
     "commons_20852990",
@@ -16074,8 +16632,8 @@
     "seed_met_437481",
     "europeana_90402_SK_C_302",
     "aic_49661",
-    "pin_Q59857221",
-    "pin_Q59873488",
+    "gap_Q20422062",
+    "gap_Q27186879",
     "gap_Q59857228",
     "aic_87088",
     "commons_164410712"
@@ -16091,7 +16649,7 @@
     "aic_893",
     "cleveland_142661",
     "cleveland_95270",
-    "seed_met_342992",
+    "aic_64818",
     "met_10771",
     "commons_21582784",
     "europeana_2021012__0CB55F4B7C0072A95FDE07203147F75A",
@@ -16217,7 +16775,7 @@
     "met_12856",
     "gap_Q27954352",
     "commons_137788509",
-    "wikidata_Q18668417",
+    "gap_Q27950821",
     "wikidata_Q47510174",
     "europeana_2021012__120F9FB577EABEA4F1F8003A0AA09C62",
     "cleveland_98043",
@@ -16511,22 +17069,74 @@
    "n": 35,
    "zona": "arco",
    "obras": [
-    "met_12769",
-    "gap_Q18574433",
-    "cleveland_124256",
-    "gap_29191497",
-    "gap_Q18573418",
-    "europeana_90402_SK_A_4731",
-    "gap_Q110562980",
-    "commons_1177591",
-    "europeana_90402_SK_A_4677",
-    "gap_Q28797610",
-    "met_12772",
-    "cleveland_103625",
-    "cleveland_103837",
+    "wikidata_Q19926059",
     "commons_56397118",
     "commons_56397108",
-    "mnba_Q61695217"
+    "commons_perspectiva_aHR0cHM6Ly91cGxvYWQu",
+    "gap_Q28777012",
+    "gap_Q18574433",
+    "commons_1177591",
+    "gap_Q28797820",
+    "gap_Q28797610",
+    "gap_Q136086715",
+    "commons_199676",
+    "gap_Q27951318",
+    "gap_Q24064347",
+    "gap_29191497",
+    "mnba_Q61695217",
+    "gap_Q27950849",
+    "gap_Q110562980",
+    "gap_Q18573418"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 36,
+   "zona": "arco",
+   "obras": [
+    "gap_Q28777011",
+    "europeana_90402_SK_A_4731",
+    "europeana_90402_SK_A_4677",
+    "seed_met_437102",
+    "seed_met_435751",
+    "cleveland_122340",
+    "commons_5971382",
+    "commons_56397189",
+    "europeana_2021012__050DB7A578F42A453B91C1CD316997F4",
+    "europeana_90402_SK_A_4842",
+    "europeana_90402_SK_A_989",
+    "commons_175913327",
+    "wikidata_Q7973309",
+    "aic_96559",
+    "cleveland_124256",
+    "aic_81535",
+    "commons_163151300",
+    "commons_156852964"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 37,
+   "zona": "arco",
+   "obras": [
+    "commons_5503807",
+    "seed_met_436005",
+    "wikidata_Q10326430",
+    "commons_122487111",
+    "commons_14628959",
+    "cleveland_103837",
+    "cleveland_103625",
+    "seed_met_438822",
+    "seed_aic_4760",
+    "seed_met_436441",
+    "met_12802",
+    "met_10178",
+    "seed_met_436484",
+    "seed_met_436014",
+    "met_12769",
+    "met_12772",
+    "seed_aic_139907",
+    "seed_met_342992"
    ],
    "aberta": true
   }

@@ -1,14 +1,16 @@
 {
- "versao": "lugares-2026-12-22b",
+ "versao": "lugares-2026-12-22c",
  "ala": "lugares",
  "politica": "fixa",
  "gerado_em": "2026-12-22",
  "resumo": {
-  "lugares": 1064,
+  "lugares": 1082,
   "femininas": 3,
-  "natureza": 29,
-  "lugares (só busca)": 21,
+  "natureza": 26,
+  "arquitetura": 41,
+  "lugares (só busca)": 22,
   "lugares (arquivar)": 238,
+  "perspectiva": 1,
   "sacro": 1,
   "povo": 6,
   "historico": 6,
@@ -755,7 +757,7 @@
   },
   {
    "id": "commons_17384473",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Maria Laach",
     "date": ""
@@ -1212,7 +1214,7 @@
   },
   {
    "id": "commons_158969",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Brücke im Bau"
    },
@@ -1399,7 +1401,7 @@
   },
   {
    "id": "wikidata_Q6382435",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -1930,7 +1932,7 @@
   },
   {
    "id": "commons_149872871",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Palazzo in Venedig"
    },
@@ -1944,7 +1946,7 @@
   },
   {
    "id": "gap_Q50736564",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Egito",
     "momento_id": "egito-sec-xix",
@@ -2061,7 +2063,7 @@
   },
   {
    "id": "commons_56397850",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "date": ""
    },
@@ -2112,7 +2114,7 @@
   },
   {
    "id": "aic_55692",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
@@ -2267,7 +2269,7 @@
   },
   {
    "id": "gap_Q28809148",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Said Paşa Waterfront Mansion"
    },
@@ -3151,7 +3153,7 @@
   },
   {
    "id": "aic_110541",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-vitoriana",
@@ -3734,7 +3736,7 @@
   },
   {
    "id": "gap_Q28778017",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Bridge Over the Stour"
    },
@@ -3957,7 +3959,7 @@
   },
   {
    "id": "aic_16571",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -4174,7 +4176,7 @@
   },
   {
    "id": "wikidata_Q49985736",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -4207,7 +4209,7 @@
   },
   {
    "id": "wikidata_Q50775663",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -4752,7 +4754,7 @@
   },
   {
    "id": "commons_6819434",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Flatiron Building"
    },
@@ -5322,7 +5324,7 @@
   },
   {
    "id": "gap_21913161",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "The Old Blue-Tiled Mosque Outside of Delhi, India"
    },
@@ -6512,7 +6514,7 @@
   },
   {
    "id": "met_10482",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Grécia",
     "momento_id": "grecia-sec-xix",
@@ -7032,7 +7034,7 @@
   },
   {
    "id": "cleveland_147938",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
@@ -7042,7 +7044,7 @@
   },
   {
    "id": "gap_Q19904602",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Interior of the Pantheon, Rome"
    },
@@ -7166,7 +7168,7 @@
   },
   {
    "id": "wikidata_Q26836142",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -7297,7 +7299,7 @@
   },
   {
    "id": "europeana_2021012__0D88588359A052229980C91A3631DB4D",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "artist": "Väinö Hämäläinen",
     "date": "1930"
@@ -7837,7 +7839,7 @@
   },
   {
    "id": "commons_130644587",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
@@ -8117,7 +8119,7 @@
   },
   {
    "id": "europeana_90402_SK_C_143",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "date": "1660–1672"
    },
@@ -8131,7 +8133,7 @@
   },
   {
    "id": "seed_met_436556",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
@@ -8336,7 +8338,7 @@
   },
   {
    "id": "aic_33212",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -8392,7 +8394,7 @@
   },
   {
    "id": "gap_Q18178197",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
@@ -8773,7 +8775,7 @@
   },
   {
    "id": "europeana_90402_SK_A_2383",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "date": "c. 1875–1907"
    },
@@ -9453,7 +9455,7 @@
   },
   {
    "id": "commons_36136378",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Dinamarca",
     "momento_id": "era-de-ouro-dinamarquesa",
@@ -9548,7 +9550,7 @@
   },
   {
    "id": "commons_20105652",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "The Pool House of the Sahebqaraniyeh Palace"
    },
@@ -9931,7 +9933,7 @@
   },
   {
    "id": "gap_Q28796901",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "Courtyard of the Palace of the Dux of Venice"
    },
@@ -9957,7 +9959,7 @@
   },
   {
    "id": "europeana_2021012__036019140BA84266EF4C188F5CC6E19F",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "artist": "Elias Martin",
     "date": "1760–1765"
@@ -9972,7 +9974,7 @@
   },
   {
    "id": "europeana_2021012__05FE2EA58F0DC02D8395A09F6AD3DEB0",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "artist": "Elias Martin",
     "date": "1760–1763"
@@ -10117,7 +10119,7 @@
   },
   {
    "id": "gap_Q28809157",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "title": "The Ahırkapı Lighthouse",
     "date": ""
@@ -10450,7 +10452,7 @@
   },
   {
    "id": "cleveland_115405",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -10485,7 +10487,7 @@
   },
   {
    "id": "cleveland_150084",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -10683,7 +10685,7 @@
   },
   {
    "id": "aic_110752",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "restauracao-e-monarquia-de-julho",
@@ -10793,7 +10795,7 @@
   },
   {
    "id": "wikidata_Q18668417",
-   "ala": "natureza",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
@@ -11206,7 +11208,7 @@
   },
   {
    "id": "europeana_2021012__079CD75D8A255013F42779BC38C887C2",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "ficha": {
     "artist": "Juho Salminen",
     "date": "1930"
@@ -11258,7 +11260,7 @@
   },
   {
    "id": "aic_16659",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -13697,7 +13699,7 @@
   },
   {
    "id": "seed_met_439122",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "era-biedermeier-e-confederacao",
@@ -14144,7 +14146,7 @@
   },
   {
    "id": "seed_met_437935",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "Inglaterra",
     "momento_id": "inglaterra-georgiana",
@@ -15397,7 +15399,7 @@
   },
   {
    "id": "wikidata_Q3795192",
-   "ala": "lugares",
+   "ala": "arquitetura",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
@@ -15962,6 +15964,761 @@
     "cred": "Média",
     "cred_motivo": "sem instituição registrada na ficha"
    }
+  },
+  {
+   "id": "commons_4636453",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Cagnes-sur-Mer"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437682",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_436647",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_11126",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438101",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_158982",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_151298",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "era-biedermeier-e-confederacao",
+    "governante": "Confederação do Reno e Germânica",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q66363788",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "franca-entre-guerras",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Renoir"
+   }
+  },
+  {
+   "id": "commons_4644308",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Cagnes"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q3451370",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_159024",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_158994",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "aic_81539",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "aic_16579",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "mpc_76164931",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Paço Episcopal de São Paulo, 1822"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Epitácio Pessoa",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "seed_met_436785",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "reino-dos-paises-baixos-sec-xix",
+    "governante": "Guilherme III",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "cleveland_150054",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "aic_43145",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Grécia",
+    "momento_id": "grecia-otomana",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "seed_met_436648",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q3558973",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_158889",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "mpc_76165067",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Antiga Santa Casa, Rua da Gloria, 1858"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Epitácio Pessoa",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "gap_29696200",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Coastal Scene North of Aarsdale"
+   },
+   "extra": {
+    "estado_hist": "Dinamarca",
+    "momento_id": "dinamarca-no-fim-do-sec-xix",
+    "governante": "Cristiano IX",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Bornholms Kunstmuseum"
+   }
+  },
+  {
+   "id": "commons_79162579",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Borgo di Milano"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "pin_Q59873193",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Arredores de São Paulo",
+    "artist": "Atribuído a Georges Capgras"
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Campos Sales",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Pinacoteca de São Paulo"
+   }
+  },
+  {
+   "id": "seed_aic_60755",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Jacob van Ruisdael"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   }
+  },
+  {
+   "id": "seed_met_437436",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q20482980",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q10315096",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "aic_81546",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "gap_Q20538895",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Flower Beds at Vétheuil"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu de Belas Artes de Boston"
+   }
+  },
+  {
+   "id": "seed_met_438102",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_437300",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_438100",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Canaletto"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-do-settecento",
+    "cred": "Média",
+    "cred_motivo": "sem instituição registrada na ficha"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_158942",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "gap_Q28796897",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Landscape with a Village on the Outskirts of Rome"
+   },
+   "extra": {
+    "estado_hist": "Espanha",
+    "momento_id": "espanha-no-sec-xx",
+    "governante": "Afonso XIII",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fundação Banco Santander"
+   }
+  },
+  {
+   "id": "seed_aic_59823",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   }
+  },
+  {
+   "id": "commons_159129721",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "europeana_2021012__11BDBF22A2F685C7B176AB973668844F",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Werner Holmberg",
+    "date": "1856"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre II",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "seed_met_337499",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Suíça",
+    "momento_id": "suica-sec-xix",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "commons_147867",
+   "ala": "lugares",
+   "ficha": {
+    "title": "The Grote Kerk (St. Bavo), Haarlem"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_6819427",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "era-progressista-e-entreguerras",
+    "governante": "William H. Taft",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q72164911",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Après la débâcle, la Seine au pont de Suresnes"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Palais des Beaux-Arts de Lille"
+   }
+  },
+  {
+   "id": "europeana_2021012__0A99C29D59273EA0ED20DF5F024C132B",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Albert Edelfelt"
+   },
+   "extra": {
+    "estado_hist": "Finlândia",
+    "momento_id": "grao-ducado-da-finlandia",
+    "governante": "Rússia — Alexandre III",
+    "cred": "Alta",
+    "instituicao": "Finnish National Gallery"
+   }
+  },
+  {
+   "id": "wikidata_Q105160403",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Paysage à Argenteuil"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "commons_149086",
+   "ala": "lugares",
+   "ficha": {
+    "date": "1886–1890"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437299",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q15876313",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "wikidata_Q18545752",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "seed_met_437987",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "segunda-republica-e-segundo-imperio",
+    "governante": "Napoleão III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "seed_met_771718",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Inglaterra",
+    "momento_id": "inglaterra-georgiana",
+    "governante": "Guilherme IV",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   }
+  },
+  {
+   "id": "mpc_61863126",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Delfim Moreira",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "commons_7040848",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Le Val-de-Grâce, Spring Morning"
+   },
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Grover Cleveland",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "cleveland_172815",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "EUA",
+    "momento_id": "reconstrucao-e-era-dourada",
+    "governante": "Andrew Johnson",
+    "cred": "Alta",
+    "instituicao": "Cleveland Museum of Art"
+   }
+  },
+  {
+   "id": "wikidata_Q83507816",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   }
+  },
+  {
+   "id": "mpc_68444360",
+   "ala": "lugares",
+   "ficha": {
+    "date": ""
+   },
+   "extra": {
+    "estado_hist": "Brasil",
+    "momento_id": "primeira-republica",
+    "governante": "Campos Sales",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "de": [
+    "arquitetura"
+   ]
+  },
+  {
+   "id": "europeana_90402_SK_A_2352",
+   "ala": "lugares",
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Frederico Henrique",
+    "cred": "Alta",
+    "instituicao": "Rijksmuseum"
+   }
+  },
+  {
+   "id": "commons_128228967",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Autor desconhecido",
+    "date": "séc. XVII"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "momento_id": "seculo-de-ouro-holandes",
+    "governante": "Primeiro período sem estatuder (Johan de Witt)",
+    "cred": "Baixa",
+    "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "de": [
+    "arquitetura"
+   ],
+   "so_busca": true
   }
  ],
  "salas": [
@@ -16030,12 +16787,12 @@
     "gap_74907471",
     "gap_29829681",
     "met_11396",
-    "gap_21913161",
+    "wikidata_Q18545752",
     "gap_143584250",
     "mnba_Q124157145",
     "mpc_61865189",
     "gap_Q20426243",
-    "europeana_90402_SK_A_2383",
+    "commons_158942",
     "europeana_90402_SK_A_3250"
    ],
    "aberta": false
@@ -16050,7 +16807,7 @@
     "gap_Q55360445",
     "gap_Q28797154",
     "mi_Q123264513",
-    "gap_Q19904602",
+    "mpc_76165067",
     "gap_29696699",
     "gap_22492009",
     "pin_Q59857244",
@@ -16079,7 +16836,7 @@
     "commons_67979346",
     "cleveland_136692",
     "gap_Q110819504",
-    "cleveland_147938",
+    "wikidata_Q15876313",
     "met_10190",
     "cleveland_137224",
     "gap_Q28794096",
@@ -16206,7 +16963,7 @@
     "europeana_2021012__017EDE8332CB7AAFA4C39D7180D6F40A",
     "commons_121834531",
     "mnba_Q136566519",
-    "commons_130644587",
+    "gap_Q28796897",
     "met_15582",
     "europeana_90402_SK_A_9",
     "commons_149713541",
@@ -16259,7 +17016,7 @@
     "commons_10900326",
     "europeana_990_item_2HNPZYYM5SRKZWGMX45G7N2NU7X2ZQHP",
     "commons_16412518",
-    "commons_149872871",
+    "seed_met_438102",
     "aic_185775",
     "gap_Q28801524"
    ],
@@ -16319,7 +17076,7 @@
    "n": 15,
    "zona": "arco",
    "obras": [
-    "wikidata_Q49985736",
+    "gap_Q20538895",
     "wikidata_Q16038630",
     "gap_Q20540244",
     "pin_Q28796182",
@@ -16386,7 +17143,7 @@
     "cleveland_93014",
     "wikidata_Q1810348",
     "wikidata_Q3204212",
-    "aic_16571"
+    "commons_159024"
    ],
    "aberta": false
   },
@@ -16455,7 +17212,7 @@
     "cleveland_84745",
     "aic_68433",
     "commons_143697507",
-    "commons_54485701",
+    "commons_158994",
     "wikidata_Q116544443",
     "commons_95115675",
     "europeana_90402_SK_A_4934",
@@ -16482,7 +17239,7 @@
     "commons_41275282",
     "aic_14556",
     "aic_109314",
-    "aic_33212",
+    "wikidata_Q105160403",
     "wikidata_Q125491410",
     "wikidata_Q19928681",
     "aic_16584",
@@ -16532,7 +17289,7 @@
     "europeana_90402_SK_A_4987",
     "mnba_Q114073508",
     "mpc_61865198",
-    "gap_Q28796901",
+    "pin_Q59873193",
     "gap_21939551",
     "europeana_2021012__0c11481e_b5f5_43a0_9556_d2d862ae170d",
     "pin_Q28796893",
@@ -16548,7 +17305,7 @@
     "wikidata_Q3820962",
     "gap_Q50736767",
     "mnba_Q124154855",
-    "wikidata_Q6382435",
+    "wikidata_Q3451370",
     "cleveland_151796",
     "commons_18936095",
     "mpc_61863095",
@@ -16557,7 +17314,7 @@
     "cleveland_125091",
     "europeana_90402_SK_C_1673",
     "gap_21886795",
-    "aic_100476",
+    "commons_158982",
     "seed_met_460048",
     "mpc_61862682",
     "cleveland_142659",
@@ -16577,8 +17334,8 @@
     "commons_158966",
     "mnba_Q124157033",
     "gap_Q20442350",
-    "cleveland_150084",
-    "aic_16659",
+    "commons_149086",
+    "seed_met_437299",
     "seed_met_437852",
     "commons_10189475",
     "cleveland_169767",
@@ -16609,7 +17366,7 @@
     "cleveland_91231",
     "cleveland_150743",
     "commons_158989",
-    "cleveland_115405",
+    "seed_met_437682",
     "wikidata_Q25452449",
     "aic_122130"
    ],
@@ -16635,7 +17392,7 @@
     "commons_2492536",
     "commons_92100588",
     "europeana_90402_SK_C_1529",
-    "aic_110752",
+    "commons_158889",
     "mnba_Q124154856"
    ],
    "aberta": false
@@ -16656,7 +17413,7 @@
     "mnba_Q124157129",
     "wikidata_Q22813018",
     "seed_met_437853",
-    "gap_Q18178197",
+    "wikidata_Q72164911",
     "gap_Q28796129",
     "wikidata_Q22813084",
     "gap_Q124704974",
@@ -16682,11 +17439,11 @@
     "cleveland_110953",
     "aic_44017",
     "wikidata_Q3234637",
-    "europeana_2021012__079CD75D8A255013F42779BC38C887C2",
+    "commons_4644308",
     "mnba_Q124156996",
     "mnba_Q124157026",
     "gap_Q20414899",
-    "wikidata_Q26836142"
+    "seed_met_437436"
    ],
    "aberta": false
   },
@@ -16706,7 +17463,7 @@
     "cleveland_95284",
     "seed_met_436023",
     "commons_159001",
-    "wikidata_Q3795192",
+    "seed_met_437987",
     "cleveland_95275",
     "cleveland_119697",
     "cleveland_140343",
@@ -16746,14 +17503,14 @@
    "obras": [
     "europeana_90402_SK_A_1510",
     "gap_Q11895664",
-    "aic_55692",
+    "europeana_2021012__0A99C29D59273EA0ED20DF5F024C132B",
     "gap_Q8028681",
     "gap_Q20188398",
     "gap_Q28798013",
     "aic_56905",
     "europeana_2021012__08923D1C61A61C2A9937AF989B897C34",
     "gap_29696683",
-    "europeana_2021012__036019140BA84266EF4C188F5CC6E19F",
+    "seed_met_436647",
     "met_12024",
     "commons_298898",
     "europeana_2021012__01F5BE125105FCE4E412A0049ACCF7C4",
@@ -16772,18 +17529,18 @@
     "gap_29696255",
     "commons_159027",
     "aic_16544",
-    "commons_56397850",
+    "seed_met_436648",
     "commons_86975174",
     "met_11903",
-    "aic_110541",
+    "commons_147867",
     "gap_29696188",
     "gap_Q20421229",
     "aic_65925",
-    "commons_36136378",
+    "seed_aic_60755",
     "gap_Q43222645",
     "gap_Q111428397",
     "aic_103139",
-    "europeana_2021012__0D88588359A052229980C91A3631DB4D",
+    "seed_met_11126",
     "commons_7502140",
     "gap_29696615",
     "wikidata_Q136281660"
@@ -16794,14 +17551,14 @@
    "n": 34,
    "zona": "arco",
    "obras": [
-    "gap_Q28778017",
+    "commons_7040848",
     "commons_78859111",
-    "commons_158969",
+    "seed_met_436785",
     "europeana_2021012__086ED1F030EBAEE0F455534E1C4D351A",
     "wikidata_Q132409917",
     "wikidata_Q3235227",
     "europeana_90402_SK_C_1681",
-    "europeana_2021012__05FE2EA58F0DC02D8395A09F6AD3DEB0",
+    "gap_29696200",
     "commons_103512624",
     "commons_66377968",
     "aic_60239",
@@ -16820,12 +17577,12 @@
    "zona": "arco",
    "obras": [
     "gap_Q19681660",
-    "europeana_90402_SK_C_143",
+    "europeana_2021012__11BDBF22A2F685C7B176AB973668844F",
     "aic_81574",
     "commons_17214808",
     "commons_66380401",
     "commons_76109095",
-    "commons_17384473",
+    "cleveland_151298",
     "cleveland_135840",
     "gap_Q59516966",
     "wikidata_Q19186378",
@@ -16851,9 +17608,9 @@
     "seed_met_438634",
     "commons_37016346",
     "gap_Q28796594",
-    "gap_Q50736564",
+    "aic_43145",
     "gap_29860153",
-    "gap_Q28809157",
+    "seed_met_438101",
     "europeana_90402_SK_A_4777",
     "gap_Q28782155",
     "wikidata_Q15951345",
@@ -16875,8 +17632,8 @@
     "gap_Q28801504",
     "gap_Q28796844",
     "met_10508",
-    "met_10482",
-    "commons_20105652",
+    "seed_met_438100",
+    "cleveland_150054",
     "gap_Q110665828",
     "europeana_90402_SK_A_4975",
     "wikidata_Q136399334",
@@ -16885,7 +17642,7 @@
     "wikidata_Q7620298",
     "aic_118979",
     "gap_98900852",
-    "gap_Q28809148",
+    "commons_4636453",
     "gap_Q28808864"
    ],
    "aberta": false
@@ -16897,7 +17654,7 @@
     "curated_met_met_435922",
     "commons_21363479",
     "europeana_2021012__06AD13A1A7995E0EBFFFA6EE47A7C548",
-    "seed_met_437935",
+    "seed_aic_59823",
     "gap_29696400",
     "seed_met_812212",
     "commons_20973211",
@@ -16956,7 +17713,7 @@
     "seed_aic_193926",
     "commons_157478268",
     "gap_Q116200252",
-    "seed_met_439122",
+    "seed_met_337499",
     "seed_met_788905",
     "cleveland_141168",
     "commons_43247986",
@@ -17026,7 +17783,7 @@
     "met_11329",
     "commons_10189845",
     "gap_Q139549145",
-    "commons_6819434",
+    "commons_6819427",
     "met_11854",
     "commons_10189307",
     "met_10087",
@@ -17356,7 +18113,7 @@
     "mpc_61865142",
     "wikidata_Q7768503",
     "mpc_61862265",
-    "wikidata_Q50775663",
+    "mpc_61863126",
     "mnba_Q43542174",
     "europeana_90402_SK_C_1576",
     "europeana_90402_SK_C_1545",
@@ -17444,8 +18201,33 @@
    "n": 60,
    "zona": "arco",
    "obras": [
+    "commons_79162579",
+    "wikidata_Q3558973",
+    "wikidata_Q10315096",
+    "aic_16579",
+    "seed_met_771718",
+    "wikidata_Q83507816",
+    "commons_159129721",
+    "cleveland_172815",
+    "mpc_76164931",
+    "mpc_68444360",
+    "europeana_90402_SK_A_2352",
+    "pin_Q19860064",
     "mnba_Q129332884",
-    "pin_Q19860064"
+    "wikidata_Q66363788",
+    "seed_met_437300",
+    "wikidata_Q20482980",
+    "aic_100476",
+    "commons_54485701"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 61,
+   "zona": "arco",
+   "obras": [
+    "aic_81539",
+    "aic_81546"
    ],
    "aberta": true
   }
