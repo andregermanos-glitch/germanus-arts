@@ -1,21 +1,13 @@
 {
- "versao": "perspectiva-2026-12-22b",
+ "versao": "perspectiva-2026-12-23",
  "ala": "perspectiva",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
   "perspectiva (arquivar)": 115,
-  "perspectiva": 160,
-  "povo": 8,
+  "perspectiva": 162,
   "perspectiva (só busca)": 11,
-  "lugares": 8,
-  "retratos": 9,
-  "historico": 2,
-  "natureza": 4,
-  "familiar": 4,
-  "sacro": 1,
-  "esoterico": 1,
-  "objetos": 1
+  "fase": 1
  },
  "momentos": [
   {
@@ -255,6 +247,13 @@
    "estado": "França",
    "ano_ini": 1870,
    "ano_fim": 1913
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
   }
  ],
  "obras": [
@@ -300,20 +299,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP232136.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP232136.jpg",
-    "fonte": "The Met (API, original)"
-   }
-  },
-  {
-   "id": "commons_155592",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "era-biedermeier-e-confederacao",
-    "governante": "Confederação do Reno e Germânica",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "arquivo": "seed_met_440726.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2629×3000"
    }
   },
   {
@@ -369,19 +357,6 @@
    }
   },
   {
-   "id": "commons_66224704",
-   "ala": "povo",
-   "ficha": {
-    "title": "Le boniment",
-    "date": ""
-   },
-   "extra": {
-    "estado_hist": "França",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_2630274",
    "ala": "perspectiva",
    "so_busca": true,
@@ -402,64 +377,35 @@
    }
   },
   {
-   "id": "seed_met_436116",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "wikidata_Q3451370",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "wikidata_Q3492138",
    "ala": "perspectiva",
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_10790111",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Portrait de Marie Vassilieff"
+    "cred": "Alta",
+    "instituicao": "Kunstmuseum Winterthur"
    },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   "ficha": {
+    "museum": "Kunst Museum Winterthur, Suíça",
+    "title": "Under Hampton Court Bridge",
+    "medium": "óleo sobre tela",
+    "dimensions": "50 × 76 cm"
    }
   },
   {
    "id": "commons_155651115",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Dáma s cigaretou"
+    "title": "Dáma s cigaretou",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    }
   },
   {
@@ -491,20 +437,6 @@
    }
   },
   {
-   "id": "seed_aic_20887",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Attributed to Pieter Dubordieu"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "gap_23281719",
    "ala": "perspectiva",
    "arquivar": "não ocidental: arte não ocidental (fica à parte, como nas outras alas)",
@@ -513,34 +445,11 @@
    }
   },
   {
-   "id": "seed_met_441969",
-   "ala": "historico",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Napoleão Bonaparte",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_438546",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "revolucao-e-imperio",
-    "governante": "Napoleão Bonaparte",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_864",
    "ala": "perspectiva",
    "ficha": {
-    "date": "1622–1624"
+    "date": "1622–1624",
+    "dimensions": "altura 71 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -555,7 +464,9 @@
    "ala": "perspectiva",
    "ficha": {
     "artist": "Adolf von Becker",
-    "date": ""
+    "date": "",
+    "medium": "tela",
+    "dimensions": "39,5 × 47,5 cm"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -571,7 +482,9 @@
    "ficha": {
     "title": "Interior from the Hallonblads' Home, Hympölä Manor",
     "artist": "Adolf von Becker",
-    "date": "1888"
+    "date": "1888",
+    "medium": "madeira",
+    "dimensions": "35 × 26,5 cm"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -633,8 +546,14 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 15951"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "99 × 72 cm"
    }
   },
   {
@@ -652,8 +571,12 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Muzeum umění Olomouc"
+   },
+   "ficha": {
+    "museum": "Muzeum umění Olomouc, Tchéquia"
    }
   },
   {
@@ -674,8 +597,14 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 12352"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "82 × 67 cm"
    }
   },
   {
@@ -685,8 +614,14 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Galerie výtvarného umění v Ostravě"
+   },
+   "ficha": {
+    "museum": "Galerie výtvarného umění v Ostravě, Tchéquia",
+    "medium": "óleo sobre tela",
+    "dimensions": "60,5 × 58 cm"
    }
   },
   {
@@ -709,14 +644,17 @@
    "id": "commons_124797633",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Village"
+    "title": "Village",
+    "museum": "Galeria Nacional de Praga"
    },
    "extra": {
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 8605"
    }
   },
   {
@@ -726,36 +664,14 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_438101",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Canaletto"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 14388"
    },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_438102",
-   "ala": "lugares",
    "ficha": {
-    "artist": "Canaletto"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "76,5 × 61 cm"
    }
   },
   {
@@ -849,15 +765,6 @@
    "arquivar": "não é a obra: diagrama geométrico, feito por usuário do Wikimedia"
   },
   {
-   "id": "seed_met_435670",
-   "ala": "povo",
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "aic_24674",
    "ala": "perspectiva",
    "extra": {
@@ -866,6 +773,11 @@
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
     "instituicao": "Art Institute of Chicago"
+   },
+   "imagem": {
+    "arquivo": "aic_24674.jpg",
+    "fonte": "Art Institute of Chicago (API, IIIF)",
+    "dim": "2671×2250"
    }
   },
   {
@@ -903,10 +815,9 @@
     "instituicao": "Art Institute of Chicago"
    },
    "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/b55d836c-ee20-59f8-1f0c-a95e09905361/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1957"
+    "arquivo": "aic_9.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1178×1465"
    }
   },
   {
@@ -922,7 +833,9 @@
    "ala": "perspectiva",
    "ficha": {
     "artist": "Dirck van Delen",
-    "date": "1642"
+    "date": "1642",
+    "medium": "madeira",
+    "dimensions": "49,5 × 68,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -973,18 +886,6 @@
    }
   },
   {
-   "id": "seed_met_436615",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "seed_met_368449",
    "ala": "perspectiva",
    "arquivar": "não é pintura: desenho"
@@ -993,20 +894,6 @@
    "id": "seed_met_207551",
    "ala": "perspectiva",
    "arquivar": "não é pintura: placa de mármore com incrustações"
-  },
-  {
-   "id": "europeana_90402_SK_A_989",
-   "ala": "natureza",
-   "ficha": {
-    "date": "1630–1675"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
   },
   {
    "id": "seed_met_898840",
@@ -1037,31 +924,6 @@
    "arquivar": "não é a obra: fotografia"
   },
   {
-   "id": "europeana_2021012__0A99C29D59273EA0ED20DF5F024C132B",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Albert Edelfelt"
-   },
-   "extra": {
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Alexandre III",
-    "cred": "Alta",
-    "instituicao": "Finnish National Gallery"
-   }
-  },
-  {
-   "id": "aic_81535",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III",
-    "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
-   }
-  },
-  {
    "id": "gap_Q20425542",
    "ala": "perspectiva",
    "ficha": {
@@ -1077,33 +939,22 @@
    }
   },
   {
-   "id": "commons_perspectiva_aHR0cHM6Ly91cGxvYWQu",
-   "ala": "natureza",
-   "ficha": {
-    "title": "The Rooks Have Returned",
-    "artist": "Alexei Savrasov",
-    "date": "1871"
-   },
-   "extra": {
-    "estado_hist": "Rússia",
-    "momento_id": "russia-imperial",
-    "governante": "Alexandre II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "europeana_90402_SK_A_117",
    "ala": "perspectiva",
    "ficha": {
-    "date": "1640–1664"
+    "date": "1640–1664",
+    "medium": "",
+    "dimensions": "altura 49,5 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Doação de D. van der Aa, Haia."
+    }
    }
   },
   {
@@ -1127,14 +978,19 @@
    "id": "europeana_90402_SK_C_270",
    "ala": "perspectiva",
    "ficha": {
-    "date": "1660–1680"
+    "date": "1660–1680",
+    "medium": "",
+    "dimensions": "altura 122 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
    }
   },
   {
@@ -1146,6 +1002,9 @@
     "governante": "Guilherme III de Orange",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 48 cm"
    }
   },
   {
@@ -1160,9 +1019,12 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP145954.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP145954.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_438490.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2147×3000"
+   },
+   "ficha": {
+    "date": "provavelmente 1650"
    }
   },
   {
@@ -1197,8 +1059,12 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
    }
   },
   {
@@ -1208,8 +1074,12 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
    }
   },
   {
@@ -1224,22 +1094,32 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 12644"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "194 × 155,5 cm"
    }
   },
   {
    "id": "commons_166281347",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Ženská hlava"
+    "title": "Ženská hlava",
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "55 × 45,5 cm"
    },
    "extra": {
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 11496"
    }
   },
   {
@@ -1252,20 +1132,6 @@
     "governante": "Lauri Relander",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
-   }
-  },
-  {
-   "id": "seed_aic_65847",
-   "ala": "familiar",
-   "ficha": {
-    "artist": "Evert Pieters"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilhermina",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
    }
   },
   {
@@ -1288,13 +1154,17 @@
    "id": "seed_aic_5288",
    "ala": "perspectiva",
    "ficha": {
-    "artist": "Follower of Canaletto"
+    "artist": "Follower of Canaletto",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "49,4 × 59 cm"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1957.48"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/edf097b5-d326-afec-6bbd-2915e145364c/full/1686,/0/default.jpg",
@@ -1307,13 +1177,17 @@
    "id": "seed_aic_5292",
    "ala": "perspectiva",
    "ficha": {
-    "artist": "Follower of Canaletto"
+    "artist": "Follower of Canaletto",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "49,2 × 58,6 cm"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1957.49"
    },
    "imagem": {
     "exibir": "https://www.artic.edu/iiif/2/39a6fc6e-acc4-304e-534f-2134a1b69244/full/1686,/0/default.jpg",
@@ -1331,6 +1205,14 @@
     "governante": "Chester A. Arthur",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "c. 1881"
+   },
+   "imagem": {
+    "arquivo": "met_13121.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2250"
    }
   },
   {
@@ -1342,6 +1224,11 @@
     "governante": "Chester A. Arthur",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "imagem": {
+    "arquivo": "met_13124.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2491×3000"
    }
   },
   {
@@ -1355,10 +1242,9 @@
     "instituicao": "Art Institute of Chicago"
    },
    "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/5f12c6bb-509b-c04c-60ab-78d6ab081f9f/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/5f12c6bb-509b-c04c-60ab-78d6ab081f9f/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1318"
+    "arquivo": "aic_219254.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1343×985"
    }
   },
   {
@@ -1434,18 +1320,6 @@
    }
   },
   {
-   "id": "seed_met_437071",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "cleveland_108180",
    "ala": "perspectiva",
    "arquivar": "fora da regra de domínio público: George G. Adomeit morreu em 1967; entra em domínio público em 2038"
@@ -1455,37 +1329,16 @@
    "ala": "perspectiva",
    "ficha": {
     "title": "Composition",
-    "date": ""
+    "date": "",
+    "museum": "Musée des Beaux-Arts, Nancy, França"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_459083",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_459084",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "instituicao": "Musée des Beaux-Arts de Nancy"
    }
   },
   {
@@ -1497,51 +1350,9 @@
    }
   },
   {
-   "id": "seed_aic_15714",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Gerard van Soest"
-   },
-   "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-stuart",
-    "governante": "Commonwealth (Cromwell)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
    "id": "seed_met_820733",
    "ala": "perspectiva",
    "arquivar": "não é pintura: desenho"
-  },
-  {
-   "id": "seed_aic_243872",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Gerrit van Honthorst"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Maurício de Nassau",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
-  },
-  {
-   "id": "seed_met_458971",
-   "ala": "sacro",
-   "ficha": {
-    "artist": "Giovanni di Paolo"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "commons_22998012",
@@ -1679,7 +1490,9 @@
    "ala": "perspectiva",
    "ficha": {
     "artist": "Constantin Hansen",
-    "date": "1838"
+    "date": "1838",
+    "medium": "papel",
+    "dimensions": "43 × 37 cm"
    },
    "extra": {
     "estado_hist": "Dinamarca",
@@ -1687,6 +1500,11 @@
     "governante": "Frederico VI",
     "cred": "Alta",
     "instituicao": "Finnish National Gallery"
+   },
+   "imagem": {
+    "arquivo": "europeana_2021012__043CC41A9F29C4427B63137552F65513.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1020×1159"
    }
   },
   {
@@ -1701,7 +1519,8 @@
    "id": "europeana_90402_SK_A_1971",
    "ala": "perspectiva",
    "ficha": {
-    "date": "1640–1660"
+    "date": "1640–1660",
+    "dimensions": "altura 68 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -1709,24 +1528,17 @@
     "governante": "Frederico Henrique",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "imagem": {
+    "arquivo": "europeana_90402_SK_A_1971.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2393×2892"
    }
   },
   {
    "id": "seed_met_343581",
    "ala": "perspectiva",
    "arquivar": "não é pintura: gravura"
-  },
-  {
-   "id": "seed_met_437703",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
   },
   {
    "id": "seed_met_437750",
@@ -1756,9 +1568,9 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP146460.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP146460.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_437915.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2386×3000"
    }
   },
   {
@@ -1784,8 +1596,15 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Kunstmuseum Den Haag"
+   },
+   "ficha": {
+    "museum": "Kunstmuseum Den Haag, Haia, Países Baixos",
+    "medium": "óleo sobre tela",
+    "dimensions": "191 × 123 cm",
+    "date": "1910–1911"
    }
   },
   {
@@ -1809,8 +1628,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Museum of Modern Art",
+    "inst_acc": "505.1953"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "158,1 × 117,8 cm"
    }
   },
   {
@@ -1904,28 +1729,19 @@
    "id": "europeana_90402_SK_A_720",
    "ala": "perspectiva",
    "ficha": {
-    "date": "1650–1689"
+    "date": "1650–1689",
+    "medium": "",
+    "dimensions": "altura 41 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
-   "id": "seed_aic_60755",
-   "ala": "lugares",
-   "ficha": {
-    "artist": "Jacob van Ruisdael"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Legado J. S. H. van de Poll, Amsterdã."
+    }
    }
   },
   {
@@ -1951,7 +1767,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 67 cm"
    }
   },
   {
@@ -1960,30 +1783,6 @@
    "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 13 (aic_561)",
    "ficha": {
     "artist": "Jan Steen"
-   }
-  },
-  {
-   "id": "seed_met_436648",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_436647",
-   "ala": "lugares",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
    }
   },
   {
@@ -2023,24 +1822,20 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme III de Orange",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 52 cm"
    }
   },
   {
    "id": "seed_met_437878",
    "ala": "perspectiva",
    "arquivar": "duplicata: mesma pintura já em Ambiente Familiar, sala 16 (met_437878)"
-  },
-  {
-   "id": "seed_met_437879",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "seed_met_437881",
@@ -2076,8 +1871,12 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague"
+   },
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
    }
   },
   {
@@ -2087,8 +1886,14 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Museum of Modern Art",
+    "inst_acc": "248.1948"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "guache, óleo e crayon sobre papel impresso, recortado e colado em tela",
+    "dimensions": "80,9 × 59,7 cm"
    }
   },
   {
@@ -2098,8 +1903,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Dallas Museum of Art"
+   },
+   "ficha": {
+    "museum": "Dallas Museum of Art, EUA",
+    "medium": "óleo e carvão sobre tela",
+    "dimensions": "65,1 × 49,5 cm"
    }
   },
   {
@@ -2109,8 +1920,12 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Sprengel Museum Hannover"
+   },
+   "ficha": {
+    "museum": "Sprengel Museum, Hannover, Alemanha"
    }
   },
   {
@@ -2120,8 +1935,14 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1958.525"
+   },
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "93,3 × 74,4 cm"
    }
   },
   {
@@ -2129,7 +1950,8 @@
    "ala": "perspectiva",
    "ficha": {
     "artist": "Ole Kandelin",
-    "date": "1943"
+    "date": "1943",
+    "medium": "óleo"
    },
    "extra": {
     "estado_hist": "Finlândia",
@@ -2176,28 +1998,38 @@
    "id": "commons_14527839",
    "ala": "perspectiva",
    "ficha": {
-    "title": "The Knife Grinder or Principle of Glittering"
+    "title": "The Knife Grinder or Principle of Glittering",
+    "museum": "Yale University Art Gallery, New Haven, EUA",
+    "date": "1912–1913",
+    "medium": "óleo sobre tela",
+    "dimensions": "79,5 × 79,5 cm"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Yale University Art Gallery",
+    "inst_acc": "1941.553"
    }
   },
   {
    "id": "commons_51234197",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Morning in the Village after Snowstorm"
+    "title": "Morning in the Village after Snowstorm",
+    "museum": "Solomon R. Guggenheim Museum, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "80,6 × 81 cm"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Solomon R. Guggenheim Museum",
+    "inst_acc": "52.1327"
    }
   },
   {
@@ -2207,8 +2039,14 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Museum of Modern Art",
+    "inst_acc": "1041.1983"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "88,5 × 62,2 cm"
    }
   },
   {
@@ -2218,8 +2056,15 @@
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Museum of Modern Art",
+    "inst_acc": "815.1935"
+   },
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "date": "1912–1913",
+    "medium": "óleo sobre tela",
+    "dimensions": "80,3 × 80,3 cm"
    }
   },
   {
@@ -2274,9 +2119,12 @@
     "instituicao": "The Metropolitan Museum of Art"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP146448.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP146448.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_436784.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2449"
+   },
+   "ficha": {
+    "date": "início da década de 1660"
    }
   },
   {
@@ -2288,29 +2136,6 @@
    "id": "commons_43911387",
    "ala": "perspectiva",
    "arquivar": "não é a obra: página de jornal, revista ou livro"
-  },
-  {
-   "id": "seed_met_438740",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_436933",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "seed_aic_5848",
@@ -2339,34 +2164,6 @@
    "arquivar": "fora da regra de domínio público: Pablo Picasso morreu em 1973; entra em domínio público em 2044"
   },
   {
-   "id": "seed_met_437891",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "Paolo Veronese"
-   },
-   "extra": {
-    "estado_hist": "Itália",
-    "momento_id": "renascimento-italiano",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "commons_149086",
-   "ala": "lugares",
-   "ficha": {
-    "date": "1886–1890"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "gap_Q20553880",
    "ala": "perspectiva",
    "extra": {
@@ -2391,7 +2188,14 @@
     "momento_id": "republica-tardia-sec-xviii",
     "governante": "Guilherme V de Orange",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Doação de R. C. Kneppelhout van Sterkenburg, Haia."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 57,3 cm"
    }
   },
   {
@@ -2426,8 +2230,15 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Milwaukee Art Museum"
+   },
+   "ficha": {
+    "museum": "Milwaukee Art Museum, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "192,4 × 138,7 cm",
+    "date": "c. 1912"
    }
   },
   {
@@ -2439,6 +2250,9 @@
     "governante": "Guilherme III",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 21,5 cm"
    }
   },
   {
@@ -2465,46 +2279,11 @@
    }
   },
   {
-   "id": "seed_met_435904",
-   "ala": "objetos",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "seed_aic_16347",
    "ala": "perspectiva",
    "arquivar": "duplicata: mesma pintura já em Pessoas do Povo, sala 11 (aic_16347)",
    "ficha": {
     "artist": "Pieter Codde"
-   }
-  },
-  {
-   "id": "seed_met_436675",
-   "ala": "familiar",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
-   "id": "seed_met_436677",
-   "ala": "povo",
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
    }
   },
   {
@@ -2528,7 +2307,14 @@
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Guilherme II de Orange",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "nota_procedencia": {
+     "pt": "Empréstimo da cidade de Amsterdã ao Rijksmuseum (legado A. van der Hoop)."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 49,6 cm"
    }
   },
   {
@@ -2538,13 +2324,19 @@
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Frederico Henrique",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "2025.888"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-44269-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-44269-001.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "seed_met_928532.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2178"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre madeira",
+    "dimensions": "40,3 × 55,2 cm"
    }
   },
   {
@@ -2556,6 +2348,9 @@
     "governante": "Frederico Henrique",
     "cred": "Alta",
     "instituicao": "Rijksmuseum"
+   },
+   "ficha": {
+    "dimensions": "altura 121,5 cm"
    }
   },
   {
@@ -2579,7 +2374,8 @@
    "ala": "perspectiva",
    "ficha": {
     "title": "Interior of Saint Bavo, Haarlem",
-    "artist": "Pieter Jansz. Saenredam"
+    "artist": "Pieter Jansz. Saenredam",
+    "dimensions": "83 × 110,6 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -2673,17 +2469,6 @@
    }
   },
   {
-   "id": "met_10178",
-   "ala": "natureza",
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Rutherford B. Hayes",
-    "cred": "Alta",
-    "instituicao": "The Metropolitan Museum of Art"
-   }
-  },
-  {
    "id": "commons_74729805",
    "ala": "perspectiva",
    "arquivar": "não é pintura: desenho"
@@ -2692,20 +2477,6 @@
    "id": "commons_26651509",
    "ala": "perspectiva",
    "arquivar": "não é a obra: página de jornal, revista ou livro"
-  },
-  {
-   "id": "seed_aic_111295",
-   "ala": "historico",
-   "ficha": {
-    "artist": "Samuel Jones"
-   },
-   "extra": {
-    "estado_hist": "EUA",
-    "momento_id": "inicio-da-republica-americana",
-    "governante": "James Monroe",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
-   }
   },
   {
    "id": "commons_4402657",
@@ -2783,14 +2554,17 @@
    "id": "commons_147921",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Sem título"
+    "title": "Sotto il pergolato a Napoli",
+    "museum": "Museo del Novecento, Milão, Itália",
+    "medium": "óleo e colagem sobre tela",
+    "dimensions": "83 × 83 cm"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
     "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Museo del Novecento"
    }
   },
   {
@@ -2944,7 +2718,8 @@
    "id": "europeana_990_item_M6DWO3TZUQNTX2LFDQ54BZXANBW3GMJN",
    "ala": "perspectiva",
    "ficha": {
-    "artist": "Carl Oesterley"
+    "artist": "Carl Oesterley",
+    "dimensions": "altura 43,2 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -3021,7 +2796,8 @@
    "ala": "perspectiva",
    "ficha": {
     "artist": "Aegidius Sadeler",
-    "date": "c. 1607–1615"
+    "date": "c. 1607–1615",
+    "dimensions": "altura 66 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
@@ -3060,21 +2836,6 @@
    }
   },
   {
-   "id": "europeana_90402_SK_A_480",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Philips Wouwerman",
-    "date": "1650–1668"
-   },
-   "extra": {
-    "estado_hist": "Países Baixos",
-    "momento_id": "seculo-de-ouro-holandes",
-    "governante": "Primeiro período sem estatuder (Johan de Witt)",
-    "cred": "Alta",
-    "instituicao": "Rijksmuseum"
-   }
-  },
-  {
    "id": "cleveland_168352",
    "ala": "perspectiva",
    "extra": {
@@ -3088,24 +2849,25 @@
     "arquitetura"
    ],
    "imagem": {
-    "exibir": "https://openaccess-cdn.clevelandart.org/2010.18/2010.18_print.jpg",
-    "hd": "https://openaccess-cdn.clevelandart.org/2010.18/2010.18_print.jpg",
-    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
-    "dim": "2643×3400"
+    "arquivo": "cleveland_168352.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1725×2437"
    }
   },
   {
    "id": "commons_16411708",
    "ala": "perspectiva",
    "ficha": {
-    "artist": "Autor desconhecido",
-    "date": "1750"
+    "artist": "Escola veneziana",
+    "date": "século XVIII",
+    "museum": "Fondazione Cariplo, Milão, Itália"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Fondazione Cariplo"
    },
    "de": [
     "arquitetura"
@@ -3123,7 +2885,10 @@
    },
    "de": [
     "arquitetura"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "altura 123,5 cm"
+   }
   },
   {
    "id": "commons_17753166",
@@ -3188,9 +2953,9 @@
     "arquitetura"
    ],
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1418.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1418.jpg",
-    "fonte": "The Met (API, original)"
+    "arquivo": "curated_met_met_437244.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2299"
    }
   },
   {
@@ -3237,6 +3002,9 @@
     "hd": "https://openaccess-cdn.clevelandart.org/1995.66/1995.66_print.jpg",
     "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
     "dim": "3057×3400"
+   },
+   "ficha": {
+    "date": "c. década de 1850"
    }
   },
   {
@@ -3413,7 +3181,10 @@
    },
    "de": [
     "arquitetura"
-   ]
+   ],
+   "ficha": {
+    "dimensions": "altura 87 cm"
+   }
   },
   {
    "id": "met_12266",
@@ -3427,7 +3198,12 @@
    },
    "de": [
     "arquitetura"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "met_12266.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "2343×3000"
+   }
   },
   {
    "id": "pin_Q20668905",
@@ -3473,7 +3249,8 @@
    "id": "gap_Q28808966",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Landscape with Ruins"
+    "title": "Landscape with Ruins",
+    "dimensions": "98 × 119 cm"
    },
    "extra": {
     "estado_hist": "Espanha",
@@ -3508,23 +3285,27 @@
    "id": "seed_aic_30368",
    "ala": "perspectiva",
    "ficha": {
-    "artist": "Style of Hubert Robert"
+    "artist": "Style of Hubert Robert",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "date": "depois de 1870",
+    "medium": "óleo sobre madeira",
+    "dimensions": "31,4 × 26,5 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1968.616"
    },
    "de": [
     "arquitetura"
    ],
    "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/9d104816-e515-03d6-c4b1-174c1c80166f/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/9d104816-e515-03d6-c4b1-174c1c80166f/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "843×1010"
+    "arquivo": "seed_aic_30368.jpg",
+    "fonte": "Art Institute of Chicago (API, IIIF)",
+    "dim": "2504×3000"
    }
   },
   {
@@ -3564,12 +3345,18 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "National Gallery Prague",
+    "inst_acc": "O 3327"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "Galeria Nacional de Praga",
+    "medium": "óleo sobre tela",
+    "dimensions": "37 × 49,3 cm"
+   }
   },
   {
    "id": "commons_191795852",
@@ -3578,12 +3365,16 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery Prague"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
+   }
   },
   {
    "id": "commons_143472132",
@@ -3609,12 +3400,18 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Philadelphia Museum of Art"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "Philadelphia Museum of Art, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "231,1 × 298,4 cm"
+   }
   },
   {
    "id": "commons_143285128",
@@ -3623,25 +3420,32 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
+   }
   },
   {
    "id": "commons_143730369",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Dances at the Spring"
+    "title": "Dances at the Spring",
+    "museum": "Philadelphia Museum of Art, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "120,5 × 120,6 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Philadelphia Museum of Art",
+    "inst_acc": "1950-134-155"
    },
    "de": [
     "cidades"
@@ -3651,14 +3455,18 @@
    "id": "commons_143750280",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Chanson nègre I"
+    "title": "Chanson nègre I",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "aquarela e grafite sobre cartão",
+    "dimensions": "66,4 × 55,9 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "49.70.15"
    },
    "de": [
     "cidades"
@@ -3668,14 +3476,18 @@
    "id": "commons_143750273",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Chanson nègre II"
+    "title": "Chanson nègre II",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "aquarela e grafite sobre cartão",
+    "dimensions": "55,6 × 65,7 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "1991.402.14"
    },
    "de": [
     "cidades"
@@ -3685,7 +3497,8 @@
    "id": "gap_Q18687773",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Still Life before an Open Window, Place Ravignan"
+    "title": "Still Life before an Open Window, Place Ravignan",
+    "dimensions": "116 × 89 cm"
    },
    "extra": {
     "estado_hist": "França",
@@ -3706,12 +3519,18 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Museo Nacional Centro de Arte Reina Sofía",
+    "inst_acc": "AD01818"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museo Reina Sofía, Madrid, Espanha",
+    "medium": "óleo, colagem e grafite sobre tela",
+    "dimensions": "41,8 × 24 cm"
+   }
   },
   {
    "id": "commons_11230053",
@@ -3720,12 +3539,17 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Museo Nacional Thyssen-Bornemisza"
    },
    "de": [
     "cidades"
-   ]
+   ],
+   "ficha": {
+    "museum": "Museo Thyssen-Bornemisza, Madrid, Espanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "73 × 54 cm"
+   }
   },
   {
    "id": "commons_19977688",
@@ -3814,14 +3638,16 @@
    "id": "commons_136527767",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Stillleben"
+    "title": "Stillleben",
+    "museum": "Neue Nationalgalerie, Berlim, Alemanha"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Neue Nationalgalerie"
    },
    "de": [
     "fase"
@@ -3834,12 +3660,18 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Tate",
+    "inst_acc": "T06808"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "Tate, Londres, Reino Unido",
+    "date": "1913–1914"
+   }
   },
   {
    "id": "commons_146112161",
@@ -3848,12 +3680,15 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "coleção particular (mercado de arte)"
+   }
   },
   {
    "id": "gap_29823839",
@@ -3874,14 +3709,16 @@
    "id": "commons_12787831",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Nature morte"
+    "title": "Nature morte",
+    "museum": "Musée d’Art moderne et contemporain, Estrasburgo, França"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée d'Art moderne et contemporain de Strasbourg"
    },
    "de": [
     "fase"
@@ -3894,25 +3731,33 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Buffalo AKG Art Museum",
+    "inst_acc": "RCA1947:5"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "Buffalo AKG Art Museum, EUA"
+   }
   },
   {
    "id": "commons_25122278",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Playing cards and sifon"
+    "title": "Playing cards and sifon",
+    "museum": "Kröller-Müller Museum, Otterlo, Países Baixos",
+    "medium": "óleo sobre madeira"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Kröller-Müller Museum",
+    "inst_acc": "KM 102.219"
    },
    "de": [
     "fase"
@@ -3925,12 +3770,17 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "coleção particular",
+    "medium": "óleo sobre tela",
+    "dimensions": "22 × 28 cm"
+   }
   },
   {
    "id": "commons_164172442",
@@ -3939,12 +3789,17 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Tate",
+    "inst_acc": "N05747"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "Tate, Londres, Reino Unido"
+   }
   },
   {
    "id": "cleveland_164630",
@@ -3958,7 +3813,12 @@
    },
    "de": [
     "fase"
-   ]
+   ],
+   "imagem": {
+    "arquivo": "cleveland_164630.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3000×2381"
+   }
   },
   {
    "id": "commons_38418936",
@@ -3967,12 +3827,18 @@
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
     "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Museo del Novecento"
    },
    "de": [
     "fase"
-   ]
+   ],
+   "ficha": {
+    "museum": "Coleção Gianni Mattioli, em depósito no Museo del Novecento, Milão",
+    "medium": "óleo sobre tela",
+    "dimensions": "70 × 95 cm"
+   }
   },
   {
    "id": "commons_8569499",
@@ -3981,29 +3847,94 @@
     "estado_hist": "Itália",
     "momento_id": "italia-unificada",
     "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "The Museum of Modern Art",
+    "inst_acc": "580.1967"
+   },
+   "de": [
+    "fase"
+   ],
+   "ficha": {
+    "museum": "Museum of Modern Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "193,2 × 201 cm"
+   }
+  },
+  {
+   "id": "commons_38487966",
+   "ala": "perspectiva",
+   "ficha": {
+    "title": "Visioni simultanee",
+    "museum": "Von der Heydt-Museum, Wuppertal, Alemanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "60,5 × 60,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": "Vítor Emanuel III",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Von der Heydt-Museum"
    },
    "de": [
     "fase"
    ]
   },
   {
-   "id": "commons_38487966",
+   "id": "seed_met_782303",
    "ala": "perspectiva",
    "ficha": {
-    "title": "Visioni simultanee"
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "date": "início da década de 1740",
+    "medium": "óleo sobre tela",
+    "dimensions": "30,2 × 39,4 cm"
    },
    "extra": {
+    "cred": "Alta",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "2018.289.1",
     "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Vítor Emanuel III",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "momento_id": "italia-do-settecento"
    },
-   "de": [
-    "fase"
-   ]
+   "imagem": {
+    "arquivo": "seed_met_782303.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2255"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11228",
+   "ala": "fase",
+   "ficha": {
+    "title": "Homme nu se mouvant dans l’espace",
+    "artist": "Berthe Brincour",
+    "date": "c. 1900–1947",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "medium": "óleo sobre tela",
+    "dimensions": "66 × 76 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "1947-008/100-b",
+    "nota_procedencia": {
+     "pt": "Legado de 1947."
+    }
+   }
+  },
+  {
+   "id": "europeana_489_https___id_kulturpool_at_1075561d_1551_4f15_95a2_15b5acfc22b4_cho",
+   "ala": "perspectiva",
+   "ficha": {
+    "artist": "Autor desconhecido"
+   },
+   "extra": {
+    "cred": "Média",
+    "cred_motivo": "sem autor nem data no registro"
+   }
   }
  ],
  "salas": [
@@ -4022,7 +3953,7 @@
     "gap_Q28808966",
     "gap_Q19609457",
     "europeana_90402_SK_C_89",
-    "commons_106323040",
+    "europeana_489_https___id_kulturpool_at_1075561d_1551_4f15_95a2_15b5acfc22b4_cho",
     "europeana_90402_SK_A_4286",
     "gap_Q22669610",
     "met_12266",
@@ -4150,7 +4081,7 @@
     "pin_Q59857239",
     "gap_Q20777947",
     "europeana_2021012__04356419EF0FF145FE2249D0F03AC0F7",
-    "commons_12558398",
+    "seed_met_782303",
     "europeana_2021012__043CC41A9F29C4427B63137552F65513",
     "met_13121",
     "aic_144969"
@@ -4177,7 +4108,8 @@
     "commons_164171170",
     "commons_25122278",
     "gap_Q18687773",
-    "commons_21909200"
+    "commons_21909200",
+    "commons_106323040"
    ],
    "aberta": false
   },
@@ -4226,7 +4158,8 @@
     "commons_79446128",
     "commons_3982399",
     "commons_4176355",
-    "commons_166281347"
+    "commons_166281347",
+    "commons_12558398"
    ],
    "aberta": true
   }
