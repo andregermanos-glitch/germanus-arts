@@ -1148,7 +1148,7 @@
    "ala": "cores",
    "extra": {
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
@@ -1695,7 +1695,7 @@
    "ala": "cores",
    "extra": {
     "cred": "Média",
-    "cred_motivo": "coleção particular, sem acervo público",
+    "cred_motivo": "título e coleção reconhecidos pela curadoria, a conferir em registro",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
@@ -2421,7 +2421,7 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
@@ -3043,7 +3043,7 @@
    },
    "extra": {
     "cred": "Média",
-    "cred_motivo": "coleção particular, sem acervo público",
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
     "estado_hist": "Polinésia Francesa",
     "momento_id": "taiti-colonial",
     "governante": "França — Terceira República"
