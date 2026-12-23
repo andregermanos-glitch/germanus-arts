@@ -1,10 +1,10 @@
 {
- "versao": "femininas-2026-12-23",
+ "versao": "femininas-2026-12-23b",
  "ala": "femininas",
  "politica": "fixa",
  "gerado_em": "2026-12-23",
  "resumo": {
-  "femininas": 344,
+  "femininas": 345,
   "femininas (arquivar)": 70,
   "femininas (só busca)": 74
  },
@@ -351,6 +351,13 @@
    "estado": "França",
    "ano_ini": 1870,
    "ano_fim": 1913
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
   }
  ],
  "obras": [
@@ -6892,6 +6899,29 @@
    "de": [
     "cidades"
    ]
+  },
+  {
+   "id": "europeana_1269_mnha11974",
+   "ala": "femininas",
+   "de": [
+    "nudes"
+   ],
+   "ficha": {
+    "artist": "Berthe Brincour",
+    "date": "c. 1900–1947",
+    "dimensions": "200 × 114 cm",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "momento_id": "grao-ducado-do-luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "1947-008/091",
+    "nota_procedencia": {
+     "pt": "Legado de 1947."
+    }
+   }
   }
  ],
  "salas": [
@@ -7367,6 +7397,15 @@
     "commons_100995639",
     "commons_124853621",
     "commons_1764327"
+   ]
+  },
+  {
+   "n": 20,
+   "zona": "arco",
+   "obras": [
+    "europeana_2021012__02653AA71798407E0284F62565C16589",
+    "europeana_2021012__0F3DF2B83E540311B9348F5A4D6C1F95",
+    "europeana_1269_mnha11974"
    ],
    "aberta": true
   }
