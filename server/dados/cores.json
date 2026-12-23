@@ -403,7 +403,8 @@
     "estado_hist": "Hungria",
     "momento_id": "hungria-sec-xix",
     "governante": "Áustria-Hungria — Francisco José I"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (gap_Q28797209; fica a de imagem maior)"
   },
   {
    "id": "gap_Q20630410",
@@ -1334,7 +1335,7 @@
   },
   {
    "id": "commons_158982",
-   "ala": "luz_sol",
+   "ala": "lugares",
    "ficha": {
     "title": "The Seine at Suresnes"
    },
@@ -1550,7 +1551,7 @@
   },
   {
    "id": "commons_5503807",
-   "ala": "luz_sol",
+   "ala": "natureza",
    "ficha": {
     "museum": "Hermitage Museum"
    },
@@ -1586,7 +1587,8 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 31 (wikidata_Q19928329)"
   },
   {
    "id": "wikidata_Q121077943",
@@ -1932,7 +1934,7 @@
   },
   {
    "id": "aic_96559",
-   "ala": "luz_sol",
+   "ala": "natureza",
    "extra": {
     "cred": "Alta",
     "estado_hist": "França",
@@ -1998,7 +2000,7 @@
   },
   {
    "id": "wikidata_Q66363788",
-   "ala": "luz_sol",
+   "ala": "lugares",
    "ficha": {
     "museum": "Musée Renoir"
    },
@@ -2963,9 +2965,10 @@
   },
   {
    "id": "wikidata_Q72164911",
-   "ala": "luz_sol",
+   "ala": "lugares",
    "ficha": {
-    "museum": "Palais des Beaux-Arts de Lille"
+    "museum": "Palais des Beaux-Arts de Lille",
+    "title": "Après la débâcle, la Seine au pont de Suresnes"
    },
    "extra": {
     "cred": "Média",
@@ -3103,7 +3106,7 @@
   },
   {
    "id": "aic_16560",
-   "ala": "luz_sol",
+   "ala": "natureza",
    "extra": {
     "cred": "Alta",
     "estado_hist": "França",
@@ -3276,7 +3279,7 @@
   },
   {
    "id": "aic_81555",
-   "ala": "luz_sol",
+   "ala": "povo",
    "extra": {
     "cred": "Alta",
     "estado_hist": "França",
@@ -3974,7 +3977,7 @@
   },
   {
    "id": "wikidata_Q136295813",
-   "ala": "luz_sol",
+   "ala": "povo",
    "ficha": {
     "museum": "National Gallery of Athens"
    },
