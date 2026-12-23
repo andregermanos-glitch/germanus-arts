@@ -1,27 +1,12 @@
 {
- "versao": "cores-2026-12-17-c2",
+ "versao": "cores-2026-12-23",
  "ala": "cores",
  "politica": "fixa",
- "gerado_em": "2026-12-17",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "povo": 19,
-  "cores": 194,
-  "cores (arquivar)": 30,
-  "nudes": 6,
-  "luz_sol": 14,
-  "femininas": 14,
-  "retratos": 22,
-  "familiar": 5,
-  "cores (só busca)": 22,
-  "cidades": 2,
-  "esoterico": 3,
-  "natureza": 17,
-  "objetos": 2,
-  "historico": 1,
-  "cores (aguardando sala)": 3,
-  "lugares": 3,
-  "perspectiva": 2,
-  "fase": 1
+  "cores": 197,
+  "cores (arquivar)": 33,
+  "cores (só busca)": 25
  },
  "momentos": [
   {
@@ -223,21 +208,6 @@
  ],
  "obras": [
   {
-   "id": "curated_met_met_435868",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP231550.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
    "id": "wikidata_Q3795198",
    "ala": "cores",
    "ficha": {
@@ -279,14 +249,18 @@
    "id": "commons_28842440",
    "ala": "cores",
    "ficha": {
-    "title": "The Blue Foals"
+    "title": "The Blue Foals",
+    "museum": "Kunsthalle Emden, Alemanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "55,7 × 38,5 cm"
    },
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
+    "governante": "Guilherme II",
+    "instituicao": "Kunsthalle Emden"
    }
   },
   {
@@ -309,16 +283,6 @@
    }
   },
   {
-   "id": "seed_met_438817",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "commons_192275009",
    "ala": "cores",
    "ficha": {
@@ -330,19 +294,6 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "republica-de-weimar-e-depois",
     "governante": "República de Weimar"
-   }
-  },
-  {
-   "id": "wikidata_Q19883440",
-   "ala": "nudes",
-   "ficha": {
-    "museum": "Museum of Modern Art"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Polinésia Francesa",
-    "momento_id": "taiti-colonial",
-    "governante": "França — Terceira República"
    }
   },
   {
@@ -392,21 +343,6 @@
    "arquivar": "duplicata de 221 (mesma pintura; 221 vem do museu)"
   },
   {
-   "id": "commons_22588037",
-   "ala": "luz_sol",
-   "ficha": {
-    "title": "Picnic in May",
-    "museum": "Hungarian National Gallery"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Hungria",
-    "momento_id": "hungria-sec-xix",
-    "governante": "Áustria-Hungria — Francisco José I"
-   },
-   "arquivar": "duplicata: mesma pintura nesta ala (gap_Q28797209; fica a de imagem maior)"
-  },
-  {
    "id": "gap_Q20630410",
    "ala": "cores",
    "ficha": {
@@ -423,29 +359,17 @@
    "id": "commons_115952783",
    "ala": "cores",
    "ficha": {
-    "title": "Man and Woman"
+    "title": "Man and Woman",
+    "museum": "KODE, Bergen, Noruega",
+    "medium": "óleo sobre tela",
+    "dimensions": "60 × 100 cm"
    },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Noruega",
-    "momento_id": "noruega-na-uniao-sueca",
-    "governante": "Suécia — Óscar II"
-   }
-  },
-  {
-   "id": "curated_met_met_459100",
-   "ala": "nudes",
    "extra": {
     "cred": "Alta",
-    "estado_hist": "Polinésia Francesa",
-    "momento_id": "taiti-colonial",
-    "governante": "França — Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34475-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34475-001.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II",
+    "instituicao": "KODE Bergen Art Museum (Rasmus Meyer)"
    }
   },
   {
@@ -480,29 +404,6 @@
    }
   },
   {
-   "id": "seed_met_436155",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "wikidata_Q47296805",
-   "ala": "nudes",
-   "ficha": {
-    "museum": "Musée National d'Art Moderne"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "gap_Q20786910",
    "ala": "cores",
    "extra": {
@@ -526,23 +427,11 @@
    }
   },
   {
-   "id": "wikidata_Q79158918",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "Dallas Museum of Art"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "gap_Q28797057",
    "ala": "cores",
    "ficha": {
-    "title": "Canal of Overschie"
+    "title": "Canal of Overschie",
+    "dimensions": "65 × 80,8 cm"
    },
    "extra": {
     "cred": "Média",
@@ -555,7 +444,8 @@
    "id": "gap_Q18685714",
    "ala": "cores",
    "ficha": {
-    "title": "Moored Boats and Trees"
+    "title": "Moored Boats and Trees",
+    "dimensions": "16 × 25 cm"
    },
    "extra": {
     "cred": "Média",
@@ -660,6 +550,9 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
+   },
+   "ficha": {
+    "date": "c. 1884"
    }
   },
   {
@@ -757,7 +650,8 @@
    "id": "gap_Q28797019",
    "ala": "cores",
    "ficha": {
-    "title": "Landscape"
+    "title": "Landscape",
+    "dimensions": "65 × 81,2 cm"
    },
    "extra": {
     "cred": "Média",
@@ -819,7 +713,8 @@
     "hd": "https://www.artic.edu/iiif/2/2d484387-2509-5e8e-2c43-22f9981972eb/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (CC0)",
     "dim": "9310×6237"
-   }
+   },
+   "arquivar": "duplicata de aic_27992 (mesma obra do Art Institute of Chicago)"
   },
   {
    "id": "gap_Q28797823",
@@ -843,11 +738,12 @@
    "id": "commons_97867378",
    "ala": "cores",
    "ficha": {
-    "date": "1905"
+    "date": "1905",
+    "museum": "coleção particular (mercado de arte)"
    },
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
@@ -856,15 +752,13 @@
   {
    "id": "commons_99960372",
    "ala": "cores",
-   "ficha": {
-    "museum": "Munch Museum"
-   },
    "extra": {
     "cred": "Média",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
     "governante": "Haakon VII"
-   }
+   },
+   "arquivar": "mesma obra de commons_78815193, que fica em Retratos"
   },
   {
    "id": "commons_7170275",
@@ -890,19 +784,6 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "gap_Q28797047",
-   "ala": "nudes",
-   "ficha": {
-    "title": "Delightful Land (Te Nave Nave Fenua)"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Polinésia Francesa",
-    "momento_id": "taiti-colonial",
-    "governante": "França — Terceira República"
    }
   },
   {
@@ -961,29 +842,19 @@
    }
   },
   {
-   "id": "commons_10189539",
-   "ala": "povo",
-   "ficha": {
-    "museum": "Brooklyn Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "William H. Taft"
-   }
-  },
-  {
    "id": "wikidata_Q66480894",
    "ala": "cores",
    "ficha": {
-    "museum": "Palais des Beaux-Arts de Lille"
+    "museum": "Palais des Beaux-Arts de Lille, França",
+    "title": "Route de Versailles à Louveciennes",
+    "medium": "óleo sobre tela"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
    }
   },
   {
@@ -1012,6 +883,11 @@
     "estado_hist": "Flandres",
     "momento_id": "belgica-independente",
     "governante": "Leopoldo II"
+   },
+   "imagem": {
+    "arquivo": "commons_13884117.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1163×818"
    }
   },
   {
@@ -1029,37 +905,9 @@
    }
   },
   {
-   "id": "commons_87986220",
-   "ala": "povo",
-   "ficha": {
-    "museum": "coleção particular"
-   },
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Alexandre II"
-   }
-  },
-  {
    "id": "europeana_2020903_KKS18092",
    "ala": "cores",
    "arquivar": "desenho/estudo em papel (não é pintura); autor sem nome na ficha"
-  },
-  {
-   "id": "commons_75742520",
-   "ala": "retratos",
-   "ficha": {
-    "date": "c. 1926–1936",
-    "museum": "Whitney Museum of American Art"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Calvin Coolidge"
-   }
   },
   {
    "id": "commons_21576003",
@@ -1099,13 +947,19 @@
    "id": "wikidata_Q120143775",
    "ala": "cores",
    "ficha": {
-    "museum": "Annonciade Museum"
+    "museum": "Musée de l’Annonciade, Saint-Tropez, França",
+    "title": "Effets de soleil sur l’eau",
+    "date": "c. 1906",
+    "medium": "óleo sobre tela",
+    "dimensions": "80,5 × 100 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Musée de l'Annonciade",
+    "inst_acc": "1962.1.3"
    }
   },
   {
@@ -1138,26 +992,34 @@
    "id": "commons_30720574",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée d'Orsay"
+    "museum": "Musée d'Orsay",
+    "medium": "óleo sobre tela",
+    "dimensions": "65 × 92 cm"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "museu a conferir: a fonte da foto diz coleção particular"
    }
   },
   {
    "id": "wikidata_Q130599080",
    "ala": "cores",
    "ficha": {
-    "museum": "MuMa Museum of modern art André Malraux"
+    "museum": "MuMa, Musée d’art moderne André Malraux, Le Havre, França",
+    "title": "Bougival",
+    "date": "c. 1904",
+    "medium": "óleo sobre tela",
+    "dimensions": "41,5 × 33,5 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "MuMa - Musée d'art moderne André Malraux"
    }
   },
   {
@@ -1184,16 +1046,6 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "seed_met_10468",
-   "ala": "familiar",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada",
-    "governante": "Grover Cleveland"
    }
   },
   {
@@ -1278,33 +1130,37 @@
    "id": "commons_115952002",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Alta",
     "estado_hist": "Noruega",
     "momento_id": "noruega-na-uniao-sueca",
-    "governante": "Suécia — Óscar II"
-   }
-  },
-  {
-   "id": "commons_190286872",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Tchecoslováquia — Primeira República"
+    "governante": "Suécia — Óscar II",
+    "instituicao": "Städel Museum",
+    "inst_acc": "2096"
+   },
+   "ficha": {
+    "museum": "Städel Museum, Frankfurt, Alemanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "48,5 × 66,5 cm"
    }
   },
   {
    "id": "commons_7478299",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "State Hermitage Museum"
+   },
+   "ficha": {
+    "museum": "Museu Hermitage, São Petersburgo"
+   },
+   "imagem": {
+    "arquivo": "commons_7478299.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1089×898"
    }
   },
   {
@@ -1317,7 +1173,9 @@
     "cred": "Média",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
-    "governante": "Haakon VII"
+    "governante": "Haakon VII",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00370"
    }
   },
   {
@@ -1334,50 +1192,10 @@
    }
   },
   {
-   "id": "commons_158982",
-   "ala": "lugares",
-   "ficha": {
-    "title": "The Seine at Suresnes"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "wikidata_Q28549286",
    "ala": "cores",
    "ficha": {
     "museum": "Tate"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_37795333",
-   "ala": "cidades",
-   "ficha": {
-    "museum": "Kunsthalle Bremen"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Noruega",
-    "momento_id": "noruega-na-uniao-sueca",
-    "governante": "Suécia — Óscar II"
-   }
-  },
-  {
-   "id": "wikidata_Q60488927",
-   "ala": "nudes",
-   "ficha": {
-    "museum": "Musée National d'Art Moderne"
    },
    "extra": {
     "cred": "Média",
@@ -1483,7 +1301,14 @@
     "cred": "Alta",
     "estado_hist": "Países Baixos",
     "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilhermina"
+    "governante": "Guilhermina",
+    "nota_procedencia": {
+     "pt": "Comprado com apoio da Vereniging Rembrandt, da BankGiro Loterij e do Rijksmuseum Fonds."
+    }
+   },
+   "ficha": {
+    "medium": "",
+    "dimensions": "altura 70,5 cm"
    }
   },
   {
@@ -1550,19 +1375,6 @@
    }
   },
   {
-   "id": "commons_5503807",
-   "ala": "natureza",
-   "ficha": {
-    "museum": "Hermitage Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "wikidata_Q6455615",
    "ala": "cores",
    "ficha": {
@@ -1576,42 +1388,31 @@
    }
   },
   {
-   "id": "commons_159011",
-   "ala": "luz_sol",
-   "ficha": {
-    "title": "Orchard in Spring"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "arquivar": "duplicata: mesma pintura já em Lugares Conhecidos, sala 31 (wikidata_Q19928329)"
-  },
-  {
    "id": "wikidata_Q121077943",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "Friesz pintou ao menos cinco vistas deste lugar; identificação pela medida e pela assinatura",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "europeana_2021012__0006A6352E78A8D85FF07B03CB4DA503",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "J. A. Malmström"
+    "governante": "Terceira República",
+    "instituicao": "Kunsthaus Zürich",
+    "inst_acc": "MB 0014",
+    "nota_procedencia": {
+     "pt": "Coleção Gabriele e Werner Merzbacher, em empréstimo permanente."
+    }
    },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau I"
+   "ficha": {
+    "title": "Le Bec de l’Aigle, La Ciotat",
+    "date": "1906–1907",
+    "medium": "óleo sobre tela",
+    "dimensions": "65,5 × 81 cm",
+    "museum": "Kunsthaus Zürich, Zurique, Suíça"
+   },
+   "imagem": {
+    "arquivo": "wikidata_Q121077943.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1220×981"
    }
   },
   {
@@ -1625,19 +1426,6 @@
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
     "governante": "Áustria-Hungria — Francisco José I"
-   }
-  },
-  {
-   "id": "wikidata_Q25334125",
-   "ala": "povo",
-   "ficha": {
-    "museum": "National Museum of Fine Arts, Argentina"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III"
    }
   },
   {
@@ -1734,7 +1522,9 @@
     "cred": "Média",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
-    "governante": "Haakon VII"
+    "governante": "Haakon VII",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00097"
    }
   },
   {
@@ -1746,11 +1536,15 @@
    "id": "commons_43695795",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
-    "governante": "Haakon VII"
+    "governante": "Haakon VII",
+    "instituicao": "KODE Bergen Art Museum"
+   },
+   "ficha": {
+    "museum": "KODE, Bergen, Noruega"
    }
   },
   {
@@ -1758,7 +1552,9 @@
    "ala": "cores",
    "ficha": {
     "artist": "Akseli Gallen-Kallela",
-    "date": "1909"
+    "date": "1909",
+    "medium": "tela",
+    "dimensions": "17,5 × 13,5 cm"
    },
    "extra": {
     "cred": "Alta",
@@ -1772,46 +1568,6 @@
    "ala": "cores",
    "ficha": {
     "museum": "Hermitage Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_99942636",
-   "ala": "retratos",
-   "ficha": {
-    "museum": "Munch Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Noruega",
-    "momento_id": "noruega-na-uniao-sueca",
-    "governante": "Suécia — Óscar II"
-   }
-  },
-  {
-   "id": "europeana_2021012__0F62324AEBAFB61F59986DE0DAF82600",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "William Lönnberg",
-    "date": "1915"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II"
-   }
-  },
-  {
-   "id": "wikidata_Q15130000",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "Philadelphia Museum of Art"
    },
    "extra": {
     "cred": "Média",
@@ -1835,40 +1591,18 @@
    }
   },
   {
-   "id": "wikidata_Q681876",
-   "ala": "luz_sol",
-   "ficha": {
-    "museum": "Hermitage Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III"
-   }
-  },
-  {
    "id": "commons_186571663",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
-   }
-  },
-  {
-   "id": "wikidata_Q81726378",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "Musée des Beaux-Arts de la ville de Paris"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "instituicao": "National Gallery Prague"
    },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
    }
   },
   {
@@ -1881,7 +1615,9 @@
     "cred": "Média",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
-    "governante": "Haakon VII"
+    "governante": "Haakon VII",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00139"
    }
   },
   {
@@ -1889,22 +1625,15 @@
    "ala": "cores",
    "ficha": {
     "artist": "Alfred William Finch",
-    "date": "1898"
+    "date": "1898",
+    "medium": "tela",
+    "dimensions": "35 × 45,5 cm"
    },
    "extra": {
     "cred": "Alta",
     "estado_hist": "Finlândia",
     "momento_id": "grao-ducado-da-finlandia",
     "governante": "Rússia — Nicolau II"
-   }
-  },
-  {
-   "id": "commons_1410931",
-   "ala": "femininas",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA"
    }
   },
   {
@@ -1921,57 +1650,6 @@
     "hd": "https://openaccess-cdn.clevelandart.org/2020.108/2020.108_print.jpg",
     "fonte": "Cleveland Museum of Art (Open Access, CC0)",
     "dim": "2797×3400"
-   }
-  },
-  {
-   "id": "commons_75785325",
-   "ala": "femininas",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Suécia"
-   }
-  },
-  {
-   "id": "aic_96559",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/0f076222-52b2-9bb4-4409-72fdf485d895/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "8101×6456"
-   }
-  },
-  {
-   "id": "commons_182126563",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "Columbus Museum of Art"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Woodrow Wilson"
-   }
-  },
-  {
-   "id": "europeana_2021012__0700D59CCF9E23D7D94BBD9470C41308",
-   "ala": "femininas",
-   "ficha": {
-    "artist": "Maria Wiik",
-    "date": ""
-   },
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "sem data registrada",
-    "estado_hist": "Finlândia"
    }
   },
   {
@@ -1999,19 +1677,6 @@
    }
   },
   {
-   "id": "wikidata_Q66363788",
-   "ala": "lugares",
-   "ficha": {
-    "museum": "Musée Renoir"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "commons_23294349",
    "ala": "cores",
    "ficha": {
@@ -2029,11 +1694,16 @@
    "id": "wikidata_Q125996422",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "título e coleção reconhecidos pela curadoria, a conferir em registro",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
+   },
+   "ficha": {
+    "title": "La Danse",
+    "medium": "óleo sobre tela",
+    "museum": "coleção particular"
    }
   },
   {
@@ -2089,20 +1759,9 @@
     "cred": "Média",
     "estado_hist": "Noruega",
     "momento_id": "noruega-independente",
-    "governante": "Haakon VII"
-   }
-  },
-  {
-   "id": "wikidata_Q122011709",
-   "ala": "luz_sol",
-   "ficha": {
-    "museum": "Musée de la Chartreuse de Douai"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Haakon VII",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00335"
    }
   },
   {
@@ -2115,34 +1774,8 @@
     "cred": "Média",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
-   }
-  },
-  {
-   "id": "aic_876",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/3ef69544-a84c-dfa4-df6a-346b4b59c351/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "2733×2250"
-   }
-  },
-  {
-   "id": "commons_4176355",
-   "ala": "perspectiva",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "inst_acc": "O 9198"
    }
   },
   {
@@ -2161,7 +1794,8 @@
     "cred": "Média",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "inst_acc": "O 13237"
    }
   },
   {
@@ -2183,25 +1817,15 @@
    "id": "commons_191189644",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
-   }
-  },
-  {
-   "id": "europeana_2021012__077345868A4F8FDBAFB3569FAC62D6B0",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Amedeo Modigliani",
-    "date": "1918"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "instituicao": "National Gallery Prague"
    },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República"
+   "ficha": {
+    "museum": "Galeria Nacional de Praga"
    }
   },
   {
@@ -2218,20 +1842,6 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_181046339",
-   "ala": "femininas",
-   "ficha": {
-    "title": "Sunset at Chelsea",
-    "museum": "Castlemaine Art Museum"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge V"
    }
   },
   {
@@ -2273,18 +1883,6 @@
    }
   },
   {
-   "id": "commons_38104493",
-   "ala": "natureza",
-   "ficha": {
-    "date": ""
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Espanha"
-   }
-  },
-  {
    "id": "wikidata_Q28541252",
    "ala": "cores",
    "ficha": {
@@ -2295,6 +1893,11 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
+   },
+   "imagem": {
+    "arquivo": "wikidata_Q28541252.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1254×833"
    }
   },
   {
@@ -2355,38 +1958,19 @@
    "id": "wikidata_Q61652622",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_191795852",
-   "ala": "perspectiva",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Tchecoslováquia — Primeira República"
-   }
-  },
-  {
-   "id": "europeana_2021012__08A9332C273A23492557304D24A17FD8",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Jalmari Ruokokoski",
-    "date": "1913"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Le Faubourg de Collioure",
+    "date": "1905",
+    "medium": "óleo sobre tela",
+    "dimensions": "59,5 × 73,2 cm"
    },
    "extra": {
     "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II"
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 4367 P"
    }
   },
   {
@@ -2400,33 +1984,8 @@
     "cred": "Média",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
-   }
-  },
-  {
-   "id": "europeana_2021012__03501f1f_f4d8_4c8a_9183_cc2c640f88c9",
-   "ala": "femininas",
-   "ficha": {
-    "artist": "Meri Genetz"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "finlandia-independente"
-   }
-  },
-  {
-   "id": "commons_181046192",
-   "ala": "femininas",
-   "ficha": {
-    "title": "The Thames at Chelsea",
-    "museum": "Geelong Gallery"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-eduardiana-e-sec-xx",
-    "governante": "Jorge V"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "inst_acc": "O 8042"
    }
   },
   {
@@ -2434,7 +1993,9 @@
    "ala": "cores",
    "ficha": {
     "artist": "James Ensor",
-    "date": "1925"
+    "date": "1925",
+    "medium": "tela",
+    "dimensions": "50 × 60 cm"
    },
    "extra": {
     "cred": "Alta",
@@ -2455,16 +2016,6 @@
     "estado_hist": "Dinamarca",
     "momento_id": "dinamarca-sec-xx",
     "governante": "Cristiano X"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_C_1105",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "paises-baixos-no-sec-xx",
-    "governante": "Guilhermina"
    }
   },
   {
@@ -2512,13 +2063,22 @@
    "id": "wikidata_Q61387988",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Paysage de La Ciotat",
+    "date": "1907",
+    "medium": "óleo sobre tela",
+    "dimensions": "33,5 × 41 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 3152 P",
+    "nota_procedencia": {
+     "pt": "Em depósito no Musée des Beaux-Arts de Nancy desde 1998."
+    }
    }
   },
   {
@@ -2539,13 +2099,17 @@
    "id": "wikidata_Q121277239",
    "ala": "cores",
    "ficha": {
-    "museum": "Matisse Museum"
+    "museum": "Musée Matisse, Nice, França",
+    "title": "Rue du Soleil, Collioure",
+    "medium": "óleo sobre tela",
+    "dimensions": "46 × 55 cm"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
    }
   },
   {
@@ -2568,13 +2132,19 @@
    "id": "wikidata_Q61387866",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Les affiches à Trouville",
+    "date": "1906",
+    "medium": "óleo sobre tela",
+    "dimensions": "65 × 81 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 3417 P"
    }
   },
   {
@@ -2588,20 +2158,32 @@
     "cred": "Média",
     "estado_hist": "Tchéquia",
     "momento_id": "tchequia-sec-xx",
-    "governante": "Áustria-Hungria — Francisco José I"
+    "governante": "Áustria-Hungria — Francisco José I",
+    "inst_acc": "O 8035"
    }
   },
   {
    "id": "wikidata_Q60813053",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Le vieil arbre",
+    "date": "c. 1904",
+    "medium": "óleo sobre tela",
+    "dimensions": "41 × 33 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 3077 P"
+   },
+   "imagem": {
+    "arquivo": "wikidata_Q60813053.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "785×984"
    }
   },
   {
@@ -2635,20 +2217,6 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "europeana_2021012__03E4A2B364D98AE213841D455E2CE55F",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Alfred William Finch",
-    "date": "1915"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II"
    }
   },
   {
@@ -2695,70 +2263,19 @@
    }
   },
   {
-   "id": "aic_27281",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/fdc1a755-ff86-487d-f16b-f03c40a30bee/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "1832×2250"
-   }
-  },
-  {
-   "id": "wikidata_Q15020316",
-   "ala": "povo",
-   "ficha": {
-    "museum": "Dallas Museum of Art"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "commons_154231",
    "ala": "cores",
    "ficha": {
-    "title": "Girls in the Green"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   }
-  },
-  {
-   "id": "wikidata_Q14942039",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "National Gallery"
+    "title": "Girls in the Green",
+    "museum": "Bayerische Staatsgemäldesammlungen, Munique"
    },
    "extra": {
     "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_10194042",
-   "ala": "povo",
-   "extra": {
-    "cred": "Baixa",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Espanha",
-    "momento_id": "espanha-no-sec-xx",
-    "governante": "Afonso XIII"
+    "estado_hist": "Alemanha/Áustria",
+    "momento_id": "imperio-alemao",
+    "governante": "Guilherme II",
+    "instituicao": "Bayerische Staatsgemäldesammlungen"
    }
   },
   {
@@ -2779,35 +2296,33 @@
    "id": "wikidata_Q60812545",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Margem de rio com árvores"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_94592239",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Itália",
-    "momento_id": "italia-unificada",
-    "governante": "Humberto I"
+    "governante": "Terceira República",
+    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir"
    }
   },
   {
    "id": "wikidata_Q60814332",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
+   },
+   "ficha": {
+    "title": "Autoportrait à la casquette",
+    "date": "c. 1905",
+    "medium": "óleo sobre tela",
+    "dimensions": "33 × 25,5 cm",
+    "museum": "coleção particular"
    }
   },
   {
@@ -2816,36 +2331,9 @@
    "arquivar": "obra de 2018 de autora viva: fora da regra de domínio público"
   },
   {
-   "id": "europeana_2021012__0C9D9E28AE893D9D0A837E648F1A94CD",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Kosti Meriläinen",
-    "date": "1915"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II"
-   }
-  },
-  {
    "id": "commons_127793593",
    "ala": "cores",
    "arquivar": "obra de 2018 de autora viva: fora da regra de domínio público"
-  },
-  {
-   "id": "europeana_2021012__11E32FEC53018960EAE4C31552243CD6",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Hjalmar Hagelstam",
-    "date": "1937"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "finlandia-independente"
-   }
   },
   {
    "id": "commons_143660723",
@@ -2863,22 +2351,6 @@
    }
   },
   {
-   "id": "aic_153798",
-   "ala": "femininas",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/5edb357d-2e8f-8673-d9e8-4b1150af3895/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "6571×8791"
-   }
-  },
-  {
    "id": "commons_10190952",
    "ala": "cores",
    "so_busca": true,
@@ -2888,22 +2360,6 @@
     "estado_hist": "Espanha",
     "momento_id": "espanha-no-sec-xx",
     "governante": "Afonso XIII"
-   }
-  },
-  {
-   "id": "aic_153799",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/5ccaee46-a1a0-5035-821c-0547aa35c070/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "2877×2250"
    }
   },
   {
@@ -2921,79 +2377,13 @@
    }
   },
   {
-   "id": "aic_8983",
-   "ala": "cidades",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "9871×7247"
-   }
-  },
-  {
-   "id": "wikidata_Q14940548",
-   "ala": "femininas",
-   "ficha": {
-    "museum": "Musée des Augustins"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_2492084",
-   "ala": "povo",
-   "ficha": {
-    "title": "Grief"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "wikidata_Q72164911",
-   "ala": "lugares",
-   "ficha": {
-    "museum": "Palais des Beaux-Arts de Lille",
-    "title": "Après la débâcle, la Seine au pont de Suresnes"
-   },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_1764327",
-   "ala": "femininas",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Flandres",
-    "momento_id": "belgica-independente",
-    "governante": "Leopoldo II"
-   }
-  },
-  {
    "id": "europeana_2021012__010D4B2B0B02970924A62639E01A3722",
    "ala": "cores",
    "ficha": {
     "artist": "Alfred William Finch",
-    "date": "1890"
+    "date": "1890",
+    "medium": "tela",
+    "dimensions": "54 × 67 cm"
    },
    "extra": {
     "cred": "Alta",
@@ -3006,40 +2396,56 @@
    "id": "wikidata_Q125374890",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée d'art moderne de Paris"
+    "museum": "Musée d’Art moderne de Paris (obra roubada em 2010)",
+    "title": "Pastorale",
+    "medium": "óleo sobre tela",
+    "dimensions": "46 × 55 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Musée d'Art moderne de Paris",
+    "nota_procedencia": {
+     "pt": "Roubada do museu em 20 de maio de 2010, com outros quatro quadros. Consta na lista de obras procuradas da Interpol."
+    }
    }
   },
   {
    "id": "commons_2492136",
    "ala": "cores",
    "ficha": {
-    "title": "Sails at Sunset"
+    "title": "Sails at Sunset",
+    "museum": "Musée d’Orsay, Paris"
    },
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Média",
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Musée d'Orsay"
    }
   },
   {
    "id": "wikidata_Q60829659",
    "ala": "cores",
    "ficha": {
-    "museum": "Pushkin Museum of Fine Arts"
+    "museum": "Museu Pushkin, Moscou",
+    "title": "Le séchage des voiles",
+    "medium": "óleo sobre tela",
+    "dimensions": "82 × 101 cm"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "nota_procedencia": {
+     "pt": "Exposto no Salão de Outono de 1905."
+    }
    }
   },
   {
@@ -3052,35 +2458,9 @@
    "ala": "cores",
    "ficha": {
     "artist": "Wilho Sjöström",
-    "date": "1912"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Nicolau II"
-   }
-  },
-  {
-   "id": "commons_151400",
-   "ala": "objetos",
-   "ficha": {
-    "title": "Still Life"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "europeana_2021012__0B44B86245BC163E2028CBFA4AD52F6A",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "Akseli Gallen-Kallela",
-    "date": "1899"
+    "date": "1912",
+    "medium": "tela",
+    "dimensions": "52 × 40 cm"
    },
    "extra": {
     "cred": "Alta",
@@ -3105,89 +2485,43 @@
    }
   },
   {
-   "id": "aic_16560",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "9618×6751"
-   }
-  },
-  {
    "id": "commons_154617",
    "ala": "cores",
    "ficha": {
-    "title": "Deer"
+    "title": "Deer in the Reeds",
+    "museum": "Bayerische Staatsgemäldesammlungen, Munique",
+    "medium": "óleo sobre tela",
+    "dimensions": "88 × 78 cm"
    },
    "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   }
-  },
-  {
-   "id": "aic_81558",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/321c45f5-22a3-84a2-44cc-cf66642d4cf2/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "24170×32315"
-   }
-  },
-  {
-   "id": "commons_96129247",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Portrait of the Artist's Mother"
-   },
-   "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   }
-  },
-  {
-   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_36626",
-   "ala": "historico",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Suécia",
-    "momento_id": "suecia-do-sec-xix",
-    "governante": "Óscar II"
-   },
-   "ficha": {
-    "artist": "Ernst Josephson (cópia)"
+    "governante": "Guilherme II",
+    "instituicao": "Bayerische Staatsgemäldesammlungen"
    }
   },
   {
    "id": "wikidata_Q61387897",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Les quais de la Tamise",
+    "date": "1906–1907",
+    "medium": "óleo sobre tela",
+    "dimensions": "81 × 100 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 1990-202",
+    "nota_procedencia": {
+     "pt": "Da série de vistas de Londres encomendada pelo marchand Ambroise Vollard. Doação de Marcelle Bourdon, 1990."
+    }
    }
   },
   {
@@ -3229,7 +2563,8 @@
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "inst_acc": "NG 1643"
    }
   },
   {
@@ -3246,30 +2581,25 @@
    }
   },
   {
-   "id": "commons_2491984",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Portrait of Charles Cottet"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "wikidata_Q61387370",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée National d'Art Moderne"
+    "museum": "Centre Pompidou, Musée national d’art moderne, Paris",
+    "title": "Les deux péniches",
+    "date": "c. 1906",
+    "medium": "óleo sobre tela",
+    "dimensions": "80 × 97,5 cm"
    },
    "extra": {
-    "cred": "Média",
+    "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "Centre Pompidou, Musée national d'art moderne",
+    "inst_acc": "AM 1972-1",
+    "nota_procedencia": {
+     "pt": "Da série de vistas de Londres encomendada pelo marchand Ambroise Vollard."
+    }
    }
   },
   {
@@ -3278,62 +2608,14 @@
    "arquivar": "obra de 2023: fora da regra de domínio público"
   },
   {
-   "id": "aic_81555",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/1a1b74fe-ff2a-8991-0581-5d420f0b840e/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "16463×13730"
-   }
-  },
-  {
    "id": "commons_2492106",
    "ala": "cores",
    "arquivar": "duplicata de 263 (mesma pintura)"
   },
   {
-   "id": "aic_81545",
-   "ala": "luz_sol",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "6031×3896"
-   }
-  },
-  {
    "id": "commons_191189290",
    "ala": "cores",
    "arquivar": "duplicata de 345 (mesma pintura; 345 é a reprodução do museu, Galeria Nacional de Praga)"
-  },
-  {
-   "id": "aic_81552",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "9704×12136"
-   }
   },
   {
    "id": "commons_168908189",
@@ -3355,52 +2637,22 @@
    }
   },
   {
-   "id": "commons_157478268",
-   "ala": "natureza",
-   "ficha": {
-    "title": "View over the Flensburg Fjord",
-    "museum": "coleção particular"
-   },
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "obra em coleção particular (registro de leilão)",
-    "estado_hist": "Alemanha/Áustria"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_C_1666",
-   "ala": "familiar",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilherme III"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4741",
-   "ala": "natureza",
-   "ficha": {
-    "date": "1888–1895"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilherme III"
-   }
-  },
-  {
    "id": "wikidata_Q61386805",
    "ala": "cores",
    "ficha": {
-    "museum": "La Boverie"
+    "museum": "La Boverie, Liège, Bélgica",
+    "title": "Le port d’Anvers",
+    "medium": "óleo sobre tela"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "nota_procedencia": {
+     "pt": "Comprado pela cidade de Liège em Paris, em agosto de 1939."
+    }
    }
   },
   {
@@ -3501,62 +2753,6 @@
    }
   },
   {
-   "id": "aic_66144",
-   "ala": "luz_sol",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Espanha",
-    "momento_id": "espanha-no-sec-xx",
-    "governante": "Afonso XIII"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/0558d3c0-dd86-7d26-2e55-126c1470ca41/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/0558d3c0-dd86-7d26-2e55-126c1470ca41/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "3000×1781"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4739",
-   "ala": "natureza",
-   "ficha": {
-    "artist": "Richard Roland Holst"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilhermina"
-   }
-  },
-  {
-   "id": "commons_83988781",
-   "ala": "povo",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "aic_9148",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/43249182-2ef0-8d18-3d32-0b9af3606ed3/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "2229×2250"
-   }
-  },
-  {
    "id": "commons_2492596",
    "ala": "cores",
    "so_busca": true,
@@ -3603,42 +2799,18 @@
    }
   },
   {
-   "id": "europeana_90402_SK_A_4742",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Richard Roland Holst",
-    "date": "1888–1895"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilherme III"
-   }
-  },
-  {
    "id": "commons_154629",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   }
-  },
-  {
-   "id": "europeana_2021012__0EE8D75322BDFE020934E01AAB774DAD",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Albert Edelfelt",
-    "date": "1870"
+    "governante": "Guilherme II",
+    "instituicao": "Franz Marc Museum"
    },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Finlândia",
-    "momento_id": "grao-ducado-da-finlandia",
-    "governante": "Rússia — Alexandre II"
+   "ficha": {
+    "museum": "Franz Marc Museum, Kochel am See, Alemanha"
    }
   },
   {
@@ -3650,20 +2822,6 @@
    },
    "extra": {
     "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_105229017",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Figures in an Interior"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
@@ -3708,6 +2866,11 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República"
+   },
+   "imagem": {
+    "arquivo": "aic_27980.jpg",
+    "fonte": "Art Institute of Chicago (API, IIIF)",
+    "dim": "3000×2469"
    }
   },
   {
@@ -3724,20 +2887,6 @@
    }
   },
   {
-   "id": "commons_2492536",
-   "ala": "lugares",
-   "ficha": {
-    "title": "Douarnenez"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "wikidata_Q26220182",
    "ala": "cores",
    "ficha": {
@@ -3748,36 +2897,6 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_2492068",
-   "ala": "povo",
-   "ficha": {
-    "title": "The Market"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "aic_14650",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/64693216-bc82-0d21-9e57-86f8fc2e632b/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (CC0)",
-    "dim": "13143×15752"
    }
   },
   {
@@ -3804,31 +2923,9 @@
    "arquivar": "obra de 2017: fora da regra de domínio público"
   },
   {
-   "id": "europeana_90402_SK_A_4744",
-   "ala": "fase",
-   "ficha": {
-    "artist": "Richard Roland Holst"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "paises-baixos-no-sec-xx",
-    "governante": "Guilhermina"
-   }
-  },
-  {
    "id": "commons_64786458",
    "ala": "cores",
    "arquivar": "obra de 2017: fora da regra de domínio público"
-  },
-  {
-   "id": "europeana_2064116_Museu_ProvidedCHO_Nationalmuseum__Sweden_32535",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "sem data registrada",
-    "estado_hist": "Suécia"
-   }
   },
   {
    "id": "cleveland_84371",
@@ -3844,18 +2941,6 @@
     "hd": "https://openaccess-cdn.clevelandart.org/2020.106/2020.106_print.jpg",
     "fonte": "Cleveland Museum of Art (Open Access, CC0)",
     "dim": "3400×3023"
-   }
-  },
-  {
-   "id": "commons_144774577",
-   "ala": "familiar",
-   "ficha": {
-    "museum": "coleção particular"
-   },
-   "extra": {
-    "cred": "Média",
-    "cred_motivo": "sem data registrada",
-    "estado_hist": "Alemanha/Áustria"
    }
   },
   {
@@ -3880,6 +2965,14 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República"
+   },
+   "ficha": {
+    "title": "Cagnes"
+   },
+   "imagem": {
+    "arquivo": "commons_4537592.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "567×453"
    }
   },
   {
@@ -3893,18 +2986,6 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_3318310",
-   "ala": "natureza",
-   "ficha": {
-    "date": ""
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA"
    }
   },
   {
@@ -3930,6 +3011,11 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
+   },
+   "imagem": {
+    "arquivo": "commons_7146662.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1216×862"
    }
   },
   {
@@ -3952,51 +3038,15 @@
    "id": "commons_124502430",
    "ala": "cores",
    "ficha": {
-    "title": "Maternity (II)"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Polinésia Francesa",
-    "momento_id": "taiti-colonial",
-    "governante": "França — Terceira República"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4747",
-   "ala": "esoterico",
-   "ficha": {
-    "artist": "Richard Roland Holst"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "paises-baixos-no-sec-xx",
-    "governante": "Guilhermina"
-   }
-  },
-  {
-   "id": "wikidata_Q136295813",
-   "ala": "povo",
-   "ficha": {
-    "museum": "National Gallery of Athens"
+    "title": "Maternity (II)",
+    "museum": "coleção particular"
    },
    "extra": {
     "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_3318287",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Theodore Roosevelt"
+    "cred_motivo": "local reconhecido pela curadoria, a conferir em registro do museu",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
    }
   },
   {
@@ -4013,62 +3063,6 @@
     "hd": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (CC0)",
     "dim": "19848×24629"
-   }
-  },
-  {
-   "id": "commons_4636618",
-   "ala": "retratos",
-   "ficha": {
-    "title": "Self-Portrait"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4735",
-   "ala": "povo",
-   "ficha": {
-    "artist": "Richard Roland Holst"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilhermina"
-   }
-  },
-  {
-   "id": "commons_181099234",
-   "ala": "nudes",
-   "ficha": {
-    "title": "Two Bathing Women",
-    "artist": "Max Pechstein"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "Alemanha/Áustria",
-    "momento_id": "imperio-alemao",
-    "governante": "Guilherme II"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4843",
-   "ala": "natureza",
-   "ficha": {
-    "artist": "Jan van der Linde",
-    "date": "1874–1945"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilherme III"
    }
   },
   {
@@ -4104,20 +3098,6 @@
    }
   },
   {
-   "id": "commons_151250",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Landscape"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "wikidata_Q46932395",
    "ala": "cores",
    "ficha": {
@@ -4126,17 +3106,6 @@
    },
    "extra": {
     "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_157425221",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
@@ -4153,32 +3122,27 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "commons_3318154",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Grez-sur-Loing"
    },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA",
-    "momento_id": "reconstrucao-e-era-dourada"
+   "imagem": {
+    "arquivo": "wikidata_Q16987384.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "471×579"
    }
   },
   {
    "id": "wikidata_Q104423960",
    "ala": "cores",
    "ficha": {
-    "museum": "Musée d'art moderne de Paris"
+    "museum": "Musée d’Art moderne de Paris",
+    "title": "Trois personnages assis dans l’herbe",
+    "medium": "óleo sobre tela"
    },
    "extra": {
     "cred": "Média",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu"
    }
   },
   {
@@ -4195,33 +3159,6 @@
     "hd": "https://www.artic.edu/iiif/2/6f3ca8b9-fef6-edfc-a71c-3e7b471d5f6c/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (CC0)",
     "dim": "8676×10963"
-   }
-  },
-  {
-   "id": "commons_3318424",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Shawangunk Valley"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Theodore Roosevelt"
-   }
-  },
-  {
-   "id": "europeana_90402_SK_A_4737",
-   "ala": "retratos",
-   "ficha": {
-    "artist": "Richard Roland Holst"
-   },
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "Países Baixos",
-    "momento_id": "reino-dos-paises-baixos-sec-xix",
-    "governante": "Guilhermina"
    }
   },
   {
@@ -4263,6 +3200,9 @@
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
     "governante": "Terceira República"
+   },
+   "ficha": {
+    "title": "Cros-de-Cagnes"
    }
   },
   {
@@ -4316,21 +3256,9 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República"
-   }
-  },
-  {
-   "id": "seed_met_437837",
-   "ala": "povo",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
    },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1924.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1924.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+   "ficha": {
+    "date": "c. 1885–1887"
    }
   },
   {
@@ -4404,19 +3332,6 @@
    }
   },
   {
-   "id": "commons_3318231",
-   "ala": "lugares",
-   "ficha": {
-    "date": "",
-    "title": "Varenna (Lake Como)"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA"
-   }
-  },
-  {
    "id": "aic_16496",
    "ala": "cores",
    "extra": {
@@ -4433,72 +3348,21 @@
    }
   },
   {
-   "id": "commons_3318242",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Twilight"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA",
-    "momento_id": "era-progressista-e-entreguerras",
-    "governante": "Theodore Roosevelt"
-   }
-  },
-  {
-   "id": "cleveland_144964",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "segunda-republica-e-segundo-imperio",
-    "governante": "Napoleão III"
-   },
-   "imagem": {
-    "exibir": "https://openaccess-cdn.clevelandart.org/1970.159/1970.159_print.jpg",
-    "hd": "https://openaccess-cdn.clevelandart.org/1970.159/1970.159_print.jpg",
-    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
-    "dim": "2529×3400"
-   }
-  },
-  {
-   "id": "commons_3318272",
-   "ala": "lugares",
-   "ficha": {
-    "date": "",
-    "title": "Bruges"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA"
-   }
-  },
-  {
-   "id": "seed_met_436533",
-   "ala": "objetos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1947.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
    "id": "commons_45945358",
    "ala": "cores",
    "extra": {
-    "cred": "Baixa",
+    "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "National Gallery of Canada"
+   },
+   "ficha": {
+    "museum": "National Gallery of Canada, Ottawa",
+    "medium": "óleo sobre tela",
+    "dimensions": "81,9 × 66 cm",
+    "date": "c. 1902–1904"
    }
   },
   {
@@ -4522,47 +3386,25 @@
    "arquivar": "duplicata de 275 (mesma obra do AIC; 275 tem imagem maior)"
   },
   {
-   "id": "commons_45945650",
-   "ala": "natureza",
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   }
-  },
-  {
    "id": "seed_met_459117",
    "ala": "cores",
    "extra": {
     "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "1975.1.207"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34422-001.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
-   "id": "seed_met_438014",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1879.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+    "arquivo": "seed_met_459117.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×1857"
    },
    "ficha": {
-    "artist": "Pierre-Auguste Renoir"
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre madeira",
+    "dimensions": "15,6 × 24,1 cm"
    }
   },
   {
@@ -4572,44 +3414,19 @@
     "cred": "Alta",
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "governante": "Terceira República",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "51.112.6"
    },
    "imagem": {
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP259921.jpg",
     "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
-   "id": "seed_met_437430",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP-14936-039.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
    },
    "ficha": {
-    "artist": "Pierre-Auguste Renoir"
-   }
-  },
-  {
-   "id": "commons_151325",
-   "ala": "natureza",
-   "ficha": {
-    "title": "Landscape"
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "título descritivo dado pela curadoria; título original a conferir",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "70,5 × 104,1 cm"
    }
   },
   {
@@ -4638,7 +3455,8 @@
     "cred": "Média",
     "estado_hist": "Polinésia Francesa",
     "momento_id": "taiti-colonial",
-    "governante": "França — Terceira República"
+    "governante": "França — Terceira República",
+    "inst_acc": "O 3207"
    }
   },
   {
@@ -4654,18 +3472,6 @@
     "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
     "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP346474.jpg",
     "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
-   "id": "commons_3318220",
-   "ala": "natureza",
-   "ficha": {
-    "date": ""
-   },
-   "extra": {
-    "cred": "Baixa",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "estado_hist": "EUA"
    }
   },
   {
@@ -4725,23 +3531,12 @@
     "governante": "Terceira República"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DT1937.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DT1937.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
-  },
-  {
-   "id": "commons_151320",
-   "ala": "familiar",
-   "ficha": {
-    "title": "The Painter's Family in the Garden, Rue Carcel",
-    "museum": "Ny Carlsberg Glyptotek"
+    "arquivo": "seed_met_435885.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2392"
    },
-   "extra": {
-    "cred": "Média",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
+   "ficha": {
+    "date": "fim da década de 1880"
    }
   },
   {
@@ -4754,9 +3549,9 @@
     "governante": "Terceira República"
    },
    "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34470-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34470-001.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
+    "arquivo": "seed_met_459092.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2196"
    }
   },
   {
@@ -4776,42 +3571,9 @@
    }
   },
   {
-   "id": "seed_met_459112",
-   "ala": "familiar",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/rl/original/DP-34501-001.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   },
-   "ficha": {
-    "artist": "Pierre-Auguste Renoir"
-   }
-  },
-  {
    "id": "seed_aic_16496",
    "ala": "cores",
    "arquivar": "duplicata de 330 (mesma obra do AIC; 330 tem imagem maior)"
-  },
-  {
-   "id": "seed_met_435876",
-   "ala": "retratos",
-   "extra": {
-    "cred": "Alta",
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República"
-   },
-   "imagem": {
-    "exibir": "https://images.metmuseum.org/CRDImages/ep/original/DP320128.jpg",
-    "hd": "https://images.metmuseum.org/CRDImages/ep/original/DP320128.jpg",
-    "fonte": "The Metropolitan Museum of Art (Open Access, CC0)"
-   }
   },
   {
    "id": "seed_aic_60812",
@@ -4827,7 +3589,8 @@
     "hd": "https://www.artic.edu/iiif/2/48268fc7-2eb4-ded6-1293-e91f27b66478/full/1686,/0/default.jpg",
     "fonte": "Art Institute of Chicago (CC0)",
     "dim": "4678×6655"
-   }
+   },
+   "arquivar": "mesma obra de aic_60812, que fica em Retratos"
   },
   {
    "id": "seed_aic_27943",
@@ -4838,6 +3601,95 @@
    "id": "seed_aic_19339",
    "ala": "cores",
    "arquivar": "duplicata de 187 (mesma obra do AIC; 187 tem imagem maior)"
+  },
+  {
+   "id": "gap_Q20189908",
+   "ala": "cores",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Média"
+   }
+  },
+  {
+   "id": "aic_79349",
+   "ala": "cores",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta"
+   },
+   "imagem": {
+    "arquivo": "aic_79349.jpg",
+    "fonte": "Art Institute of Chicago (API, IIIF)",
+    "dim": "3000×2422"
+   }
+  },
+  {
+   "id": "aic_27992",
+   "ala": "cores",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta"
+   },
+   "ficha": {
+    "date": "1884–1886; borda acrescentada em 1888–1889"
+   },
+   "imagem": {
+    "arquivo": "aic_27992.jpg",
+    "fonte": "Art Institute of Chicago (API, IIIF)",
+    "dim": "3000×2009"
+   }
+  },
+  {
+   "id": "cleveland_125249",
+   "ala": "cores",
+   "extra": {
+    "estado_hist": "França",
+    "momento_id": "terceira-republica-e-belle-epoque",
+    "governante": "Terceira República",
+    "cred": "Alta"
+   },
+   "imagem": {
+    "arquivo": "cleveland_125249.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "3000×2394"
+   }
+  },
+  {
+   "id": "cleveland_123168",
+   "ala": "cores",
+   "extra": {
+    "cred": "Alta",
+    "estado_hist": "Polinésia Francesa",
+    "momento_id": "taiti-colonial",
+    "governante": "França — Terceira República"
+   },
+   "imagem": {
+    "arquivo": "cleveland_123168.jpg",
+    "fonte": "Cleveland Museum of Art (Open Access, CC0)",
+    "dim": "2021×3000"
+   }
+  },
+  {
+   "id": "commons_37615145",
+   "ala": "cores",
+   "extra": {
+    "estado_hist": "Noruega",
+    "momento_id": "noruega-na-uniao-sueca",
+    "governante": "Suécia — Óscar II",
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Nasjonalmuseet",
+    "inst_acc": "NG.M.00844"
+   },
+   "ficha": {
+    "museum": "Nasjonalmuseet, Oslo, Noruega"
+   }
   }
  ],
  "salas": [
@@ -4849,7 +3701,7 @@
     "wikidata_Q60815125",
     "wikidata_Q7190121",
     "europeana_90402_SK_A_4989",
-    "curated_met_aic_27992",
+    "aic_27992",
     "aic_121377",
     "cleveland_139814",
     "aic_59927",
@@ -4878,7 +3730,7 @@
     "seed_met_436159",
     "aic_19339",
     "met_438821",
-    "curated_met_aic_122130",
+    "cleveland_123168",
     "met_436529",
     "cleveland_93234",
     "gap_Q20539818",
@@ -4975,13 +3827,13 @@
     "gap_Q28797824",
     "aic_27984",
     "wikidata_Q125996422",
-    "commons_99960372",
+    "commons_37615145",
     "commons_154617",
     "wikidata_Q60812545",
     "cleveland_148297",
     "commons_7170275",
     "gap_Q20554931",
-    "seed_aic_60812",
+    "cleveland_125249",
     "seed_met_459092",
     "gap_Q20630410",
     "wikidata_Q634122",
@@ -5108,7 +3960,9 @@
     "commons_166281331",
     "commons_45945536",
     "wikidata_Q122451988",
-    "commons_9677040"
+    "commons_9677040",
+    "gap_Q20189908",
+    "aic_79349"
    ],
    "aberta": true
   }
