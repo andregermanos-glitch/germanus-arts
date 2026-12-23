@@ -1,15 +1,12 @@
 {
- "versao": "cidades-2026-12-22",
+ "versao": "cidades-2026-12-23",
  "ala": "cidades",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
   "cidades": 35,
   "cidades (arquivar)": 18,
-  "retratos": 1,
-  "perspectiva": 11,
-  "cidades (só busca)": 3,
-  "fase": 3
+  "cidades (só busca)": 3
  },
  "momentos": [
   {
@@ -123,6 +120,13 @@
    "estado": "França",
    "ano_ini": 1870,
    "ano_fim": 1913
+  },
+  {
+   "id": "paraguai-era-liberal",
+   "nome": "Era liberal no Paraguai",
+   "estado": "Paraguai",
+   "ano_ini": 1904,
+   "ano_fim": 1936
   }
  ],
  "obras": [
@@ -133,8 +137,13 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Saint Louis Art Museum"
+   },
+   "ficha": {
+    "museum": "Saint Louis Art Museum, EUA",
+    "title": "Landscape with Cows, Sailboat, and Painted-in Figures",
+    "medium": "óleo sobre tela"
    }
   },
   {
@@ -171,20 +180,13 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "seed_met_435945",
-   "ala": "retratos",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-do-renascimento",
-    "governante": "Francisco I",
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "The Metropolitan Museum of Art"
+    "cred_motivo": "dono confirmado na Deutsche Digitale Bibliothek; falta o registro do museu",
+    "instituicao": "Museum Ostwall"
+   },
+   "ficha": {
+    "museum": "Museum Ostwall, Dortmund, Alemanha",
+    "medium": "óleo"
    }
   },
   {
@@ -199,9 +201,13 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-na-uniao-sueca",
     "governante": "Suécia — Óscar II",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "cred": "Alta",
     "instituicao": "Kunsthalle Bremen"
+   },
+   "ficha": {
+    "museum": "Kunsthalle Bremen, Alemanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "100 × 90 cm"
    }
   },
   {
@@ -211,22 +217,37 @@
     "estado_hist": "Noruega",
     "momento_id": "noruega-na-uniao-sueca",
     "governante": "Suécia — Óscar II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Munchmuseet",
+    "inst_acc": "MM.M.00036"
+   },
+   "ficha": {
+    "museum": "Munchmuseet, Oslo, Noruega",
+    "medium": "óleo sobre tela",
+    "dimensions": "80 × 120 cm"
+   },
+   "imagem": {
+    "arquivo": "commons_99960666.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1958×1304"
    }
   },
   {
    "id": "commons_21567327",
    "ala": "cidades",
    "ficha": {
-    "title": "Kardinal und Nonne"
+    "title": "Kardinal und Nonne",
+    "museum": "Leopold Museum, Viena, Áustria",
+    "medium": "óleo sobre tela",
+    "dimensions": "70 × 80,5 cm"
    },
    "extra": {
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Leopold Museum",
+    "inst_acc": "LM 455"
    }
   },
   {
@@ -238,24 +259,11 @@
    }
   },
   {
-   "id": "commons_143472132",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Girl with a Mandolin"
-   },
-   "extra": {
-    "estado_hist": "Tchéquia",
-    "momento_id": "tchequia-sec-xx",
-    "governante": "Tchecoslováquia — Primeira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "gap_Q24063091",
    "ala": "cidades",
    "ficha": {
-    "title": "The Flame I"
+    "title": "The Flame I",
+    "dimensions": "90,7 × 140,7 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
@@ -273,8 +281,14 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "ficha do museu no Google Arts & Culture; falta o número de registro",
+    "instituicao": "Museum Folkwang"
+   },
+   "ficha": {
+    "museum": "Museum Folkwang, Essen, Alemanha",
+    "medium": "óleo sobre tela",
+    "dimensions": "120 × 90,5 cm"
    }
   },
   {
@@ -285,24 +299,11 @@
     "momento_id": "suecia-do-sec-xix",
     "governante": "Óscar II",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "2005.4"
    },
-   "imagem": {
-    "exibir": "https://openaccess-cdn.clevelandart.org/2005.4/2005.4_print.jpg",
-    "hd": "https://openaccess-cdn.clevelandart.org/2005.4/2005.4_print.jpg",
-    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
-    "dim": "3400×1803"
-   }
-  },
-  {
-   "id": "commons_181158554",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+   "ficha": {
+    "dimensions": "90,1 × 168,6 cm"
    }
   },
   {
@@ -326,147 +327,64 @@
    }
   },
   {
-   "id": "commons_143285128",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_37269757",
    "ala": "cidades",
    "ficha": {
     "title": "Caoutchouc",
-    "date": "c. 1909"
+    "date": "c. 1909",
+    "museum": "Centre Pompidou, Paris, França",
+    "medium": "aquarela, guache e nanquim sobre cartão",
+    "dimensions": "47,5 × 61,5 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143730369",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Dances at the Spring"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143750280",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Chanson nègre I"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143750273",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Chanson nègre II"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Centre Pompidou",
+    "inst_acc": "AM 1989 D"
    }
   },
   {
    "id": "commons_143730368",
    "ala": "cidades",
    "ficha": {
-    "title": "Edtaonisl"
+    "title": "Edtaonisl (Ecclesiastic)",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "300,4 × 300,7 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1953.622"
    }
   },
   {
    "id": "commons_143730364",
    "ala": "cidades",
    "ficha": {
-    "title": "Udnie (jeune fille américaine, danse)"
+    "title": "Udnie (jeune fille américaine, danse)",
+    "museum": "Centre Pompidou, Paris, França",
+    "medium": "óleo sobre tela",
+    "dimensions": "290 × 300 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143796552",
-   "ala": "fase",
-   "ficha": {
-    "title": "Woman with a Dog"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143730409",
-   "ala": "fase",
-   "ficha": {
-    "title": "Seins"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Centre Pompidou",
+    "inst_acc": "AM 2874 P"
    }
   },
   {
    "id": "commons_143796553",
    "ala": "cidades",
    "so_busca": true,
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_143882763",
-   "ala": "fase",
-   "ficha": {
-    "title": "Au théâtre"
-   },
    "extra": {
     "estado_hist": "França",
     "momento_id": "franca-entre-guerras",
@@ -521,7 +439,8 @@
    "id": "gap_Q28808869",
    "ala": "cidades",
    "ficha": {
-    "title": "Ladies at the Seaside"
+    "title": "Ladies at the Seaside",
+    "dimensions": "110 × 100,5 cm"
    },
    "extra": {
     "estado_hist": "Letônia",
@@ -548,57 +467,9 @@
    "arquivar": "fora da regra de domínio público: Josef Presser morreu em 1967; entra em domínio público em 2038"
   },
   {
-   "id": "gap_Q18687773",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Still Life before an Open Window, Place Ravignan"
-   },
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu de Arte de Filadélfia"
-   }
-  },
-  {
-   "id": "commons_13278718",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "franca-entre-guerras",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
    "id": "commons_19977793",
    "ala": "cidades",
    "arquivar": "duplicata: mesma pintura nesta ala (commons_13278718; fica a de imagem maior)"
-  },
-  {
-   "id": "commons_11230053",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
-  },
-  {
-   "id": "commons_19977688",
-   "ala": "perspectiva",
-   "extra": {
-    "estado_hist": "França",
-    "momento_id": "terceira-republica-e-belle-epoque",
-    "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
-   }
   },
   {
    "id": "commons_13358110",
@@ -615,14 +486,16 @@
    "ala": "cidades",
    "ficha": {
     "title": "Caacupé",
-    "artist": "Andrés Campos Cervera (Julián de la Herrería)"
+    "artist": "Andrés Campos Cervera (Julián de la Herrería)",
+    "museum": "Museo Nacional de Bellas Artes, Assunção, Paraguai"
    },
    "extra": {
-    "estado_hist": "Argentina",
-    "momento_id": "argentina-radical",
-    "governante": "Hipólito Yrigoyen",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "estado_hist": "Paraguai",
+    "momento_id": "paraguai-era-liberal",
+    "governante": "José P. Montero e Manuel Gondra",
+    "cred": "Média",
+    "cred_motivo": "aparece na lista do museu; falta o registro oficial",
+    "instituicao": "Museo Nacional de Bellas Artes de Asunción"
    }
   },
   {
@@ -631,50 +504,46 @@
    "ficha": {
     "title": "Untitled (First Abstract Watercolor)",
     "artist": "Vasily Kandinsky",
-    "date": "1910"
+    "date": "1913",
+    "museum": "Centre Pompidou, Paris, França",
+    "medium": "grafite, nanquim e aquarela sobre papel",
+    "dimensions": "49,6 × 64,8 cm"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Centre Pompidou",
+    "inst_acc": "AM 1976-864",
+    "nota_procedencia": {
+     "pt": "Doação de Nina Kandinsky, 1976. O pintor escreveu 1910 na folha; o Centre Pompidou a situa em 1913."
+    }
    }
   },
   {
    "id": "gap_Q50701137",
    "ala": "cidades",
    "ficha": {
-    "title": "House under construction"
+    "title": "House under construction",
+    "museum": "National Gallery of Australia, Camberra, Austrália",
+    "date": "1915–1916",
+    "medium": "óleo sobre tela",
+    "dimensions": "97 × 44,5 cm"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
     "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional da Austrália"
+    "cred_motivo": "ficha do museu no Google Arts & Culture; falta o número de registro",
+    "instituicao": "National Gallery of Australia"
    }
   },
   {
    "id": "commons_75626359",
    "ala": "cidades",
    "arquivar": "não é a obra: página de jornal, revista ou livro"
-  },
-  {
-   "id": "gap_Q28798204",
-   "ala": "perspectiva",
-   "ficha": {
-    "title": "Man Standing at a Window"
-   },
-   "extra": {
-    "estado_hist": "Hungria",
-    "momento_id": "hungria-sec-xx",
-    "governante": "Áustria-Hungria — Carlos I",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Galeria Nacional Húngara"
-   }
   },
   {
    "id": "seed_aic_65937",
@@ -688,20 +557,18 @@
    "id": "curated_met_aic_65916",
    "ala": "cidades",
    "ficha": {
-    "artist": "Marsden Hartley"
+    "artist": "Marsden Hartley",
+    "museum": "Art Institute of Chicago, Illinois, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "119,5 × 119 cm"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Woodrow Wilson",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
-   },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/173ec65a-bc7e-067c-fed1-1677bf5f26a9/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/173ec65a-bc7e-067c-fed1-1677bf5f26a9/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1697"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1949.544"
    }
   },
   {
@@ -716,15 +583,12 @@
     "estado_hist": "EUA",
     "momento_id": "era-progressista-e-entreguerras",
     "governante": "Woodrow Wilson",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Art Institute of Chicago"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1949.545"
    },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/f534bce3-4746-cba6-6c46-c37a7c9199fb/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/f534bce3-4746-cba6-6c46-c37a7c9199fb/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "843×1014"
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -754,7 +618,16 @@
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "coleção particular, dado de repositório sem registro de catálogo"
+   },
+   "ficha": {
+    "museum": "coleção particular",
+    "medium": "óleo sobre tela"
+   },
+   "imagem": {
+    "arquivo": "commons_7105510.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1951×2593"
    }
   },
   {
@@ -764,15 +637,12 @@
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
-    "cred": "Média",
-    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Art Institute of Chicago"
+    "cred": "Alta",
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1949.518"
    },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/254c654f-354a-0f4f-28b5-8eb01a02e95c/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/254c654f-354a-0f4f-28b5-8eb01a02e95c/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1739"
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -783,13 +653,16 @@
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
     "cred": "Alta",
-    "instituicao": "Cleveland Museum of Art"
+    "instituicao": "Cleveland Museum of Art",
+    "inst_acc": "1967.215"
+   },
+   "ficha": {
+    "dimensions": "49,5 × 49,5 cm"
    },
    "imagem": {
-    "exibir": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
-    "hd": "https://openaccess-cdn.clevelandart.org/1967.215/1967.215_print.jpg",
-    "fonte": "Cleveland Museum of Art (API, JPEG de impressão)",
-    "dim": "3352×3400"
+    "arquivo": "cleveland_143278.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "3000×2996"
    }
   },
   {
@@ -810,13 +683,11 @@
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1957.307"
    },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/25f660ee-f1db-d13b-42a5-56df97c98ba7/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1686"
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -832,13 +703,11 @@
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1931.511"
    },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/b5bc6b66-9e6e-fe57-dcec-fc49e820e904/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1693"
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -849,47 +718,49 @@
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1931.508"
    },
-   "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/9694ca0c-c4c4-e48d-566f-4d248990cff4/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1328"
+   "ficha": {
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
    "id": "aic_8983",
    "ala": "cidades",
    "ficha": {
-    "date": "1911"
+    "date": "1911",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
     "cred": "Alta",
-    "instituicao": "Art Institute of Chicago"
+    "instituicao": "Art Institute of Chicago",
+    "inst_acc": "1931.509"
    },
    "imagem": {
-    "exibir": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
-    "hd": "https://www.artic.edu/iiif/2/a45e5f55-d02b-ce98-8bab-3af549684f58/full/1686,/0/default.jpg",
-    "fonte": "Art Institute of Chicago (IIIF)",
-    "dim": "1686×1238"
+    "arquivo": "aic_8983.jpg",
+    "fonte": "mesma foto do registro, sem a borda ou a moldura",
+    "dim": "1626×1178"
    }
   },
   {
    "id": "commons_143752777",
    "ala": "cidades",
    "ficha": {
-    "artist": "Francis Picabia"
+    "artist": "Francis Picabia",
+    "museum": "Museu de Arte de Filadélfia",
+    "medium": "óleo sobre tela",
+    "dimensions": "100,6 × 81,6 cm"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Museu de Arte de Filadélfia"
    }
   },
   {
@@ -901,20 +772,26 @@
     "governante": "Guilherme II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "date": "1914–1915"
    }
   },
   {
    "id": "commons_37619014",
    "ala": "cidades",
    "ficha": {
-    "artist": "Vasily Kandinsky"
+    "artist": "Vasily Kandinsky",
+    "museum": "coleção particular",
+    "medium": "óleo sobre tela",
+    "dimensions": "190 × 275 cm"
    },
    "extra": {
     "estado_hist": "Rússia",
     "momento_id": "russia-imperial",
     "governante": "Nicolau II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "coleção particular, sem acervo público; dado do catálogo Roethel e Benjamin"
    }
   },
   {
@@ -922,7 +799,8 @@
    "ala": "cidades",
    "ficha": {
     "title": "Points",
-    "artist": "Vasily Kandinsky"
+    "artist": "Vasily Kandinsky",
+    "medium": "óleo sobre tela"
    },
    "extra": {
     "estado_hist": "Rússia",
@@ -940,22 +818,30 @@
     "estado_hist": "Alemanha/Áustria",
     "momento_id": "imperio-alemao",
     "governante": "Guilherme II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "dono confirmado em banco de imagens; falta o registro do museu",
+    "instituicao": "Museum Ostwall"
+   },
+   "ficha": {
+    "museum": "Museum Ostwall, Dortmund, Alemanha"
    }
   },
   {
    "id": "commons_85174252",
    "ala": "cidades",
    "ficha": {
-    "title": "New York City (B300)"
+    "title": "New York City I",
+    "museum": "Kunstsammlung Nordrhein-Westfalen, Düsseldorf, Alemanha",
+    "medium": "óleo e papel sobre tela",
+    "dimensions": "120 × 115,2 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Alta",
+    "instituicao": "Kunstsammlung Nordrhein-Westfalen",
+    "inst_acc": "0222"
    },
    "de": [
     "fase"
