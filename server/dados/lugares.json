@@ -1,15 +1,15 @@
 {
- "versao": "lugares-2026-12-22c",
+ "versao": "lugares-2026-12-23",
  "ala": "lugares",
  "politica": "fixa",
- "gerado_em": "2026-12-22",
+ "gerado_em": "2026-12-23",
  "resumo": {
-  "lugares": 1082,
+  "lugares": 1137,
   "femininas": 3,
   "natureza": 26,
   "arquitetura": 41,
   "lugares (só busca)": 22,
-  "lugares (arquivar)": 238,
+  "lugares (arquivar)": 247,
   "perspectiva": 1,
   "sacro": 1,
   "povo": 6,
@@ -626,6 +626,20 @@
    "estado": "Tchéquia",
    "ano_ini": 1801,
    "ano_fim": 1900
+  },
+  {
+   "id": "grao-ducado-do-luxemburgo",
+   "nome": "Grão-Ducado do Luxemburgo",
+   "estado": "Luxemburgo",
+   "ano_ini": 1839,
+   "ano_fim": 1945
+  },
+  {
+   "id": "reino-da-bulgaria",
+   "nome": "Reino da Bulgária",
+   "estado": "Bulgária",
+   "ano_ini": 1908,
+   "ano_fim": 1946
   }
  ],
  "obras": [
@@ -1028,14 +1042,18 @@
    "id": "europeana_90402_SK_C_123",
    "ala": "lugares",
    "ficha": {
-    "date": "1700–1799"
+    "date": "c. 1700–1842",
+    "artist": "Cópia segundo Aelbert Cuyp",
+    "medium": "óleo sobre tela",
+    "dimensions": "67 × 83,7 cm"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "republica-tardia-sec-xviii",
-    "governante": "Guilherme IV de Orange",
+    "governante": null,
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "inst_acc": "SK-C-123"
    }
   },
   {
@@ -1084,6 +1102,9 @@
     "governante": "Napoleão Bonaparte",
     "cred": "Alta",
     "instituicao": "Cleveland Museum of Art"
+   },
+   "ficha": {
+    "artist": "Alexandre Pau de Saint-Martin"
    }
   },
   {
@@ -1293,6 +1314,12 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Moret: The Banks of the River Loing",
+    "medium": "óleo sobre tela",
+    "dimensions": "50 × 73 cm",
+    "museum": "coleção particular"
    }
   },
   {
@@ -1885,14 +1912,23 @@
    "id": "commons_126965918",
    "ala": "lugares",
    "ficha": {
-    "title": "Moulins en Hollande"
+    "title": "Moulins en Hollande",
+    "date": "c. 1904",
+    "museum": "Musée des Beaux-Arts Jules Chéret, Nice, França",
+    "medium": "óleo sobre tela"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "paises-baixos-no-sec-xx",
     "governante": "Guilhermina",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée des Beaux-Arts Jules Chéret"
+   },
+   "imagem": {
+    "arquivo": "commons_126965918.jpg",
+    "fonte": "mesma foto do registro, sem a moldura e a parede",
+    "dim": "910×728"
    }
   },
   {
@@ -1914,8 +1950,19 @@
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Musée Unterlinden"
+   },
+   "ficha": {
+    "date": "1913",
+    "museum": "Museu Unterlinden, Colmar, França",
+    "medium": "óleo sobre tela"
+   },
+   "imagem": {
+    "arquivo": "commons_54485701.jpg",
+    "fonte": "mesma foto do registro, sem a moldura e a parede",
+    "dim": "675×556"
    }
   },
   {
@@ -2374,7 +2421,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_61863095; fica a de imagem melhor)"
   },
   {
    "id": "mpc_63946022",
@@ -2398,7 +2446,9 @@
    "id": "mpc_68444038",
    "ala": "lugares",
    "ficha": {
-    "date": ""
+    "date": "",
+    "medium": "óleo sobre tela",
+    "dimensions": "49,5 × 60,5 cm"
    },
    "extra": {
     "estado_hist": "Brasil",
@@ -2422,7 +2472,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_68444038; fica a de imagem melhor)"
   },
   {
    "id": "mp_Q132200385",
@@ -2619,7 +2670,19 @@
     "governante": "Floriano Peixoto",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)",
+    "inst_acc": "1-19150-0000-0000"
+   },
+   "ficha": {
+    "title": "Largo do Rosário em Santos, 1850",
+    "medium": "óleo sobre tela",
+    "dimensions": "40,8 × 60,9 cm"
+   },
+   "imagem": {
+    "exibir": "https://acervoonline.mp.usp.br/wp-content/uploads/tainacan-items/5/51678/1-19150-0000-0000-01.jpg",
+    "hd": "https://acervoonline.mp.usp.br/wp-content/uploads/tainacan-items/5/51678/1-19150-0000-0000-01.jpg",
+    "fonte": "acervo digital do Museu Paulista, 1-19150-0000-0000 (a foto do Commons está espelhada)",
+    "dim": "802×537"
    }
   },
   {
@@ -2635,7 +2698,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mp_Q132222646; fica a foto no sentido certo)"
   },
   {
    "id": "mpc_61862824",
@@ -2670,7 +2734,12 @@
     "governante": "Pedro II",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)",
+    "inst_acc": "1-19149-0000-0000"
+   },
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "40,7 × 60,3 cm"
    }
   },
   {
@@ -2683,6 +2752,10 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "128 × 298 cm"
    }
   },
   {
@@ -2736,7 +2809,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_61862944; fica a de imagem melhor)"
   },
   {
    "id": "commons_13284501",
@@ -2780,7 +2854,9 @@
    "id": "mpc_68444035",
    "ala": "lugares",
    "ficha": {
-    "date": ""
+    "date": "",
+    "medium": "óleo sobre tela",
+    "dimensions": "50,4 × 60 cm"
    },
    "extra": {
     "estado_hist": "Brasil",
@@ -2800,7 +2876,12 @@
     "governante": "Floriano Peixoto",
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)",
+    "inst_acc": "1-19030-0000-0000"
+   },
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "51 × 60,6 cm"
    }
   },
   {
@@ -2817,7 +2898,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_68444035; fica a de imagem melhor)"
   },
   {
    "id": "mp_Q131983607",
@@ -2832,7 +2914,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (mpc_61863077; fica a de imagem melhor)"
   },
   {
    "id": "mpc_61863095",
@@ -2844,6 +2927,10 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+   },
+   "ficha": {
+    "medium": "óleo sobre tela",
+    "dimensions": "81 × 120 cm"
    }
   },
   {
@@ -3148,7 +3235,11 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -3257,7 +3348,8 @@
    "id": "gap_21886795",
    "ala": "lugares",
    "ficha": {
-    "title": "L'Île Lacroix, Rouen (The Effect of Fog)"
+    "title": "L'Île Lacroix, Rouen (The Effect of Fog)",
+    "artist": "Camille Pissarro"
    },
    "extra": {
     "estado_hist": "França",
@@ -3334,6 +3426,9 @@
     "momento_id": "italia-do-settecento",
     "cred": "Alta",
     "instituicao": "Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "artist": "Canaletto"
    }
   },
   {
@@ -3376,6 +3471,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "artist": "Canaletto"
    }
   },
   {
@@ -3399,6 +3497,9 @@
     "governante": "Humberto I",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Amalfi"
    }
   },
   {
@@ -3460,6 +3561,9 @@
     "governante": "Vítor Emanuel II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Veduta a Lierna su Varenna, Lago di Como"
    }
   },
   {
@@ -3688,6 +3792,9 @@
     "governante": "Vítor Emanuel II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Rezzonico and the Splügen Range, Lake Como"
    }
   },
   {
@@ -3883,6 +3990,9 @@
     "governante": "Vítor Emanuel III",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Barche a Venezia"
    }
   },
   {
@@ -5309,7 +5419,11 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -5346,6 +5460,9 @@
     "governante": "K. J. Ståhlberg",
     "cred": "Alta",
     "instituicao": "Järvenpää Art Museum"
+   },
+   "ficha": {
+    "date": "c. 1924–1929"
    }
   },
   {
@@ -6176,6 +6293,9 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Französische Riviera"
    }
   },
   {
@@ -6273,6 +6393,9 @@
     "governante": "Abraham Lincoln",
     "cred": "Alta",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "artist": "Fitz Henry Lane"
    }
   },
   {
@@ -6637,6 +6760,11 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
+   },
+   "ficha": {
+    "title": "Saveiros",
+    "medium": "óleo sobre tela",
+    "dimensions": "110 × 135,2 cm"
    }
   },
   {
@@ -6908,7 +7036,8 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "National Gallery of Victoria"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (gap_Q19660473; fica a de imagem melhor)"
   },
   {
    "id": "gap_143584250",
@@ -6940,8 +7069,15 @@
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Royal Collection",
+    "inst_acc": "RCIN 404596"
+   },
+   "ficha": {
+    "artist": "Cópia segundo Canaletto",
+    "date": "1720s",
+    "museum": "Royal Collection, Reino Unido"
    }
   },
   {
@@ -8333,7 +8469,12 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
+   },
+   "ficha": {
+    "artist": "Armand Guillaumin",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    }
   },
   {
@@ -9239,15 +9380,19 @@
    "id": "mpc_76165073",
    "ala": "lugares",
    "ficha": {
-    "title": "Bananal, 1827"
+    "title": "Bananal, 1827",
+    "date": "século XX",
+    "medium": "óleo sobre tela",
+    "dimensions": "50,3 × 96,2 cm"
    },
    "extra": {
     "estado_hist": "Brasil",
-    "momento_id": "brasil-imperio",
-    "governante": "Pedro I",
+    "momento_id": "era-vargas-e-depois",
+    "governante": null,
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
-    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)"
+    "instituicao": "Museu Paulista da USP (Museu do Ipiranga)",
+    "inst_acc": "1-19282-0000-0000"
    }
   },
   {
@@ -9471,7 +9616,11 @@
     "estado_hist": "Oriente Médio",
     "momento_id": "oriente-medio-sec-xix",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -9728,7 +9877,8 @@
    "id": "gap_74907471",
    "ala": "lugares",
    "ficha": {
-    "title": "Town view, Bogneux"
+    "title": "Town view, Bogneux",
+    "artist": "Anton Lindforss"
    },
    "extra": {
     "estado_hist": "França",
@@ -9743,7 +9893,8 @@
    "id": "gap_74907561",
    "ala": "lugares",
    "ficha": {
-    "title": "Town view, France"
+    "title": "Town view, France",
+    "artist": "Anton Lindforss"
    },
    "extra": {
     "estado_hist": "França",
@@ -9840,6 +9991,9 @@
     "governante": "Terceira República",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
+   },
+   "ficha": {
+    "title": "Bateaux de pêche rentrant à Berck"
    }
   },
   {
@@ -10408,7 +10562,11 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -11682,11 +11840,19 @@
    "id": "wikidata_Q136281660",
    "ala": "lugares",
    "extra": {
-    "estado_hist": "Inglaterra",
-    "momento_id": "inglaterra-vitoriana",
-    "governante": "Vitória",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "estado_hist": "Itália",
+    "momento_id": "italia-unificada",
+    "governante": null,
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "National Gallery, Athens",
+    "inst_acc": "Π.916/6β"
+   },
+   "ficha": {
+    "title": "Boat in Venice, with Santa Maria della Salute (catalogued as “Boat on the River Thames”)",
+    "museum": "Galeria Nacional, Atenas, Grécia",
+    "medium": "óleo sobre madeira",
+    "dimensions": "19 × 27 cm"
    }
   },
   {
@@ -12019,8 +12185,15 @@
     "estado_hist": "Itália",
     "momento_id": "italia-do-risorgimento",
     "governante": "Vítor Emanuel II",
-    "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred": "Média",
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art",
+    "inst_acc": "64.198.5"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA",
+    "medium": "óleo sobre tela",
+    "dimensions": "103,5 × 87,6 cm"
    }
   },
   {
@@ -12032,7 +12205,8 @@
     "governante": "Vítor Emanuel II",
     "cred": "Baixa",
     "cred_motivo": "sem instituição nem fonte identificada"
-   }
+   },
+   "arquivar": "duplicata: mesma pintura nesta ala (commons_57365797; fica a de imagem melhor)"
   },
   {
    "id": "met_12806",
@@ -13028,14 +13202,16 @@
    "id": "europeana_90402_SK_A_3925",
    "ala": "lugares",
    "ficha": {
-    "artist": "Lodewijk Napoleon Bonaparte"
+    "artist": "Carel Lodewijk Hansen",
+    "title": "The Rapenburg in Leiden, Three Days after the Explosion of a Powder Ship on 12 January 1807"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "periodo-frances-e-batavo",
     "governante": "Luís Bonaparte",
     "cred": "Alta",
-    "instituicao": "Rijksmuseum"
+    "instituicao": "Rijksmuseum",
+    "inst_acc": "SK-A-3925"
    }
   },
   {
@@ -13171,7 +13347,12 @@
    "extra": {
     "estado_hist": "Bahamas",
     "cred": "Baixa",
-    "cred_motivo": "sem instituição nem fonte identificada"
+    "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "date": "século XIX",
+    "museum": "coleção particular",
+    "dimensions": "48,2 × 35,5 cm"
    }
   },
   {
@@ -13613,21 +13794,27 @@
     "estado_hist": "Itália",
     "momento_id": "italia-do-risorgimento",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
    "id": "seed_aic_220730",
    "ala": "lugares",
    "ficha": {
-    "artist": "Asher B. Durand"
+    "artist": "Asher B. Durand",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "EUA",
     "momento_id": "antes-da-guerra-civil-e-guerra-civil",
     "governante": "Millard Fillmore",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -14292,7 +14479,11 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -14309,14 +14500,16 @@
    "id": "seed_aic_27027",
    "ala": "lugares",
    "ficha": {
-    "artist": "Gustave Courbet"
+    "artist": "Gustave Courbet",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -14335,14 +14528,16 @@
    "id": "seed_aic_3546",
    "ala": "lugares",
    "ficha": {
-    "artist": "Gustave Courbet"
+    "artist": "Gustave Courbet",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Napoleão III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -14378,14 +14573,16 @@
    "id": "seed_aic_111669",
    "ala": "lugares",
    "ficha": {
-    "artist": "Harry Thompson"
+    "artist": "Harry Thompson",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "segunda-republica-e-segundo-imperio",
     "governante": "Segunda República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -14594,14 +14791,16 @@
    "id": "seed_met_343144",
    "ala": "lugares",
    "ficha": {
-    "date": ""
+    "date": "",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    }
   },
   {
@@ -14710,14 +14909,16 @@
    "id": "seed_aic_81509",
    "ala": "lugares",
    "ficha": {
-    "artist": "Jean-Baptiste-Camille Corot"
+    "artist": "Jean-Baptiste-Camille Corot",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "França",
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -14834,7 +15035,11 @@
     "momento_id": "antes-da-guerra-civil-e-guerra-civil",
     "governante": "James Buchanan",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -14856,7 +15061,11 @@
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Ulysses S. Grant",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -14936,13 +15145,15 @@
    "id": "seed_aic_109938",
    "ala": "lugares",
    "ficha": {
-    "artist": "Joseph Mallord William Turner"
+    "artist": "Joseph Mallord William Turner",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-risorgimento",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -15118,7 +15329,11 @@
     "momento_id": "reconstrucao-e-era-dourada",
     "governante": "Ulysses S. Grant",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -15380,10 +15595,15 @@
    "ala": "lugares",
    "extra": {
     "estado_hist": "Alemanha/Áustria",
-    "momento_id": "alemanha-pos-guerra",
-    "governante": "Terceiro Reich",
+    "momento_id": null,
+    "governante": null,
     "cred": "Baixa",
     "cred_motivo": "coleção particular (mercado de arte), sem acervo público"
+   },
+   "ficha": {
+    "date": "antes de 1949",
+    "medium": "óleo sobre tela",
+    "dimensions": "19 × 25,5 cm"
    }
   },
   {
@@ -15460,12 +15680,13 @@
    "id": "gap_Q27950888",
    "ala": "lugares",
    "ficha": {
-    "title": "Pampa"
+    "title": "Pampa",
+    "date": ""
    },
    "extra": {
     "estado_hist": "Argentina",
-    "momento_id": "argentina-da-geracao-de-80",
-    "governante": "Julio A. Roca",
+    "momento_id": null,
+    "governante": null,
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "Museu Nacional de Belas Artes"
@@ -15637,13 +15858,15 @@
    "id": "seed_aic_193926",
    "ala": "lugares",
    "ficha": {
-    "artist": "Théodore Rousseau"
+    "artist": "Théodore Rousseau",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "Suíça",
     "momento_id": "suica-sec-xix",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -15654,7 +15877,11 @@
     "momento_id": "inglaterra-georgiana",
     "governante": "Jorge III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -15962,7 +16189,11 @@
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -15987,7 +16218,11 @@
     "momento_id": "terceira-republica-e-belle-epoque",
     "governante": "Terceira República",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -16160,7 +16395,11 @@
     "momento_id": "reino-dos-paises-baixos-sec-xix",
     "governante": "Guilherme III",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    }
   },
   {
@@ -16288,14 +16527,16 @@
    "id": "seed_aic_60755",
    "ala": "lugares",
    "ficha": {
-    "artist": "Jacob van Ruisdael"
+    "artist": "Jacob van Ruisdael",
+    "museum": "Art Institute of Chicago, Illinois, EUA"
    },
    "extra": {
     "estado_hist": "Países Baixos",
     "momento_id": "seculo-de-ouro-holandes",
     "governante": "Primeiro período sem estatuder (Johan de Witt)",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "Art Institute of Chicago"
    }
   },
   {
@@ -16388,13 +16629,15 @@
    "id": "seed_met_438100",
    "ala": "lugares",
    "ficha": {
-    "artist": "Canaletto"
+    "artist": "Canaletto",
+    "museum": "The Metropolitan Museum of Art, Nova York, EUA"
    },
    "extra": {
     "estado_hist": "Itália",
     "momento_id": "italia-do-settecento",
     "cred": "Média",
-    "cred_motivo": "sem instituição registrada na ficha"
+    "cred_motivo": "fonte é repositório aberto, sem registro do museu",
+    "instituicao": "The Metropolitan Museum of Art"
    },
    "de": [
     "arquitetura"
@@ -16619,6 +16862,9 @@
     "cred": "Média",
     "cred_motivo": "fonte é repositório aberto, sem registro do museu",
     "instituicao": "The Metropolitan Museum of Art"
+   },
+   "ficha": {
+    "date": "1836"
    }
   },
   {
@@ -16719,6 +16965,1109 @@
     "arquitetura"
    ],
    "so_busca": true
+  },
+  {
+   "id": "europeana_489_https___id_kulturpool_at_1cef6af7_fa8a_49f9_b883_a2f183e4731e_cho",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "F. Schreiber, cópia de Franz Rumpler"
+   },
+   "arquivar": "cópia moderna, assinada e datada de 1976; a foto mostra a moldura e a etiqueta"
+  },
+  {
+   "id": "europeana_1269_mnha11200",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1929",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "30 × 45 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11200",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11314",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Nicolas Liez",
+    "date": "1870",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "79 × 118,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11314",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10048",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph-Germain Strock",
+    "date": "antes de 1923",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "43 × 48 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10048",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10228",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1929",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "18 × 26 cm"
+   },
+   "extra": {
+    "estado_hist": "Suíça",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10228"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11116",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1933",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "22,3 × 14,1 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11116",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10025",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "23,8 × 16,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10025",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10084",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1927",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "17 × 25 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10084",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10036",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "26 × 20,3 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10036",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10092",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Pierre Blanc",
+    "date": "1930",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "54 × 70 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10092",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11559",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1918",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "18 × 26 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11559",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11048",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "André Thyes",
+    "date": "1916",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "60 × 71 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11048",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10454",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1931",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "19 × 26,7 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10454",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11776",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1929",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "17,5 × 27 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11776",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11711",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Léon Steffen",
+    "date": "c. 1900",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "50 × 61 cm"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11711",
+    "momento_id": "terceira-republica-e-belle-epoque"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10611",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1919",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "18 × 23,7 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10611",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11532",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1928",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "26,5 × 18,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11532",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11365",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1925",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "24,9 × 16,8 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11365",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10908",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1941",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "54,5 × 37 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10908",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11141",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1930",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11141",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11841",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1925",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "17 × 24,9 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11841",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10577",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Jean-Pierre Beckius",
+    "date": "",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "71,4 × 50,8 cm"
+   },
+   "extra": {
+    "estado_hist": "Países Baixos",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10577",
+    "momento_id": "paises-baixos-no-sec-xx"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10586",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1933",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "31,7 × 23,7 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10586",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10585",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1930",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "23,9 × 16,9 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10585",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10225",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Jean-Pierre Beckius",
+    "date": "1936",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "90 × 117,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10225"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11671",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1925",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "15 × 23,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11671",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11699",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1927",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "16,5 × 24,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11699",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10728",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Pierre Blanc",
+    "date": "1932",
+    "medium": "óleo sobre cartão",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "40 × 32,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10728",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10695",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "9,8 × 17,2 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10695",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10118",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1933",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10118",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11259",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11259",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10181",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph Kutter",
+    "date": "c. 1935",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "70,3 × 100,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10181",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10920",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1928",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10920",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11237",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11237",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11386",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11386",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11380",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1925",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "15 × 23,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11380",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10549",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "25 × 16,7 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10549",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11097",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1932",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11097",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11081",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph-Germain Strock",
+    "date": "antes de 1923",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "42,5 × 65 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11081",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10486",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph-Germain Strock",
+    "date": "antes de 1923",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "45 × 80 cm"
+   },
+   "extra": {
+    "estado_hist": "França",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10486",
+    "momento_id": "terceira-republica-e-belle-epoque"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11175",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1928",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11175"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10488",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1927",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Alemanha/Áustria",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10488"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11871",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Pierre Blanc",
+    "date": "1927",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "224,5 × 167 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11871",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10402",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1930",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10402",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11622",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Frantz Seimetz",
+    "date": "antes de 1934",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "45,5 × 62 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11622",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11778",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1937",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "39,8 × 29,8 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11778",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11745",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1928",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "28 × 19 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11745",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11414",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Guido Oppenheim",
+    "date": "antes de 1942",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "54 × 73 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11414",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10076",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1924",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10076",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10317",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1926",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "20 × 27,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10317",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10599",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1935",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "22,5 × 28,7 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10599",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11187",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Frantz Seimetz",
+    "date": "antes de 1934",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "27,5 × 20,6 cm"
+   },
+   "extra": {
+    "estado_hist": "Itália",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11187",
+    "momento_id": "italia-unificada"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11604",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Sosthène Weis",
+    "date": "1917",
+    "medium": "aquarela sobre papel",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "25,5 × 35,5 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11604",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10053",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Corneille Lentz",
+    "date": "antes de 1937",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "40 × 56 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10053",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha11556",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Lucien Simon",
+    "date": "1936",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "396 × 313 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha11556",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_1269_mnha10997",
+   "ala": "lugares",
+   "ficha": {
+    "artist": "Joseph-Germain Strock",
+    "date": "1911",
+    "medium": "óleo sobre tela",
+    "museum": "Museu Nacional de Arqueologia, História e Arte, Luxemburgo",
+    "dimensions": "47 × 81 cm"
+   },
+   "extra": {
+    "estado_hist": "Luxemburgo",
+    "cred": "Alta",
+    "instituicao": "Musée national d'archéologie, d'histoire et d'art, Luxembourg",
+    "inst_acc": "mnha10997",
+    "momento_id": "grao-ducado-do-luxemburgo"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102376",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Varna, rua Saidova",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102399",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Velha Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102512",
+   "ala": "lugares",
+   "ficha": {
+    "title": "As pedras fincadas perto de Varna (Pobiti Kamani)",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102514",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Varna, vista da rua Tsar Samuil",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102524",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Rua na parte antiga de Varna",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102401",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Varna, vista da rua Santa Parasceve",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102404",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Velha Varna, a fonte de Bogdan",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
+  },
+  {
+   "id": "europeana_208_libvar_PHOTO_102750",
+   "ala": "lugares",
+   "ficha": {
+    "title": "Varna, muralha na rua Ferdinando",
+    "artist": "Jindřich Knob",
+    "museum": "Biblioteca Pública Pencho Slaveykov, Varna, Bulgária"
+   },
+   "extra": {
+    "estado_hist": "Bulgária",
+    "momento_id": "reino-da-bulgaria",
+    "cred": "Alta",
+    "instituicao": "Public Library Pencho Slaveykov, Varna"
+   }
   }
  ],
  "salas": [
@@ -16988,7 +18337,7 @@
     "commons_3318231",
     "gap_Q28797646",
     "aic_152850",
-    "commons_57365788",
+    "europeana_1269_mnha11187",
     "gap_Q1791219",
     "gap_21998417",
     "cleveland_130967",
@@ -17751,7 +19100,7 @@
    "n": 42,
    "zona": "harmonia",
    "obras": [
-    "gap_126022925",
+    "europeana_1269_mnha10181",
     "mpc_61862862",
     "pin_Q140198190",
     "mpc_61863049",
@@ -17793,7 +19142,7 @@
     "cleveland_109244",
     "gap_Q135921091",
     "aic_69538",
-    "mp_Q131945029"
+    "europeana_1269_mnha10225"
    ],
    "aberta": false
   },
@@ -17841,7 +19190,7 @@
     "aic_109228",
     "europeana_90402_SK_A_991",
     "europeana_90402_SK_A_990",
-    "mp_Q132225804",
+    "europeana_208_libvar_PHOTO_102750",
     "aic_16542",
     "aic_81540"
    ],
@@ -17889,7 +19238,7 @@
     "aic_75957",
     "aic_39691",
     "pin_Q135900594",
-    "mp_Q132238628",
+    "europeana_1269_mnha10048",
     "aic_14634",
     "aic_65937",
     "gap_Q28796405",
@@ -17983,8 +19332,8 @@
     "gap_Q20446032",
     "gap_Q20441293",
     "gap_Q50736829",
-    "mp_Q132238256",
-    "mp_Q131983607",
+    "europeana_1269_mnha11314",
+    "europeana_208_libvar_PHOTO_102514",
     "wikidata_Q19013403",
     "gap_22152180",
     "commons_159008",
@@ -18152,7 +19501,7 @@
    "zona": "arco",
    "obras": [
     "mpc_61862763",
-    "mpc_68444306",
+    "europeana_1269_mnha10577",
     "gap_Q28808827",
     "mpc_68444621",
     "mnba_Q137797731",
@@ -18227,7 +19576,83 @@
    "zona": "arco",
    "obras": [
     "aic_81539",
-    "aic_81546"
+    "aic_81546",
+    "europeana_1269_mnha11711",
+    "europeana_1269_mnha10486",
+    "europeana_1269_mnha11414",
+    "europeana_1269_mnha11175",
+    "europeana_1269_mnha11622",
+    "europeana_1269_mnha10092",
+    "europeana_1269_mnha11871",
+    "europeana_1269_mnha11116",
+    "europeana_1269_mnha10908",
+    "europeana_1269_mnha10586",
+    "europeana_1269_mnha10118",
+    "europeana_1269_mnha11237",
+    "europeana_1269_mnha10549",
+    "europeana_1269_mnha11778",
+    "europeana_1269_mnha10488",
+    "europeana_1269_mnha10228"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 62,
+   "zona": "arco",
+   "obras": [
+    "europeana_1269_mnha10025",
+    "europeana_1269_mnha10036",
+    "europeana_1269_mnha10454",
+    "europeana_1269_mnha11556",
+    "europeana_1269_mnha11141",
+    "europeana_1269_mnha10585",
+    "europeana_1269_mnha11048",
+    "europeana_1269_mnha10695",
+    "europeana_1269_mnha10920",
+    "europeana_208_libvar_PHOTO_102376",
+    "europeana_1269_mnha11386",
+    "europeana_1269_mnha10402",
+    "europeana_1269_mnha11081",
+    "europeana_1269_mnha11559",
+    "europeana_208_libvar_PHOTO_102524",
+    "europeana_1269_mnha11699",
+    "europeana_1269_mnha11604",
+    "europeana_208_libvar_PHOTO_102404"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 63,
+   "zona": "arco",
+   "obras": [
+    "europeana_1269_mnha11200",
+    "europeana_1269_mnha10053",
+    "europeana_1269_mnha10084",
+    "europeana_1269_mnha11776",
+    "europeana_1269_mnha10611",
+    "europeana_1269_mnha11532",
+    "europeana_1269_mnha10728",
+    "europeana_1269_mnha11365",
+    "europeana_1269_mnha11841",
+    "europeana_1269_mnha11671",
+    "europeana_1269_mnha11259",
+    "europeana_1269_mnha10997",
+    "europeana_1269_mnha11380",
+    "europeana_1269_mnha11097",
+    "europeana_1269_mnha11745",
+    "europeana_1269_mnha10076",
+    "europeana_1269_mnha10317",
+    "europeana_1269_mnha10599"
+   ],
+   "aberta": false
+  },
+  {
+   "n": 64,
+   "zona": "arco",
+   "obras": [
+    "europeana_208_libvar_PHOTO_102399",
+    "europeana_208_libvar_PHOTO_102512",
+    "europeana_208_libvar_PHOTO_102401"
    ],
    "aberta": true
   }
