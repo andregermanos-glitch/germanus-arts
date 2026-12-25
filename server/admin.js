@@ -52,7 +52,7 @@ function autenticado(req) {
 // Páginas de gestão (e suas subrotas)
 const PAGINAS = ["/banco", "/censo", "/agente", "/atendente", "/curadoria", "/curadoria2", "/fichas",
                  "/triagem", "/enriquecimento", "/europeana", "/museus", "/medidor", "/consulta",
-                 "/noticias-admin", "/colecoes", "/aplicar-curadoria", "/textos"];
+                 "/noticias-admin", "/colecoes", "/aplicar-curadoria", "/textos", "/guiado-uso"];
 // APIs de gestão: prefixos (tudo abaixo deles) e caminhos exatos
 const API_PREFIXOS = ["/api/admin/", "/api/agente/", "/api/curadoria/", "/api/curadoria2/", "/api/fichas/",
   "/api/triagem/", "/api/enriquecer/", "/api/europeana/", "/api/museus/", "/api/medidor/",
@@ -97,7 +97,7 @@ const ABAS = [
               ["aplicar", "Aplicar curadoria", "/aplicar-curadoria"]]],
   ["Importação", [["europeana", "Europeana", "/europeana"], ["museus", "Museus", "/museus"]]],
   ["Dados", [["banco", "Banco e visitas", "/banco"], ["censo", "Censo", "/censo"],
-             ["medidor", "Medidor", "/medidor"], ["consulta", "Consulta", "/consulta"]]],
+             ["guiado", "Acervo Guiado", "/guiado-uso"], ["medidor", "Medidor", "/medidor"], ["consulta", "Consulta", "/consulta"]]],
   ["Conteúdo", [["atendente", "Emmanuel Rio", "/atendente"], ["noticias", "Páginas e editorial", "/noticias-admin"]]],
 ];
 

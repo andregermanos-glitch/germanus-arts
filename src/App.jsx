@@ -3,6 +3,7 @@ import { createPortal } from "react-dom";
 import "./germanus.css";
 import Atendente from "./Atendente";
 import Exposicoes from "./Exposicoes";
+import Guiado from "./Guiado";
 import MenuRodape from "./MenuRodape";
 import ALAS_NOMES from "./alas_nomes.json";
 // ─── Persistência ─────────────────────────────────────────────────────────────
@@ -33,6 +34,7 @@ export const loadLang = () => {
   return idiomaDoNavegador() || IDIOMA_PADRAO;
 };
 const naExposicao = () => /^\/exposicao\//.test(window.location.pathname);
+const noGuiado = () => /^\/guiado\/?$/.test(window.location.pathname); // /guiado abre o Acervo Guiado
 export const saveLang = l => { try { localStorage.setItem("germ_idioma_v2", l); } catch {} };
 
 // ─── Rotatividade — rastreia obras vistas (30 min) ───────────────────────────
@@ -68,6 +70,7 @@ const NBSP = " "; // espaço que não quebra (pontuação francesa)
 const T = {
   en: {
     tabs: ["Search", "Personal Collection", "Exhibitions", "Add Artwork"],
+    guiado: "Guided Path",
     buscarBtn: "SEARCH",
     searchDirect: "Search artworks, artists, styles, periods…",
     searchRefine: n => `Search within ${n}… (optional)`,
@@ -113,6 +116,7 @@ const T = {
   },
   fr: {
     tabs: ["Rechercher", "Collection personnelle", "Expositions", "Ajouter une œuvre"],
+    guiado: "Parcours guidé",
     buscarBtn: "RECHERCHER",
     searchDirect: "Rechercher une œuvre, un artiste, un style, une période…",
     searchRefine: n => `Affiner dans ${n}… (facultatif)`,
@@ -158,6 +162,7 @@ const T = {
   },
   es: {
     tabs: ["Buscar", "Colección personal", "Exposiciones", "Agregar obra"],
+    guiado: "Recorrido guiado",
     buscarBtn: "BUSCAR",
     searchDirect: "Busca obras, artistas, estilos, períodos…",
     searchRefine: n => `Afinar en ${n}… (opcional)`,
@@ -203,6 +208,7 @@ const T = {
   },
   pt: {
     tabs: ["Buscar", "Coleção Pessoal", "Exposições", "Adicionar Obra"],
+    guiado: "Acervo Guiado",
     buscarBtn: "BUSCAR",
     searchDirect: "Busca direta — obra, artista, estilo, período...",
     searchRefine: n => `Refinar em ${n}... (opcional)`,
@@ -248,6 +254,7 @@ const T = {
   },
   it: {
     tabs: ["Cerca", "Collezione personale", "Mostre", "Aggiungi opera"],
+    guiado: "Percorso guidato",
     buscarBtn: "CERCA",
     searchDirect: "Cerca opere, artisti, stili, periodi…",
     searchRefine: n => `Affina in ${n}… (facoltativo)`,
@@ -293,6 +300,7 @@ const T = {
   },
   de: {
     tabs: ["Suche", "Persönliche Sammlung", "Ausstellungen", "Werk hinzufügen"],
+    guiado: "Geführter Rundgang",
     buscarBtn: "SUCHEN",
     searchDirect: "Werke, Künstler, Stile, Epochen suchen …",
     searchRefine: n => `In „${n}“ eingrenzen … (optional)`,
@@ -1073,7 +1081,7 @@ export default function App() {
   const [lang,setLang]     = useState(loadLang);
   const t = T[lang] || T.en;
 
-  const [tab,setTab]       = useState(()=>naExposicao()?"curadoria":"buscar"); // link /exposicao/<slug> abre a sala
+  const [tab,setTab]       = useState(()=>naExposicao()?"curadoria":noGuiado()?"guiado":"buscar"); // link /exposicao/<slug> abre a sala
   const [col,setCol]       = useState([]);
   const [results,setRes]   = useState([]);
   const [query,setQuery]   = useState("");
@@ -1096,7 +1104,7 @@ export default function App() {
   useEffect(()=>{ setCol(loadCol()); },[]);
   // Voltar/avançar do navegador até o endereço de uma exposição reabre a aba Exposições
   useEffect(()=>{
-    const f=()=>{ if(naExposicao()) setTab("curadoria"); };
+    const f=()=>{ if(naExposicao()) setTab("curadoria"); else if(noGuiado()) setTab("guiado"); };
     window.addEventListener("popstate",f);
     return ()=>window.removeEventListener("popstate",f);
   },[]);
@@ -1295,6 +1303,7 @@ export default function App() {
   const TABS=[
     {id:"buscar",   label:t.tabs[0]},
     {id:"curadoria",label:t.tabs[2]},
+    {id:"guiado",   label:t.guiado},
     {id:"acervo",   label:`${t.tabs[1]}${col.length?` (${col.length})`:""}`},
     {id:"manual",   label:t.tabs[3]},
   ];
@@ -1428,6 +1437,8 @@ export default function App() {
 
         {/* CURADORIA */}
         {tab==="curadoria"&&<Exposicoes lang={lang}/>}
+        {/* ACERVO GUIADO */}
+        {tab==="guiado"&&<Guiado lang={lang} Visor={ZoomViewer} titulo={t.guiado} onAdd={add} noAcervo={id=>ids.has(id)} rotulos={t}/>}
         {/* MANUAL */}
         {tab==="manual"&&(
           <div style={{ maxWidth:680 }}>
