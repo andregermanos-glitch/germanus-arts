@@ -6,35 +6,45 @@ import { useState, useEffect, useRef } from "react";
 // O cálculo é do servidor (server/guiado.js). O caminho fica só nesta aba do navegador.
 const TX = {
   en: { sub:"Start from one work. Each choice opens four more.", seguir:"Where to next?", outras:"Show four others", ampliar:"Enlarge",
-        ficha:"Catalogue entry", caminho:"Your path", voltar:"Back to this work", novo:"Start again", comecos:"Other starting points",
+        caminho:"Your path", voltar:"Back to this work", novo:"Start again", comecos:"Other starting points",
         so:x=>`Only ${x}`, epoca:(a,b)=>`Only ${a}–${b}`, tudo:"Whole collection", fim:"There are no more works in this selection.",
         erro:"This could not be loaded.", tentar:"Try again", carrega:"Loading…",
         nota:"Choices are counted without identifying you, to improve the suggestions." },
   fr: { sub:"Partez d’une œuvre. Chaque choix en ouvre quatre autres.", seguir:"Où aller ensuite\u00a0?", outras:"En voir quatre autres", ampliar:"Agrandir",
-        ficha:"Notice", caminho:"Votre parcours", voltar:"Revenir à cette œuvre", novo:"Recommencer", comecos:"Autres points de départ",
+        caminho:"Votre parcours", voltar:"Revenir à cette œuvre", novo:"Recommencer", comecos:"Autres points de départ",
         so:x=>`Seulement ${x}`, epoca:(a,b)=>`Seulement ${a}–${b}`, tudo:"Toute la collection", fim:"Il n’y a plus d’œuvres dans cette sélection.",
         erro:"Le chargement a échoué.", tentar:"Réessayer", carrega:"Chargement…",
         nota:"Les choix sont comptés sans vous identifier, pour améliorer les suggestions." },
   es: { sub:"Empiece por una obra. Cada elección abre otras cuatro.", seguir:"¿Hacia dónde seguir?", outras:"Mostrar otras cuatro", ampliar:"Ampliar",
-        ficha:"Ficha", caminho:"Su recorrido", voltar:"Volver a esta obra", novo:"Empezar de nuevo", comecos:"Otros comienzos",
+        caminho:"Su recorrido", voltar:"Volver a esta obra", novo:"Empezar de nuevo", comecos:"Otros comienzos",
         so:x=>`Solo ${x}`, epoca:(a,b)=>`Solo ${a}–${b}`, tudo:"Toda la colección", fim:"No hay más obras en esta selección.",
         erro:"No se pudo cargar.", tentar:"Intentar de nuevo", carrega:"Cargando…",
         nota:"Las elecciones se cuentan sin identificarle, para mejorar las sugerencias." },
   pt: { sub:"Comece por uma obra. Cada escolha abre outras quatro.", seguir:"Para onde seguir?", outras:"Mostrar outras quatro", ampliar:"Ampliar",
-        ficha:"Ficha da obra", caminho:"Seu caminho", voltar:"Voltar a esta obra", novo:"Recomeçar", comecos:"Outros começos",
+        caminho:"Seu caminho", voltar:"Voltar a esta obra", novo:"Recomeçar", comecos:"Outros começos",
         so:x=>`Só ${x}`, epoca:(a,b)=>`Só ${a}–${b}`, tudo:"Todo o acervo", fim:"Não há mais obras neste recorte.",
         erro:"Não foi possível carregar.", tentar:"Tentar de novo", carrega:"Carregando…",
         nota:"As escolhas são contadas sem identificar você, para melhorar as sugestões." },
   it: { sub:"Parti da un’opera. Ogni scelta ne apre altre quattro.", seguir:"Dove proseguire?", outras:"Mostra altre quattro", ampliar:"Ingrandisci",
-        ficha:"Scheda dell’opera", caminho:"Il tuo percorso", voltar:"Torna a quest’opera", novo:"Ricomincia", comecos:"Altri inizi",
+        caminho:"Il tuo percorso", voltar:"Torna a quest’opera", novo:"Ricomincia", comecos:"Altri inizi",
         so:x=>`Solo ${x}`, epoca:(a,b)=>`Solo ${a}–${b}`, tudo:"Tutta la collezione", fim:"Non ci sono altre opere in questa selezione.",
         erro:"Impossibile caricare.", tentar:"Riprova", carrega:"Caricamento…",
         nota:"Le scelte vengono contate senza identificarti, per migliorare i suggerimenti." },
   de: { sub:"Beginnen Sie mit einem Werk. Jede Wahl öffnet vier weitere.", seguir:"Wohin als Nächstes?", outras:"Vier andere zeigen", ampliar:"Vergrößern",
-        ficha:"Werkangaben", caminho:"Ihr Weg", voltar:"Zurück zu diesem Werk", novo:"Neu beginnen", comecos:"Andere Ausgangspunkte",
+        caminho:"Ihr Weg", voltar:"Zurück zu diesem Werk", novo:"Neu beginnen", comecos:"Andere Ausgangspunkte",
         so:x=>`Nur ${x}`, epoca:(a,b)=>`Nur ${a}–${b}`, tudo:"Gesamte Sammlung", fim:"In dieser Auswahl gibt es keine weiteren Werke.",
         erro:"Das konnte nicht geladen werden.", tentar:"Erneut versuchen", carrega:"Wird geladen…",
         nota:"Die Auswahl wird gezählt, ohne Sie zu identifizieren, um die Vorschläge zu verbessern." },
+};
+
+// O motivo de cada opção: o servidor manda a chave (motor.js, "O motivo"), a página diz a frase
+const MOTIVO = {
+  en: { pintor:"Same artist", tema:"Same subject", cena:"Same scene", estacao:"Same season", hora:"Same time of day", luz:"Same light", clima:"Same weather", detalhe:"A shared detail", contexto:"Same context", olhar:"Same way of seeing", escola:"Same school", desvio:"A detour", rara:"Rarely seen", retoma:"Back to your path", vizinho:"A neighbouring subject", imagem:"A similar image" },
+  fr: { pintor:"Même artiste", tema:"Même sujet", cena:"Même scène", estacao:"Même saison", hora:"Même heure du jour", luz:"Même lumière", clima:"Même temps", detalhe:"Un détail commun", contexto:"Même contexte", olhar:"Même regard", escola:"Même école", desvio:"Un détour", rara:"Rarement vue", retoma:"Retour au parcours", vizinho:"Un sujet voisin", imagem:"Une image proche" },
+  es: { pintor:"Misma autoría", tema:"Mismo tema", cena:"Misma escena", estacao:"Misma estación", hora:"Misma hora del día", luz:"Misma luz", clima:"Mismo clima", detalhe:"Un detalle en común", contexto:"Mismo contexto", olhar:"Misma mirada", escola:"Misma escuela", desvio:"Un desvío", rara:"Poco vista", retoma:"Retoma el recorrido", vizinho:"Un tema vecino", imagem:"Una imagen parecida" },
+  pt: { pintor:"Mesma autoria", tema:"Mesmo assunto", cena:"Mesma cena", estacao:"Mesma estação", hora:"Mesma hora do dia", luz:"Mesma luz", clima:"Mesmo clima", detalhe:"Um detalhe em comum", contexto:"Mesmo contexto", olhar:"Mesmo olhar", escola:"Mesma escola", desvio:"Um desvio", rara:"Pouco vista", retoma:"Retoma o caminho", vizinho:"Assunto vizinho", imagem:"Imagem parecida" },
+  it: { pintor:"Stesso artista", tema:"Stesso soggetto", cena:"Stessa scena", estacao:"Stessa stagione", hora:"Stessa ora del giorno", luz:"Stessa luce", clima:"Stesso clima", detalhe:"Un dettaglio in comune", contexto:"Stesso contesto", olhar:"Stesso sguardo", escola:"Stessa scuola", desvio:"Una deviazione", rara:"Poco vista", retoma:"Riprende il percorso", vizinho:"Un soggetto vicino", imagem:"Un’immagine simile" },
+  de: { pintor:"Dieselbe Hand", tema:"Gleiches Motiv", cena:"Gleiche Szene", estacao:"Gleiche Jahreszeit", hora:"Gleiche Tageszeit", luz:"Gleiches Licht", clima:"Gleiches Wetter", detalhe:"Ein gemeinsames Detail", contexto:"Gleicher Kontext", olhar:"Gleicher Blick", escola:"Gleiche Schule", desvio:"Ein Umweg", rara:"Selten gezeigt", retoma:"Zurück zu Ihrem Weg", vizinho:"Ein verwandtes Motiv", imagem:"Ein ähnliches Bild" },
 };
 
 const CHAVE = "germ_guiado";
@@ -45,7 +55,7 @@ const nomePintor = a => String(a || "").split("(")[0].trim();
 const legenda = o => [nomePintor(o.artist), o.date].filter(Boolean).join(", ");
 
 export default function Guiado({ lang = "en", Visor, titulo, onAdd, noAcervo, rotulos }) {
-  const x = TX[lang] || TX.en;
+  const x = TX[lang] || TX.en, M = MOTIVO[lang] || MOTIVO.en;
   const [comecos, setComecos] = useState([]);
   const [caminho, setCaminho] = useState([]);   // obras já percorridas; a última é a que está na tela
   const [opcoes, setOpcoes]   = useState(null); // null = carregando
@@ -123,7 +133,7 @@ export default function Guiado({ lang = "en", Visor, titulo, onAdd, noAcervo, ro
     fontFamily:"Verdana,sans-serif", fontSize:11, letterSpacing:.3 };
 
   return (
-    <div className="guiado">
+    <div className={caminho.length > 1 ? "guiado andando" : "guiado"}>
       <style>{`
         .guiado h2{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:clamp(26px,4vw,36px);line-height:1.1}
         .guiado h3{margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:24px;line-height:1.15}
@@ -132,28 +142,31 @@ export default function Guiado({ lang = "en", Visor, titulo, onAdd, noAcervo, ro
         .guiado .g-trilha button{flex:none;border:0;background:none;padding:0;cursor:pointer;height:56px}
         .guiado .g-trilha img{height:56px;width:auto;display:block;opacity:.72}
         .guiado .g-trilha button[aria-current]{outline:2px solid #0a0a0a;outline-offset:1px}.guiado .g-trilha button[aria-current] img{opacity:1}
-        .guiado .g-palco{display:grid;gap:22px 40px;padding-top:16px}
+        .guiado .g-palco{display:grid;gap:14px 40px;padding-top:12px}
         .guiado .g-obra{border:0;background:none;padding:0;cursor:zoom-in;display:block;justify-self:center}
-        .guiado .g-obra img{display:block;max-width:100%;max-height:52vh;width:auto;height:auto}
-        .guiado .g-ficha{margin-top:12px}.guiado .g-ficha p{margin:3px 0 0;font-size:16.5px;line-height:1.35;color:#3a352f;overflow-wrap:anywhere}
-        .guiado .g-link{background:none;border:0;padding:0 18px 0 0;min-height:44px;cursor:pointer;color:#7a2430;font-family:Verdana,sans-serif;font-size:11.5px}
+        .guiado .g-obra{position:relative}.guiado .g-obra img{display:block;max-width:100%;max-height:36vh;max-height:38svh;width:auto;height:auto}
+        .guiado .g-obra span{position:absolute;right:6px;bottom:6px;width:32px;height:32px;display:grid;place-items:center;background:rgba(10,10,10,.62);color:#fff;border-radius:2px}
+        .guiado .g-ficha{margin-top:10px;display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.guiado .g-ficha>div{min-width:0}.guiado .g-ficha p{margin:3px 0 0;font-size:16.5px;line-height:1.35;color:#3a352f;overflow-wrap:anywhere}
+        .guiado .g-link{background:none;border:0;padding:0;min-height:44px;margin-top:-8px;flex:none;cursor:pointer;color:#7a2430;font-family:Verdana,sans-serif;font-size:11.5px}
         .guiado .g-quatro{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px;margin:12px 0 16px}
         .guiado .g-op{border:0;background:none;padding:0;cursor:pointer;text-align:left;display:grid;align-content:start;gap:7px;color:inherit;min-width:0}
         .guiado .g-op span.i{display:flex;align-items:center;justify-content:center;height:clamp(140px,24vh,220px);background:rgba(60,45,20,.045)}
         .guiado .g-op img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+        .guiado .g-op b{font:400 11px/1.3 Verdana,sans-serif;color:#7a2430;margin-bottom:-3px}
         .guiado .g-op strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:600 17px/1.2 'Cormorant Garamond',Georgia,serif}
         .guiado .g-op em{font:400 11px/1.4 Verdana,sans-serif;color:#6b655c;font-style:normal;margin-top:-3px;overflow-wrap:anywhere}
         .guiado .g-acoes{display:flex;flex-wrap:wrap;gap:8px}
         .guiado .g-comecos{display:flex;gap:12px;overflow-x:auto;padding:12px 2px 8px;scrollbar-width:thin}
         .guiado .g-comecos button{flex:none;border:0;background:none;padding:0;cursor:pointer}.guiado .g-comecos img{height:120px;width:auto;display:block}
         .guiado .g-nota{margin:18px 0 0;font:400 11px/1.5 Verdana,sans-serif;color:#6b655c}
+        @media (max-width:899px){.guiado .g-tec{display:none}.guiado .g-ficha h3{font-size:22px}.guiado .g-ficha p{margin-top:1px;font-size:16px}.guiado h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.guiado .g-sub.topo{margin:-6px 0 0;font-size:16px}.guiado:not(.andando) .g-obra img{max-height:32svh}.guiado.andando .g-sub.topo{display:none}.guiado.andando .g-trilha{padding-top:0}}
         .guiado button:focus-visible{outline:2px solid #7a2430;outline-offset:3px}
         @media (hover:hover){.guiado .g-op:hover strong{text-decoration:underline;text-underline-offset:3px}}
-        @media (min-width:900px){.guiado .g-palco{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.guiado .g-obra img{max-height:66vh}}
+        @media (min-width:900px){.guiado .g-palco{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:start}.guiado .g-obra img{max-height:62vh}}
       `}</style>
 
       <h2>{titulo}</h2>
-      <p className="g-sub">{x.sub}</p>
+      <p className="g-sub topo">{x.sub}</p>
 
       {caminho.length > 1 && (
         <nav className="g-trilha" aria-label={x.caminho}>
@@ -169,12 +182,13 @@ export default function Guiado({ lang = "en", Visor, titulo, onAdd, noAcervo, ro
           <div>
             <button className="g-obra" style={{ margin:"0 auto" }} onClick={() => setZoom(true)} aria-label={`${x.ampliar}: ${atual.title}`}>
               <img key={atual.id} src={atual.imageUrl} alt={[atual.title, legenda(atual)].filter(Boolean).join(", ")}/>
+              <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M9.5 2H14v4.5M14 2 9 7M6.5 14H2V9.5M2 14l5-5"/></svg></span>
             </button>
             <div className="g-ficha">
-              <h3>{atual.title}</h3>
+              <div><h3>{atual.title}</h3>
               <p>{legenda(atual)}</p>
-              {[atual.medium, atual.museum].filter(Boolean).map(v => <p key={v} style={{ color:"#6b655c" }}>{v}</p>)}
-              <button className="g-link" onClick={() => setZoom(true)}>{x.ampliar} · {x.ficha}</button>
+              {atual.museum && <p style={{ color:"#6b655c" }}>{atual.museum}</p>}
+              {atual.medium && <p className="g-tec" style={{ color:"#6b655c" }}>{atual.medium}</p>}</div>
               {onAdd && <button className="g-link" onClick={() => onAdd(atual)} disabled={noAcervo(atual.id)}>{noAcervo(atual.id) ? rotulos.saved : rotulos.add}</button>}
             </div>
           </div>
@@ -185,7 +199,7 @@ export default function Guiado({ lang = "en", Visor, titulo, onAdd, noAcervo, ro
               : opcoes.length > 0
                 ? <div className="g-quatro">{opcoes.map(o => (
                     <button key={o.id} className="g-op" onClick={() => escolher(o)}>
-                      <span className="i"><img src={o.imageUrl} alt=""/></span><strong>{o.title}</strong><em>{legenda(o)}</em>
+                      <span className="i"><img src={o.imageUrl} alt=""/></span>{M[o.motivo] && <b>{M[o.motivo]}</b>}<strong>{o.title}</strong><em>{legenda(o)}</em>
                     </button>))}</div>
                 : <p className="g-sub" role="status" style={{ margin:"12px 0 16px" }}>{erro ? x.erro : x.fim}</p>}
             <div className="g-acoes">

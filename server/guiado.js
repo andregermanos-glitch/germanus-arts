@@ -112,7 +112,8 @@ function montarGuiado(app, pool) {
       n          SMALLINT NOT NULL,            -- quantas obras o caminho já tinha
       de         TEXT     NOT NULL,            -- a obra em que a pessoa está
       opcoes     TEXT[]   NOT NULL,
-      papeis     TEXT[]   NOT NULL,            -- por que cada uma foi oferecida
+      papeis     TEXT[]   NOT NULL,            -- a vaga que cada uma ocupou no cálculo
+      motivos    TEXT[]   NOT NULL,            -- o motivo escrito na página ("" = nenhum)
       respondida BOOLEAN  NOT NULL DEFAULT false,
       escolha    TEXT,                         -- vazio + respondida = pediu outras quatro
       segundos   SMALLINT,
@@ -171,14 +172,15 @@ function montarGuiado(app, pool) {
       const op = M.opcoes({ E, R, vistas, lente, nulos: Math.max(0, Math.min(5, parseInt(b.nulos, 10) || 0)),
         pode: k => ar.has(M.id(k)),
         fator: k => (passagens.get(de + ">" + M.id(k)) || 1) * (obras.get(M.id(k)) || 1) });
+      const motivos = op.map(o => M.motivo(E, o.k, o.papel) || "");
       const ids = op.map(o => M.id(o.k)), rodada = crypto.randomUUID();
       const sessao = UUID.test(b.sessao || "") ? b.sessao : crypto.randomUUID();
 
-      const obrasOp = await fichas(pool, ids);
+      const obrasOp = (await fichas(pool, ids)).map(o => ({ ...o, motivo: motivos[ids.indexOf(o.id)] }));
       if (ids.length) pool.query(`
-        INSERT INTO guiado_rodadas (id, dia, sessao, n, de, opcoes, papeis, lente, classe, idioma, versao)
-        VALUES ($1, (NOW() AT TIME ZONE 'America/Sao_Paulo')::date, $2, $3, $4, $5, $6, $7, $8, $9, $10)`,
-        [rodada, sessao, Math.min(cam.length, 999), de, ids, op.map(o => o.papel), rot, classeDe(req), idiomaDe(b.idioma), versao])
+        INSERT INTO guiado_rodadas (id, dia, sessao, n, de, opcoes, papeis, motivos, lente, classe, idioma, versao)
+        VALUES ($1, (NOW() AT TIME ZONE 'America/Sao_Paulo')::date, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)`,
+        [rodada, sessao, Math.min(cam.length, 999), de, ids, op.map(o => o.papel), motivos, rot, classeDe(req), idiomaDe(b.idioma), versao])
         .catch(e => console.log("🧭 Guiado — registro:", e.message));
 
       const y = M.ano[u], d = y ? Math.floor(y / 10) * 10 : null;
@@ -199,6 +201,8 @@ function montarGuiado(app, pool) {
           FROM (SELECT MAX(n + (escolha IS NOT NULL)::int) AS m FROM guiado_rodadas WHERE ${F} GROUP BY sessao) x`);
       const papeis = await q(`SELECT p AS papel, COUNT(*)::int AS ofertas, COUNT(*) FILTER (WHERE escolha = o)::int AS escolhas
           FROM guiado_rodadas, unnest(opcoes, papeis) AS u(o, p) WHERE ${F} AND respondida GROUP BY p ORDER BY 3 DESC`);
+      const motivos = await q(`SELECT m AS motivo, COUNT(*)::int AS ofertas, COUNT(*) FILTER (WHERE escolha = o)::int AS escolhas
+          FROM guiado_rodadas, unnest(opcoes, motivos) AS u(o, m) WHERE ${F} AND respondida AND m <> '' GROUP BY m ORDER BY 3 DESC`);
       const pares = await q(`SELECT a.title AS de, b.title AS para, x.ofertas, x.escolhas FROM (
           SELECT de, o AS para, COUNT(*)::int AS ofertas, COUNT(*) FILTER (WHERE escolha = o)::int AS escolhas
             FROM guiado_rodadas, unnest(opcoes) AS o WHERE ${F} AND respondida GROUP BY de, o) x
@@ -208,6 +212,9 @@ function montarGuiado(app, pool) {
       const h = s => String(s ?? "").replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";");
       const pc = (a, b) => b ? Math.round(100 * a / b) + "%" : "—";
       const NOME = { estrita: "Mesmo assunto", contexto: "Contexto", salto: "Parecida, de outra ala", descoberta: "Pouco mostrada", lente: "Pintor ou época" };
+      const MOT = { pintor: "Mesma autoria", tema: "Mesmo assunto", cena: "Mesma cena", estacao: "Mesma estação", hora: "Mesma hora do dia", luz: "Mesma luz",
+        clima: "Mesmo clima", detalhe: "Um detalhe em comum", contexto: "Mesmo contexto", olhar: "Mesmo olhar", escola: "Mesma escola", desvio: "Um desvio",
+        rara: "Pouco vista", retoma: "Retoma o caminho", vizinho: "Assunto vizinho", imagem: "Imagem parecida" };
       const tab = (cab, linhas) => linhas.length
         ? `<div class="rol"><table><tr>${cab.map(c => `<th>${c}</th>`).join("")}</tr>${linhas.map(l => `<tr>${l.map(c => `<td>${h(c)}</td>`).join("")}</tr>`).join("")}</table></div>`
         : `<p class="m">Ainda sem dados neste período.</p>`;
@@ -216,6 +223,7 @@ function montarGuiado(app, pool) {
 <h1>Acervo Guiado</h1><p class="m">Só pessoas, últimos ${dias} dias. Suas visitas e as de robôs ficam de fora. <a href="?dias=7">7</a> · <a href="?dias=30">30</a> · <a href="?dias=365">365 dias</a></p>
 <div class="n"><span><b>${t.caminhos}</b>caminhos</span><span><b>${t.escolhas}</b>escolhas</span><span><b>${pc(t.escolhas, t.respondidas)}</b>das rodadas respondidas com escolha</span><span><b>${m.media ?? "—"}</b>obras por caminho</span><span><b>${m.longos ?? 0}</b>caminhos com 5 obras ou mais</span></div>
 <h2>O que as pessoas escolhem</h2>${tab(["Origem", "Oferecidas", "Escolhidas", "Taxa"], papeis.map(p => [NOME[p.papel] || p.papel, p.ofertas, p.escolhas, pc(p.escolhas, p.ofertas)]))}
+<h2>Que motivo convence</h2>${tab(["Motivo na página", "Oferecidas", "Escolhidas", "Taxa"], motivos.map(p => [MOT[p.motivo] || p.motivo, p.ofertas, p.escolhas, pc(p.escolhas, p.ofertas)]))}
 <h2>Por onde começam</h2>${tab(["Obra", "Caminhos"], inicios.map(i => [i.obra, i.n]))}
 <h2>Passagens mais escolhidas</h2>${tab(["De", "Para", "Oferecida", "Escolhida"], pares.map(p => [p.de, p.para, p.ofertas, p.escolhas]))}</html>`);
     } catch (e) { res.status(500).send("Erro: " + String(e.message).replace(/</g, "&lt;")); }

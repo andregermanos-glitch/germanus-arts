@@ -9,8 +9,9 @@
 // Os pesos vieram de 203 escolhas do curador (dez/2026). Nada aqui chama IA: é conta feita
 // na hora, em memória, sobre dois arquivos (teia.json e visual.json).
 //
-// Cada rodada: duas opções estritas, uma de contexto e uma que alterna entre salto visual para
-// outra ala, uma terceira estrita e uma obra pouco mostrada.
+// Cada rodada: duas opções estritas, uma de contexto e um desvio (parecida aos olhos, mas de outra
+// ala, ou uma obra pouco mostrada). As quatro procuram alas diferentes e não podem se parecer
+// demais entre si: quem olha precisa ter uma escolha de verdade a fazer.
 // ─────────────────────────────────────────────────────────────────────────────
 
 const PESO = { ideia: 2.46, estrita: 3.06, contexto: 0.9, caminho: 1.1, ultima: 0.8 };
@@ -109,8 +110,10 @@ function criarMotor(teia, vis) {
     const S = [];
     const fora = k => S.some(r => r.k === k || (!dentro && pintor[r.k] && pintor[r.k] === pintor[k]) || O[r.k][1] === O[k][1] || par(r.k, k) > .96)
       || E.some(e => par(e, k) > .96 || (pintor[e] && pintor[e] === pintor[k] && O[e][1] === O[k][1]));
-    const tira = (L, q, papel, nota = m => m.s) => {
-      const T = []; for (const m of L) { if (!fora(m.k)) T.push(m); if (T.length >= q) break; }
+    // variedade: nem parecida demais com as já escolhidas, nem (quando se pede) de uma ala já presente
+    const PERTO = .8, junto = k => S.some(r => par(r.k, k) > PERTO), repete = k => S.some(r => ala[r.k] === ala[k]);
+    const tira = (L, q, papel, nota = m => m.s, extra = null) => {
+      const T = []; for (const m of L) { if (!fora(m.k) && !(extra && extra(m.k))) T.push(m); if (T.length >= q) break; }
       if (!T.length) return false;
       const min = nota(T[T.length - 1]), W = T.map(m => nota(m) - min + .15), tot = W.reduce((a, b) => a + b, 0);
       let z = sorte() * tot, i = 0; while (i < T.length - 1 && (z -= W[i]) > 0) i++;
@@ -122,21 +125,44 @@ function criarMotor(teia, vis) {
       const est = porNota.filter(m => m.e > .02);
       // a segunda estrita passa antes pela imagem: entre as 80 mais parecidas, a de maior nota. Foi o que o curador mais aceitou às cegas
       const perto = [...M].sort((a, b) => b.c - a.c).slice(0, 80 + 60 * nulos).sort((a, b) => b.s - a.s);
-      tira(est, Q, "estrita") || tira(porNota, Q, "estrita"); tira(perto, Q, "estrita") || tira(porNota, Q + 1, "estrita");
+      tira(est, Q, "estrita") || tira(porNota, Q, "estrita");
+      tira(perto, Q, "estrita", undefined, junto) || tira(perto, Q, "estrita") || tira(porNota, Q + 1, "estrita");
       // contexto: outro assunto, com história, lugar, escola ou ponte em comum, e que combine aos olhos
       const nc = m => m.ct * 3 + m.c + .35 * m.ul, cx = M.filter(m => m.e <= .02 && m.ct > .03).sort((a, b) => nc(b) - nc(a));
-      const imagem = M.filter(m => ala[m.k] !== aqui).sort((a, b) => b.c + b.ul * .5 - a.c - a.ul * .5), ni = m => m.c + m.ul * .5;
-      tira(cx, Q + 2, "contexto", nc) || tira(imagem, Q + 1, "salto", ni);
-      const r = sorte();
-      if (r < .3) { const L = est.filter(m => m.c > .25).slice(0, 1500).sort((a, b) => vezes[a.k] - vezes[b.k]).slice(0, 60).sort((a, b) => b.s - a.s); tira(L, 3, "descoberta"); }
-      else if (r < .65) tira(imagem, Q + 1, "salto", ni);
-      while (S.length < 4 && (tira(est, Q + 3, "estrita") || tira(porNota, 20, "estrita") || tira(imagem, 20, "salto", ni)));
+      const ni = m => m.c + m.ul * .5, imagem = M.filter(m => ala[m.k] !== aqui).sort((a, b) => ni(b) - ni(a));
+      const outra = k => junto(k) || repete(k);
+      tira(cx.slice(0, 400), Q + 2, "contexto", nc, outra) || tira(cx, Q + 2, "contexto", nc, junto) || tira(imagem, Q + 1, "salto", ni, junto);
+      // o desvio
+      if (sorte() < .3) { const L = est.filter(m => m.c > .25 && ala[m.k] !== aqui).slice(0, 1500).sort((a, b) => vezes[a.k] - vezes[b.k]).slice(0, 60).sort((a, b) => b.s - a.s); tira(L, 3, "descoberta", undefined, outra); }
+      if (S.length < 4) tira(imagem.slice(0, 1500), Q + 1, "salto", ni, outra);
+      while (S.length < 4 && (tira(imagem, 20, "salto", ni) || tira(est, Q + 3, "estrita") || tira(porNota, 20, "estrita")));
     }
     S.forEach(r => { vezes[r.k]++; });
     for (let i = S.length - 1; i > 0; i--) { const j = Math.floor(sorte() * (i + 1)); [S[i], S[j]] = [S[j], S[i]]; }
     return S;
   }
-  return { n, idx, id: k => O[k][0], ano, pintor, porPintor, ala, par, perfil, medir, opcoes, alas: teia.al, nomes: N, VE };
+  // ─── O motivo ───────────────────────────────────────────────────────────────
+  // Por que a obra k aparece depois do caminho E, numa palavra-chave que a página traduz. Só diz
+  // o que a teia registra: a ilha mais forte que as duas dividem. Sem ilha, fala da imagem.
+  const SEC = ["tema", "cena", "tema", "tema", "clima", "detalhe", "contexto", "olhar", "escola", "contexto", "tema"];
+  const HORA = { "Neve e inverno": "estacao", Outono: "estacao", Primavera: "estacao", "Verão": "estacao",
+                 "Fim de tarde": "hora", "Noite e luar": "hora", "Manhã": "hora", Amanhecer: "hora", "Luz de vela": "luz" };
+  function comum(a, b) {
+    let top = 0, m = -1; VE[a].d.forEach((x, q) => { const y = VE[b].d.get(q); if (y && N[q][1] < 11 && x * y > top) { top = x * y; m = q; } });
+    return m < 0 ? null : HORA[N[m][0]] || SEC[N[m][1]];
+  }
+  function motivo(E, k, papel) {
+    const u = E[E.length - 1];
+    if (papel === "lente") return comum(u, k);
+    if (papel === "salto") return "desvio";
+    if (papel === "descoberta") return "rara";
+    if (pintor[u] && pintor[u] === pintor[k]) return "pintor";
+    const c = comum(u, k); if (c) return c;
+    if (E.slice(0, -1).some(e => (pintor[e] && pintor[e] === pintor[k]) || comum(e, k))) return "retoma";
+    if (papel === "contexto") for (const q of VE[k].d.keys()) if (VE[u].w.has(q) && N[q][1] < 11) return "vizinho";
+    return "imagem";
+  }
+  return { motivo, n, idx, id: k => O[k][0], ano, pintor, porPintor, ala, par, perfil, medir, opcoes, alas: teia.al, nomes: N, VE };
 }
 
 module.exports = { criarMotor, chavePintor };
