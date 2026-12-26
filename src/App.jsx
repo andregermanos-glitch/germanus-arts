@@ -668,7 +668,7 @@ export const urlObra = (id, lang) => `/obra/${encodeURIComponent(id)}${lang && l
 // O visor é a página da obra: a imagem ocupa a primeira tela e, rolando para baixo,
 // vem o texto no idioma do site (quando houver) e a ficha da obra.
 // As setas trocam imagem, texto e ficha juntos.
-function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], lang = "en" }) {
+function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], lang = "en", noTexto = false }) {
   const t = T[lang] || T.en;
   const [pagina, setPagina] = useState(null);  // { texto, ficha } — null enquanto carrega
   const [lendo, setLendo]   = useState(false); // rolou até o texto → setas laterais somem
@@ -683,6 +683,10 @@ function ZoomViewer({ art, onClose, onPrev, onNext, pos, total, neighbors = [], 
     neighbors.forEach(n => { if (n) buscarPagina(n.id, lang); });
     return () => { vivo = false; };
   }, [art.id, lang]); // eslint-disable-line react-hooks/exhaustive-deps
+  // noTexto: abre direto no texto da obra (Histórias do Acervo → "Ler o texto")
+  useEffect(() => {
+    if (noTexto && pagina && pagina.texto && textoRef.current && rolagem.current) rolagem.current.scrollTop = textoRef.current.offsetTop;
+  }, [pagina, noTexto]);
   const [scale, setScale]   = useState(1);
   const [pos2, setPos]      = useState({ x: 0, y: 0 });
   const [drag, setDrag]     = useState(null);
