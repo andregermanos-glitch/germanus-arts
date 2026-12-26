@@ -21,6 +21,7 @@ const fs   = require("fs");
 const path = require("path");
 const { sequenciaDaAla } = require("./galeria");
 const { textosDaObra, obrasComTexto, quandoMudar, IDIOMAS } = require("./textos_obras");
+const { historiasComTexto, noAr: historiasNoAr } = require("./historias");
 
 const NOMES = require("../src/alas_nomes.json").pt;
 const ALAS = new Set(Object.keys(NOMES));
@@ -216,6 +217,7 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
     try {
       const b = base(req);
       let expos = [], textos = [], salas = [];
+      const historias = await historiasNoAr(pool);
       try { expos = (await pool.query(`SELECT slug, titulo_pt FROM colecoes WHERE publicada ORDER BY ordem, slug`)).rows; } catch {}
       try { textos = (await pool.query(`SELECT t.obra_id, COALESCE(t.titulo, a.title) AS titulo, a.artist FROM obra_textos t
                 JOIN artworks a ON a.id = t.obra_id WHERE t.publicado AND t.lang = 'pt' ORDER BY t.atualizado_em DESC LIMIT 30`)).rows; } catch {}
@@ -231,6 +233,7 @@ ${o.external_url ? `<p><a href="${esc(o.external_url)}" rel="noopener">Ver no ac
 <h1 style="font-size:32px">GERMANUS.Art</h1>
 <p>${esc(descricao)}</p>
 ${expos.length ? `<h2>Exposições</h2><ul>${expos.map(e => `<li><a href="/exposicao/${encodeURIComponent(e.slug)}">${esc(e.titulo_pt)}</a></li>`).join("")}</ul>` : ""}
+${historias.length ? `<h2><a href="/historias">Histórias do Acervo</a></h2><ul>${historias.map(h => `<li><a href="/historia/${h.slug}">${esc(h.titulo.pt)}</a>: ${esc(h.sub.pt)}</li>`).join("")}</ul>` : ""}
 ${salas.length ? `<h2>Alas</h2><ul>${salas.map(([a, n]) => `<li><a href="/${a}/sala/${n}">${esc(NOMES[a] || a)}</a></li>`).join("")}</ul>` : ""}
 ${textos.length ? `<h2>Textos sobre as obras</h2><ul>${textos.map(x => `<li><a href="/obra/${encodeURIComponent(x.obra_id)}">${esc(x.titulo)}</a> — ${esc(autorCurto(x.artist))}</li>`).join("")}</ul>` : ""}
 </main>`;
@@ -373,8 +376,12 @@ ${textos.length ? `<h2>Textos sobre as obras</h2><ul>${textos.map(x => `<li><a h
           } catch {}
         }
         const HL = { pt: "pt-BR", en: "en", fr: "fr", es: "es", it: "it", de: "de" };
-        for (const ob of await obrasComTexto(pool)) {
-          const u = `${b}/obra/${encodeURIComponent(ob.obra_id)}`;
+        // Histórias do Acervo com abertura publicada: mesma regra das obras com texto
+        const comTexto = [...(await historiasComTexto(pool)).map(h => ({ ...h, u: `${b}/historia/${h.slug}` })),
+                          ...(await obrasComTexto(pool)).map(o => ({ ...o, u: `${b}/obra/${encodeURIComponent(o.obra_id)}` }))];
+        if (comTexto.some(x => x.slug)) entradas.push(`<url><loc>${esc(`${b}/historias`)}</loc></url>`);
+        for (const ob of comTexto) {
+          const u = ob.u;
           const de = l => l === "pt" ? u : `${u}?lang=${l}`;
           const alts = ob.langs.map(l => `<xhtml:link rel="alternate" hreflang="${HL[l]}" href="${esc(de(l))}"/>`).join("") +
             `<xhtml:link rel="alternate" hreflang="x-default" href="${esc(de(ob.langs.includes("pt") ? "pt" : ob.langs[0]))}"/>`;
@@ -400,6 +407,7 @@ Disallow: /curadoria
 Disallow: /fichas
 Disallow: /triagem
 Disallow: /textos
+Disallow: /historias-textos
 Sitemap: ${base(req)}/sitemap.xml
 `);
   });
@@ -407,4 +415,4 @@ Sitemap: ${base(req)}/sitemap.xml
   console.log("📄 Páginas públicas montadas — /obra/:id, /:ala/sala/:n, /sitemap.xml");
 }
 
-module.exports = { montarPaginasPublicas };
+module.exports = { montarPaginasPublicas, montarHtml, lerIndex, esc, base, descCurta, autorCurto, semAutor, HTML_LANG };

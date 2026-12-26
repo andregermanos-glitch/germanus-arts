@@ -52,7 +52,7 @@ function autenticado(req) {
 // Páginas de gestão (e suas subrotas)
 const PAGINAS = ["/banco", "/censo", "/agente", "/atendente", "/curadoria", "/curadoria2", "/fichas",
                  "/triagem", "/enriquecimento", "/europeana", "/museus", "/medidor", "/consulta",
-                 "/noticias-admin", "/colecoes", "/aplicar-curadoria", "/textos", "/guiado-uso"];
+                 "/noticias-admin", "/colecoes", "/aplicar-curadoria", "/textos", "/historias-textos", "/guiado-uso"];
 // APIs de gestão: prefixos (tudo abaixo deles) e caminhos exatos
 const API_PREFIXOS = ["/api/admin/", "/api/agente/", "/api/curadoria/", "/api/curadoria2/", "/api/fichas/",
   "/api/triagem/", "/api/enriquecer/", "/api/europeana/", "/api/museus/", "/api/medidor/",
@@ -93,6 +93,7 @@ const ABAS = [
   ["Acervo", [["curadoria2", "Curadoria 2", "/curadoria2"], ["curadoria", "Curadoria", "/curadoria"],
               ["agente", "Agente de alas", "/agente"], ["fichas", "Fichas", "/fichas"],
               ["triagem", "Triagem", "/triagem"], ["colecoes", "Exposições", "/colecoes"], ["textos", "Textos das obras", "/textos"],
+              ["historias", "Histórias do Acervo", "/historias-textos"],
               ["enriquecimento", "Enriquecimento", "/enriquecimento"],
               ["aplicar", "Aplicar curadoria", "/aplicar-curadoria"]]],
   ["Importação", [["europeana", "Europeana", "/europeana"], ["museus", "Museus", "/museus"]]],

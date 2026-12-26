@@ -269,4 +269,4 @@ document.getElementById('lista').addEventListener('click',e=>{const a=e.target.c
 lista();
 </script></body></html>`;
 
-module.exports = { montarTextosObras, textosDaObra, obrasComTexto, quandoMudar, IDIOMAS };
+module.exports = { montarTextosObras, textosDaObra, obrasComTexto, quandoMudar, mudou: () => aoMudar(), IDIOMAS };

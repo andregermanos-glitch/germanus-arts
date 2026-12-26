@@ -1155,6 +1155,7 @@ require("./curadoria2").montarCuradoria2(app, pool);  // /curadoria2 — importa
 require("./acervo_curado").montarAcervoCurado(app, pool); // momentos, núcleos, salas fixas; /aplicar-curadoria
 require("./textos_obras").montarTextosObras(app, pool);   // /textos — textos das obras em 6 idiomas
 require("./guiado").montarGuiado(app, pool);             // Acervo Guiado: /api/guiado/*, painel /guiado-uso
+require("./historias").montarHistorias(app, pool);         // Histórias do Acervo: /historias, /historia/:slug, painel /historias-textos
 require("./paginas_publicas").montarPaginasPublicas(app, pool); // /obra/:id, /:ala/sala/:n, sitemap.xml, robots.txt
 // ─── Frontend estático ────────────────────────────────────────────────────────
 const distPath = path.join(__dirname, "../dist");

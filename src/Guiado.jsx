@@ -51,6 +51,8 @@ const CHAVE = "germ_guiado";
 const novaSessao = () => { try { return crypto.randomUUID(); } catch { return ""; } };
 const guardar = v => { try { sessionStorage.setItem(CHAVE, JSON.stringify(v)); } catch {} };
 const lerGuardado = () => { try { const v = JSON.parse(sessionStorage.getItem(CHAVE)); return v && v.caminho && v.caminho.length ? v : null; } catch { return null; } };
+// Outra página (Histórias do Acervo) deixa pronta a obra de partida; ao abrir, o Guiado segue dela
+export const partirDe = obra => guardar({ caminho:[obra], lente:null, sessao:novaSessao(), vistas:[], recusadas:[] });
 const nomePintor = a => String(a || "").split("(")[0].trim();
 const legenda = o => [nomePintor(o.artist), o.date].filter(Boolean).join(", ");
 
