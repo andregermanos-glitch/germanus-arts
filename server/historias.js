@@ -5,13 +5,14 @@
 //
 //   GET  /historias                       a lista (HTML para o Google; o site abre por cima)
 //   GET  /historia/<slug>[?lang=en]       a história (idem)
-//   GET  /api/historias                   a lista, para o site
-//   GET  /api/historia/<slug>?lang=pt     as obras em ordem, com os textos publicados
+//   GET  /api/historias?lang=pt           a lista com as aberturas, para o site
+//   GET  /api/historia/<slug>?lang=pt     a abertura e as obras em ordem
 //   GET  /historias-textos                painel: abertura de cada história e o que está no ar (senha do /admin)
 //
 // As histórias (título, frase e obras, nos 6 idiomas) estão em server/historias.json; a ordem do
 // arquivo é a ordem da página. O texto de abertura é escrito no painel (tabela historia_textos) e o
-// texto de cada obra é o mesmo de /textos (tabela obra_textos): escrito uma vez, aparece nos dois.
+// texto de cada obra é o mesmo de /textos (tabela obra_textos), lido ao ampliar a obra.
+// Da abertura, só as 3 ou 4 primeiras frases ficam à vista (dividir); o resto abre em "Ler a história toda".
 // Só entram obras visíveis no site: a que for arquivada sai sozinha da história.
 //
 // COMO LIGAR (no server.js, ANTES das páginas públicas):
@@ -30,6 +31,35 @@ const SUB = { pt: "Doze obras em sequência, com começo e fim.", en: "Twelve wo
               fr: "Douze œuvres qui se suivent, avec un début et une fin.", es: "Doce obras en secuencia, con principio y fin.",
               it: "Dodici opere in sequenza, con un inizio e una fine.", de: "Zwölf Werke in Folge, mit Anfang und Ende." };
 const paragrafos = t => String(t || "").split(/\n\s*\n/).map(x => x.trim()).filter(Boolean);
+
+// Abertura → [[à vista, recolhido], …], um par por parágrafo. À vista: 3 frases, ou 4 se forem curtas.
+// Ponto de abreviatura ("D. Pedro", "séc. XIX", "19. Jahrhundert") não termina frase.
+const ABREV = /(?:^|[\s("“«])(?:\p{Lu}|sra?|dra?|st[ae]?|mrs?|mme|mlle|séc|sec|sig|ca?|cf|n[oº]?|vol|p[áa]gs?|p|jr|prof|gen|cel|cap|av|hl|fig)\.$/iu;
+const ORDINAL = /(?:^|\s)(?:\d{1,2}|[IVX]+)\.$/;   // só em alemão: "19. Jahrhundert", "Pedro II."
+function frases(p, lang) {
+  const r = []; let ini = 0;
+  for (const m of p.matchAll(/[.!?…]["”»’)]*\s+(?=["“«‘(¿¡—–]*[\p{Lu}\d])/gu)) {
+    const fim = m.index + m[0].length;
+    const ate = p.slice(ini, m.index + 1);
+    if (p[m.index] === "." && (ABREV.test(ate) || (lang === "de" && ORDINAL.test(ate)))) continue;
+    r.push(p.slice(ini, fim)); ini = fim;
+  }
+  r.push(p.slice(ini));
+  return r;
+}
+function dividir(ps, lang) {
+  let n = 0, letras = 0;
+  const pares = ps.map(p => {
+    let a = "", b = "";
+    for (const f of frases(p, lang)) {
+      if (!b && (n < 3 || (n === 3 && letras + f.length <= 420))) { a += f; n++; letras += f.length; }
+      else { b += f; n = 9; }
+    }
+    return [a, b];
+  });
+  // sobra mínima não merece um botão
+  return pares.reduce((s, x) => s + x[1].length, 0) < 90 ? ps.map(p => [p, ""]) : pares;
+}
 const idioma = l => IDIOMAS.includes(l) ? l : "pt";
 
 async function garantirTabelas(pool) {
@@ -53,18 +83,26 @@ async function aberturas(pool, slug) {
   } catch { return {}; }
 }
 
+// As aberturas publicadas num idioma: Map(slug → pares de dividir)
+async function aberturasNo(pool, lang) {
+  try {
+    const r = await pool.query(`SELECT slug, texto FROM historia_textos WHERE lang = $1 AND publicado`, [lang]);
+    return new Map(r.rows.map(x => [x.slug, dividir(paragrafos(x.texto), lang)]));
+  } catch { return new Map(); }
+}
+
 async function obrasDa(pool, h, lang) {
   const r = await pool.query(`SELECT * FROM artworks WHERE id = ANY($1::text[]) AND image_url IS NOT NULL AND image_url <> ''
       AND COALESCE(status,'publicada') = 'publicada' AND ala_id IS NOT NULL AND ala_id <> 'entrada'`, [h.obras]);
-  let textos = new Map();
+  let textos = new Set();
   try {
-    const t = await pool.query(`SELECT obra_id, titulo, texto FROM obra_textos WHERE obra_id = ANY($1::text[]) AND lang = $2 AND publicado`, [h.obras, lang]);
-    textos = new Map(t.rows.map(x => [x.obra_id, x]));
+    const t = await pool.query(`SELECT obra_id FROM obra_textos WHERE obra_id = ANY($1::text[]) AND lang = $2 AND publicado`, [h.obras, lang]);
+    textos = new Set(t.rows.map(x => x.obra_id));
   } catch {}
   const por = new Map(r.rows.map(x => [x.id, x]));
   return h.obras.map(id => por.get(id)).filter(Boolean).map(x => {
-    const t = textos.get(x.id), titulo = (x.ficha_titulos && x.ficha_titulos[lang]) || x.title;
-    return { ...mapRow(x), title: titulo, museum: x.instituicao || x.museum || "", texto: t ? { titulo: t.titulo || null, paragrafos: paragrafos(t.texto) } : null };
+    const titulo = (x.ficha_titulos && x.ficha_titulos[lang]) || x.title;
+    return { ...mapRow(x), title: titulo, museum: x.instituicao || x.museum || "", temTexto: textos.has(x.id) };
   });
 }
 
@@ -85,9 +123,9 @@ function montarHistorias(app, pool) {
   garantirTabelas(pool).catch(e => console.log("📖 Histórias — tabelas:", e.message));
 
   app.get("/api/historias", async (req, res) => {
-    const l = await noAr(pool);
+    const [l, ab] = await Promise.all([noAr(pool), aberturasNo(pool, idioma(req.query.lang))]);
     res.set("Cache-Control", "public, max-age=60");
-    res.json({ historias: l.map(h => ({ slug: h.slug, titulo: h.titulo, sub: h.sub, n: h.obras.length })) });
+    res.json({ historias: l.map(h => ({ slug: h.slug, titulo: h.titulo, sub: h.sub, n: h.obras.length, abertura: ab.get(h.slug) || [] })) });
   });
 
   app.get("/api/historia/:slug", async (req, res) => {
@@ -96,7 +134,7 @@ function montarHistorias(app, pool) {
     try {
       const [obras, ab] = await Promise.all([obrasDa(pool, h, lang), aberturas(pool, h.slug)]);
       res.set("Cache-Control", "public, max-age=60");
-      res.json({ slug: h.slug, titulo: h.titulo, sub: h.sub, abertura: ab[lang] ? paragrafos(ab[lang].texto) : [], obras });
+      res.json({ slug: h.slug, titulo: h.titulo, sub: h.sub, abertura: ab[lang] ? dividir(paragrafos(ab[lang].texto), lang) : [], obras });
     } catch (e) { res.status(500).json({ error: e.message }); }
   });
 
@@ -107,9 +145,9 @@ function montarHistorias(app, pool) {
 
   app.get("/historias", async (req, res, next) => {
     const html = lerIndex(); if (!html) return next();
-    const L = idioma(req.query.lang), b = base(req), l = await noAr(pool), url = `${b}/historias${q(L)}`;
+    const L = idioma(req.query.lang), b = base(req), [l, ab] = await Promise.all([noAr(pool), aberturasNo(pool, L)]), url = `${b}/historias${q(L)}`;
     const corpo = `<main ${ESTILO}><p><a href="/" ${LINK}>GERMANUS.Art</a></p><h1>${esc(ABA[L])}</h1><p>${esc(SUB[L])}</p>
-<ul>${l.map(h => `<li><a href="/historia/${h.slug}${q(L)}" ${LINK}>${esc(h.titulo[L])}</a>: ${esc(h.sub[L])}</li>`).join("")}</ul></main>`;
+<ul>${l.map(h => `<li><a href="/historia/${h.slug}${q(L)}" ${LINK}>${esc(h.titulo[L])}</a>: ${esc(h.sub[L])}${(ab.get(h.slug) || []).filter(p => p[0]).map(p => `<p>${esc(p[0].trim())}</p>`).join("")}</li>`).join("")}</ul></main>`;
     res.set("Cache-Control", "public, max-age=600");
     res.send(montarHtml(html, { titulo: `${ABA[L]} · GERMANUS.Art`, descricao: `${SUB[L]} ${l.map(h => h.titulo[L]).join(", ")}.`, url, lang: L,
       imagem: l[0] ? `${b}/historias/${l[0].slug}-cartao.jpg` : null, corpo,
@@ -134,8 +172,7 @@ function montarHistorias(app, pool) {
 ${abre.map(p => `<p>${esc(p)}</p>`).join("\n")}
 ${obras.map(o => `<section><h2 style="line-height:1.2"><a href="/obra/${encodeURIComponent(o.id)}${q(L)}" ${LINK}>${esc(o.title)}</a></h2>
 <p>${esc([autor(o), o.date, o.museum].filter(Boolean).join(", "))}</p>
-<img src="${esc(o.imageUrl)}" alt="${esc([o.title, autor(o)].filter(Boolean).join(", "))}" loading="lazy" style="max-width:100%;height:auto">
-${o.texto ? o.texto.paragrafos.map(p => `<p>${esc(p)}</p>`).join("\n") : ""}</section>`).join("\n")}
+<img src="${esc(o.imageUrl)}" alt="${esc([o.title, autor(o)].filter(Boolean).join(", "))}" loading="lazy" style="max-width:100%;height:auto"></section>`).join("\n")}
 </main>`;
       // versões por idioma só onde há abertura própria; sem ela, o endereço oficial é o português
       const comTexto = IDIOMAS.filter(l => ab[l]);
@@ -198,7 +235,7 @@ textarea{font:inherit;width:100%;box-sizing:border-box;min-height:220px;padding:
 button{font:inherit;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid #1b1714;background:#fff;color:#1b1714;cursor:pointer}button.on,button.f{background:#1b1714;color:#fff}
 .l{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}a{color:#7a2430}ol{padding-left:22px;margin:12px 0 0}li{margin:0 0 6px}label{display:flex;gap:8px;align-items:center;min-height:44px}
 </style></head><body><main><h1>Histórias do Acervo</h1>
-<p class="sub">Escreva aqui a abertura de cada história. O texto de cada obra continua em <a href="/textos">Textos das obras</a> e aparece sozinho na história. A história só é oferecida ao Google quando tem abertura publicada.</p>
+<p class="sub">Escreva aqui a abertura de cada história. As 3 ou 4 primeiras frases ficam à vista; o resto abre em “Ler a história toda”. O texto de cada obra continua em <a href="/textos">Textos das obras</a> e aparece quando o visitante amplia a obra. A história só é oferecida ao Google quando tem abertura publicada.</p>
 <div id="h">Carregando…</div></main><script>
 const N=${JSON.stringify(NOME_IDIOMA)},L=${JSON.stringify(IDIOMAS)},E={};let H=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
